@@ -184,7 +184,7 @@ async function searchLibrary(tema: string, lovableKey: string | undefined) {
     }
   }
 
-  if (!lovableKey) return { error: "missing-api-key" } as const;
+  if (!lovableKey) return { error: "ia-nao-configurada" } as const;
   const resp = await fetch("https://ai.gateway.lovable.dev/v1/chat/completions", {
     method: "POST",
     headers: { Authorization: `Bearer ${lovableKey}`, "Content-Type": "application/json" },
@@ -247,7 +247,7 @@ Deno.serve(async (req) => {
   if (!body.patologia && !body.pergunta) return json(400, { error: "missing-context" });
 
   const apiKey = Deno.env.get("LOVABLE_API_KEY");
-  if (!apiKey) return json(500, { error: "missing-api-key" });
+  if (!apiKey) return json(500, { error: "ia-nao-configurada" });
 
   const p = body.paciente ?? {};
   const perfil = [

@@ -196,7 +196,7 @@ Deno.serve(async (req) => {
       ]);
       if (!("error" in r)) return r;
     }
-    if (!lovableKey) return { error: "missing-api-key" } as const;
+    if (!lovableKey) return { error: "ia-nao-configurada" } as const;
     return await callGateway(lovableKey, [
       { role: "system", content: system },
       { role: "user", content: userContent },
@@ -215,7 +215,7 @@ Deno.serve(async (req) => {
       } else if (perplexityKey) {
         result = await searchPerplexity(perplexityKey, CHAT_PROMPT, msgs.map((m) => `${m.role === "user" ? "Médico" : "Assistente"}: ${m.content}`).join("\n")) as Record<string, unknown>;
       } else {
-        if (!lovableKey) return json(500, { error: "missing-api-key" });
+        if (!lovableKey) return json(500, { error: "ia-nao-configurada" });
         result = await callGateway(lovableKey, history) as Record<string, unknown>;
       }
       if (result.error) return json(502, result);
@@ -255,7 +255,7 @@ Deno.serve(async (req) => {
           }
         }
       }
-      if (!lovableKey) return json(500, { error: "missing-api-key" });
+      if (!lovableKey) return json(500, { error: "ia-nao-configurada" });
       const resp = await fetch("https://ai.gateway.lovable.dev/v1/chat/completions", {
         method: "POST",
         headers: { Authorization: `Bearer ${lovableKey}`, "Content-Type": "application/json" },

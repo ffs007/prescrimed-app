@@ -6,7 +6,7 @@ export const AI_ERROR_TEXT: Record<string, string> = {
   "nao-autenticado": "Sua sessão expirou. Entre novamente.",
   "rate-limited": "Muitas consultas seguidas. Aguarde alguns segundos.",
   "credits-exhausted": "Os créditos de IA acabaram. Adicione créditos ou informe sua própria chave.",
-  "missing-api-key": "Nenhuma chave de IA disponível. Informe sua chave nas configurações.",
+  "ia-nao-configurada": "Nenhuma chave de IA disponível. Informe sua chave nas configurações.",
   "openrouter-erro": "A chave do OpenRouter foi recusada. Verifique-a nas configurações.",
   "perplexity-erro": "A chave da Perplexity foi recusada. Verifique-a nas configurações.",
   "resposta-invalida": "A IA devolveu uma resposta que não pôde ser lida. Tente de novo.",

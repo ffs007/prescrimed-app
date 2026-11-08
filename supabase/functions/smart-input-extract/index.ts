@@ -128,7 +128,7 @@ Deno.serve(async (req) => {
   if (!q.ok) return json(q.status, { error: q.error });
 
   const apiKey = Deno.env.get("LOVABLE_API_KEY");
-  if (!apiKey) return json(500, { error: "missing-api-key" });
+  if (!apiKey) return json(500, { error: "ia-nao-configurada" });
 
   const isImage = body.kind === "image";
   const model = isImage ? "google/gemini-2.5-pro" : "google/gemini-2.5-flash";

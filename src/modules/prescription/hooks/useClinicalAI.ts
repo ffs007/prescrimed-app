@@ -54,7 +54,7 @@ export interface ClinicalAIRequest {
 const ERROR_TEXT: Record<string, string> = {
   "rate-limited": "Muitas consultas em sequência. Aguarde alguns segundos e tente novamente.",
   "credits-exhausted": "Os créditos de IA do projeto acabaram.",
-  "missing-api-key": "A IA ainda não está configurada neste backend.",
+  "ia-nao-configurada": "A IA ainda não está configurada neste backend.",
 };
 
 export function useClinicalAI() {
