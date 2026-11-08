@@ -1,0 +1,1124 @@
+{
+  "data": "2026-11-06",
+  "total": 221,
+  "novos": [],
+  "mesclados": [],
+  "mantidos": [],
+  "bloqueados": [],
+  "pulados": [
+    {
+      "ws": "ALG-01",
+      "id": "ws-alg_01",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "ALG-02",
+      "id": "ws-alg_02",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "ALG-03",
+      "id": "ws-alg_03",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "ALG-04",
+      "id": "ws-alg_04",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "ALG-05",
+      "id": "ws-alg_05",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "ALG-06",
+      "id": "ws-alg_06",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "ALG-07",
+      "id": "ws-alg_07",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "CAR-01",
+      "id": "ws-car_01",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "CAR-02",
+      "id": "ws-car_02",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "CAR-03",
+      "id": "ws-car_03",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "CAR-04",
+      "id": "ws-car_04",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "CAR-05",
+      "id": "ws-car_05",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "CAR-06",
+      "id": "ws-car_06",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "CAR-07",
+      "id": "ws-car_07",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "CAR-08",
+      "id": "ws-car_08",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "CAR-09",
+      "id": "ws-car_09",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "CAR-10",
+      "id": "ws-car_10",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "CAR-11",
+      "id": "ws-car_11",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "CAR-12",
+      "id": "ws-car_12",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "CAR-13",
+      "id": "ws-car_13",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "CAR-14",
+      "id": "ws-car_14",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "CAR-15",
+      "id": "ws-car_15",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "CAR-16",
+      "id": "ws-car_16",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "CAR-17",
+      "id": "ws-car_17",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "CAR-18",
+      "id": "ws-car_18",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "DERM-01",
+      "id": "ws-derm_01",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "DERM-02",
+      "id": "ws-derm_02",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "DERM-03",
+      "id": "ws-derm_03",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "DERM-04",
+      "id": "ws-derm_04",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "DERM-05",
+      "id": "ws-derm_05",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "DERM-06",
+      "id": "ws-derm_06",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "DERM-07",
+      "id": "ws-derm_07",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "DERM-08",
+      "id": "ws-derm_08",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "DERM-09",
+      "id": "ws-derm_09",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "DERM-10",
+      "id": "ws-derm_10",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "DERM-11",
+      "id": "ws-derm_11",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "DERM-12",
+      "id": "ws-derm_12",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "DERM-13",
+      "id": "ws-derm_13",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "END-01",
+      "id": "ws-end_01",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "END-02",
+      "id": "ws-end_02",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "END-03",
+      "id": "ws-end_03",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "END-04",
+      "id": "ws-end_04",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "END-05",
+      "id": "ws-end_05",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "END-06",
+      "id": "ws-end_06",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "END-07",
+      "id": "ws-end_07",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "END-08",
+      "id": "ws-end_08",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "END-09",
+      "id": "ws-end_09",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "END-10",
+      "id": "ws-end_10",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GER-01",
+      "id": "ws-ger_01",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GER-02",
+      "id": "ws-ger_02",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GER-03",
+      "id": "ws-ger_03",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GER-04",
+      "id": "ws-ger_04",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GER-05",
+      "id": "ws-ger_05",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GER-06",
+      "id": "ws-ger_06",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GER-07",
+      "id": "ws-ger_07",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GER-08",
+      "id": "ws-ger_08",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GER-09",
+      "id": "ws-ger_09",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GER-10",
+      "id": "ws-ger_10",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GI-01",
+      "id": "ws-gi_01",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GI-02",
+      "id": "ws-gi_02",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GI-03",
+      "id": "ws-gi_03",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GI-04",
+      "id": "ws-gi_04",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GI-05",
+      "id": "ws-gi_05",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GI-06",
+      "id": "ws-gi_06",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GI-07",
+      "id": "ws-gi_07",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GI-08",
+      "id": "ws-gi_08",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GI-09",
+      "id": "ws-gi_09",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GI-10",
+      "id": "ws-gi_10",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GI-11",
+      "id": "ws-gi_11",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GI-12",
+      "id": "ws-gi_12",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GI-13",
+      "id": "ws-gi_13",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GI-14",
+      "id": "ws-gi_14",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GI-15",
+      "id": "ws-gi_15",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GI-16",
+      "id": "ws-gi_16",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GI-17",
+      "id": "ws-gi_17",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GI-18",
+      "id": "ws-gi_18",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GI-19",
+      "id": "ws-gi_19",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GI-20",
+      "id": "ws-gi_20",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GI-21",
+      "id": "ws-gi_21",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GI-22",
+      "id": "ws-gi_22",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GO-01",
+      "id": "ws-go_01",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GO-02",
+      "id": "ws-go_02",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GO-03",
+      "id": "ws-go_03",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GO-04",
+      "id": "ws-go_04",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GO-05",
+      "id": "ws-go_05",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GO-06",
+      "id": "ws-go_06",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GO-07",
+      "id": "ws-go_07",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GO-08",
+      "id": "ws-go_08",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GO-09",
+      "id": "ws-go_09",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GO-10",
+      "id": "ws-go_10",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GO-11",
+      "id": "ws-go_11",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GO-12",
+      "id": "ws-go_12",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "GO-13",
+      "id": "ws-go_13",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "INF-01",
+      "id": "ws-inf_01",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "INF-02",
+      "id": "ws-inf_02",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "INF-03",
+      "id": "ws-inf_03",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "INF-04",
+      "id": "ws-inf_04",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "INF-05",
+      "id": "ws-inf_05",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "INF-06",
+      "id": "ws-inf_06",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "INF-07",
+      "id": "ws-inf_07",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "INF-08",
+      "id": "ws-inf_08",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "INF-09",
+      "id": "ws-inf_09",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "INF-10",
+      "id": "ws-inf_10",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "INF-11",
+      "id": "ws-inf_11",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "INF-12",
+      "id": "ws-inf_12",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "INF-13",
+      "id": "ws-inf_13",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "INF-14",
+      "id": "ws-inf_14",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "MSK-01",
+      "id": "ws-msk_01",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "MSK-02",
+      "id": "ws-msk_02",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "MSK-03",
+      "id": "ws-msk_03",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "MSK-04",
+      "id": "ws-msk_04",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "MSK-05",
+      "id": "ws-msk_05",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "MSK-06",
+      "id": "ws-msk_06",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "MSK-07",
+      "id": "ws-msk_07",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "MSK-08",
+      "id": "ws-msk_08",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "MSK-09",
+      "id": "ws-msk_09",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "MSK-10",
+      "id": "ws-msk_10",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "MSK-11",
+      "id": "ws-msk_11",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "MSK-12",
+      "id": "ws-msk_12",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "MSK-13",
+      "id": "ws-msk_13",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "MSK-14",
+      "id": "ws-msk_14",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "NEU-01",
+      "id": "ws-neu_01",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "NEU-02",
+      "id": "ws-neu_02",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "NEU-03",
+      "id": "ws-neu_03",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "NEU-04",
+      "id": "ws-neu_04",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "NEU-05",
+      "id": "ws-neu_05",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "NEU-06",
+      "id": "ws-neu_06",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "NEU-07",
+      "id": "ws-neu_07",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "NEU-08",
+      "id": "ws-neu_08",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "NEU-09",
+      "id": "ws-neu_09",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "NEU-10",
+      "id": "ws-neu_10",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "NEU-11",
+      "id": "ws-neu_11",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "NEU-12",
+      "id": "ws-neu_12",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "NEU-13",
+      "id": "ws-neu_13",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "NEU-14",
+      "id": "ws-neu_14",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "NEU-15",
+      "id": "ws-neu_15",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "NEU-16",
+      "id": "ws-neu_16",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "NEU-17",
+      "id": "ws-neu_17",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "OFT-01",
+      "id": "ws-oft_01",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "OFT-02",
+      "id": "ws-oft_02",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "OFT-03",
+      "id": "ws-oft_03",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "OFT-04",
+      "id": "ws-oft_04",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "OFT-05",
+      "id": "ws-oft_05",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "OFT-06",
+      "id": "ws-oft_06",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "OFT-07",
+      "id": "ws-oft_07",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "OFT-08",
+      "id": "ws-oft_08",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "OFT-09",
+      "id": "ws-oft_09",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "OFT-10",
+      "id": "ws-oft_10",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "OFT-11",
+      "id": "ws-oft_11",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "OFT-12",
+      "id": "ws-oft_12",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "PED-01",
+      "id": "ws-ped_01",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "PED-02",
+      "id": "ws-ped_02",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "PED-03",
+      "id": "ws-ped_03",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "PED-04",
+      "id": "ws-ped_04",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "PED-05",
+      "id": "ws-ped_05",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "PED-06",
+      "id": "ws-ped_06",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "PED-07",
+      "id": "ws-ped_07",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "PED-08",
+      "id": "ws-ped_08",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "PED-09",
+      "id": "ws-ped_09",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "PED-10",
+      "id": "ws-ped_10",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "PED-11",
+      "id": "ws-ped_11",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "PED-12",
+      "id": "ws-ped_12",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "PED-13",
+      "id": "ws-ped_13",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "PED-14",
+      "id": "ws-ped_14",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "PED-15",
+      "id": "ws-ped_15",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "PED-16",
+      "id": "ws-ped_16",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "PSQ-01",
+      "id": "ws-psq_01",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "PSQ-02",
+      "id": "ws-psq_02",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "PSQ-03",
+      "id": "ws-psq_03",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "PSQ-04",
+      "id": "ws-psq_04",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "PSQ-05",
+      "id": "ws-psq_05",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "PSQ-06",
+      "id": "ws-psq_06",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "PSQ-07",
+      "id": "ws-psq_07",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "PSQ-08",
+      "id": "ws-psq_08",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "PSQ-09",
+      "id": "ws-psq_09",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "PSQ-10",
+      "id": "ws-psq_10",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "RESP-01",
+      "id": "ws-resp_01",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "RESP-02",
+      "id": "ws-resp_02",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "RESP-03",
+      "id": "ws-resp_03",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "RESP-04",
+      "id": "ws-resp_04",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "RESP-05",
+      "id": "ws-resp_05",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "RESP-06",
+      "id": "ws-resp_06",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "RESP-07",
+      "id": "ws-resp_07",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "RESP-08",
+      "id": "ws-resp_08",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "RESP-09",
+      "id": "ws-resp_09",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "RESP-10",
+      "id": "ws-resp_10",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "RESP-11",
+      "id": "ws-resp_11",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "RESP-12",
+      "id": "ws-resp_12",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "RESP-13",
+      "id": "ws-resp_13",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "RESP-14",
+      "id": "ws-resp_14",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "RESP-15",
+      "id": "ws-resp_15",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "RESP-16",
+      "id": "ws-resp_16",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "RESP-17",
+      "id": "ws-resp_17",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "RESP-18",
+      "id": "ws-resp_18",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "RESP-19",
+      "id": "ws-resp_19",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "RESP-20",
+      "id": "ws-resp_20",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "TRA-01",
+      "id": "ws-tra_01",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "TRA-02",
+      "id": "ws-tra_02",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "TRA-03",
+      "id": "ws-tra_03",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "TRA-04",
+      "id": "ws-tra_04",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "TRA-05",
+      "id": "ws-tra_05",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "TRA-06",
+      "id": "ws-tra_06",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "TRA-07",
+      "id": "ws-tra_07",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "TRA-08",
+      "id": "ws-tra_08",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "TRA-09",
+      "id": "ws-tra_09",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "TRA-10",
+      "id": "ws-tra_10",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "TRA-11",
+      "id": "ws-tra_11",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "TRA-12",
+      "id": "ws-tra_12",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "URO-01",
+      "id": "ws-uro_01",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "URO-02",
+      "id": "ws-uro_02",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "URO-03",
+      "id": "ws-uro_03",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "URO-04",
+      "id": "ws-uro_04",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "URO-05",
+      "id": "ws-uro_05",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "URO-06",
+      "id": "ws-uro_06",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "URO-07",
+      "id": "ws-uro_07",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "URO-08",
+      "id": "ws-uro_08",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "URO-09",
+      "id": "ws-uro_09",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "URO-10",
+      "id": "ws-uro_10",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "URO-11",
+      "id": "ws-uro_11",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "URO-12",
+      "id": "ws-uro_12",
+      "motivo": "ja importado"
+    },
+    {
+      "ws": "URO-13",
+      "id": "ws-uro_13",
+      "motivo": "ja importado"
+    }
+  ],
+  "conflitos": [],
+  "stats": {
+    "nBase": 0,
+    "nHosp": 0,
+    "nNovo": 0,
+    "parseOk": 0,
+    "parseFalha": 0
+  },
+  "semMatch": []
+}
