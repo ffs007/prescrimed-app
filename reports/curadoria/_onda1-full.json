@@ -1,0 +1,178 @@
+[
+ {
+  "n": 1,
+  "condId": "ws-derm_09",
+  "cond": "Picada de inseto / reação local",
+  "classe": "Soro antiveneno",
+  "farmaco": "Soro antiescorpiônico",
+  "ap": "ampola 5 mL",
+  "pos": "2 a 4 ampolas no quadro moderado; 4 a 6 ampolas no quadro grave. Via IV. Dose única. 30 a 60 minutos, com ritmo inicial lento nos primeiros 10 minutos.",
+  "motivo": "escorpionismo moderado ou grave, com sudorese, vômitos, bradicardia, priapismo, edema pulmonar ou choque (resgate)",
+  "nao": "quadro leve com dor isolada, sem sinais sistêmicos; alergia grave a proteína equina sem condições de tratar anafilaxia"
+ },
+ {
+  "n": 2,
+  "condId": "ws-end_09",
+  "cond": "Estado hiperosmolar",
+  "classe": "Eletrólito",
+  "farmaco": "Cloreto de potássio",
+  "ap": "ampola 19,1% 10 mL (2,5 mEq/mL)",
+  "pos": "20-40 mEq por litro de fluido (20-30 mEq/h se K abaixo de 3,5). Via IV (periférico até 10 mEq/h; central acima). Contínuo junto com o fluido. Até potássio de 4,0 mEq/L e osmolalidade normal. Contínua; no máximo 10 mEq/h em veia periférica e 20 mEq/h em central com monitorização.",
+  "motivo": "reposição de potássio durante a insulinização (1a linha)",
+  "nao": "hipercalemia; anúria sem diálise; K de 5,5 ou mais sem diurese"
+ },
+ {
+  "n": 3,
+  "condId": "ws-end_10",
+  "cond": "Hiponatremia",
+  "classe": "Eletrólito",
+  "farmaco": "Cloreto de potássio",
+  "ap": "ampola 19,1% 10 mL (2,5 mEq/mL)",
+  "pos": "20-40 mEq por litro de fluido. Via IV (periférico até 10 mEq/h; central acima). Contínuo junto com o fluido. Até potássio de 4,0 mEq/L. Contínua; no máximo 10 mEq/h em veia periférica.",
+  "motivo": "hipocalemia associada, que reduz o sódio e aumenta o risco de desmielinização (condicional) hiponatremia hipovolêmica",
+  "nao": "hipercalemia; anúria sem diálise"
+ },
+ {
+  "n": 4,
+  "condId": "ws-go_04",
+  "cond": "Trabalho de parto / ameaça de parto prematuro",
+  "classe": "Uterotonico",
+  "farmaco": "Ocitocina",
+  "ap": "ampola 5 UI/mL (1 mL)",
+  "pos": "Iniciar 1-2 mUI/min, com aumento de 1-2 mUI/min. Via IV. Infusão contínua, com reajuste a cada 30 minutos. Até o parto. Infusão contínua, titulada a cada 30 minutos.",
+  "motivo": "indução e condução do trabalho de parto verdadeiro com colo favorável ou hipodinamia (condicional)",
+  "nao": "desproporção cefalopélvica; apresentação anômala; placenta prévia; sofrimento fetal; hiperestimulação uterina; cesárea corporal prévia; prolapso de cordão"
+ },
+ {
+  "n": 5,
+  "condId": "ws-go_04",
+  "cond": "Trabalho de parto / ameaça de parto prematuro",
+  "classe": "Penicilina natural",
+  "farmaco": "Penicilina cristalina",
+  "ap": "frasco 1.000.000 UI",
+  "pos": "5 milhões UI no ataque, depois 2,5-3 milhões UI. Via IV. Ataque; manutenção a cada 4 horas até o parto. Até o parto. 30 minutos.",
+  "motivo": "profilaxia de estreptococo do grupo B em trabalho de parto quando a ampicilina não está disponível (alternativa)",
+  "nao": "alergia a penicilina; histórico de anafilaxia a betalactâmico"
+ },
+ {
+  "n": 6,
+  "condId": "ws-go_09",
+  "cond": "Hiperêmese gravídica",
+  "classe": "Eletrólito",
+  "farmaco": "Cloreto de potássio",
+  "ap": "ampola 19,1% 10 mL (2,5 mEq/mL)",
+  "pos": "20 a 40 mEq. Via IV. Adicionado ao soro de 24 horas, conforme potássio sérico. Até normalização do potássio. Infusão contínua; máximo 10 mEq/h em veia periférica.",
+  "motivo": "hipocalemia associada aos vômitos prolongados (condicional)",
+  "nao": "hipercalemia; anúria sem diálise; insuficiência renal grave sem monitorização; bloqueio atrioventricular avançado sem marca-passo"
+ },
+ {
+  "n": 7,
+  "condId": "ws-neu_06",
+  "cond": "Primeiro episódio convulsivo",
+  "classe": "Alcalinizante",
+  "farmaco": "Bicarbonato de sódio 8,4%",
+  "ap": "frasco 250 mL a 8,4% (25 mEq)",
+  "pos": "1 a 2 mEq/kg. Via IV. Bolus único; repetir conforme eletrocardiograma e pH. Até estreitar o QRS e estabilizar o pH. 5 a 10 minutos em bolus no QRS alargado.",
+  "motivo": "crise por intoxicação por tricíclico com complexo QRS acima de 100 ms, e acidose metabólica grave com crise (condicional)",
+  "nao": "alcalose metabólica; hipernatremia; hipocalemia grave; insuficiência cardíaca com sobrecarga de volume"
+ },
+ {
+  "n": 8,
+  "condId": "ws-resp_15",
+  "cond": "Dispneia a esclarecer",
+  "classe": "Diurético de de alça",
+  "farmaco": "Furosemida",
+  "ap": "",
+  "pos": "40 mg, ou 1 a 2 vezes a dose oral em uso prévio de alça; bolus inicial; repetir em 2 a 6 h conforme diurese; até compensar a congestão; max. individualizada, até 600 mg/dia; dobrar a dose se a diurese for insuficiente",
+  "motivo": "edema agudo de pulmão com congestão, ortopneia e estertoração, sobretudo com sobrecarga de volume (condicional)",
+  "nao": "hipovolemia; hipotensão sem congestão; anúria sem diálise; hipocalemia grave; alergia a sulfonamida"
+ },
+ {
+  "n": 9,
+  "condId": "ws-tra_03",
+  "cond": "Queimadura química",
+  "classe": "Antídoto injetavel cálcio",
+  "farmaco": "Gluconato de cálcio 10%",
+  "ap": "ampola 10% 10 mL (1 g)",
+  "pos": "Infiltração perilesional de 0,5 mL por cm² de pele atingida, até 10 mL por sessão; via intravenosa 1 a 2 g se hipocalcemia sintomática ou arritmia. Via infiltração perilesional ou IV. Dose única por sessão de infiltração; repetir conforme dor e cálcio. 1 a 3 sessões. Via intravenosa em 10 a 20 minutos; infiltração local imediata.",
+  "motivo": "queimadura por ácido fluorídrico com dor persistente, e hipocalcemia sintomática (condicional)",
+  "nao": "alergia a componentes do gel; aplicação em córnea"
+ },
+ {
+  "n": 10,
+  "condId": "ws-tra_05",
+  "cond": "Fratura de membro",
+  "classe": "Aminoglicosídeo",
+  "farmaco": "Sulfato de gentamicina",
+  "ap": "",
+  "pos": "5 mg/kg; 1x/dia; 3 a 5 dias; max. 5 mg/kg/dia, até 400 mg por dia",
+  "motivo": "fratura exposta grave, esmagamento ou contaminação por Gram-negativos, associada à cefazolina (condicional)",
+  "nao": ""
+ },
+ {
+  "n": 11,
+  "condId": "ws-tra_06",
+  "cond": "Amputação traumática",
+  "classe": "Aminoglicosídeo",
+  "farmaco": "Sulfato de gentamicina",
+  "ap": "",
+  "pos": "5 mg/kg; 1x/dia; 3 a 5 dias; max. 5 mg/kg/dia, até 400 mg por dia",
+  "motivo": "coto com contaminação grosseira, esmagamento ou exposição a Gram-negativos, associada à cefazolina (condicional)",
+  "nao": ""
+ },
+ {
+  "n": 12,
+  "condId": "ws-tra_09",
+  "cond": "Picada de animal peçonhento",
+  "classe": "Soro antiveneno",
+  "farmaco": "Soro antibotrópico (SAB)",
+  "ap": "ampola 10 mL",
+  "pos": "2 ampolas no leve, 4 no moderado e 6 no grave. Via IV. Dose única; 1 a 2 ampolas adicionais se a coagulopatia persistir após 6 a 12 horas. Dose única por episódio. 30 minutos, com vigilância contínua nos primeiros 10 minutos.",
+  "motivo": "acidente por Bothrops (jararaca, urutu, caiçara, jararacuçu) (1a linha)",
+  "nao": "anafilaxia prévia a soro equino; não postergar em caso grave com sangramento"
+ },
+ {
+  "n": 13,
+  "condId": "ws-tra_09",
+  "cond": "Picada de animal peçonhento",
+  "classe": "Soro antiveneno",
+  "farmaco": "Soro anticrotálico (SAC)",
+  "ap": "ampola 10 mL",
+  "pos": "5 ampolas no leve e no moderado, 10 ampolas no grave. Via IV. Dose única. Dose única por episódio. 30 minutos.",
+  "motivo": "acidente por Crotalus (cascavel), com mialgia, urina escura ou lesão renal (1a linha)",
+  "nao": "anafilaxia prévia a soro equino"
+ },
+ {
+  "n": 14,
+  "condId": "ws-tra_09",
+  "cond": "Picada de animal peçonhento",
+  "classe": "Soro antiveneno",
+  "farmaco": "Soro antielapídico (SAE)",
+  "ap": "ampola 10 mL",
+  "pos": "5 ampolas. Via IV. Dose única; repetir conforme progressão da paralisia. Dose única por episódio. 30 minutos.",
+  "motivo": "acidente por Micrurus (coral verdadeira) com ptose, paralisia ou insuficiência respiratória (1a linha)",
+  "nao": "anafilaxia prévia a soro equino; não há contraindicação absoluta diante de paralisia respiratória"
+ },
+ {
+  "n": 15,
+  "condId": "ws-tra_09",
+  "cond": "Picada de animal peçonhento",
+  "classe": "Soro antiveneno",
+  "farmaco": "Soro antiescorpiônico (SAEsc)",
+  "ap": "ampola 5 mL",
+  "pos": "3 ampolas no moderado e 5 ampolas no grave. Via IV. Dose única; repetir 1 a 2 ampolas se as manifestações persistirem após 1 a 2 horas. Dose única por episódio. 15 a 30 minutos, com profissional à beira-leito nos primeiros 10 minutos.",
+  "motivo": "escorpionismo moderado e grave (1a linha)",
+  "nao": "anafilaxia prévia a soro equino; não há contraindicação absoluta em caso grave, que exige pré-medicação e vigilância"
+ },
+ {
+  "n": 16,
+  "condId": "ws-uro_11",
+  "cond": "Injúria renal aguda",
+  "classe": "Alcalinizante",
+  "farmaco": "Bicarbonato de sódio 8,4%",
+  "ap": "ampola 10 mL a 8,4% (10 mEq)",
+  "pos": "1 a 2 mEq/kg. Via IV. Dose inicial; repetir conforme gasometria. Até pH igual ou acima de 7,25. 30 a 60 minutos; nunca em bolus.",
+  "motivo": "acidose metabólica grave com pH abaixo de 7,20 ou bicarbonato abaixo de 12 mEq/L, e hipercalemia associada à acidose (condicional) acidose metabólica com bicarbonato abaixo de 22 mEq/L e sem sobrecarga",
+  "nao": "alcalose metabólica; hipocalemia grave; hipocalcemia; sobrecarga volêmica; hipernatremia"
+ }
+]

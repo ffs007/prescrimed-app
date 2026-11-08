@@ -42,13 +42,13 @@ que o parser não deve forçar a número.
 - **Bicarbonato de sódio 8,4%** (Alcalinizante) — Primeiro episódio convulsivo · ⚖️ **dose por peso (pediátrico crítico)**
   `1 a 2 mEq/kg. Via IV. Bolus único; repetir conforme eletrocardiograma e pH. Até estreitar o QRS e estabilizar o pH. 5 a 10 minutos em bolus no QRS alargado.`
 - **furosemida_ev** (Diurético de de alça) — Dispneia a esclarecer · ⚖️ **dose por peso (pediátrico crítico)**
-  ``
+  `40 mg, ou 1 a 2 vezes a dose oral em uso prévio de alça; bolus inicial; repetir em 2 a 6 h conforme diurese; até compensar a congestão; max. individualizada, até 600 mg/dia; dobrar a dose se a diurese`
 - **Gluconato de cálcio 10%** (Antídoto injetavel cálcio) — Queimadura química · ⚖️ **dose por peso (pediátrico crítico)**
   `Infiltração perilesional de 0,5 mL por cm² de pele atingida, até 10 mL por sessão; via intravenosa 1 a 2 g se hipocalcemia sintomática ou arritmia. Via infiltração perilesional ou IV. Dose única por s`
 - **gentamicina** (Aminoglicosídeo) — Fratura de membro · ⚖️ **dose por peso (pediátrico crítico)**
-  ``
+  `5 mg/kg; 1x/dia; 3 a 5 dias; max. 5 mg/kg/dia, até 400 mg por dia`
 - **gentamicina** (Aminoglicosídeo) — Amputação traumática · ⚖️ **dose por peso (pediátrico crítico)**
-  ``
+  `5 mg/kg; 1x/dia; 3 a 5 dias; max. 5 mg/kg/dia, até 400 mg por dia`
 - **Soro antiescorpiônico (SAEsc)** (Soro antiveneno) — Picada de animal peçonhento
   `3 ampolas no moderado e 5 ampolas no grave. Via IV. Dose única; repetir 1 a 2 ampolas se as manifestações persistirem após 1 a 2 horas. Dose única por episódio. 15 a 30 minutos, com profissional à bei`
 - **Soro antibotrópico (SAB)** (Soro antiveneno) — Picada de animal peçonhento
@@ -120,6 +120,15 @@ curativo, cm de pomada ocular) — o texto É a dose; estruturar em mg/kg seria 
 - **Benzilpenicilina benzatina** (Uveíte, ws-oft_09): "2,4 milhões de UI" → reescrever como
   **"2.400.000 UI"** (UI é unidade aceita pelo parser) para virar dose estruturada. Dose fixa de
   adulto, não peso-dependente — valor clínico baixo; fazer só se conveniente.
+
+## Achado de parser (pendência técnica, NÃO de conteúdo — registrar issue)
+
+**Gentamicina (ws-tra_05 e ws-tra_06)** tem dose.texto="5 mg/kg; 1x/dia; 3 a 5 dias; max.
+5 mg/kg/dia, até 400 mg por dia" com por_kg=true e dose_maxima corretos, mas valor=null —
+o parser NÃO ESTRUTUROU uma posologia que já está no formato certo (mg/kg + teto).
+**Furosemida (ws-resp_15)** idem: "40 mg, ou 1 a 2 vezes a dose oral…" tem mg inicial.
+Ação: corrigir lib/dose.mjs para extrair valor quando por_kg=true (prioridade alta —
+gentamicina pediátrica é cálculo por kg). Não é correção de conteúdo clínico.
 
 ## Assinatura
 

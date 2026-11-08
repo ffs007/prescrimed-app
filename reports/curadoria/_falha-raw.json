@@ -425,7 +425,7 @@
   "classe": "Diurético de de alça",
   "farmaco": "furosemida_ev",
   "tipo": "hosp",
-  "pos": "",
+  "pos": "40 mg, ou 1 a 2 vezes a dose oral em uso prévio de alça; bolus inicial; repetir em 2 a 6 h conforme diurese; até compensar a congestão; max. individualizada, até 600 mg/dia; dobrar a dose se a diurese",
   "pedPeso": true
  },
  {
@@ -502,7 +502,7 @@
   "classe": "Aminoglicosídeo",
   "farmaco": "gentamicina",
   "tipo": "hosp",
-  "pos": "",
+  "pos": "5 mg/kg; 1x/dia; 3 a 5 dias; max. 5 mg/kg/dia, até 400 mg por dia",
   "pedPeso": true
  },
  {
@@ -513,7 +513,7 @@
   "classe": "Aminoglicosídeo",
   "farmaco": "gentamicina",
   "tipo": "hosp",
-  "pos": "",
+  "pos": "5 mg/kg; 1x/dia; 3 a 5 dias; max. 5 mg/kg/dia, até 400 mg por dia",
   "pedPeso": true
  },
  {

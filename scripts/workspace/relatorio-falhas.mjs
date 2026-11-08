@@ -36,7 +36,8 @@ for (const f of fs.readdirSync(COND)) {
         rows.push({
           lado, cond: j.nome, condId: j.id, file: f, classe: cl.nome, farmaco,
           tipo: it.novo ? "novo" : it.base ? "base" : "hosp",
-          pos: (it.pos || (it.novo && it.novo.pos) || "").slice(0, 200),
+          /* itens hosp às vezes só têm a posologia em dose.texto (ex.: gentamicina 5 mg/kg) */
+          pos: (it.pos || (it.novo && it.novo.pos) || d.texto || "").slice(0, 200),
           /* ⚖️ = dose por peso em pediatria (ocitocina é titulação obstétrica, não peso) */
           pedPeso: /gentamic|bicarbonat|c[aá]lcio|pot[aá]ssio|furosem|penicilina/i.test(String(farmaco)),
         });
@@ -102,6 +103,15 @@ ${o3.map((r) => `- ${r.farmaco} — ${r.cond} · \`${r.pos.slice(0, 90)}\``).joi
 - **Benzilpenicilina benzatina** (Uveíte, ws-oft_09): "2,4 milhões de UI" → reescrever como
   **"2.400.000 UI"** (UI é unidade aceita pelo parser) para virar dose estruturada. Dose fixa de
   adulto, não peso-dependente — valor clínico baixo; fazer só se conveniente.
+
+## Achado de parser (pendência técnica, NÃO de conteúdo — registrar issue)
+
+**Gentamicina (ws-tra_05 e ws-tra_06)** tem dose.texto="5 mg/kg; 1x/dia; 3 a 5 dias; max.
+5 mg/kg/dia, até 400 mg por dia" com por_kg=true e dose_maxima corretos, mas valor=null —
+o parser NÃO ESTRUTUROU uma posologia que já está no formato certo (mg/kg + teto).
+**Furosemida (ws-resp_15)** idem: "40 mg, ou 1 a 2 vezes a dose oral…" tem mg inicial.
+Ação: corrigir lib/dose.mjs para extrair valor quando por_kg=true (prioridade alta —
+gentamicina pediátrica é cálculo por kg). Não é correção de conteúdo clínico.
 
 ## Assinatura
 
