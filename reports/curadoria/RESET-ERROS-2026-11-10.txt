@@ -1,0 +1,23 @@
+PROVA DE IRREPRODUTIBILIDADE — supabase start/reset do zero (2026-11-10)
+========================================================================
+Comando: npx supabase start (stack local, portas dedicadas db=54329)
+Resultado: ABORTA na aplicação das migrations (mesmo efeito do db reset)
+
+ERRO CAPTURADO (SQLSTATE 42710 = duplicate_object):
+  ERROR: policy "Users read own document pdfs" for table "objects" already exists
+  At statement: CREATE POLICY "Users read own document pdfs"
+  ON storage.objects FOR SELECT TO authenticated
+  USING (bucket_id = 'documentos-pdf' AND (storage.foldername(name))[1] = auth.uid()::text)
+
+INTERPRETAÇÃO (confirma o parecer 04/11 §4.3 item 1):
+  A mesma CREATE POLICY existe em DUAS migrations da série de curadoria
+  duplicada (20260921120000-213000 ≈ re-push 20260922233610-235609).
+  CREATE POLICY sem IF NOT EXISTS → rodar as duas em base nova FALHA.
+  => O schema vivo NÃO é reproduzível do zero. A baseline consolidada
+     (roteiro Passo 4) é a correção: arquivar as séries antigas e adotar
+     o dump do schema vivo como baseline 0000 única.
+
+Ambiente: Docker 29.9.3 (Windows), CLI supabase 2.100.1.
+Stack pré-existente "Felip" ocupa 54321-54327; Aura ID ocupa 54421/54422;
+este projeto passou a usar db=54329 api=54331 studio=54333 inbucket=54334
+(config.toml commitado).

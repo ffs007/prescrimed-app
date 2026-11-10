@@ -1,5 +1,19 @@
 project_id = "zwwalaioamxcvxbihxlr"
 
+# Portas dedicadas: 54321-54327 estão ocupadas pelo stack local pré-existente
+# ("Felip") e 54421/54422 pelo projeto Aura ID. Faixa 54329+ reservada p/ este.
+[db]
+port = 54329
+
+[api]
+port = 54331
+
+[studio]
+port = 54333
+
+[inbucket]
+port = 54334
+
 [functions.public-document-link]
 verify_jwt = false
 
