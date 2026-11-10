@@ -1,3 +1,13 @@
+-- A role sandbox_exec só existia na série re-pushada (arquivada em _arquivo/);
+-- criar se faltar para a base nova não quebrar (idempotente, no-grep pattern
+-- do curadoria_editor em 20260921181000). Em produção já existe: no-op.
+DO $$
+BEGIN
+  IF NOT EXISTS (SELECT 1 FROM pg_roles WHERE rolname = 'sandbox_exec') THEN
+    CREATE ROLE sandbox_exec NOLOGIN;
+  END IF;
+END $$;
+
 DO $$
 DECLARE t text;
 BEGIN
