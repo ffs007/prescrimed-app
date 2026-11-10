@@ -127,3 +127,6 @@ Credenciais recebidas 10/11 (token + senha em `..\backup-prescrimed\`) **são do
 SELECT 1 OK no pooler aws-1-us-west-2). Para o dump de produção falta: **connection string do zjlv**
 (Lovable dashboard → Connect/Supabase → Database) **ou** access token da conta dona do zjlv.
 Caminho técnico validado: `docker run --rm -e PGPASSWORD=… public.ecr.aws/supabase/postgres:17.6.1.166 pg_dump "postgresql://postgres.<ref>@aws-X-<região>.pooler.supabase.com:6543/postgres"` (pooler; direto 5432 é IPv6-só e não responde aqui).
+
+| 2026-11-10 | **Dump do zwwala (histórico)** | ✅ feito | schema (1,1 MB) + dados (1,3 MB) em `..\backup-prescrimed\zwwala-{schema,data}-2026-11-10.sql` — **227 tabelas · 435 policies · 230 funções · 97 tipos · 11 schemas · 228 blocos COPY**. Projeto antigo capturado por completo (LGPD: fora do repo) |
+| 2026-11-10 | Dump do zjlv (produção) | ⏳ **aguarda acesso** | precisa connection string ou token da conta dona (ver descoberta acima) |
