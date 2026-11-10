@@ -107,4 +107,6 @@ git push -u origin main
 | 2026-11-08 | CLI supabase | ✅ 2.100.1 via npx | `supabase login` bloqueado em ambiente non-TTY → **requer `SUPABASE_ACCESS_TOKEN` via arquivo local fora do repo** |
 | 2026-11-08 | Pasta de backup | ✅ criada | `..\backup-prescrimed\` (irmã do repo, fora do git — LGPD) |
 | 2026-11-08 | Docker (sandbox local) | ⛔ **bloqueado** | Docker Desktop parado → `db reset` local impossível; decidir: iniciar Docker OU criar projeto sandbox hosted |
-| 2026-11-08 | Dump + reset de prova | ⏳ aguardando credenciais | token de acesso + senha do banco via arquivos locais (ver acima) |
+| 2026-11-10 | Docker Desktop | ✅ UP (29.9.3) | stack pré-existente "Felip" ocupa 54321-54327; Aura ID 54421/54422 → portas dedicadas no config.toml (db 54329…) |
+| 2026-11-10 | **Passo 3 (prova do zero)** | ✅ **DIAGNÓSTICO CAPTURADO** | `supabase start` do zero ABORTA: SQLSTATE 42710 — CREATE POLICY "Users read own document pdfs" duplicada (série 20260921*≈20260922*). Evidência: `reports/curadoria/RESET-ERROS-2026-11-10.txt`. Irreprodutibilidade CONFIRMADA; baseline consolidada (Passo 4) é obrigatória |
+| 2026-11-10 | Passo 1 (dump hosted) | ⛔ **bloqueado** | token.txt/dbpass.txt **não encontrados** (pasta `..\backup-prescrimed\` foi apagada); + divergência: config.toml aponta `zwwalaioamxcvxbihxlr`, mas .env/handoff/parecer dizem `zjlvixqexqjtbunbgcoe` — **confirmar com o Dr. Felipe qual ref é o banco real** antes do link |
