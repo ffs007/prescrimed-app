@@ -40,3 +40,93 @@ playwright-report/
 
 # Estado interno do CLI do Supabase
 supabase/.temp/
+
+# === Estado local de ferramentas AI (NÃO versionar) — 56 dirs ===
+.adal/
+.agents/
+.aider-desk/
+.augment/
+.autohand/
+.bob/
+.claude/
+.codeartsdoer/
+.codebuddy/
+.codemaker/
+.codestudio/
+.commandcode/
+.continue/
+.cortex/
+.crush/
+.devin/
+.forge/
+.fx/
+.goose/
+.grok/
+.hermes/
+.iflow/
+.inferencesh/
+.jazz/
+.junie/
+.kimchi/
+.kiro/
+.kode/
+.lingma/
+.mcpjam/
+.minimax/
+.moxby/
+.mux/
+.neovate/
+.ona/
+.openhands/
+.pi/
+.pochi/
+.posit/
+.qoder/
+.qwen/
+.reasonix/
+.roo/
+.rovodev/
+.tabnine/
+.terramind/
+.tinycloud/
+.trae/
+.vibe/
+.windsurf/
+.zcode/
+.zencoder/
+
+# === Pastas de trabalho/export/backup do Dr. Felipe (fora do escopo do repo) ===
+/APP Prescrimed v2/
+/Assets/
+/Fontes-Pesq/
+/Notas de construcao/
+/Notas_Plaud/
+/Orquestrador/
+/data/
+/funil/
+/lovable-export-afa9ce1a/
+/lovable-export-prescrimed-v2/
+/medflow-platform/
+/prescrimed_docs_lovable/
+/skills/
+/_to_delete/
+/default-workspace-20261107T210010Z-1-001/
+
+# === Arquivos soltos na raiz (docs pessoais, mídia, backups) — LGPD: nunca commitar ===
+/db_cluster-*.backup.gz
+/default-workspace-*.zip
+/lovable-export-*.zip
+/01_*.md
+/06-01 *.md
+/PresCrimed Protótipo.*
+/PrescriMed*.md
+/PrescriMed*.html
+/Prescrimed*.md
+/Prescrimed*.html
+/Receitas Ambulatoriais.*
+/WhatsApp Image 20*
+/WhatsApp Ptt 20*
+/Adicionar ao Prescrimed.txt
+/PDF.pdf
+/skills-lock.json
+/Prescrimed*.pdf
