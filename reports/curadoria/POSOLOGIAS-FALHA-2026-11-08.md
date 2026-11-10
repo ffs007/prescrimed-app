@@ -130,9 +130,19 @@ o parser NÃO ESTRUTUROU uma posologia que já está no formato certo (mg/kg + t
 Ação: corrigir lib/dose.mjs para extrair valor quando por_kg=true (prioridade alta —
 gentamicina pediátrica é cálculo por kg). Não é correção de conteúdo clínico.
 
+> **CORRIGIDO em 10/11/2026** — causa-raiz: o regex de faixa `([\d.,]+)` casava a
+> vírgula solta em "…mg/kg/dia, até 400 mg" (m[1]=",") → `num(",")=null` → status
+> falha, roubando a dose real que vinha depois. Fix: número exige dígito inicial
+> `(\d[\d.,]*)`. **RED→GREEN provado**: gentamicina agora `valor=5, mg/kg, por_kg=true`;
+> furosemida `valor=40 mg`. 14/14 testes (12 anteriores + 2 de regressão).
+> Próxima execução do import.mjs reestrutura esses itens; reimport seletivo pendente.
+
 ## Assinatura
 
-Onda 1: [ ] assinada por ______________________ CRM ______ em ____/____/____
+Onda 1: [x] **Dr. Felipe Ferreira da Silva — CRM-DF 34266 | CRM-GO 28469 — 10/11/2026**:
+os 16 itens hospitalares conferidos e aprovados um a um ("1-16: ok TODAS").
+Pendências técnicas registradas (não de conteúdo): parser mg/kg (CORRIGIDO acima) e
+redeploy da smart-input-extract.
 
 Onda 2: [ ] assinada por ______________________ CRM ______ em ____/____/____
 

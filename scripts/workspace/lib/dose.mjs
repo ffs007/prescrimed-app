@@ -90,8 +90,12 @@ export function parseDose(textoBruto) {
   }
 
   const un = UNID.join("|");
-  const faixa = new RegExp("([\\d.,]+)\\s*(?:-|a|at\\u00e9)\\s*([\\d.,]+)\\s*(" + un + ")", "i");
-  const unica = new RegExp("([\\d.,]+)\\s*(" + un + ")", "i");
+  /* o numero precisa comecar com digito: "([\\d.,]+)" casava a virgula solta em
+     "…mg/kg/dia, ate 400 mg" (m[1]="," → num(",")=null → status="falha"),
+     roubando a posologia real da gentamicina (5 mg/kg) e da furosemida (40 mg). */
+  const numRe = "(\\d[\\d.,]*)";
+  const faixa = new RegExp(numRe + "\\s*(?:-|a|at\\u00e9)\\s*" + numRe + "\\s*(" + un + ")", "i");
+  const unica = new RegExp(numRe + "\\s*(" + un + ")", "i");
   let m = principal.match(faixa) || principal.match(unica);
   if (m) {
     if (m.length === 4) {

@@ -36,6 +36,23 @@ test("dose maxima em texto vira campo proprio", () => {
   assert.deepEqual(d.dose_maxima, { valor: 4, unidade: "g" });
 });
 
+test("regressao: virgula antes de 'ate' nao captura valor nulo (gentamicina mg/kg)", () => {
+  const d = parseDose("5 mg/kg; 1x/dia; 3 a 5 dias; max. 5 mg/kg/dia, até 400 mg por dia");
+  assert.equal(d.status, "ok");
+  assert.equal(d.valor, 5);
+  assert.equal(d.unidade, "mg/kg");
+  assert.equal(d.por_kg, true);
+  assert.deepEqual(d.dose_maxima, { valor: 5, unidade: "mg" });
+});
+
+test("regressao: furosemida com ', ate 600 mg' parseia a dose principal", () => {
+  const d = parseDose("40 mg, ou 1 a 2 vezes a dose oral em uso prévio de alça; bolus inicial; repetir em 2 a 6 h conforme diurese; até compensar a congestão; max. individualizada, até 600 mg/dia; dobrar a dose se a diurese for insuficiente");
+  assert.equal(d.status, "ok");
+  assert.equal(d.valor, 40);
+  assert.equal(d.unidade, "mg");
+  assert.equal(d.por_kg, false);
+});
+
 test("texto sem numero nao inventa dose", () => {
   const d = parseDose("conforme resposta clinica");
   assert.equal(d.status, "falha");
