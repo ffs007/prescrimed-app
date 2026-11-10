@@ -109,4 +109,21 @@ git push -u origin main
 | 2026-11-08 | Docker (sandbox local) | ⛔ **bloqueado** | Docker Desktop parado → `db reset` local impossível; decidir: iniciar Docker OU criar projeto sandbox hosted |
 | 2026-11-10 | Docker Desktop | ✅ UP (29.9.3) | stack pré-existente "Felip" ocupa 54321-54327; Aura ID 54421/54422 → portas dedicadas no config.toml (db 54329…) |
 | 2026-11-10 | **Passo 3 (prova do zero)** | ✅ **DIAGNÓSTICO CAPTURADO** | `supabase start` do zero ABORTA: SQLSTATE 42710 — CREATE POLICY "Users read own document pdfs" duplicada (série 20260921*≈20260922*). Evidência: `reports/curadoria/RESET-ERROS-2026-11-10.txt`. Irreprodutibilidade CONFIRMADA; baseline consolidada (Passo 4) é obrigatória |
-| 2026-11-10 | Passo 1 (dump hosted) | ⛔ **bloqueado** | token.txt/dbpass.txt **não encontrados** (pasta `..\backup-prescrimed\` foi apagada); + divergência: config.toml aponta `zwwalaioamxcvxbihxlr`, mas .env/handoff/parecer dizem `zjlvixqexqjtbunbgcoe` — **confirmar com o Dr. Felipe qual ref é o banco real** antes do link |
+| 2026-11-10 | Passo 1 (dump hosted) | ⛔ **bloqueado no acesso ao zjlv** | ver descoberta abaixo |
+
+## Descoberta 10/11 — os DOIS projetos Supabase (prova empírica, read-only)
+
+| | **zjlvixqexqjtbunbgcoe** | **zwwalaioamxcvxbihxlr** ("PrescriMed") |
+|---|---|---|
+| Dono | conta Lovable (token atual: **403**) | conta própria do Dr. Felipe (token **OK**) |
+| Schema | **ATUAL**: uso_eventos + tpl_modelos + prot_protocolos + safety_events + onb_* | **ANTIGO**: stg_* + uso_eventos; SEM tpl_/prot_/safety_events/onb_ |
+| Edge functions | `public-document-link` **VIVA** (`{"ok":false,"reason":"nao_encontrado"}`) | 8 ACTIVE (deploy 21/09, versões antigas) |
+| .env do app | **aponta para cá** → | — |
+| Criação | era Lovable (~08/2026) | **09/04/2026** (era pré-Lovable "medflow-ps") |
+| Região | desconhecida (403 na API) | us-west-2, pooler `aws-1-us-west-2` |
+
+**Conclusão: zjlv = PRODUÇÃO** (evidência: .env + schema atual + function viva + todos os docs).
+Credenciais recebidas 10/11 (token + senha em `..\backup-prescrimed\`) **são do zwwala** (senha:
+SELECT 1 OK no pooler aws-1-us-west-2). Para o dump de produção falta: **connection string do zjlv**
+(Lovable dashboard → Connect/Supabase → Database) **ou** access token da conta dona do zjlv.
+Caminho técnico validado: `docker run --rm -e PGPASSWORD=… public.ecr.aws/supabase/postgres:17.6.1.166 pg_dump "postgresql://postgres.<ref>@aws-X-<região>.pooler.supabase.com:6543/postgres"` (pooler; direto 5432 é IPv6-só e não responde aqui).
