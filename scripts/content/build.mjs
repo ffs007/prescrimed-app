@@ -11,6 +11,65 @@ import vm from "node:vm";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
 const includeDrafts = process.argv.includes("--rascunho");
+// --check: valida sem gravar nada · --revisao: grava só reports/curadoria/REVISAO-GATE.{json,csv}
+const checkOnly = process.argv.includes("--check");
+const reviewMode = process.argv.includes("--revisao");
+
+/* ---- V11: via/forma da apresentação × via implícita na posologia ---- */
+const VIA_AP = [
+  ["oftalmica", /col[íi]rio|oft[áa]lm/i],
+  ["otica", /otol[óo]g|[óo]tic/i],
+  ["nasal", /nasal/i],
+  ["inalatoria", /aeross|inala|nebuliz|p[óo] (para )?inal/i],
+  ["vaginal", /vaginal|[óo]vulo/i],
+  ["retal", /suposit[óo]rio|retal|enema/i],
+  ["topica", /\bcreme\b|pomada|\bgel\b|lo[çc][ãa]o|xampu|shampoo|t[óo]pic|esmalte|cut[âa]ne/i],
+  ["injetavel", /ampola|injet[áa]vel|frasco-ampola|seringa/i],
+  ["oral", /comprimido|\bcomp\b|c[áa]psula|dr[áa]gea|xarope|suspens[ãa]o oral|solu[çc][ãa]o oral|sach[êe]|granulado|pastilha|comp\.? (rev|lp|mastig|efervesc)|\bcp\b|\bcps\b/i],
+];
+const VIA_POS = [
+  ["oftalmica", /\bolho|ocular|oft[áa]lm|conjuntiv|col[íi]rio/i],
+  ["otica", /ouvido|conduto auditivo|otol[óo]g/i],
+  ["nasal", /narina|nasal/i],
+  ["inalatoria", /\binal|nebuliz|\bpuff|jato[s]? (por|a cada)/i],
+  ["vaginal", /vaginal|vagina/i],
+  ["retal", /\bretal|via retal/i],
+  ["topica", /aplicar|camada fina|t[óo]pic|na les[ãa]o|[áa]rea afetada|sobre a pele|massagear|canal anal|perianal|\bpomada|\bcreme/i],
+  ["injetavel", /\bIM\b|\bEV\b|\bIV\b|\bSC\b|intramusc|endoven|intraven|subcut/i],
+  ["oral", /\bVO\b|via oral|\btomar\b|ingerir|mastigar|engolir|degluti|\bcomprimido|\bc[áa]psula/i],
+];
+const COMPAT = { retal: ["topica"], topica: ["retal"], nasal: ["inalatoria"], inalatoria: ["nasal"], injetavel: ["inalatoria", "topica"] };
+/* usos fora da forma farmacêutica consagrados na prática (comprimido/cápsula por via vaginal, retal ou sublingual) */
+const USO_ALTERNATIVO = [/misoprostol/i, /progesterona/i];
+const viasDe = (tab, txt) => tab.filter(([, re]) => re.test(txt || "")).map(([v]) => v);
+/* "depois via oral", "transição para via oral" descrevem o passo seguinte, não esta posologia */
+const semTransicao = (t) => String(t || "").replace(/(depois|ap[óo]s|seguido de|transi[çc][ãa]o para|manuten[çc][ãa]o( por)?|passar para|trocar para)[^;.]*?(via oral|\bVO\b)/gi, "");
+function conflitoVia(ap, pos, nome) {
+  const va = viasDe(VIA_AP, ap.replace(/uso oral/i, "solução oral"));
+  const vp = viasDe(VIA_POS, semTransicao(pos));
+  if (!va.length || !vp.length) return null;
+  if (va.some(a => vp.includes(a) || vp.some(v => (COMPAT[a] || []).includes(v)))) return null;
+  if (USO_ALTERNATIVO.some(re => re.test(nome || "")) && va.includes("oral") && vp.every(v => ["vaginal", "retal"].includes(v))) return null;
+  return { va: va.join("/"), vp: vp.join("/") };
+}
+
+/* ---- V13: controlados (Portaria SVS/MS 344/98) — só listas consolidadas.
+   notif = exige Notificação de Receita (motor bloqueia impressão e orienta talonário).
+   ctrl  = Receita de Controle Especial em 2 vias. Tudo marcado aqui entra na revisão clínica. */
+const CONTROLADOS = [
+  { re: /morfina|oxicodona|metadona|fentanil|petidina|meperidina|hidromorfona/i, notif: "A1" },
+  { re: /diazepam|clonazepam|lorazepam|midazolam|alprazolam|bromazepam|clobazam|nitrazepam|zolpidem/i, notif: "B1" },
+  { re: /isotretino[íi]na|acitretina/i, notif: "C2 (retinoide)" },
+  { re: /misoprostol/i, ctrl: true, aviso: "C1 — uso restrito a estabelecimento hospitalar" },
+  { re: /amitriptilina|nortriptilina|imipramina|clomipramina|fluoxetina|sertralina|escitalopram|citalopram|paroxetina|venlafaxina|desvenlafaxina|duloxetina|bupropiona|mirtazapina|trazodona|risperidona|quetiapina|olanzapina|aripiprazol|haloperidol|clorpromazina|levomepromazina|carbamazepina|oxcarbazepina|valpro|lamotrigina|topiramato|gabapentina|pregabalina|biperideno|carbonato de l[íi]tio/i, ctrl: true },
+];
+function aplicarControle(d, c) {
+  const m = CONTROLADOS.find(x => x.re.test(d.n || ""));
+  if (!m) return;
+  if (m.notif && !d.notif) { d.notif = m.notif; warn(c, `V13: "${d.n}" marcado Notificação ${m.notif} (revisar)`); }
+  if (m.notif && d.notif === true) { d.notif = m.notif; warn(c, `V13: "${d.n}" notif:true → ${m.notif}`); }
+  if (m.ctrl && !d.ctrl && !d.notif) { d.ctrl = true; warn(c, `V13: "${d.n}" marcado controle especial${m.aviso ? " — " + m.aviso : ""} (revisar)`); }
+}
 
 /* ---- carrega dados base (mesma ordem do index.html, só dados) ---- */
 const protoDir = resolve(root, "public/prototype");
@@ -47,6 +106,33 @@ const sharedId = (kind, d) => {
   SHARED.set(key, d.id);
   return null;
 };
+/* V12: o mesmo id emitido 2× com conteúdo diferente sobrescreve em silêncio no runtime
+   (DB.drugs[id] = d). Mantém o 1º; o seguinte ganha sufixo da classe. */
+const EMITIDOS = new Map();
+const REVISAO = [];
+function idUnico(c, d, sufixo) {
+  const corpo = JSON.stringify({ ...d, id: undefined });
+  const prev = EMITIDOS.get(d.id);
+  if (prev !== undefined && prev !== corpo) {
+    const novo = `${d.id}__${sufixo}`;
+    warn(c, `V12: id "${d.id}" repetido com conteúdo diferente → "${novo}"`);
+    REVISAO.push({ cond: c, regra: "V12", id: novo, droga: d.n, detalhe: `mesma molécula em outra classe (antes sobrescrevia ${d.id})` });
+    d.id = novo;
+  }
+  EMITIDOS.set(d.id, corpo);
+}
+function checarVia(c, d, aps) {
+  for (const a of aps) {
+    const ap = typeof a === "string" ? d.ap : a.ap;
+    for (const p of (typeof a === "string" ? [a] : (a.pos || []).map(x => x.t))) {
+      const k = conflitoVia(`${ap || ""} ${typeof a === "string" ? d.via || "" : a.via || ""}`, p, d.n);
+      if (k) {
+        err(c, `V11: "${d.n} ${ap || ""}" (via ${k.va}) com posologia de via ${k.vp}: "${String(p).slice(0, 70)}"`);
+        REVISAO.push({ cond: c, regra: "V11", id: d.id, droga: `${d.n} ${ap || ""}`.trim(), detalhe: `apresentação ${k.va} × posologia ${k.vp}: ${p}` });
+      }
+    }
+  }
+}
 
 for (const c of conds) {
   const id = c.id;
@@ -81,6 +167,9 @@ for (const c of conds) {
         drug = { id: `cur_${id}__${it.novo.id}`, n: it.novo.n, a: [{ ap: it.novo.ap || "", q: it.novo.q || "", pos: [{ t: it.novo.pos }] }], nota: [it.motivo, it.novo.nota, it.ped ? `Pediatria: ${it.ped}` : ""].filter(Boolean).join(" · "), origem: "curado" };
         if (it.dose || it.novo.dose) drug.dose = it.dose || it.novo.dose;
         if (!it.novo.pos) warn(id, `V9: item novo "${it.novo.n}" sem posologia`);
+        aplicarControle(drug, id);
+        checarVia(id, drug, drug.a);
+        idUnico(id, drug, `c${i + 1}`);
         const sh = sharedId("amb-novo", drug);
         if (sh) drug.id = sh; else out.drugs.push(drug);
       } else if (it.base) {                // variante do base com posologia DA CONDIÇÃO
@@ -98,6 +187,9 @@ for (const c of conds) {
         if (it.dose) drug.dose = it.dose;
         const notas = [it.motivo, it.ped ? `Pediatria: ${it.ped}` : "", it.nota].filter(Boolean);
         if (notas.length) drug.nota = (drug.nota ? drug.nota + " · " : "") + notas.join(" · ");
+        aplicarControle(drug, id);
+        if (it.pos) checarVia(id, drug, (drug.a || []).filter((a, ai) => it.posTodas || ai === 0));
+        idUnico(id, drug, `c${i + 1}`);
         const sh = sharedId("amb-base", drug);
         if (sh) drug.id = sh; else out.drugs.push(drug);
       } else if (it.ref) {                 // referência direta a id curado já criado
@@ -118,6 +210,8 @@ for (const c of conds) {
         const d = { id: `curh_${id}__${it.novo.id}`, n: it.novo.n, a: [it.novo.pos || "Conforme protocolo"].filter(Boolean), ap: it.novo.ap || "", via: it.novo.via || "EV", nota: [it.motivo, it.ped ? `Pediatria: ${it.ped}` : ""].filter(Boolean).join(" · "), origem: "curado" };
         if (it.dose || it.novo.dose) d.dose = it.dose || it.novo.dose;
         if (BANNED_RE.some(re => re.test(d.n))) { err(id, `V2: droga banida (hosp novo) "${d.n}"`); continue; }
+        checarVia(id, d, d.a);
+        idUnico(id, d, `h${i + 1}`);
         const sh = sharedId("hosp-novo", d);
         if (sh) d.id = sh; else out.hospDrugs.push(d);
         ids.push(d.id);
@@ -138,6 +232,8 @@ for (const c of conds) {
           const notas = [it.motivo, it.nota].filter(Boolean);
           if (notas.length) v.nota = (v.nota ? v.nota + " · " : "") + notas.join(" · ");
           if (it.dose) v.dose = it.dose;
+          if (posTxt) checarVia(id, v, [posTxt]);
+          idUnico(id, v, `h${i + 1}`);
           const sh = sharedId("hosp-base", v);
           if (sh) v.id = sh; else out.hospDrugs.push(v);
           ids.push(v.id);
@@ -161,7 +257,22 @@ for (const c of conds) {
 
 /* ---- relatório ---- */
 const r = { conds: digest.length, errors, warns, status: digest.map(c => `${c.id}:${c.status}`) };
+if (reviewMode) {
+  for (const w of warns.filter(x => / V13: /.test(x))) {
+    const [, cond, msg] = w.match(/^\[([^\]]+)\] (.*)$/) || [];
+    REVISAO.push({ cond, regra: "V13", id: "", droga: (msg.match(/"([^"]+)"/) || [])[1] || "", detalhe: msg });
+  }
+  mkdirSync(resolve(root, "reports/curadoria"), { recursive: true });
+  writeFileSync(resolve(root, "reports/curadoria/REVISAO-GATE.json"), JSON.stringify(REVISAO, null, 1), "utf8");
+  const csv = (s) => `"${String(s ?? "").replace(/"/g, '""')}"`;
+  const linhas = ["condicao;regra;id;droga;problema;decisao;assinatura_crm"].concat(
+    REVISAO.map(x => [x.cond, x.regra, x.id, x.droga, x.detalhe, "", ""].map(csv).join(";")));
+  writeFileSync(resolve(root, "reports/curadoria/REVISAO-GATE.csv"), "﻿" + linhas.join("\n"), "utf8");
+  console.log(JSON.stringify({ revisao: REVISAO.length, porRegra: REVISAO.reduce((m, x) => (m[x.regra] = (m[x.regra] || 0) + 1, m), {}), errors: errors.length }, null, 1));
+  process.exit(0);
+}
 if (errors.length) { console.error(JSON.stringify(r, null, 1)); process.exit(1); }
+if (checkOnly) { console.log(JSON.stringify({ conds: r.conds, errors: 0, warns: warns.length }, null, 1)); process.exit(0); }
 
  /* ---- exite curated-data.js ---- */
 /* RXMAP: cada classe curada entra na taxonomia com queixa = nome da condição

@@ -130,3 +130,9 @@ supabase/.temp/
 /PDF.pdf
 /skills-lock.json
 /Prescrimed*.pdf
+
+# CLI do Supabase (estado local)
+supabase/.branches/
+supabase/snippets/
+reports/curadoria/_onda2-full.json
+reports/curadoria/RESET-PROOF-*.txt
