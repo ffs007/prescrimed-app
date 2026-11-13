@@ -9,37 +9,34 @@ const getEnv = (key: string): string => {
 
 export type StripeEnv = "sandbox" | "live";
 
-const GATEWAY_STRIPE_BASE = "https://connector-gateway.lovable.dev/stripe";
+/** Ambiente decidido SEMPRE no servidor. Em produção não existe STRIPE_ENVIRONMENT → "live". */
+export function serverStripeEnv(): StripeEnv {
+  return Deno.env.get("STRIPE_ENVIRONMENT") === "sandbox" ? "sandbox" : "live";
+}
 
-export function getConnectionApiKey(env: StripeEnv): string {
-  return env === "sandbox"
-    ? getEnv("STRIPE_SANDBOX_API_KEY")
-    : getEnv("STRIPE_LIVE_API_KEY");
+/** Só aceita URLs de retorno dentro dos domínios do app (APP_ORIGINS, separados por vírgula). */
+export function assertAllowedReturnUrl(url: string | undefined): void {
+  if (!url) return;
+  const allowed = (Deno.env.get("APP_ORIGINS") ?? "https://prescrimed.app,https://www.prescrimed.app")
+    .split(",").map((s) => s.trim()).filter(Boolean);
+  let origin: string;
+  try { origin = new URL(url).origin; } catch { throw new Error("Invalid returnUrl"); }
+  if (!allowed.includes(origin)) throw new Error("Invalid returnUrl");
 }
 
 export function createStripeClient(env: StripeEnv): Stripe {
-  const connectionApiKey = getConnectionApiKey(env);
-  const lovableApiKey = getEnv("LOVABLE_API_KEY");
-
-  return new Stripe(connectionApiKey, {
+  const key = env === "sandbox" ? getEnv("STRIPE_TEST_SECRET_KEY") : getEnv("STRIPE_SECRET_KEY");
+  return new Stripe(key, {
     apiVersion: "2026-03-25.dahlia",
-    httpClient: Stripe.createFetchHttpClient((input, init) => {
-      const stripeUrl = input instanceof Request ? input.url : input.toString();
-      const gatewayUrl = stripeUrl.replace("https://api.stripe.com", GATEWAY_STRIPE_BASE);
-      return fetch(gatewayUrl, {
-        ...init,
-        headers: {
-          ...Object.fromEntries(
-            new Headers(
-              init?.headers ?? (input instanceof Request ? input.headers : undefined),
-            ).entries(),
-          ),
-          "X-Connection-Api-Key": connectionApiKey,
-          "Lovable-API-Key": lovableApiKey,
-        },
-      });
-    }),
+    httpClient: Stripe.createFetchHttpClient(),
   });
+}
+
+function timingSafeEqual(a: string, b: string): boolean {
+  if (a.length !== b.length) return false;
+  let diff = 0;
+  for (let i = 0; i < a.length; i++) diff |= a.charCodeAt(i) ^ b.charCodeAt(i);
+  return diff === 0;
 }
 
 export async function verifyWebhook(
@@ -49,8 +46,8 @@ export async function verifyWebhook(
   const signature = req.headers.get("stripe-signature");
   const body = await req.text();
   const secret = env === "sandbox"
-    ? getEnv("PAYMENTS_SANDBOX_WEBHOOK_SECRET")
-    : getEnv("PAYMENTS_LIVE_WEBHOOK_SECRET");
+    ? getEnv("STRIPE_TEST_WEBHOOK_SECRET")
+    : getEnv("STRIPE_WEBHOOK_SECRET");
 
   if (!signature || !body) throw new Error("Missing signature or body");
 
@@ -81,7 +78,7 @@ export async function verifyWebhook(
   );
   const expected = new TextDecoder().decode(encode(new Uint8Array(signed)));
 
-  if (!v1Signatures.includes(expected)) throw new Error("Invalid webhook signature");
+  if (!v1Signatures.some((s) => timingSafeEqual(s, expected))) throw new Error("Invalid webhook signature");
 
   return JSON.parse(body);
 }

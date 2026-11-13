@@ -1,5 +1,5 @@
 import { createClient, type SupabaseClient } from "npm:@supabase/supabase-js@2";
-import { type StripeEnv, verifyWebhook } from "../_shared/stripe.ts";
+import { type StripeEnv, serverStripeEnv, verifyWebhook } from "../_shared/stripe.ts";
 
 type SubscriptionRecord = {
   user_id: string;
@@ -114,7 +114,7 @@ async function handleWebhook(req: Request, env: StripeEnv) {
 Deno.serve(async (req) => {
   if (req.method !== "POST") return new Response("Method not allowed", { status: 405 });
   const rawEnv = new URL(req.url).searchParams.get("env");
-  if (rawEnv !== "sandbox" && rawEnv !== "live") {
+  if (rawEnv !== serverStripeEnv()) {
     console.error("Webhook with invalid env:", rawEnv);
     return new Response("Invalid webhook environment", { status: 400 });
   }

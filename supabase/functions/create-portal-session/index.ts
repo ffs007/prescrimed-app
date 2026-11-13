@@ -1,6 +1,6 @@
 import { corsHeaders } from "npm:@supabase/supabase-js@2/cors";
 import { createClient } from "npm:@supabase/supabase-js@2";
-import { type StripeEnv, createStripeClient } from "../_shared/stripe.ts";
+import { type StripeEnv, assertAllowedReturnUrl, createStripeClient, serverStripeEnv } from "../_shared/stripe.ts";
 
 const supabase = createClient(
   Deno.env.get("SUPABASE_URL")!,
@@ -44,7 +44,8 @@ Deno.serve(async (req) => {
   }
   try {
     const body = await req.json().catch(() => ({}));
-    const environment: StripeEnv = body.environment === "live" ? "live" : "sandbox";
+    assertAllowedReturnUrl(body.returnUrl);
+    const environment: StripeEnv = serverStripeEnv();
     const url = await createPortalSession({
       authHeader: req.headers.get("Authorization"),
       returnUrl: body.returnUrl,

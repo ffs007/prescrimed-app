@@ -1,6 +1,6 @@
 import { createClient } from "npm:@supabase/supabase-js@2";
 import { corsHeaders } from "npm:@supabase/supabase-js@2/cors";
-import { type StripeEnv, createStripeClient } from "../_shared/stripe.ts";
+import { type StripeEnv, assertAllowedReturnUrl, createStripeClient, serverStripeEnv } from "../_shared/stripe.ts";
 
 // Cupom promocional: R$ 10,00 de desconto por 3 meses no plano mensal
 // (R$ 25,99 -> R$ 15,99 nos 3 primeiros meses).
@@ -145,7 +145,8 @@ Deno.serve(async (req) => {
     if (authError || !user) throw new Error("Unauthorized");
 
     const body = await req.json();
-    const environment = body.environment === "live" ? "live" : "sandbox";
+    assertAllowedReturnUrl(String(body.returnUrl ?? ""));
+    const environment = serverStripeEnv();
     const clientSecret = await createCheckoutSession({
       priceId: String(body.priceId ?? ""),
       quantity: body.quantity,
