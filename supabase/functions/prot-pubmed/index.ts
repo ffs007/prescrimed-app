@@ -7,8 +7,17 @@ const out = (s: number, d: unknown) => new Response(JSON.stringify(d), { status:
 const BATCH = 25;
 const EU = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils";
 
+// verify_jwt=true já valida a assinatura; aqui exigimos que o papel seja service_role (cron/servidor), nunca anon/authenticated.
+function isServiceRole(req: Request): boolean {
+  try {
+    const t = (req.headers.get("Authorization") ?? "").replace("Bearer ", "").split(".")[1];
+    return JSON.parse(atob(t.replace(/-/g, "+").replace(/_/g, "/"))).role === "service_role";
+  } catch { return false; }
+}
+
 Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response(null, { headers: cors });
+  if (!isServiceRole(req)) return out(403, { error: "forbidden" });
   const sb = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
   const now = new Date();
   const { data: st } = await sb.from("prot_job_state").select("*").eq("id", "pubmed").maybeSingle();
