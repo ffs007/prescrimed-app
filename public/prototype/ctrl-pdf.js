@@ -122,6 +122,9 @@
   }
 
   function build(c, cfg) {
+    var Ec = (cfg && cfg.estab) || {};
+    if (!String(Ec.endereco || "").trim() || !String(Ec.telefone || "").trim())
+      throw new Error("receita de controle especial exige endereço e telefone da unidade: preencha em Ajustes > Estabelecimento.");
     var jsPDF = window.jspdf.jsPDF;
     var doc = new jsPDF({ unit: "mm", format: "a4", compress: true });
     doc.setProperties({ title: "Receita de Controle Especial - " + clean((c.pac || {}).nome), creator: "Laudo APAC Express" });
