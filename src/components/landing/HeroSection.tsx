@@ -112,11 +112,11 @@ const HeroSection = () => {
               <div className="anim-reveal anim-delay-1 mt-2 rounded-md border-l-2 border-primary bg-primary/5 p-3.5">
                 <div className="flex justify-between items-center text-[10px] uppercase tracking-wider text-muted-foreground mb-2">
                   <span>OMA · 90mg/kg/dia</span>
-                  <span className="font-medium tabular-nums">Vol: 4,6 ml</span>
+                  <span className="font-medium tabular-nums">Vol: 9,2 ml</span>
                 </div>
                 <div className="text-[13px] text-foreground leading-relaxed">
                   Administrar{" "}
-                  <strong className="font-semibold tabular-nums">4,6 ml</strong>{" "}
+                  <strong className="font-semibold tabular-nums">9,2 ml</strong>{" "}
                   a cada{" "}
                   <strong className="font-semibold tabular-nums">12h</strong>,
                   por{" "}

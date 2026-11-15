@@ -15,7 +15,7 @@ const steps = [
     number: "03",
     title: "Revise e emita",
     description:
-      "Documento padrão CFM, com checagens de segurança. Imprima em A4/A5 ou compartilhe em PDF assinável.",
+      "Documento com checagens de segurança. Imprima em A4/A5 ou compartilhe em PDF.",
   },
 ];
 

@@ -24,7 +24,7 @@ const faqs = [
   },
   {
     q: "De onde vêm as doses e diretrizes utilizadas?",
-    a: "A base é construída a partir de fontes oficiais brasileiras (Anvisa, DEF, bulas) e diretrizes de sociedades médicas reconhecidas. Cada referência é versionada e auditável dentro da plataforma.",
+    a: "A base é construída a partir de bulas e fontes oficiais brasileiras e diretrizes de sociedades médicas reconhecidas. Cada referência é versionada e auditável dentro da plataforma.",
   },
   {
     q: "Meus dados e dos meus pacientes ficam seguros?",

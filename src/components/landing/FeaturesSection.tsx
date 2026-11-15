@@ -81,7 +81,7 @@ const FeaturesSection = () => {
           <div className="md:col-span-2 bg-card p-8">
             <FileSignature className="h-6 w-6 text-primary mb-5" />
             <h3 className="font-semibold text-xl text-foreground leading-tight mb-2">
-              Padrão CFM
+              Receitas completas
             </h3>
             <p className="text-sm text-muted-foreground leading-relaxed">
               Receita comum, especial e controle. Formato A4/A5 em PDF pronto
