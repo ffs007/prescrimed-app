@@ -15,11 +15,11 @@
     var y = 0, page = 1;
     function f(st, sz) { doc.setFont("helvetica", st); doc.setFontSize(sz); }
     function header() {
-      f("bold", 10.5); doc.text(clean(E.nome || ""), L, 14); f("normal", 8); doc.text(clean([E.cnes ? "CNES " + E.cnes : "", E.endereco, E.cidade].filter(Boolean).join("  ·  ")), L, 18.5);
+      f("bold", 10.5); doc.text(clean(E.nome || ""), L, 14); f("normal", 8); doc.text(clean([E.cnes ? "CNES " + E.cnes : "", E.endereco, E.cidade, E.telefone ? "Tel. " + E.telefone : ""].filter(Boolean).join("  ·  ")), L, 18.5);
       f("bold", 13); doc.text(clean(o.title), R, 14, { align: "right" }); f("normal", 8); doc.text(clean(o.data || ""), R, 18.5, { align: "right" });
       doc.setLineWidth(0.4); doc.line(L, 21, R, 21);
       f("normal", 8.5);
-      var row1 = [["Paciente", P.nome], ["Idade", P.idade], ["Sexo", P.sexo]], row2 = [["Peso", P.peso ? P.peso + " kg" : ""], ["CNS", P.cns], ["Leito/setor", P.leito || ""], ["Alergias", P.alergias || "NEGA (confirmar)"]];
+      var row1 = [["Paciente", P.nome], ["Idade", P.idade], ["Sexo", P.sexo]], row2 = [["Peso", P.peso ? P.peso + " kg" : ""], ["CNS", P.cns], ["Leito/setor", P.leito || ""], ["Alergias", P.alergias || "NÃO INFORMADAS"]];
       var x = L; y = 26.5;
       row1.forEach(function (c, i) { f("bold", 7); doc.text(c[0].toUpperCase(), x, y - 3.2); f(i === 0 ? "bold" : "normal", 10); doc.text(clean(c[1] || "—"), x, y + 1); x += i === 0 ? 120 : 30; });
       x = L; y = 34.5;
