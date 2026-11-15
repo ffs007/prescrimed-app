@@ -44,6 +44,9 @@
       try { window.PSAPP.pr.choose(C.proto); } catch (_) {} // re-render da condição, já limpa
     } catch (_) {}
   }
+  /* Quem troca a condição e em seguida preenche a receita (modelos, protocolos) chama ack() logo após chooseProto:
+     a limpeza roda ali, de forma síncrona, e o tick não apaga mais o que foi aplicado depois. */
+  window.PSX_HYGIENE = { ack: tick };
   setInterval(tick, 250);
   /* aba em segundo plano tem timers estrangulados: ao voltar ao foco, reconcilia na hora */
   window.addEventListener("focus", tick);
