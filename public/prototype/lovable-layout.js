@@ -33,7 +33,34 @@
     "main#app .pm-modcard h3{margin:0 0 6px;font-size:14px;color:var(--accent);display:flex;gap:8px;align-items:center}" +
     "main#app .pm-modcard .pm-modprev{font-size:13px;color:var(--ink);white-space:pre-wrap;max-height:200px;overflow:auto;margin:0;font-family:inherit}" +
     "main#app .pm-modcard .pm-live{margin-left:auto;font-size:11px;color:var(--ok);font-weight:700}" +
-    "@media(max-width:1120px){main#app.pm-cond{grid-template-columns:260px minmax(0,1fr)}main#app .pm-col.pm-r{grid-column:1/-1;position:static;max-height:none;display:grid;grid-template-columns:1fr 1fr;gap:10px}}";
+    "@media(max-width:1120px){main#app.pm-cond{grid-template-columns:260px minmax(0,1fr)}main#app .pm-col.pm-r{grid-column:1/-1;position:static;max-height:none;display:grid;grid-template-columns:1fr 1fr;gap:10px}}" +
+    /* Colunas laterais rolam com a página. Sticky + rolagem interna prendia a coluna: o bloco pai é mais
+       curto que ela, então ao rolar ela subia para baixo da barra do topo (que roubava os cliques). */
+    "main#app .pm-col.pm-l,main#app .pm-col.pm-r,.pm-cockpit>.pm-safety{position:static;top:auto;max-height:none;overflow:visible}" +
+    /* Avisos enxutos: 3 linhas por aviso; clique abre/fecha o texto completo. */
+    ".pm-warn .alertbox{font-size:12.5px;line-height:1.45;padding:8px 10px;margin:0 0 6px;cursor:pointer;max-height:calc(3 * 1.45em + 16px);overflow:hidden;-webkit-mask-image:linear-gradient(#000 65%,transparent);mask-image:linear-gradient(#000 65%,transparent)}" +
+    ".pm-warn .alertbox.pm-open{max-height:none;-webkit-mask-image:none;mask-image:none}" +
+    ".pm-warn .pm-side-title::after{content:' · toque para ler';font-weight:400;text-transform:none;letter-spacing:0;color:var(--muted)}" +
+    ".pm-safety .pm-side-card{padding:10px 12px}.pm-safety .pm-state{font-size:12.5px}" +
+    /* Lista de condições compacta: só o nome (o CID continua valendo na busca). */
+    "main#app .conds{gap:6px;grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}" +
+    "main#app .cond{min-height:0;padding:7px 10px;justify-content:center}" +
+    "main#app .cond:hover{transform:none}" +
+    "main#app .cond b{font-size:13px;font-weight:600;line-height:1.3;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}" +
+    "main#app .cond small{display:none}";
+  /* Os clones são recriados pelo redesenho; o estado aberto fica guardado pelo texto do aviso. */
+  var abertos = {};
+  var chave = function (a) { return (a.textContent || "").slice(0, 80); };
+  function aplicarAbertos() {
+    Array.prototype.forEach.call(document.querySelectorAll(".pm-warn .alertbox"), function (a) { a.classList.toggle("pm-open", !!abertos[chave(a)]); });
+  }
+  document.addEventListener("click", function (e) {
+    var a = e.target && e.target.closest && e.target.closest(".pm-warn .alertbox");
+    if (!a) return;
+    var k = chave(a); abertos[k] = !abertos[k];
+    aplicarAbertos(); setTimeout(aplicarAbertos, 0); setTimeout(aplicarAbertos, 60);
+  });
+  new MutationObserver(function () { if (Object.keys(abertos).length) aplicarAbertos(); }).observe(document.documentElement, { childList: true, subtree: true });
 
   /* ---------- helpers ---------- */
   var card = function (title) {
