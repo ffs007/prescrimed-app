@@ -28,7 +28,7 @@ export function useAcesso() {
 }
 
 export default function RequireAccess({ children }: { children: ReactNode }) {
-  const { data, isLoading, isError } = useAcesso();
+  const { data, isLoading, isError, refetch } = useAcesso();
   const barRef = useRef<HTMLDivElement>(null);
   useEffect(() => {
     const el = barRef.current;
@@ -39,8 +39,19 @@ export default function RequireAccess({ children }: { children: ReactNode }) {
     return () => { ro.disconnect(); root.style.removeProperty("--trial-bar-h"); };
   });
   if (isLoading) return null;
-  // Falha ao ler o status não deve derrubar o plantão; o servidor continua barrando.
-  if (isError || !data) return <>{children}</>;
+  // Sem status não há como saber se o teste acabou: falha fechada, com nova tentativa
+  // (liberar aqui permitiria burlar o paywall bloqueando a requisição).
+  if (isError || !data) {
+    return (
+      <div className="flex min-h-screen items-center justify-center bg-background p-6">
+        <div className="max-w-md rounded-lg border bg-card p-8 text-center shadow-sm">
+          <h1 className="text-xl font-semibold text-foreground">Não foi possível verificar seu acesso</h1>
+          <p className="mt-2 text-sm text-muted-foreground">Confira a conexão e tente de novo.</p>
+          <Button className="mt-6" onClick={() => void refetch()}>Tentar novamente</Button>
+        </div>
+      </div>
+    );
+  }
 
   if (!temAcesso(data)) {
     return (

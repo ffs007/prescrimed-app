@@ -4,6 +4,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { supabaseUntyped } from "@/integrations/supabase/untyped";
 import { tplBridge } from "@/modules/templates/psxTemplatesBridge";
 import { protBridge } from "@/modules/protocols/psxProtocolsBridge";
+import AccountMenu from "@/components/AccountMenu";
 
 declare global {
   interface Window {
@@ -74,6 +75,15 @@ export default function PrototypePage() {
             if (row[col] != null) localStorage.setItem(key, JSON.stringify(row[col]));
             else if (key !== "psx.cfg") localStorage.removeItem(key);
           }
+          // Primeiro acesso: preenche o médico solicitante com nome e CRM informados no cadastro.
+          try {
+            const meta = user?.user_metadata as Record<string, string> | undefined;
+            const cfg = JSON.parse(localStorage.getItem("psx.cfg") || "{}") as { sol?: { nome?: string; conselho?: string } };
+            if (meta?.crm && meta?.crm_uf && !(cfg.sol?.nome && cfg.sol?.conselho)) {
+              cfg.sol = { ...(cfg.sol || {}), nome: cfg.sol?.nome || meta.full_name || "", conselho: `CRM-${meta.crm_uf} ${meta.crm}` };
+              localStorage.setItem("psx.cfg", JSON.stringify(cfg));
+            }
+          } catch { /* sem pré-preenchimento */ }
         }
       }
       setCfgReady(true);
@@ -94,11 +104,14 @@ export default function PrototypePage() {
 
   if (loading || !cfgReady) return null;
   return (
-    <iframe
-      title="PrescriMed — Atendimento clínico"
-      src="/prototype/index.html"
-      className="block w-full border-0"
-      style={{ height: "calc(100dvh - var(--trial-bar-h, 0px))" }}
-    />
+    <>
+      <iframe
+        title="PrescriMed — Atendimento clínico"
+        src="/prototype/index.html"
+        className="block w-full border-0"
+        style={{ height: "calc(100dvh - var(--trial-bar-h, 0px))" }}
+      />
+      <AccountMenu />
+    </>
   );
 }
