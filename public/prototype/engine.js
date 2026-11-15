@@ -116,7 +116,7 @@
     if (dr.notif && r.ok) return { ok: false, notif: true, err: "Exige Notificação de Receita " + dr.notif + " (talonário numerado da Vigilância) — o app não imprime. Prescrever no talonário: " + r.med + " — " + r.pos + " Quantidade: " + r.q + "." };
     if (PT().gest && r.ok) {
       if (dr.gx) return { ok: false, err: "Contraindicado na gestação: " + dr.gx };
-      if (dr.gc) r.warn = (r.warn || []).concat(["Gestação: " + dr.gc]);
+      if (dr.gc) r.warn = (r.warn || []).concat(["Gestação: " + (dr.gc === true ? "usar apenas se o benefício superar o risco; avaliar alternativa." : dr.gc)]);
     }
     return r;
   }

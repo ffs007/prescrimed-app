@@ -71,7 +71,7 @@
       doc.setFont("helvetica", "normal"); doc.setFontSize(8.5);
       doc.text((cfgU.unidade || "") + "   Data: " + new Date().toLocaleDateString("pt-BR") + "   Leito: " + (leito || "____"), M, y); y += 4.5;
       doc.text("Paciente: " + (p.nome || "________________") + "   Idade: " + (p.idade || "—") + (p.idUn === "meses" ? " meses" : " anos") + "   Peso: " + (p.peso ? p.peso + " kg" : "—"), M, y); y += 4.5;
-      doc.setFont("helvetica", "bold"); doc.text("ALERGIAS: " + (p.alergias || "nega alergias"), M, y); doc.setFont("helvetica", "normal"); y += 5;
+      doc.setFont("helvetica", "bold"); doc.text("ALERGIAS: " + (p.alergias || "não informadas"), M, y); doc.setFont("helvetica", "normal"); y += 5;
       doc.setFontSize(7); doc.text("Marcar: rubrica no horário administrado · círculo = não administrado (registrar motivo) · SN = se necessário", M, y); y += 4;
     }
     header();

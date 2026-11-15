@@ -200,7 +200,7 @@
     L.push("QP: " + (A.qp || (p ? p.n : "")) + (A.tempo ? " há " + A.tempo : "") + ".");
     var hda = [A.notas && A.notas.trim(), pos.length ? "Refere " + joinPt(pos) + "." : "", neg.length ? "Nega " + joinPt(neg) + "." : "", fl.length ? fl.join("; ") + "." : ""].filter(Boolean).join(" ");
     L.push("HDA: " + (hda || "—"));
-    L.push("Antecedentes: " + (ant.length ? joinPt(ant) : "nega comorbidades") + ". Medicações em uso: " + (A.meds || "nega") + ". Alergias: " + (C.pac.alergias || "nega alergias medicamentosas") + ".");
+    L.push("Antecedentes: " + (ant.length ? joinPt(ant) : "nega comorbidades") + ". Medicações em uso: " + (A.meds || "nega") + ". Alergias: " + (C.pac.alergias || "não informadas") + ".");
     return L.join("\n");
   }
   RENDER.anam = function (b, f, p) {
@@ -637,7 +637,7 @@
   /* ---------- Transferência inter-hospitalar ---------- */
   function transfAuto() { var p = proto(), T = C.transf, P = C.pac;
     return ["Origem: " + cfg.estab.nome + " (CNES " + cfg.estab.cnes + "), " + cfg.estab.cidade + ".", "Destino: " + (T.destino || "conforme regulação") + ".", "Regulação: " + (T.regulacao ? "nº " + T.regulacao : "—") + (T.regulador ? "; médico regulador " + T.regulador : "") + (T.hora ? "; contato às " + T.hora : "") + ".",
-      "", "Paciente: " + (P.nome || "—") + (idadeTxt() ? ", " + idadeTxt() : "") + (sexoTxt() ? ", " + sexoTxt() : "") + (pesoN() ? ", " + nf(pesoN(), 1) + " kg" : "") + (P.gest ? ", gestante" : "") + ". Alergias: " + (P.alergias || "nega") + ".",
+      "", "Paciente: " + (P.nome || "—") + (idadeTxt() ? ", " + idadeTxt() : "") + (sexoTxt() ? ", " + sexoTxt() : "") + (pesoN() ? ", " + nf(pesoN(), 1) + " kg" : "") + (P.gest ? ", gestante" : "") + ". Alergias: " + (P.alergias || "não informadas") + ".",
       "Diagnóstico: " + p.n + " (CID " + ((p.cid || [])[0] || [""])[0] + ").", "Motivo / recurso necessário: " + (T.recurso || "—"),
       "", "História: " + shortTxt(C.anam.final || anamText(), 700), "Exame físico: " + shortTxt(C.ef.final || efText(), 600), Object.keys(C.scores).length ? "Escores: " + Object.keys(C.scores).map(function (k) { return C.scores[k].split(". Conduta")[0]; }).join("; ") + "." : "",
       examsTxt() ? "Exames realizados/solicitados: " + examsTxt() + "." : "", "Tratamento instituído: " + (hospItems().map(function (x) { return x.text; }).join("; ") || "—") + ".",
