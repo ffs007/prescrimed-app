@@ -235,7 +235,7 @@
         "itens": [
           {
             "linha": 1,
-            "base": "oleo_mineral",
+            "base": "oleo_mineral_oral",
             "pos": "1-3 mL/kg/dia. Via VO. 1 a 2 tomadas ao dia. Até 3 meses, com reavaliação da necessidade.",
             "posTodas": true,
             "motivo": "desimpactação e manutenção em criança acima de 1 ano, com fezes ressecadas e dor à evacuação, sem risco de aspiração (condicional) somente acima de 1 ano e sem risco de aspiração",

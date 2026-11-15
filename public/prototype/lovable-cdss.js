@@ -16,6 +16,7 @@
   function wr(s) { try { localStorage.setItem(LS, JSON.stringify(s)); } catch (_) {} }
   var ST = rd(); ST.vals = ST.vals || {}; ST.prev = ST.prev || {}; ST.hist = ST.hist || []; ST.extra = ST.extra || [];
   function save() { wr(ST); }
+  window.PSX_CDSS_RESET = function () { ST.vals = {}; ST.hist = []; save(); };
   function el(tag, a) { var n = document.createElement(tag); a = a || {}; Object.keys(a).forEach(function (k) { var v = a[k]; if (v == null) return; if (k === "text") n.textContent = v; else if (k.slice(0, 2) === "on") n.addEventListener(k.slice(2), v); else n.setAttribute(k, v); }); for (var i = 2; i < arguments.length; i++) [].concat(arguments[i]).forEach(function (c) { if (c != null) n.appendChild(typeof c === "string" ? document.createTextNode(c) : c); }); return n; }
   function toast(t) { var x = el("div", { class: "toast", role: "status", text: t }); document.body.appendChild(x); setTimeout(function () { x.remove(); }, 2600); }
 

@@ -41,11 +41,13 @@ export default function PrototypePage() {
       // Eventos de segurança (renal, gestação): append-only, auditáveis.
       logSafety: async (ev) => {
         const s = (v: unknown) => (v == null ? null : String(v).slice(0, 2000));
-        await supabaseUntyped.from("safety_events").insert({
+        const { error } = await supabaseUntyped.from("safety_events").insert({
           tipo: s(ev.tipo) ?? "alerta", dominio: s(ev.dominio) ?? "geral", medicamento: s(ev.medicamento),
           motivo: s(ev.motivo), fonte: s(ev.fonte), justificativa: s(ev.justificativa),
           contexto: (ev.contexto as object) ?? {},
         });
+        // Sem isto a falha era engolida e a fila local de reenvio (lovable-safety.js) nunca era usada.
+        if (error) throw error;
       },
       listSafety: async () => {
         const { data } = await supabaseUntyped.from("safety_events").select("*").order("created_at", { ascending: false }).limit(200);
@@ -64,11 +66,14 @@ export default function PrototypePage() {
       const { data: { user } } = await supabase.auth.getUser();
       uid = user?.id ?? null;
       if (uid) {
-        const { data } = await supabaseUntyped.from("profiles").select(Object.values(SYNC).join(",")).eq("id", uid).maybeSingle();
-        const row = (data ?? {}) as Record<string, unknown>;
-        for (const [key, col] of Object.entries(SYNC)) {
-          if (row[col] != null) localStorage.setItem(key, JSON.stringify(row[col]));
-          else if (key !== "psx.cfg") localStorage.removeItem(key);
+        const { data, error } = await supabaseUntyped.from("profiles").select(Object.values(SYNC).join(",")).eq("id", uid).maybeSingle();
+        // Falha de leitura NÃO é perfil vazio: sem esta guarda um erro de rede apagava carimbo, estilo e custom locais.
+        if (!error) {
+          const row = (data ?? {}) as Record<string, unknown>;
+          for (const [key, col] of Object.entries(SYNC)) {
+            if (row[col] != null) localStorage.setItem(key, JSON.stringify(row[col]));
+            else if (key !== "psx.cfg") localStorage.removeItem(key);
+          }
         }
       }
       setCfgReady(true);

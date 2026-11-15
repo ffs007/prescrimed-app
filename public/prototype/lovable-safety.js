@@ -30,7 +30,21 @@
     try { var b = window.parent && window.parent.__psxBridge; if (b && b.logSafety) { b.logSafety(ev).catch(function () { queue(ev); }); return; } } catch (_) {}
     queue(ev);
   }
-  function queue(ev) { var q = read("psx.safety.queue", []); q.push(Object.assign({ em: new Date().toISOString() }, ev)); write("psx.safety.queue", q.slice(-200)); }
+  function queue(ev) { ev.contexto = Object.assign({}, ev.contexto, { enfileirado_em: new Date().toISOString() }); var q = read("psx.safety.queue", []); q.push(ev); write("psx.safety.queue", q.slice(-200)); }
+  /* reenvia a fila de auditoria que falhou: ao abrir, a cada 60 s e quando a internet volta. Um evento por vez, na ordem. */
+  var draining = false;
+  function drain() {
+    if (draining || !read("psx.safety.queue", []).length) return;
+    var b; try { b = window.parent && window.parent.__psxBridge; } catch (_) {}
+    if (!b || !b.logSafety) return;
+    draining = true;
+    (function next() {
+      var q = read("psx.safety.queue", []);
+      if (!q.length) { draining = false; return; }
+      b.logSafety(q[0]).then(function () { write("psx.safety.queue", read("psx.safety.queue", []).slice(1)); next(); }).catch(function () { draining = false; });
+    })();
+  }
+  setTimeout(drain, 4000); setInterval(drain, 60000); window.addEventListener("online", drain);
 
   /* ---------- cálculo renal ---------- */
   var BAND_N = { n: "normal", l: "leve", m: "moderada", g: "grave", d: "diálise / < 15" };
@@ -205,6 +219,7 @@
 
   /* ---------- trava na emissão ---------- */
   var overrides = {};
+  window.PSX_SAFE_RESET = function () { overrides = {}; lastCalc = null; try { localStorage.removeItem("psx.safepac"); } catch (_) {} };
   function collect(body) {
     var names = [];
     body.querySelectorAll("input[type=checkbox]:checked").forEach(function (c) { var l = c.closest(".dhead") || c.closest("label"); var nm = l && (l.querySelector(".nm") || l); if (nm) names.push(nm.textContent); });

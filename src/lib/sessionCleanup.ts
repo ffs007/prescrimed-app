@@ -1,5 +1,5 @@
 const OWNER_KEY = "prescrimed:session-owner";
-const APP_KEY_PREFIXES = ["prescrimed", "protocolo-sessao:"];
+const APP_KEY_PREFIXES = ["prescrimed", "protocolo-sessao:", "psx."];
 const APP_KEYS_EXACT = new Set([
   "protocolos_recentes",
   "clinic-info",

@@ -59,6 +59,7 @@
     c.evol = { final: "", resumo: "" };
     c.rxSel = {}; c.rxOpen = {}; c.scores = {}; c.docs = [];
   }
+  function fronteira(c) { zerar(c); try { window.PSX_BOUNDARY && window.PSX_BOUNDARY.reset(); } catch (_) {} }
 
   /* 1. Fronteira do Modo Emergência — par captura→bolha dentro do MESMO evento.
         Captura em window roda antes de qualquer handler (inclusive os do módulo, que
@@ -71,7 +72,7 @@
     if (!pre || !c) { pre = null; return; }
     var t0 = rd(T0), caso = rd(CASE);
     if (t0 !== null && t0 !== pre.t0 && caso !== pre.caso && sujo(c)) {
-      zerar(c);      // chaves REAIS: rx/ctrl/hosp/lab/comp/anam/ef/enc/transf/evol/scores
+      fronteira(c);  // chaves REAIS: rx/ctrl/hosp/lab/comp/anam/ef/enc/transf/evol/scores
       limpaScores();
       persist(c);    // fecha o furo: psx.case re-persistido LIMPO, não o sujo de next()
     }

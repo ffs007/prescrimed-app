@@ -31,8 +31,8 @@
   var fmtCode = function (c) { return /^\d{10}$/.test(c) ? c.replace(/^(\d{2})(\d{2})(\d{2})(\d{3})(\d)$/, "$1.$2.$3.$4-$5") : c; };
 
   /* ---------- configuração ---------- */
-  var DEF_CFG = { estab: { nome: "HOSPITAL MUNICIPAL DE CABECEIRAS", cnes: "2437597", cidade: "Cabeceiras-GO", endereco: "Av. Presidente Juscelino, S/N, Parque São João, CEP 73872-020", telefone: "" },
-    sol: { nome: "FELIPE FERREIRA DA SILVA", conselho: "CRM-GO 28469", docTipo: "CNS", docNum: "", carimbo: true }, execImg: { nome: "", cnes: "" }, execLab: { nome: "", cnes: "" } };
+  var DEF_CFG = { estab: { nome: "", cnes: "", cidade: "", endereco: "", telefone: "" },
+    sol: { nome: "", conselho: "", docTipo: "CNS", docNum: "", carimbo: true }, execImg: { nome: "", cnes: "" }, execLab: { nome: "", cnes: "" } };
   var cfg = JSON.parse(JSON.stringify(DEF_CFG));
   (function () { var c = lsGet("psx.cfg"); if (c) ["estab", "sol", "execImg", "execLab"].forEach(function (k) { if (c[k]) cfg[k] = Object.assign({}, cfg[k], c[k]); }); })();
 
@@ -331,10 +331,11 @@
   /* alergia registrada: bloqueia o próprio fármaco e a classe das penicilinas/sulfas; avisa reação cruzada */
   function allergy(name) {
     var A = fold(C.pac.alergias || ""); if (!A.trim() || /^(nega|nkda|sem alergia|nao)/.test(A.trim())) return {};
-    var toks = A.split(/[,;/]+|\s+e\s+/).map(function (x) { return x.trim(); }).filter(function (x) { return x.length > 3; }), n = fold(name), first = n.replace(/^(cloridrato|sulfato|fosfato|succinato|bromidrato|maleato|citrato|acetato|trometamol|sodica|sodico|potassica)\s+(de\s+)?/, '').split(/[\s+]/)[0];
-    var pen = /penicil|amoxi|ampicil|benzatin|oxacil/, aine = /aine|anti-?inflamat|cetorolac|cetoprofen|tenoxicam|diclofenac|ibuprofen|nimesulid|naproxen/, sulfa = /sulfa/;
+    var toks = A.split(/[,;/]+|\s+e\s+/).map(function (x) { return x.trim(); }).filter(function (x) { return x.length >= 3; }), n = fold(name), first = n.replace(/^(cloridrato|sulfato|fosfato|succinato|bromidrato|maleato|citrato|acetato|trometamol|sodica|sodico|potassica)\s+(de\s+)?/, '').split(/[\s+]/)[0];
+    var wordHas = function (str, w) { return new RegExp("(^|[^a-z0-9])" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "([^a-z0-9]|$)").test(str); };
+    var pen = /penicil|amoxi|ampicil|benzatin|oxacil/, aine = /aine|\baas\b|acido acetilsalicil|acetilsalicil|anti-?inflamat|cetorolac|cetoprofen|tenoxicam|diclofenac|ibuprofen|nimesulid|naproxen/, sulfa = /sulfa/;
     for (var i = 0; i < toks.length; i++) { var t = toks[i];
-      if (n.indexOf(t) >= 0 || (first.length > 3 && t.indexOf(first) >= 0)) return { block: "ALERGIA registrada (" + t + ") — bloqueado. Se o registro estiver errado, corrija em Dados do paciente." };
+      if ((t.length <= 4 ? wordHas(n, t) : n.indexOf(t) >= 0) || (first.length > 3 && t.indexOf(first) >= 0)) return { block: "ALERGIA registrada (" + t + ") — bloqueado. Se o registro estiver errado, corrija em Dados do paciente." };
       if (pen.test(t) && /cilin|penicil/.test(n)) return { block: "ALERGIA a penicilina registrada — bloqueado (mesma classe)." };
       if (sulfa.test(t) && /sulfametox|sulfadiaz|sulfassalaz|sulfadox/.test(n)) return { block: "ALERGIA a sulfa registrada — bloqueado." };
       if (pen.test(t) && /^cef/.test(n)) return { warn: "Alergia a penicilina registrada: reação cruzada com cefalosporina é rara (≈ 1–2%), mas evitar se a reação foi anafilaxia." };
@@ -345,9 +346,11 @@
   function aIdx(d, sel) { if (sel.ai != null) return sel.ai; var a = idadeM(); return d.ido != null && a != null && a >= 780 ? d.ido : 0; }
   var AINE_RE = /cetorolac|cetoprofen|tenoxicam|diclofenac|ibuprofen|nimesulid|naproxen|piroxicam|meloxicam|aas|acido acetilsalicilico|acetilsalicil/;
   function protoBlock(name) { var n = fold(name); if (C.proto === "dengue" && AINE_RE.test(n)) return "Contraindicado na dengue: AINE/AAS aumentam o risco de sangramento."; if (C.proto === "varicela" && AINE_RE.test(n)) return "Contraindicado na varicela: AAS (síndrome de Reye) e AINE (infecção grave de pele)."; return null; }
-  function rxCalc(id, sl) { var pb = protoBlock(D.drugs[id].n); if (pb) return { ok: false, err: pb }; var r = E.calc(id, sl); if (r && r.ok) { var al = allergy(D.drugs[id].n); if (al.block) return { ok: false, err: al.block }; if (al.warn) { r.warn = (r.warn || []).concat([al.warn]); } } return r; }
+  function semBase() { return idadeM() == null && pesoN() == null; }
+  function rxCalc(id, sl) { if (semBase()) return { ok: false, err: "Informe a idade ou o peso do paciente antes de prescrever: a dose depende disso." }; var pb = protoBlock(D.drugs[id].n); if (pb) return { ok: false, err: pb }; var r = E.calc(id, sl); if (r && r.ok) { var al = allergy(D.drugs[id].n); if (al.block) return { ok: false, err: al.block }; if (al.warn) { r.warn = (r.warn || []).concat([al.warn]); } } return r; }
   /* ---------- Prescrição hospitalar ---------- */
   function hcalc(id, sel) {
+    if (semBase()) return { ok: false, err: "Informe a idade ou o peso do paciente antes de prescrever: a dose depende disso." };
     sel = sel || {}; var d = HD.drugs[id], w = pesoN(), a = idadeM(), pf = perfil(), warn = [], r;
     var aMode = pf !== "ped" && d.a && d.a.length && (sel.mode === "a" || (sel.mode == null && d.paDef === "a"));
     var usePed = !aMode && (pf === "ped" || (d.pa && w && d.p && d.p.regs));
@@ -483,7 +486,9 @@
       h("button", { class: "btn ghost", type: "button", text: "Revisar com Assistente", onclick: function () { openChat("Revise esta prescrição hospitalar para o paciente (doses, diluições, interações, contraindicações, itens faltando para " + p.n + "):\n" + hospItems().map(function (x) { return x.n + ". " + x.text; }).join("\n")); } }), st);
     b.appendChild(pv);
   };
-  function pdfPac() { var p = C.pac; return { nome: (p.nome || "").toUpperCase(), idade: idadeTxt(), sexo: sexoTxt(), peso: pesoN() ? nf(pesoN(), 1) : "", cns: p.cns, leito: p.leito, alergias: p.alergias }; }
+  function estabTxt() { return cfg.estab && cfg.estab.nome ? "do " + cfg.estab.nome : "de um hospital do SUS"; }
+  function needNome() { if (!String(C.pac.nome || "").trim()) throw new Error("informe o nome do paciente (ou escreva NÃO IDENTIFICADO) em Dados do paciente."); }
+  function pdfPac() { var p = C.pac; needNome(); return { nome: (p.nome || "").toUpperCase(), idade: idadeTxt(), sexo: sexoTxt(), peso: pesoN() ? nf(pesoN(), 1) : "", cns: p.cns, leito: p.leito, alergias: p.alergias }; }
 
   /* ---------- Prescrição ambulatorial (VO) ---------- */
   RENDER.rx = function (b, f, p) {
@@ -528,7 +533,7 @@
     var pv = pdfBar(f, function () { if (Object.keys(C.rxSel).some(function (id) { return C.rxSel[id].on; })) addBtn.click(); if (!R.itens.length && !R.cuidados) { st.textContent = "A receita está vazia."; st.className = "status err"; return null; } return RxPDF.build({ pac: { nome: (C.pac.nome || "").toUpperCase(), cns: C.pac.cns, nasc: C.pac.nasc }, data: today(), itens: R.itens, duasVias: R.duasVias, naoUsar: R.naoUsar, visto: R.visto, cuidados: R.cuidados, alarme: R.alarme, retorno: R.retorno }, cfg); }, function () { return fileBase("RECEITA"); }, st);
     f.append(h("button", { class: "btn ghost", type: "button", text: "Orientações com Assistente", onclick: async function (e) {
       var btn = e.currentTarget; btn.disabled = true; st.textContent = "Assistente escrevendo as orientações…"; st.className = "status";
-      try { var j = await askJSON("Você escreve as ORIENTAÇÕES DE ALTA de um paciente do pronto-socorro do Hospital Municipal de Cabeceiras-GO (SUS; referência a 160 km). Linguagem para paciente com pouca escolaridade, frases curtas, sem siglas. Hoje: " + today() + ".\nResponda SOMENTE JSON: {\"o_que_foi_visto\":[\"\"],\"cuidados\":[\"\"],\"sinais_de_alarme\":[\"\"],\"retorno\":\"\",\"nao_usar\":\"\",\"alertas\":[\"\"]}\n- o_que_foi_visto: 2–4 frases; não afirme diagnóstico não confirmado.\n- cuidados: 3–6 itens práticos do quadro e do uso dos remédios.\n- sinais_de_alarme: 5–10 sinais concretos para voltar.\n- retorno: quando e onde (data concreta se reavaliação).\n- nao_usar: medicamentos a evitar e por quê ('' se nenhum).\n- alertas: problemas na receita (dose, interação, contraindicação).\n\n" + caseContext());
+      try { var j = await askJSON("Você escreve as ORIENTAÇÕES DE ALTA de um paciente do pronto-socorro " + estabTxt() + " (SUS). Linguagem para paciente com pouca escolaridade, frases curtas, sem siglas. Hoje: " + today() + ".\nResponda SOMENTE JSON: {\"o_que_foi_visto\":[\"\"],\"cuidados\":[\"\"],\"sinais_de_alarme\":[\"\"],\"retorno\":\"\",\"nao_usar\":\"\",\"alertas\":[\"\"]}\n- o_que_foi_visto: 2–4 frases; não afirme diagnóstico não confirmado.\n- cuidados: 3–6 itens práticos do quadro e do uso dos remédios.\n- sinais_de_alarme: 5–10 sinais concretos para voltar.\n- retorno: quando e onde (data concreta se reavaliação).\n- nao_usar: medicamentos a evitar e por quê ('' se nenhum).\n- alertas: problemas na receita (dose, interação, contraindicação).\n\n" + caseContext());
         var J = function (a) { return Array.isArray(a) ? a.map(String).filter(function (x) { return x.trim(); }).join("\n") : String(a || ""); };
         R.visto = J(j.o_que_foi_visto); R.cuidados = [R.cuidados, J(j.cuidados)].filter(Boolean).join("\n"); R.alarme = J(j.sinais_de_alarme); R.retorno = String(j.retorno || R.retorno || ""); if (j.nao_usar) R.naoUsar = String(j.nao_usar);
         ["naoUsar", "visto", "cuidados", "alarme", "retorno"].forEach(function (k) { var t = document.getElementById("rx_" + k); if (t) t.value = R[k]; });
@@ -552,7 +557,7 @@
     b.appendChild(h("div", { class: "box" }, h("h3", { text: "Medicamentos (até 3 por receita; o app divide)" }), list, h("button", { class: "btn sm", type: "button", text: "Adicionar linha", onclick: function () { K.itens.push({ med: "", qtd: "", pos: "" }); draw(); } })));
     draw();
     var pv = pdfBar(f, function () { var it = K.itens.filter(function (x) { return x.med; }); if (!it.length) { st.textContent = "Sem medicamentos."; st.className = "status err"; return null; } if (!K.semCpf && String(K.cpf || "").replace(/\D/g, "").length !== 11) { st.textContent = "CPF obrigatório (11 dígitos) ou marque “Não possui CPF”."; st.className = "status err"; return null; }
-      return CtrlPDF.build({ pac: { nome: (C.pac.nome || "").toUpperCase(), end: K.end, cpf: K.cpf, semCpf: K.semCpf }, data: today(), itens: it }, cfg); }, function () { return fileBase("CONTROLE_ESPECIAL"); }, st);
+      return needNome(), CtrlPDF.build({ pac: { nome: (C.pac.nome || "").toUpperCase(), end: K.end, cpf: K.cpf, semCpf: K.semCpf }, data: today(), itens: it }, cfg); }, function () { return fileBase("CONTROLE_ESPECIAL"); }, st);
     f.appendChild(st); b.appendChild(pv);
   };
 
@@ -639,13 +644,13 @@
       "Dispositivos: " + (T.disp || "—") + ". Condição na saída: " + T.cond + ".", "Transporte: " + T.transporte + ". Acompanhante: " + (T.acomp || "—") + "."].filter(function (x, i, a) { return x !== "" || a[i - 1] !== ""; }).join("\n"); }
   RENDER.transf = function (b, f, p) {
     var T = C.transf, st = h("div", { class: "status" }), out;
-    if (!T.recurso) T.recurso = CL.TRANSF[p.id] || "Avaliação/tratamento especializado não disponível no HMC.";
+    if (!T.recurso) T.recurso = CL.TRANSF[p.id] || "Avaliação/tratamento especializado não disponível na unidade.";
     if (!T.hora) T.hora = nowHM();
     function upd() { if (!T.edited) { T.final = transfAuto(); if (out) out.value = T.final; } save(); }
     var inp = function (k, l, ph) { return h("label", { class: "f" }, h("span", { text: l }), h("input", { class: "in", value: T[k], placeholder: ph || "", oninput: function (e) { T[k] = e.target.value; upd(); } })); };
     var selF = function (k, l, opts) { var s = h("select", { class: "sel", onchange: function (e) { T[k] = e.target.value; upd(); } }, opts.map(function (x) { return h("option", { value: x, text: x }); })); s.value = T[k]; return h("label", { class: "f" }, h("span", { text: l }), s); };
     b.appendChild(h("div", { class: "box" }, h("h3", { text: "Regulação e transporte" }), h("div", { class: "grid" }, inp("destino", "Hospital / serviço de destino", "ex.: HUGO, HGG, HC-UFG"), inp("regulacao", "Nº da solicitação (NIR/regulação)"), inp("regulador", "Médico regulador"), inp("hora", "Horário do contato"),
-      selF("transporte", "Transporte", ["USA (suporte avançado)", "USB (suporte básico)", "Ambulância simples com técnico", "Ambulância com médico do HMC", "Meios próprios"]), selF("cond", "Condição na saída", ["Estável", "Estável com suporte", "Instável — transporte com médico"]), inp("acomp", "Acompanhante"), inp("disp", "Dispositivos (AVP, SVD, O₂, IOT…)")),
+      selF("transporte", "Transporte", ["USA (suporte avançado)", "USB (suporte básico)", "Ambulância simples com técnico", "Ambulância com médico da unidade", "Meios próprios"]), selF("cond", "Condição na saída", ["Estável", "Estável com suporte", "Instável — transporte com médico"]), inp("acomp", "Acompanhante"), inp("disp", "Dispositivos (AVP, SVD, O₂, IOT…)")),
       h("label", { class: "f" }, h("span", { text: "Motivo / recurso necessário" }), h("input", { class: "in", value: T.recurso, oninput: function (e) { T.recurso = e.target.value; upd(); } }))));
     out = h("textarea", { class: "ta", rows: 16, value: T.final || transfAuto(), oninput: function (e) { T.final = e.target.value; T.edited = true; save(); } });
     b.appendChild(h("div", { class: "box" }, h("h3", null, "Relatório de transferência", h("small", { text: "sinais vitais e tratamento vêm do exame físico e da prescrição" })), out));
@@ -706,7 +711,7 @@
       btn.disabled = true; st.textContent = "Assistente lendo os documentos…"; st.className = "status";
       try { var imgs = C.docs.reduce(function (a, d) { return a.concat(d.images); }, []), opts = { modelTier: "default", cache: false };
         if (imgs.length) { var lim = await sample.limits().catch(function () { return null; }); if (!lim || !lim.images) throw { code: "image_rejected" }; opts.images = imgs.slice(0, lim.images.maxCount); }
-        var j = await sample.json("Extraia dados de documentos de um paciente atendido no pronto-socorro do Hospital Municipal de Cabeceiras-GO. Use SOMENTE o que estiver nos documentos; ausente = \"\". CNS 15 dígitos; CPF 11. Datas DD/MM/AAAA. Sexo M/F. CEP 73870-000 ou 73872-xxx = CABECEIRAS, IBGE 5204003, UF GO. No prontuário municipal, '081' antes do logradouro = RUA.\nResponda SOMENTE JSON: {\"nome\":\"\",\"cns\":\"\",\"cpf\":\"\",\"nascimento\":\"\",\"sexo\":\"\",\"mae\":\"\",\"telefone\":\"\",\"endereco\":\"\",\"municipio\":\"\",\"ibge\":\"\",\"uf\":\"\",\"cep\":\"\",\"peso_kg\":\"\",\"alergias\":\"\",\"comorbidades\":[\"\"],\"medicacoes_em_uso\":\"\",\"resumo_clinico\":\"\",\"sinais_vitais\":{\"pa\":\"\",\"fc\":\"\",\"fr\":\"\",\"tax\":\"\",\"spo2\":\"\",\"hgt\":\"\"},\"alertas\":[\"\"]}\n\nDOCUMENTOS:\n" + C.docs.filter(function (d) { return d.text; }).map(function (d) { return "[" + d.name + "]\n" + d.text.slice(0, 20000); }).join("\n\n"), opts);
+        var j = await sample.json("Extraia dados de documentos de um paciente atendido no pronto-socorro " + estabTxt() + ". Use SOMENTE o que estiver nos documentos; ausente = \"\". CNS 15 dígitos; CPF 11. Datas DD/MM/AAAA. Sexo M/F. Não deduza município, IBGE ou UF: copie só o que estiver escrito.\nResponda SOMENTE JSON: {\"nome\":\"\",\"cns\":\"\",\"cpf\":\"\",\"nascimento\":\"\",\"sexo\":\"\",\"mae\":\"\",\"telefone\":\"\",\"endereco\":\"\",\"municipio\":\"\",\"ibge\":\"\",\"uf\":\"\",\"cep\":\"\",\"peso_kg\":\"\",\"alergias\":\"\",\"comorbidades\":[\"\"],\"medicacoes_em_uso\":\"\",\"resumo_clinico\":\"\",\"sinais_vitais\":{\"pa\":\"\",\"fc\":\"\",\"fr\":\"\",\"tax\":\"\",\"spo2\":\"\",\"hgt\":\"\"},\"alertas\":[\"\"]}\n\nDOCUMENTOS:\n" + C.docs.filter(function (d) { return d.text; }).map(function (d) { return "[" + d.name + "]\n" + d.text.slice(0, 20000); }).join("\n\n"), opts);
         var map = { nome: "nome", cns: "cns", cpf: "cpf", nascimento: "nasc", sexo: "sexo", mae: "mae", telefone: "tel", endereco: "end", municipio: "mun", ibge: "ibge", uf: "uf", cep: "cep", peso_kg: "peso", alergias: "alergias" };
         Object.keys(map).forEach(function (k) { var v = j[k]; if (v != null && String(v).trim()) P[map[k]] = String(v).trim(); });
         P.cns = String(P.cns || "").replace(/\D/g, ""); P.cpf = String(P.cpf || "").replace(/\D/g, ""); if (P.sexo) P.sexo = /^f/i.test(P.sexo) ? "F" : /^m/i.test(P.sexo) ? "M" : "";
@@ -752,7 +757,7 @@
     if (examsTxt()) L.push("EXAMES NO PEDIDO: " + examsTxt());
     return L.join("\n\n");
   }
-  var SYS = "Você é o Assistente PrescriMed, apoio clínico de um médico de pronto-socorro do Hospital Municipal de Cabeceiras-GO (SUS, município pequeno, sem UTI e sem hemodinâmica; referência hospitalar em Goiânia a ~160 km; regulação via NIR). Responda em português do Brasil, direto e estruturado (tópicos curtos). Ao prescrever: fármaco genérico, dose (e mg/kg na criança), via, diluição, velocidade e intervalo; alerte contraindicações (gestação, alergias, DRC, idade, interações) e diga quando o quadro exige internação, transferência ou exame que o HMC não tem. Para anamnese e exame físico, liste perguntas e manobras dirigidas à condição. Siga protocolos do Ministério da Saúde e diretrizes brasileiras vigentes; se não tiver certeza de uma dose ou norma, diga. Não invente dados do paciente. Você apoia; a decisão é do médico.";
+  var SYS = "Você é o Assistente PrescriMed, apoio clínico de um médico de pronto-socorro " + estabTxt() + " (SUS; os recursos da unidade podem ser limitados: considere o que há disponível e diga quando o quadro exige internação, transferência ou exame que a unidade não tem). Responda em português do Brasil, direto e estruturado (tópicos curtos). Ao prescrever: fármaco genérico, dose (e mg/kg na criança), via, diluição, velocidade e intervalo; alerte contraindicações (gestação, alergias, DRC, idade, interações) e diga quando o quadro exige internação, transferência ou exame que a unidade pode não ter. Para anamnese e exame físico, liste perguntas e manobras dirigidas à condição. Siga protocolos do Ministério da Saúde e diretrizes brasileiras vigentes; se não tiver certeza de uma dose ou norma, diga. Não invente dados do paciente. Você apoia; a decisão é do médico.";
   var chat = { msgs: [], busy: false, ctl: null };
   var QK = [["Sugerir prescrição hospitalar", "Sugira a prescrição hospitalar completa para este caso (dieta, hidratação, medicamentos com doses calculadas, cuidados e reavaliação)."], ["Revisar doses e interações", "Revise as doses, diluições, interações e contraindicações de tudo que está prescrito neste caso."],
     ["Diagnósticos diferenciais", "Quais os diagnósticos diferenciais que não posso deixar passar neste caso e como afastá-los no PS?"], ["Anamnese dirigida", "Quais perguntas da anamnese são essenciais para esta condição? Liste por prioridade, com os sinais de alarme."],
@@ -795,7 +800,7 @@
   var newArmed = false;
   $("#btnNew").addEventListener("click", function () {
     if (!newArmed) { newArmed = true; toast("Toque de novo em + para apagar este atendimento e começar outro."); setTimeout(function () { newArmed = false; }, 4000); return; }
-    newArmed = false; C = blankCase(); save(); chat.msgs = []; scoreVals = {}; go("home"); toast("Novo atendimento.");
+    newArmed = false; C = blankCase(); save(); chat.msgs = []; scoreVals = {}; try { window.PSX_BOUNDARY && window.PSX_BOUNDARY.reset(); } catch (_) {} go("home"); toast("Novo atendimento.");
   });
   window.PSAPP.test = { C: function () { return C; }, hcalc: hcalc, hidrCalc: hidrCalc, hospItems: hospItems, anamText: anamText, efText: efText, caseContext: caseContext, openMod: openMod, chooseProto: chooseProto };
   render();

@@ -14,7 +14,7 @@
   function protos() { return (window.PROTO_DB && window.PROTO_DB.protocols) || []; }
   function pad(n) { return String(n).padStart(2, "0"); }
   function now() { var d = new Date(); return pad(d.getDate()) + "/" + pad(d.getMonth() + 1) + "/" + d.getFullYear() + " " + pad(d.getHours()) + ":" + pad(d.getMinutes()); }
-  function cfg() { var s = rd("psx.cfg", {}); return { estab: Object.assign({ nome: "HOSPITAL MUNICIPAL DE CABECEIRAS", cidade: "Cabeceiras-GO" }, s.estab || {}), sol: Object.assign({ nome: "", conselho: "" }, s.sol || {}) }; }
+  function cfg() { var s = rd("psx.cfg", {}); return { estab: Object.assign({ nome: "", cidade: "" }, s.estab || {}), sol: Object.assign({ nome: "", conselho: "" }, s.sol || {}) }; }
 
   /* ---------- Biblioteca por categoria (linguagem acessível) ---------- */
   var GERAL = {

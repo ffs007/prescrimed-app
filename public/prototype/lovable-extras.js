@@ -133,7 +133,7 @@
         fld("Margem superior extra (mm)", inp("mSup", "number", "0")), fld("Margem inferior extra (mm)", inp("mInf", "number", "0")),
         fld("Margem esquerda extra (mm)", inp("mEsq", "number", "0")), fld("Margem direita extra (mm)", inp("mDir", "number", "0"))),
       el("div", { class: "btns" }, img, el("button", { class: "btn sm ghost", type: "button", text: "Remover logo", onclick: function () { delete S.logo; img.style.display = "none"; save(); } })),
-      fld("Cabeçalho (uma linha por item: endereço, telefone, e-mail, site, especialidade)", ta("cabecalho", "Rua Exemplo, 100 — Centro — Cabeceiras-GO\n(62) 0000-0000 · contato@clinica.com")),
+      fld("Cabeçalho (uma linha por item: endereço, telefone, e-mail, site, especialidade)", ta("cabecalho", "Rua Exemplo, 100 — Centro — Cidade-UF\n(62) 0000-0000 · contato@clinica.com")),
       fld("Rodapé", ta("rodape", "Texto livre no fim de cada página")),
       el("label", { class: "check" }, of, "Aplicar também em formulários oficiais (APAC, controle especial, notificação)"),
       el("div", { class: "btns" }, el("button", { class: "btn sm primary", type: "button", text: "Pré-visualizar", onclick: function () { preview(prev, st); } })), st, prev);

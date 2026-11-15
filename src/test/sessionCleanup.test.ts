@@ -8,6 +8,9 @@ describe("sessionCleanup", () => {
     expect(isAppDataKey("prescrimed:safety-log")).toBe(true);
     expect(isAppDataKey("clinic-info")).toBe(true);
     expect(isAppDataKey("protocolo-sessao:sepse")).toBe(true);
+    expect(isAppDataKey("psx.case")).toBe(true);
+    expect(isAppDataKey("psx.cfg")).toBe(true);
+    expect(isAppDataKey("psx.alta")).toBe(true);
     expect(isAppDataKey("prescrimed:install-banner-dismissed")).toBe(false);
     expect(isAppDataKey("sb-project-auth-token")).toBe(false);
   });

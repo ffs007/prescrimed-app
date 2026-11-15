@@ -38,7 +38,7 @@
   function config() {
     var saved = read("psx.cfg", {});
     return {
-      estab: Object.assign({ nome: "HOSPITAL MUNICIPAL DE CABECEIRAS", cidade: "Cabeceiras-GO", endereco: "", cnes: "" }, saved.estab || {}),
+      estab: Object.assign({ nome: "", cidade: "", endereco: "", cnes: "" }, saved.estab || {}),
       sol: Object.assign({ nome: "", conselho: "" }, saved.sol || {})
     };
   }

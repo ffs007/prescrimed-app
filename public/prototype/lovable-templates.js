@@ -48,11 +48,15 @@
     var c = C();
     return { rx: c.rx, sel: c.rxSel };
   }
+  /* Casa o item pelo NOME COMPLETO do medicamento (o mais longo que abre o texto), nunca pela 1ª palavra:
+     "Cloridrato de ondansetrona" não pode virar a 1ª droga "Cloridrato de…" da base. Empate = a já selecionada. */
   function drugFor(med, sel) {
-    var f = fold(med), best = null;
-    Object.keys(sel || {}).concat(Object.keys(D.drugs)).some(function (id) {
-      var dr = D.drugs[id]; if (!dr) return false; var n = fold(dr.n).split(/[\s(]/)[0];
-      if (n.length > 3 && f.indexOf(n) === 0) { best = id; return true; } return false;
+    var f = fold(med), best = null, bestLen = 0;
+    Object.keys(sel || {}).concat(Object.keys(D.drugs)).forEach(function (id) {
+      var dr = D.drugs[id]; if (!dr || !dr.n) return;
+      var n = fold(dr.n); if (n.length < 4 || f.indexOf(n) !== 0) return;
+      var nx = f.charAt(n.length); if (nx && !/[\s(,\/+-]/.test(nx)) return;
+      if (n.length > bestLen) { best = id; bestLen = n.length; }
     });
     return best;
   }
