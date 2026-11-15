@@ -111,9 +111,17 @@
   /* exames: troca automática entre códigos SIGTAP de população geral e de gestante */
   var GEST_MAP = { "0214010058": "0214010040", "0214010074": "0214010082", "0202031110": "0202031179", "0202031446": "0202031454", "0202031470": "0202031489", "0202031500": "0202031519" };
   function gestCode(c) { if (PT().gest) return GEST_MAP[c] || c; for (var g in GEST_MAP) if (GEST_MAP[g] === c) return g; return c; }
+  /* Portaria SVS/MS 344/98: lista por nome, para itens curados sem a marca (curated-data.js só se regenera após revisão clínica) */
+  var NOTIF_RE = [[/morfina|oxicodona|metadona|fentanil|petidina|meperidina|hidromorfona/i, "A1"], [/diazepam|clonazepam|lorazepam|midazolam|alprazolam|bromazepam|clobazam|nitrazepam|zolpidem/i, "B1"], [/isotretino[íi]na|acitretina/i, "C2 (retinoide)"]];
+  function notifDe(dr) {
+    var n = dr.notif;
+    if (n && n !== true) return n;
+    for (var i = 0; i < NOTIF_RE.length; i++) if (NOTIF_RE[i][0].test(dr.n || "")) return NOTIF_RE[i][1];
+    return n ? "(lista a confirmar — Portaria 344)" : "";
+  }
   function calc(id, sel) {
-    var r = calc0(id, sel), dr = D.drugs[id];
-    if (dr.notif && r.ok) return { ok: false, notif: true, err: "Exige Notificação de Receita " + dr.notif + " (talonário numerado da Vigilância) — o app não imprime. Prescrever no talonário: " + r.med + " — " + r.pos + " Quantidade: " + r.q + "." };
+    var r = calc0(id, sel), dr = D.drugs[id], nf = notifDe(dr);
+    if (nf && r.ok) return { ok: false, notif: true, err: "Exige Notificação de Receita " + nf + " (talonário numerado da Vigilância) — o app não imprime. Prescrever no talonário: " + r.med + " — " + r.pos + " Quantidade: " + r.q + "." };
     if (PT().gest && r.ok) {
       if (dr.gx) return { ok: false, err: "Contraindicado na gestação: " + dr.gx };
       if (dr.gc) r.warn = (r.warn || []).concat(["Gestação: " + (dr.gc === true ? "usar apenas se o benefício superar o risco; avaliar alternativa." : dr.gc)]);
