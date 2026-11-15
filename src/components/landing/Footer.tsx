@@ -27,7 +27,7 @@ const Footer = () => {
               Teste grátis por 7 dias
             </Link>
             <p className="text-xs text-paper/50 text-center">
-              Sem cartão de crédito. Sem renovação automática.
+              Sem cartão de crédito durante o teste.
             </p>
           </div>
         </div>
@@ -40,10 +40,9 @@ const Footer = () => {
         </Link>
 
         <div className="flex flex-wrap gap-6 text-[11px] uppercase tracking-wide font-semibold text-paper/60">
-          <a href="#" className="hover:text-paper transition-colors">Termos</a>
-          <a href="#" className="hover:text-paper transition-colors">Privacidade</a>
-          <a href="#" className="hover:text-paper transition-colors">LGPD</a>
-          <a href="#" className="hover:text-paper transition-colors">Contato</a>
+          <Link to="/termos" className="hover:text-paper transition-colors">Termos</Link>
+          <Link to="/privacidade" className="hover:text-paper transition-colors">Privacidade</Link>
+          <Link to="/privacidade" className="hover:text-paper transition-colors">LGPD</Link>
         </div>
 
         <p className="text-[11px] text-paper/50">

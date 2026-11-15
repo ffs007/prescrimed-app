@@ -1,13 +1,13 @@
 const items = [
   {
     label: "Conformidade legal",
-    value: "LGPD & CFM",
-    detail: "Aderência estrita à LGPD e formato de documento conforme padrão CFM.",
+    value: "LGPD",
+    detail: "Tratamento de dados conforme a LGPD.",
   },
   {
     label: "Base farmacológica",
-    value: "Anvisa & DEF",
-    detail: "Doses, apresentações e diretrizes a partir de fontes oficiais brasileiras.",
+    value: "Fontes oficiais",
+    detail: "Doses e apresentações a partir de bulas e diretrizes de sociedades médicas.",
   },
 ];
 

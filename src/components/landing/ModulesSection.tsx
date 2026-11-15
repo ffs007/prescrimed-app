@@ -156,7 +156,7 @@ const ModulesSection = () => {
               </h3>
             </div>
             <p className="text-sm text-paper/70 leading-relaxed mt-6">
-              O atendimento inteiro num único fluxo, com validade jurídica.
+              O atendimento inteiro num único fluxo.
             </p>
           </article>
         </div>
