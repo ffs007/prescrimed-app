@@ -130,8 +130,8 @@
   }
   async function applyTemplate(m, v, opts) {
     var cont = v.conteudo || {}, mods = cont.mods || {}, log = [], c = C(), started = Date.now();
-    if (cont.proto && D.protocols.find(function (p) { return p.id === cont.proto; })) { if (c.proto !== cont.proto) T.chooseProto(cont.proto); }
-    else if (!c.proto) T.chooseProto("__branco");
+    if (cont.proto && D.protocols.find(function (p) { return p.id === cont.proto; })) { if (c.proto !== cont.proto) { T.chooseProto(cont.proto); if (window.PSX_HYGIENE) window.PSX_HYGIENE.ack(); } }
+    else if (!c.proto) { T.chooseProto("__branco"); if (window.PSX_HYGIENE) window.PSX_HYGIENE.ack(); }
     await wait(150); c = C();
     var mt = m.meta || {}, ia = idadeAnos();
     if (ia != null && ((mt.idadeMin != null && mt.idadeMin !== "" && ia < +mt.idadeMin) || (mt.idadeMax != null && mt.idadeMax !== "" && ia > +mt.idadeMax))) log.push("⚠ Idade do paciente fora da faixa do modelo (" + (mt.idadeMin || 0) + "–" + (mt.idadeMax || "∞") + " anos).");

@@ -72,11 +72,13 @@
     var ref = anos < 1 ? [2, 13] : anos < 5 ? [7, 28] : anos < 12 ? [14, 70] : anos < 18 ? [28, 130] : [35, 250];
     return peso < ref[0] || peso > ref[1] ? "Peso incomum para a idade (" + ref[0] + "–" + ref[1] + " kg) — confira." : "";
   }
-  var pac = rd(PAC, null) || { nome: "", nasc: "", peso: "", alergias: [], renal: false, hepat: false, cardio: false };
+  var pac = rd(PAC, null) || { nome: "", nasc: "", peso: "", sexo: "", gest: "", alergias: [], renal: false, hepat: false, cardio: false };
+  function precisaGest() { var a = idadeDe(pac.nasc); return pac.sexo === "F" && (!a || a.u !== "anos" || (a.v >= 10 && a.v <= 55)); }
   function pushPac() { // espelha no atendimento do PrescriMed
     var c = C(), a = idadeDe(pac.nasc);
     c.pac.nome = pac.nome; c.pac.nasc = pac.nasc; c.pac.peso = pac.peso;
     if (a) { c.pac.idade = String(a.v); c.pac.idUn = a.u; }
+    c.pac.sexo = pac.sexo || ""; c.pac.gest = pac.gest === "s";
     c.pac.alergias = pac.alergias.join(", ");
     try { localStorage.setItem("psx.case", JSON.stringify(Object.assign({}, c, { docs: [] }))); } catch (_) {}
   }
@@ -145,6 +147,14 @@
     var al = el("input", { placeholder: "Alergia + Enter (ou \"nega\")", "aria-label": "Adicionar alergia" });
     al.addEventListener("keydown", function (e) { if (e.key === "Enter" && al.value.trim()) { e.preventDefault(); var v = al.value.trim(); if (/^neg/i.test(v)) pac.alergias = []; else if (pac.alergias.indexOf(v) < 0) pac.alergias.push(v); pac.alergiaRev = true; wr(PAC, pac); pushPac(); drawPac(); root.querySelector("#psxE-pac input[aria-label='Adicionar alergia']").focus(); } });
     grid.appendChild(el("label", {}, "Alergias medicamentosas", al));
+    var sx = el("select", { "aria-label": "Sexo" }, el("option", { value: "", text: "—" }), el("option", { value: "F", text: "Feminino" }), el("option", { value: "M", text: "Masculino" }));
+    sx.value = pac.sexo || ""; sx.addEventListener("change", function () { pac.sexo = sx.value; if (pac.sexo !== "F") pac.gest = ""; wr(PAC, pac); pushPac(); drawPac(); });
+    grid.appendChild(el("label", {}, "Sexo *", sx));
+    if (precisaGest()) {
+      var gs = el("select", { "aria-label": "Gestação" }, el("option", { value: "", text: "—" }), el("option", { value: "n", text: "Não" }), el("option", { value: "s", text: "Sim" }), el("option", { value: "?", text: "Não sei / não testada" }));
+      gs.value = pac.gest || ""; gs.addEventListener("change", function () { pac.gest = gs.value; wr(PAC, pac); pushPac(); drawPac(); });
+      grid.appendChild(el("label", {}, "Gestante? *", gs));
+    }
     s.appendChild(grid);
     var tags = el("div", { "aria-live": "polite" }); pac.alergias.forEach(function (x, i) { tags.appendChild(el("span", { class: "psxE-tag" }, "⚠ " + x.toUpperCase(), el("button", { type: "button", "aria-label": "Remover " + x, text: "×", onclick: function () { pac.alergias.splice(i, 1); wr(PAC, pac); pushPac(); drawPac(); } }))); });
     if (!pac.alergias.length) tags.appendChild(el("span", { class: "note", text: pac.alergiaRev ? "Nega alergias." : "Alergias não perguntadas." }));
@@ -153,7 +163,8 @@
     [["renal", "Insuf. renal"], ["hepat", "Insuf. hepática"], ["cardio", "Insuf. cardíaca"]].forEach(function (k) { var c = el("input", { type: "checkbox" }); c.checked = !!pac[k[0]]; c.onchange = function () { pac[k[0]] = c.checked; wr(PAC, pac); drawPac(); if (k[0] === "renal" && c.checked && window.PSX_SAFE && window.PSX_SAFE.openPanel) toast("Informe a creatinina no painel renal para ajustar as doses."); }; cb.appendChild(el("label", { style: "display:flex;gap:4px;align-items:center;font-size:14px" }, c, k[1])); });
     s.appendChild(cb);
     if (av) s.appendChild(el("div", { class: "psxE-warn", text: "⚠ " + av }));
-    if (!pac.nome || !pac.peso) s.appendChild(el("div", { class: "psxE-warn psxE-crit", text: "Nome e peso são obrigatórios para a prescrição." }));
+    if (!pac.nome || !pac.peso || !pac.sexo || (precisaGest() && !pac.gest)) s.appendChild(el("div", { class: "psxE-warn psxE-crit", text: "Nome, peso e sexo são obrigatórios" + (precisaGest() ? "; informe também se está gestante (10–55 anos)" : "") + " para a prescrição." }));
+    if (pac.gest === "?") s.appendChild(el("div", { class: "psxE-warn", text: "Gestação não descartada: trate como possível gestante e evite fármacos teratogênicos até o beta-hCG." }));
     if (pac.renal || pac.hepat || pac.cardio) s.appendChild(el("div", { class: "psxE-warn", text: "Comorbidade marcada: revise cada dose. " + (pac.renal ? "Ajuste renal pelo painel de função renal (creatinina). " : "") + (pac.hepat || pac.cardio ? "Ajustes hepáticos/cardíacos não são automáticos." : "") }));
   }
 
@@ -166,7 +177,7 @@
     wr(HIST, [p.id].concat(rd(HIST, []).filter(function (x) { return x !== p.id; })).slice(0, 10));
     root.querySelector("#psxE-q").value = p.n; drawRes([]);
     drawRx("Preparando…");
-    if (!pac.nome || !pac.peso) { drawRx(); toast("Preencha nome e peso primeiro."); root.querySelector("#psxE-nome").focus(); return; }
+    if (!pac.nome || !pac.peso || !pac.sexo || (precisaGest() && !pac.gest)) { drawRx(); toast("Preencha nome, peso, sexo" + (precisaGest() ? " e gestação" : "") + " primeiro."); root.querySelector("#psxE-nome").focus(); return; }
     pushPac(); T.chooseProto(p.id);
     lastLog = ["Doses calculadas pelo motor para " + pac.peso + " kg."];
     drawRx();
@@ -234,7 +245,7 @@
   function next() {
     if (cur && !emitted && !confirm("Nenhuma receita foi emitida. Ir para o próximo paciente mesmo assim?")) return;
     var m = modal(); if (m) m.close();
-    pac = { nome: "", nasc: "", peso: "", alergias: [], renal: false, hepat: false, cardio: false }; wr(PAC, pac);
+    pac = { nome: "", nasc: "", peso: "", sexo: "", gest: "", alergias: [], renal: false, hepat: false, cardio: false }; wr(PAC, pac);
     var c = C(); Object.keys(c.pac).forEach(function (k) { c.pac[k] = k === "idUn" ? "anos" : k === "gest" ? false : ""; });
     c.rxAmb = null; c.rxAmbSel = {}; c.proto = null; try { localStorage.setItem("psx.case", JSON.stringify(Object.assign({}, c, { docs: [] }))); } catch (_) {}
     cur = null; dev = []; emitted = false; lastLog = []; started = Date.now(); paused = 0; pausedAt = 0; wr("psx.emerg.t0", started);
