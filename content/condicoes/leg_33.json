@@ -54,10 +54,14 @@
         "itens": [
           {
             "linha": 1,
-            "base": "terbinafina_cr",
-            "pos": "250 mg · VO · 1x/dia · 2 semanas na tinea pedis e corporis; 4 a 6 semanas na tinea capitis; 3 meses na unha do pé e 6 semanas na unha da mão · máx: 500 mg/dia",
             "motivo": "dermatofitose extensa, tinea capitis, tinea pedis hiperceratótica e onicomicose por dermatófito",
-            "nota": "É o oral mais eficaz para dermatófito e tem menos interação medicamentosa que os azóis. Não cobre Candida nem Malassezia. Suspender se as transaminases subirem acima de 3 vezes o limite superior."
+            "nota": "É o oral mais eficaz para dermatófito e tem menos interação medicamentosa que os azóis. Não cobre Candida nem Malassezia. Suspender se as transaminases subirem acima de 3 vezes o limite superior.",
+            "novo": {
+              "id": "terbinafina_vo",
+              "n": "Terbinafina (comprimido)",
+              "ap": "250 mg comprimido",
+              "pos": "250 mg · VO · 1x/dia · 2 semanas na tinea pedis e corporis; 4 a 6 semanas na tinea capitis; 3 meses na unha do pé e 6 semanas na unha da mão · máx: 500 mg/dia"
+            }
           }
         ]
       },
@@ -126,10 +130,14 @@
         "itens": [
           {
             "linha": 1,
-            "base": "nistatina_oral",
-            "pos": "camada fina sobre a área afetada · tópica · 2 a 4 vezes ao dia · 7 a 14 dias · máx: 4 aplicações ao dia",
             "motivo": "candidíase cutânea de dobras, área de fralda e região perineal, inclusive na gestação",
-            "nota": "Não tem atividade contra dermatófito. É a opção de menor absorção sistêmica, útil na gestação e em mucosa, mas exige mais aplicações ao dia que os azóis."
+            "nota": "Não tem atividade contra dermatófito. É a opção de menor absorção sistêmica, útil na gestação e em mucosa, mas exige mais aplicações ao dia que os azóis.",
+            "novo": {
+              "id": "nistatina_topico",
+              "n": "Nistatina (creme)",
+              "ap": "100.000 UI/g creme",
+              "pos": "camada fina sobre a área afetada · tópica · 2 a 4 vezes ao dia · 7 a 14 dias · máx: 4 aplicações ao dia"
+            }
           }
         ]
       },

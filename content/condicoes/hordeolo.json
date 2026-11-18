@@ -63,17 +63,25 @@
         "itens": [
           {
             "linha": 1,
-            "base": "exp_eritromicina",
-            "pos": "1 cm de pomada · ocular · 1 vez ao dia ao deitar; 2 vezes ao dia nos quadros intensos · 2 a 4 semanas, com reavaliação em 4 semanas · máx: 1 cm em cada aplicação, até 3 vezes ao dia",
             "motivo": "blefarite anterior estafilocócica com crostas e colarete na base dos cílios",
-            "nota": "A pomada é preferida ao colírio na blefarite porque permanece na margem por horas. Tratar os dois olhos mesmo quando um é mais sintomático, e manter a higiene após a alta para evitar recidiva."
+            "nota": "A pomada é preferida ao colírio na blefarite porque permanece na margem por horas. Tratar os dois olhos mesmo quando um é mais sintomático, e manter a higiene após a alta para evitar recidiva.",
+            "novo": {
+              "id": "eritromicina_pom_oft",
+              "n": "Eritromicina (pomada oftálmica)",
+              "ap": "5 mg/g (0,5%) pomada oftálmica",
+              "pos": "1 cm de pomada · ocular · 1 vez ao dia ao deitar; 2 vezes ao dia nos quadros intensos · 2 a 4 semanas, com reavaliação em 4 semanas · máx: 1 cm em cada aplicação, até 3 vezes ao dia"
+            }
           },
           {
             "linha": 1,
-            "base": "azitromicina",
-            "pos": "1 gota · ocular · 12/12 h por 2 dias, depois 1 vez ao dia · 7 dias por ciclo; repetir mensalmente por até 3 ciclos na DGM crônica · máx: 1 gota 2 vezes ao dia no olho afetado",
             "motivo": "blefarite posterior e disfunção de glândula de Meibomius, com ou sem rosácea",
-            "nota": "Concentração alta com meia-vida longa no tecido palpebral: sete dias cobrem semanas de efeito. É a melhor opção tópica para a blefarite posterior e para o paciente que não tolera pomada. · NÃO: hipersensibilidade a macrolídeos; uso com lente de contato em uso, pelo conservante · Obs: Concentração alta com meia-vida longa no tecido palpebral: sete dias cobrem semanas de efeito. É a melhor opção tópica para a blefarite posterior e para o paciente que não tolera pomada."
+            "nota": "Concentração alta com meia-vida longa no tecido palpebral: sete dias cobrem semanas de efeito. É a melhor opção tópica para a blefarite posterior e para o paciente que não tolera pomada. · NÃO: hipersensibilidade a macrolídeos; uso com lente de contato em uso, pelo conservante · Obs: Concentração alta com meia-vida longa no tecido palpebral: sete dias cobrem semanas de efeito. É a melhor opção tópica para a blefarite posterior e para o paciente que não tolera pomada.",
+            "novo": {
+              "id": "azitromicina_colirio",
+              "n": "Azitromicina (solução oftálmica)",
+              "ap": "15 mg/g (1,5%) solução oftálmica",
+              "pos": "1 gota · ocular · 12/12 h por 2 dias, depois 1 vez ao dia · 7 dias por ciclo; repetir mensalmente por até 3 ciclos na DGM crônica · máx: 1 gota 2 vezes ao dia no olho afetado"
+            }
           },
           {
             "novo": {
@@ -120,10 +128,14 @@
         "itens": [
           {
             "linha": 1,
-            "base": "metronidazol",
-            "pos": "camada fina sobre as áreas afetadas · cutânea · 2 vezes ao dia · 8 a 12 semanas · máx: duas aplicações diárias nas áreas afetadas",
             "motivo": "rosácea facial associada à blefarite, aplicada na pele da face e não no olho",
-            "nota": "Trata a rosácea cutânea que alimenta a blefarite; não substitui a higiene palpebral e não deve ser aplicado na pálpebra. Associar protetor solar e evitar gatilhos de rosácea. · NÃO: hipersensibilidade a nitroimidazóis; aplicação na margem palpebral ou dentro do olho; pele com ferida aberta · Obs: Trata a rosácea cutânea que alimenta a blefarite; não substitui a higiene palpebral e não deve ser aplicado na pálpebra. Associar protetor solar e evitar gatilhos de rosácea."
+            "nota": "Trata a rosácea cutânea que alimenta a blefarite; não substitui a higiene palpebral e não deve ser aplicado na pálpebra. Associar protetor solar e evitar gatilhos de rosácea. · NÃO: hipersensibilidade a nitroimidazóis; aplicação na margem palpebral ou dentro do olho; pele com ferida aberta · Obs: Trata a rosácea cutânea que alimenta a blefarite; não substitui a higiene palpebral e não deve ser aplicado na pálpebra. Associar protetor solar e evitar gatilhos de rosácea.",
+            "novo": {
+              "id": "metronidazol_topico",
+              "n": "Metronidazol (gel)",
+              "ap": "10 mg/g (1%) gel",
+              "pos": "camada fina sobre as áreas afetadas · cutânea · 2 vezes ao dia · 8 a 12 semanas · máx: duas aplicações diárias nas áreas afetadas"
+            }
           }
         ]
       },
@@ -144,10 +156,14 @@
         "itens": [
           {
             "linha": 1,
-            "base": "dexametasona",
-            "pos": "1 gota · ocular · 4 vezes ao dia por 1 semana, depois 2 vezes ao dia por 1 semana · máximo 2 semanas, com desmame; nunca uso prolongado · máx: 1 gota 4 vezes ao dia e por no máximo 14 dias",
             "motivo": "crise inflamatória intensa da margem palpebral, sem infecção ativa, por período máximo de 2 semanas",
-            "nota": "É resgate, não tratamento de manutenção. O erro clássico é manter o corticoide por meses para controlar a vermelhidão: o paciente fica dependente, a margem atrofia e aparece glaucoma esteroide. Suspender após 2 semanas e devolver o paciente à higiene palpebral. · NÃO: ceratite herpética ou fúngica; ceratite bacteriana sem antibiótico associado; olho vermelho sem biomicroscopia; glaucoma não controlado; uso por mais de 4 semanas · Obs: É resgate, não tratamento de manutenção. O erro clássico é manter o corticoide por meses para controlar a vermelhidão: o paciente fica dependente, a margem atrofia e aparece glaucoma esteroide.…"
+            "nota": "É resgate, não tratamento de manutenção. O erro clássico é manter o corticoide por meses para controlar a vermelhidão: o paciente fica dependente, a margem atrofia e aparece glaucoma esteroide. Suspender após 2 semanas e devolver o paciente à higiene palpebral. · NÃO: ceratite herpética ou fúngica; ceratite bacteriana sem antibiótico associado; olho vermelho sem biomicroscopia; glaucoma não controlado; uso por mais de 4 semanas · Obs: É resgate, não tratamento de manutenção. O erro clássico é manter o corticoide por meses para controlar a vermelhidão: o paciente fica dependente, a margem atrofia e aparece glaucoma esteroide.…",
+            "novo": {
+              "id": "dexametasona_colirio",
+              "n": "Dexametasona (colírio)",
+              "ap": "1 mg/mL (0,1%) solução oftálmica",
+              "pos": "1 gota · ocular · 4 vezes ao dia por 1 semana, depois 2 vezes ao dia por 1 semana · máximo 2 semanas, com desmame; nunca uso prolongado · máx: 1 gota 4 vezes ao dia e por no máximo 14 dias"
+            }
           }
         ]
       },

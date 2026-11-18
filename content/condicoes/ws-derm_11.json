@@ -76,8 +76,6 @@
         "itens": [
           {
             "linha": 1,
-            "base": "aciclovir",
-            "pos": "Camada fina sobre a lesão. Via tópica. 5 vezes ao dia. 5 a 10 dias, até a crosta secar.",
             "posTodas": true,
             "motivo": "herpes labial típico, primeiro episódio ou recidiva leve, iniciado no pródromo ou nas primeiras 48 horas (1a linha) herpes labial iniciado no pródromo",
             "nota": "Uso direto em pele limpa e seca, com cotonete ou dedo limpo; não ocluir - monitorar: regressão da vesícula e formação de crosta em 5 a 10 dias; monitorar: ardência ou piora do eritema local; monitorar: número de aplicações realizadas por dia · NÃO: alergia a aciclovir; dermatite de contato prévia ao creme; aplicação em mucosa ocular · Obs: Só tem benefício se iniciado no pródromo ou nas primeiras 48 horas; em lesão já em crosta não encurta a evolução. Não substitui o antiviral oral na gengivoestomatite, no herpes cutâneo, no eczema herpético nem no imunossuprimido.",
@@ -100,6 +98,12 @@
               "motivos": [
                 "sem valor numerico com unidade"
               ]
+            },
+            "novo": {
+              "id": "aciclovir_topico",
+              "n": "Aciclovir (creme)",
+              "ap": "50 mg/g (5%) creme",
+              "pos": "Camada fina sobre a lesão. Via tópica. 5 vezes ao dia. 5 a 10 dias, até a crosta secar."
             }
           }
         ]

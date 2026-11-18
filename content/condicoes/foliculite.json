@@ -54,10 +54,14 @@
         "itens": [
           {
             "linha": 1,
-            "base": "mupirocina",
-            "pos": "camada fina sobre cada lesão; na descolonização nasal, pequena quantidade em cada narina · tópica · 3x/dia nas lesões; 2x/dia na narina · 5 a 7 dias nas lesões; 5 dias na descolonização · máx: 3 aplicações/dia por até 10 dias",
             "motivo": "impetigo localizado, foliculite superficial com pústulas isoladas e descolonização nasal de S. aureus",
-            "nota": "É o padrão da descolonização nasal: 2x/dia por 5 dias em cada narina, associado ao banho de clorexidina. Não usar como monoterapia em impetigo extenso nem em lesão com celulite. · NÃO: alergia a mupirocina ou ao veículo; uso em ferida extensa com queimadura; uso prolongado por mais de 10 dias · Obs: É o padrão da descolonização nasal: 2x/dia por 5 dias em cada narina, associado ao banho de clorexidina. Não usar como monoterapia em impetigo extenso nem em lesão com celulite."
+            "nota": "É o padrão da descolonização nasal: 2x/dia por 5 dias em cada narina, associado ao banho de clorexidina. Não usar como monoterapia em impetigo extenso nem em lesão com celulite. · NÃO: alergia a mupirocina ou ao veículo; uso em ferida extensa com queimadura; uso prolongado por mais de 10 dias · Obs: É o padrão da descolonização nasal: 2x/dia por 5 dias em cada narina, associado ao banho de clorexidina. Não usar como monoterapia em impetigo extenso nem em lesão com celulite.",
+            "novo": {
+              "id": "mupirocina_nasal",
+              "n": "Mupirocina (pomada nasal)",
+              "ap": "20 mg/g (2%) pomada",
+              "pos": "camada fina sobre cada lesão; na descolonização nasal, pequena quantidade em cada narina · tópica · 3x/dia nas lesões; 2x/dia na narina · 5 a 7 dias nas lesões; 5 dias na descolonização · máx: 3 aplicações/dia por até 10 dias"
+            }
           },
           {
             "base": "acido_fusidico",
@@ -144,10 +148,14 @@
         "itens": [
           {
             "linha": 1,
-            "base": "clindamicina",
-            "pos": "300 mg · VO · 6/6 h · 7 dias · máx: 1.800 mg/dia por via oral",
             "motivo": "impetigo bolhoso, suspeita de MRSA comunitário e alergia a beta-lactâmico",
-            "nota": "Vantagem de inibir a toxina estafilocócica no impetigo bolhoso. No carbúnculo internado, 600 mg IV 8/8 h. Em criança, 20 a 30 mg/kg/dia divididos 6/6 h. · NÃO: colite pseudomembranosa prévia; alergia a lincosamida · Obs: Vantagem de inibir a toxina estafilocócica no impetigo bolhoso. No carbúnculo internado, 600 mg IV 8/8 h. Em criança, 20 a 30 mg/kg/dia divididos 6/6 h."
+            "nota": "Vantagem de inibir a toxina estafilocócica no impetigo bolhoso. No carbúnculo internado, 600 mg IV 8/8 h. Em criança, 20 a 30 mg/kg/dia divididos 6/6 h. · NÃO: colite pseudomembranosa prévia; alergia a lincosamida · Obs: Vantagem de inibir a toxina estafilocócica no impetigo bolhoso. No carbúnculo internado, 600 mg IV 8/8 h. Em criança, 20 a 30 mg/kg/dia divididos 6/6 h.",
+            "novo": {
+              "id": "clindamicina_vo",
+              "n": "Clindamicina (cápsula)",
+              "ap": "300 mg cápsula",
+              "pos": "300 mg · VO · 6/6 h · 7 dias · máx: 1.800 mg/dia por via oral"
+            }
           }
         ]
       },

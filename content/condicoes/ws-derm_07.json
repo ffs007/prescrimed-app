@@ -429,8 +429,6 @@
         "itens": [
           {
             "linha": 1,
-            "base": "metronidazol",
-            "pos": "Camada fina sobre o leito. Via tópica. 1 a 2 vezes ao dia. Enquanto houver odor.",
             "posTodas": true,
             "motivo": "odor fétido por anaeróbios em ferida neoplásica, de pressão avançada ou fúngica (condicional) odor fétido",
             "nota": "Uso direto; limpar o leito com soro fisiológico antes da aplicação - monitorar: intensidade do odor a cada 48 horas; monitorar: dor local; monitorar: aspecto do tecido · NÃO: alergia a nitroimidazol; gestação no primeiro trimestre; aplicação em mucosa ocular · Obs: Se o odor persistir após 7 dias, associar metronidazol 400 mg VO 8/8 h por 7 dias e intensificar o desbridamento.",
@@ -453,6 +451,12 @@
               "motivos": [
                 "sem valor numerico com unidade"
               ]
+            },
+            "novo": {
+              "id": "metronidazol_topico",
+              "n": "Metronidazol (gel)",
+              "ap": "10 mg/g (1%) gel",
+              "pos": "Camada fina sobre o leito. Via tópica. 1 a 2 vezes ao dia. Enquanto houver odor."
             }
           }
         ],

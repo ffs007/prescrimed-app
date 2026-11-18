@@ -116,8 +116,6 @@
         "itens": [
           {
             "linha": 1,
-            "base": "lavagem_nasal",
-            "pos": "500 a 2.000 mL por olho, em fluxo contínuo. Via irrigação tópica / lavagem conjuntival. Contínua por 20 a 30 minutos, ou 60 minutos no álcali. Até o pH conjuntival normalizar. Irrigação contínua por 20 a 30 minutos, sem interrupção para transporte.",
             "posTodas": true,
             "motivo": "lavagem ocular contínua e irrigação complementar quando não há água corrente disponível (1a linha)",
             "nota": "Uso direto, à temperatura ambiente ou aquecido a 37 °C; conectar a equipo de irrigação ou seringa de 20 mL sem agulha para lavagem ocular - monitorar: pH conjuntival com fita antes, durante e depois da lavagem; monitorar: temperatura corporal em irrigação extensa; monitorar: conforto e colaboração do paciente; monitora",
@@ -141,7 +139,13 @@
                 "sem frequencia nem duracao reconhecida"
               ]
             },
-            "ped": "irrigar com água morna, contenção adequada e analgesia precoce; suspeitar de ingestão de produto de limpeza"
+            "ped": "irrigar com água morna, contenção adequada e analgesia precoce; suspeitar de ingestão de produto de limpeza",
+            "novo": {
+              "id": "soro_ocular",
+              "n": "Soro fisiológico 0,9% (irrigação ocular)",
+              "ap": "250 mL frasco estéril",
+              "pos": "500 a 2.000 mL por olho, em fluxo contínuo. Via irrigação tópica / lavagem conjuntival. Contínua por 20 a 30 minutos, ou 60 minutos no álcali. Até o pH conjuntival normalizar. Irrigação contínua por 20 a 30 minutos, sem interrupção para transporte."
+            }
           }
         ]
       },

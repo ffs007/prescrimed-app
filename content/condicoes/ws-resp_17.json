@@ -114,8 +114,6 @@
         "itens": [
           {
             "linha": 1,
-            "base": "lidocaina_gel",
-            "pos": "15-20 mL de solução a 1%. Via infiltração local. Dose única por procedimento. Procedimento.",
             "posTodas": true,
             "motivo": "infiltração da parede torácica antes da drenagem, da aspiração simples ou da agulha de alívio (condicional)",
             "nota": "Usar a solução a 1%; aspirar com agulha 25 G e infiltrar pele, tecido subcutâneo, periósteo e pleura parietal em leque - monitorar: dor durante a infiltração; monitorar: sinais de toxicidade: zumbido, gosto metálico, tontura, tremor; monitorar: frequência cardíaca e pressão arterial; monitorar: sangramento no sítio",
@@ -139,6 +137,12 @@
               "duracao_dias": 0,
               "duracao_texto": "dose única",
               "motivos": []
+            },
+            "novo": {
+              "id": "lidocaina_inj",
+              "n": "Lidocaína (solução injetável)",
+              "ap": "20 mg/mL (2%) sem vasoconstritor",
+              "pos": "15-20 mL de solução a 1%. Via infiltração local. Dose única por procedimento. Procedimento."
             }
           }
         ],

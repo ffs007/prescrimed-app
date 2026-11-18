@@ -65,10 +65,14 @@
         "itens": [
           {
             "linha": 1,
-            "base": "mometasona_nasal",
-            "pos": "1 g por 100 cm² · tópica · 1x/dia · 7–14 dias · máx: 30 g/semana",
             "motivo": "tronco, membros e mãos com lesão moderada",
-            "nota": "Base do tratamento da maioria das dermatites de contato em tronco e membros."
+            "nota": "Base do tratamento da maioria das dermatites de contato em tronco e membros.",
+            "novo": {
+              "id": "mometasona_creme",
+              "n": "Furoato de mometasona (creme)",
+              "ap": "1 mg/g (0,1%) creme",
+              "pos": "1 g por 100 cm² · tópica · 1x/dia · 7–14 dias · máx: 30 g/semana"
+            }
           }
         ]
       },

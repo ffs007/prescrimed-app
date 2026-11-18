@@ -116,16 +116,24 @@
         "itens": [
           {
             "linha": 1,
-            "base": "dexametasona",
-            "pos": "1 gota · ocular · 4/4 h · conforme a oftalmologia, com desmame progressivo · máx: 1 gota de 1/1 h sob supervisão especializada",
             "motivo": "uveíte anterior, ceratite não infecciosa e controle de inflamação pós-operatória, somente com diagnóstico por lâmpada de fenda",
-            "nota": "Nunca prescrever por telefone ou sem lâmpada de fenda: em ceratite herpética o corticoide transforma uma úlcera dendrítica em perfuração. Só entra com diagnóstico definido e seguimento oftalmológico · NÃO: ceratite herpética ou fúngica; ceratite bacteriana sem antibiótico associado; olho vermelho sem biomicroscopia; glaucoma não controlado · Obs: Nunca prescrever por telefone ou sem lâmpada de fenda: em ceratite herpética o corticoide transforma uma úlcera dendrítica em perfuração. Só entra com diagnóstico definido e seguimento oftalmológico"
+            "nota": "Nunca prescrever por telefone ou sem lâmpada de fenda: em ceratite herpética o corticoide transforma uma úlcera dendrítica em perfuração. Só entra com diagnóstico definido e seguimento oftalmológico · NÃO: ceratite herpética ou fúngica; ceratite bacteriana sem antibiótico associado; olho vermelho sem biomicroscopia; glaucoma não controlado · Obs: Nunca prescrever por telefone ou sem lâmpada de fenda: em ceratite herpética o corticoide transforma uma úlcera dendrítica em perfuração. Só entra com diagnóstico definido e seguimento oftalmológico",
+            "novo": {
+              "id": "dexametasona_colirio",
+              "n": "Dexametasona (colírio)",
+              "ap": "1 mg/mL (0,1%) solução oftálmica",
+              "pos": "1 gota · ocular · 4/4 h · conforme a oftalmologia, com desmame progressivo · máx: 1 gota de 1/1 h sob supervisão especializada"
+            }
           },
           {
-            "base": "prednisolona",
-            "pos": "1 gota · ocular · 4/4 h · conforme a oftalmologia, com desmame · máx: 1 gota de 1/1 h sob supervisão especializada",
             "motivo": "alternativa à dexametasona em uveíte anterior e inflamação não infecciosa, com avaliação especializada",
-            "nota": "Potência comparável à dexametasona 0,1%; a escolha é por disponibilidade local, não por preferência. Mesmas restrições de segurança · NÃO: ceratite herpética ou fúngica; ceratite bacteriana sem antibiótico associado; olho vermelho sem biomicroscopia · Obs: Potência comparável à dexametasona 0,1%; a escolha é por disponibilidade local, não por preferência. Mesmas restrições de segurança"
+            "nota": "Potência comparável à dexametasona 0,1%; a escolha é por disponibilidade local, não por preferência. Mesmas restrições de segurança · NÃO: ceratite herpética ou fúngica; ceratite bacteriana sem antibiótico associado; olho vermelho sem biomicroscopia · Obs: Potência comparável à dexametasona 0,1%; a escolha é por disponibilidade local, não por preferência. Mesmas restrições de segurança",
+            "novo": {
+              "id": "prednisolona_colirio",
+              "n": "Acetato de prednisolona (colírio)",
+              "ap": "10 mg/mL (1%) suspensão oftálmica",
+              "pos": "1 gota · ocular · 4/4 h · conforme a oftalmologia, com desmame · máx: 1 gota de 1/1 h sob supervisão especializada"
+            }
           }
         ]
       },

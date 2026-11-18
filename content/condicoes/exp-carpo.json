@@ -143,10 +143,14 @@
         "itens": [
           {
             "linha": 1,
-            "base": "lidocaina_gel",
-            "pos": "0,5 a 1 mL no trajeto de pele e subcutâneo · infiltração local · dose única por procedimento · efeito de 1 a 2 horas · máx: 4,5 mg/kg sem vasoconstritor; 300 mg em adulto",
             "motivo": "anestesia do trajeto cutâneo e subcutâneo antes da infiltração do túnel do carpo",
-            "nota": "Usar apenas no trajeto cutâneo: não injetar dentro do túnel, porque o volume adicional aumenta a pressão sobre o nervo e piora a parestesia"
+            "nota": "Usar apenas no trajeto cutâneo: não injetar dentro do túnel, porque o volume adicional aumenta a pressão sobre o nervo e piora a parestesia",
+            "novo": {
+              "id": "lidocaina_inj",
+              "n": "Lidocaína (solução injetável)",
+              "ap": "20 mg/mL (2%) sem vasoconstritor",
+              "pos": "0,5 a 1 mL no trajeto de pele e subcutâneo · infiltração local · dose única por procedimento · efeito de 1 a 2 horas · máx: 4,5 mg/kg sem vasoconstritor; 300 mg em adulto"
+            }
           }
         ]
       },

@@ -523,8 +523,6 @@
         "itens": [
           {
             "linha": 1,
-            "base": "tramadol",
-            "pos": "50 mg. Via VO. 6/6 h. 24 a 48 h.",
             "posTodas": true,
             "motivo": "dor intensa refratária a paracetamol no trauma ocular fechado (resgate)",
             "nota": "Uso direto - monitorar: dor em escala 0 a 10; monitorar: náusea e vômito; monitorar: nível de consciência; monitorar: função renal · NÃO: uso de IMAO; epilepsia não controlada; depressão respiratória; intoxicação por depressores do sistema nervoso central · Obs: Resgate de curto prazo; causa náusea e vômito, indesejáveis no hifema e no pós-operatório, e o esforço do vômito pode elevar a pressão intraocular. Associar antiemético se necessário · Renal: ClCr abaixo de 30: 50 mg 12/12 h",
@@ -549,7 +547,13 @@
               "duracao_texto": null,
               "motivos": []
             },
-            "ped": "avaliar coerência entre a história e o mecanismo e considerar trauma não acidental"
+            "ped": "avaliar coerência entre a história e o mecanismo e considerar trauma não acidental",
+            "novo": {
+              "id": "tramadol_vo",
+              "n": "Tramadol (comprimido)",
+              "ap": "50 mg comprimido",
+              "pos": "50 mg. Via VO. 6/6 h. 24 a 48 h."
+            }
           }
         ],
         "semPreset": true

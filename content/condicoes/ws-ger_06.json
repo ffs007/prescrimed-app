@@ -257,8 +257,6 @@
         "itens": [
           {
             "linha": 1,
-            "base": "clindamicina",
-            "pos": "300 mg. Via VO. 8/8 h. 7 a 10 dias.",
             "posTodas": true,
             "motivo": "infecção de ferida com suspeita de MRSA, alergia a penicilina ou necessidade de cobertura de anaeróbio (alternativa)",
             "nota": "Uso direto com copo cheio de água; na via IV, diluir em 100 mL de soro fisiológico ou glicosado - monitorar: diarreia e dor abdominal; monitorar: hemograma; monitorar: sinais de infecção; monitorar: função hepática · NÃO: alergia a lincosamina; colite pseudomembranosa prévia; diarreia grave · Obs: Tem boa penetração em tecido e em osso, o que a torna útil na osteomielite por MRSA, mas o risco de C. difficile limita o uso prolongado. Não é primeira escolha para celulite comum, em que o amoxicilina-clavulanato cobre melhor.",
@@ -282,6 +280,12 @@
               "duracao_dias": 10,
               "duracao_texto": "10 dias",
               "motivos": []
+            },
+            "novo": {
+              "id": "clindamicina_vo",
+              "n": "Clindamicina (cápsula)",
+              "ap": "300 mg cápsula",
+              "pos": "300 mg. Via VO. 8/8 h. 7 a 10 dias."
             }
           }
         ],

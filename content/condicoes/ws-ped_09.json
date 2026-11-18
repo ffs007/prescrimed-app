@@ -78,8 +78,6 @@
         "itens": [
           {
             "linha": 1,
-            "base": "diazepam",
-            "pos": "0,5 mg/kg. Via retal. Dose única; repetir uma vez após 5 minutos se a crise persistir. Dose única no episódio.",
             "posTodas": true,
             "motivo": "crise febril em atividade por mais de 5 minutos, sem acesso venoso, no hospital ou em casa com cuidador treinado (1a linha)",
             "nota": "Usar a solução retal pronta na seringa graduada. Se houver apenas a ampola, aspirar 0,1 mL/kg da solução 5 mg/mL e retirar a agulha antes da aplicação - monitorar: frequência respiratória e oximetria por 30 minutos após a dose; monitorar: nível de consciência e resposta a estímulo; monitorar: pressão arterial e frequên · NÃO: depressão respiratória grave sem suporte ventilatório; miastenia gravis; alergia a benzodiazepínico; diarreia profusa, que reduz a absorção retal · Obs: É a via de resgate por excelência fora do hospital: aplicar no reto, comprimir as nádegas por 2 minutos e virar a criança em decúbito lateral. Não repetir…",
@@ -104,7 +102,13 @@
               "duracao_texto": "dose única",
               "motivos": []
             },
-            "ped": "não tratar como convulsão febril: punção lombar, hemocultura, antibiótico empírico e internação, com investigação de causa metabólica e estrutural"
+            "ped": "não tratar como convulsão febril: punção lombar, hemocultura, antibiótico empírico e internação, com investigação de causa metabólica e estrutural",
+            "novo": {
+              "id": "diazepam_retal",
+              "n": "Diazepam (solução retal)",
+              "ap": "5 mg/2,5 mL solução retal",
+              "pos": "0,5 mg/kg. Via retal. Dose única; repetir uma vez após 5 minutos se a crise persistir. Dose única no episódio."
+            }
           },
           {
             "linha": 2,

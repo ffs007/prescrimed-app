@@ -112,8 +112,6 @@
         "itens": [
           {
             "linha": 1,
-            "base": "dexametasona",
-            "pos": "6 mg. Via IM. 4 doses com 12 horas de intervalo. 2 dias.",
             "posTodas": true,
             "motivo": "maturidade pulmonar quando a betametasona não está disponível (alternativa)",
             "nota": "Sem diluição; injeção intramuscular profunda - monitorar: glicemia capilar; monitorar: pressão arterial; monitorar: leucograma; monitorar: batimento cardíaco fetal · NÃO: infecção materna grave não tratada; alergia; diabetes descompensada sem controle · Obs: O esquema de 4 doses é equivalente ao de betametasona para maturidade pulmonar. Não é tratamento de HELLP: melhora plaquetas de forma transitória e não altera o desfecho materno",
@@ -137,6 +135,12 @@
               "duracao_dias": 2,
               "duracao_texto": "2 dias",
               "motivos": []
+            },
+            "novo": {
+              "id": "dexametasona_im",
+              "n": "Dexametasona (injetável)",
+              "ap": "4 mg/mL ampola",
+              "pos": "6 mg. Via IM. 4 doses com 12 horas de intervalo. 2 dias."
             }
           },
           {

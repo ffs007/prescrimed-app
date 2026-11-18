@@ -175,8 +175,6 @@
         "itens": [
           {
             "linha": 1,
-            "base": "clindamicina",
-            "pos": "300 a 450 mg. Via VO. 6/6 h. 7 a 10 dias. 30 minutos na via venosa.",
             "posTodas": true,
             "motivo": "bursite séptica com risco de MRSA (drogas injetáveis, hospitalização recente, diálise, falha de cefalexina) e alergia a betalactâmico (alternativa)",
             "nota": "Via oral: uso direto com água. Via venosa: diluir 600 mg em 50 a 100 mL de SF 0,9% ou SG 5% - monitorar: diarreia e dor abdominal; monitorar: hemograma se uso acima de 7 dias; monitorar: transaminases; monitorar: regressão da bursite em 48 a 72 h · NÃO: alergia a lincosamida; colite por C. difficile prévia; meningite · Obs: No hospital, usar 600 mg IV 8/8 h. Não é primeira escolha para bursite comunitária sem risco de MRSA; reservar para esse perfil",
@@ -200,6 +198,12 @@
               "duracao_dias": 10,
               "duracao_texto": "10 dias",
               "motivos": []
+            },
+            "novo": {
+              "id": "clindamicina_vo",
+              "n": "Clindamicina (cápsula)",
+              "ap": "300 mg cápsula",
+              "pos": "300 a 450 mg. Via VO. 6/6 h. 7 a 10 dias. 30 minutos na via venosa."
             }
           }
         ],
@@ -389,8 +393,6 @@
         "itens": [
           {
             "linha": 1,
-            "base": "lidocaina_gel",
-            "pos": "1 a 3 mL. Via infiltração local. Dose única por procedimento. Efeito de 1 a 2 horas. Infiltração local; aguardar 3 a 5 minutos antes da punção.",
             "posTodas": true,
             "motivo": "anestesia do trajeto da agulha antes de aspiração de bursa ou infiltração de corticoide (condicional)",
             "nota": "Não diluir para uso local; aspirar antes de injetar para evitar injeção intravascular; não usar vasoconstritor em extremidades distais - monitorar: dor durante a injeção; monitorar: parestesia persistente; monitorar: sinais de toxicidade: zumbido, gosto metálico, tontura, convulsão",
@@ -414,6 +416,12 @@
               "duracao_dias": 0,
               "duracao_texto": "dose única",
               "motivos": []
+            },
+            "novo": {
+              "id": "lidocaina_inj",
+              "n": "Lidocaína (solução injetável)",
+              "ap": "20 mg/mL (2%) sem vasoconstritor",
+              "pos": "1 a 3 mL. Via infiltração local. Dose única por procedimento. Efeito de 1 a 2 horas. Infiltração local; aguardar 3 a 5 minutos antes da punção."
             }
           }
         ],

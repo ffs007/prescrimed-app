@@ -100,10 +100,14 @@
         "itens": [
           {
             "linha": 1,
-            "base": "tramadol",
-            "pos": "50 mg · VO · 8/8 h · 7 a 14 dias, com desmame · máx: 400 mg/dia; 200 mg/dia acima de 75 anos",
             "motivo": "dor neuropática refratária a analgésico comum e a um adjuvante em dose adequada",
-            "nota": "Serve de ponte enquanto amitriptilina ou gabapentina são tituladas. Tem ação noradrenérgica e serotoninérgica, o que aumenta o risco de convulsão e de síndrome serotoninérgica com antidepressivo. · NÃO: uso de inibidor da monoaminoxidase; epilepsia não controlada; intoxicação por depressores do sistema nervoso central; ClCr abaixo de 30 sem ajuste; criança abaixo de 12 anos · Obs: Serve de ponte enquanto amitriptilina ou gabapentina são tituladas. Tem ação noradrenérgica e serotoninérgica, o que aumenta o risco de convulsão e de síndrome serotoninérgica com antidepressivo. · Renal: ClCr abaixo de 30: 50 mg 12/12 h, máximo 200…"
+            "nota": "Serve de ponte enquanto amitriptilina ou gabapentina são tituladas. Tem ação noradrenérgica e serotoninérgica, o que aumenta o risco de convulsão e de síndrome serotoninérgica com antidepressivo. · NÃO: uso de inibidor da monoaminoxidase; epilepsia não controlada; intoxicação por depressores do sistema nervoso central; ClCr abaixo de 30 sem ajuste; criança abaixo de 12 anos · Obs: Serve de ponte enquanto amitriptilina ou gabapentina são tituladas. Tem ação noradrenérgica e serotoninérgica, o que aumenta o risco de convulsão e de síndrome serotoninérgica com antidepressivo. · Renal: ClCr abaixo de 30: 50 mg 12/12 h, máximo 200…",
+            "novo": {
+              "id": "tramadol_vo",
+              "n": "Tramadol (comprimido)",
+              "ap": "50 mg comprimido",
+              "pos": "50 mg · VO · 8/8 h · 7 a 14 dias, com desmame · máx: 400 mg/dia; 200 mg/dia acima de 75 anos"
+            }
           }
         ]
       },

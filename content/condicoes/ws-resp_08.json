@@ -119,8 +119,6 @@
         "itens": [
           {
             "linha": 1,
-            "base": "dexametasona",
-            "pos": "3 a 4 gotas. Via otológica. 12/12 h. 3 a 5 dias, até reduzir o edema.",
             "posTodas": true,
             "motivo": "edema do canal auditivo que impede a visualização e a remoção do corpo estranho (alternativa)",
             "nota": "Mesma técnica de instilação do antibiótico tópico, com o paciente deitado e o ouvido afetado para cima por 3 a 5 minutos - monitorar: redução do edema em 48 a 72 horas; monitorar: prurido e descamação; monitorar: otoscopia de controle",
@@ -145,7 +143,13 @@
               "duracao_texto": "5 dias",
               "motivos": []
             },
-            "ped": "preparar o ambiente, reduzir estímulos, usar contenção adequada e considerar remoção sob anestesia mais cedo, após no máximo duas tentativas"
+            "ped": "preparar o ambiente, reduzir estímulos, usar contenção adequada e considerar remoção sob anestesia mais cedo, após no máximo duas tentativas",
+            "novo": {
+              "id": "dexametasona_otico",
+              "n": "Dexametasona (solução otológica)",
+              "ap": "1 mg/mL gotas otológicas",
+              "pos": "3 a 4 gotas. Via otológica. 12/12 h. 3 a 5 dias, até reduzir o edema."
+            }
           }
         ],
         "semPreset": true
@@ -296,8 +300,6 @@
         "itens": [
           {
             "linha": 1,
-            "base": "ciprofloxacino",
-            "pos": "4 gotas no adulto; 3 gotas na criança. Via otológica. 12/12 h. 7 dias.",
             "posTodas": true,
             "motivo": "otite externa difusa após trauma do canal por tentativa de remoção, ou otorreia com perfuração timpânica (condicional)",
             "nota": "Aquecer o frasco na mão, deitar o paciente com o ouvido afetado para cima, tracionar o pavilhão para trás e para cima no adulto e para trás e para baixo na criança, instilar e manter a posição por 3 a 5 minutos - monitorar: dor e otorreia em 48 a 72 horas; monitorar: prurido e descamação, que sugerem candidíase; monito",
@@ -322,7 +324,13 @@
               "duracao_texto": "7 dias",
               "motivos": []
             },
-            "ped": "preparar o ambiente, reduzir estímulos, usar contenção adequada e considerar remoção sob anestesia mais cedo, após no máximo duas tentativas"
+            "ped": "preparar o ambiente, reduzir estímulos, usar contenção adequada e considerar remoção sob anestesia mais cedo, após no máximo duas tentativas",
+            "novo": {
+              "id": "cipro_otico",
+              "n": "Ciprofloxacino (solução otológica)",
+              "ap": "2 mg/mL gotas otológicas",
+              "pos": "4 gotas no adulto; 3 gotas na criança. Via otológica. 12/12 h. 7 dias."
+            }
           }
         ],
         "semPreset": true

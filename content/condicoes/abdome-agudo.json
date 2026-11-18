@@ -109,10 +109,14 @@
         "itens": [
           {
             "linha": 1,
-            "base": "tramadol",
-            "pos": "50 a 100 mg VO a cada 8h, no máximo 3 dias; reduzir dose em idoso/insuficiente renal",
             "ped": "≥12 anos: 1–2 mg/kg/dose (máx 100 mg) a cada 8h",
-            "motivo": "Dor moderada-grave na alta quando cirúrgico foi excluído"
+            "motivo": "Dor moderada-grave na alta quando cirúrgico foi excluído",
+            "novo": {
+              "id": "tramadol_vo",
+              "n": "Tramadol (comprimido)",
+              "ap": "50 mg comprimido",
+              "pos": "50 a 100 mg VO a cada 8h, no máximo 3 dias; reduzir dose em idoso/insuficiente renal"
+            }
           }
         ]
       },

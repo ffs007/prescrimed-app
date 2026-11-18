@@ -360,8 +360,6 @@
         "itens": [
           {
             "linha": 1,
-            "base": "tramadol",
-            "pos": "50 mg. Via VO. 8/8 h se necessário. Até 5 dias.",
             "posTodas": true,
             "motivo": "crise de dor intensa com falha de AINE e paracetamol, por no máximo 5 dias, sem alternativa (resgate)",
             "nota": "Uso direto; na via intravenosa diluir 1 ampola de 100 mg em 100 mL de SF 0,9% - monitorar: sedação e frequência respiratória; monitorar: náusea e vômito; monitorar: pressão arterial; monitorar: convulsão; monitorar: sinais de síndrome serotoninérgica se usar ISRS · NÃO: uso de IMAO nos últimos 14 dias; epilepsia não controlada; depressão respiratória; intoxicação aguda por álcool ou depressores; uso concomitante de triptano ou ISRS sem cautela; ClCr abaixo de 30 mL/min sem ajuste · Obs: Exceção, não rotina: o benefício na dor miofascial é pequeno e o risco de dependência é real. Prescrever quantidade limitada, sem renovação…",
@@ -385,6 +383,12 @@
               "duracao_dias": 5,
               "duracao_texto": "5 dias",
               "motivos": []
+            },
+            "novo": {
+              "id": "tramadol_vo",
+              "n": "Tramadol (comprimido)",
+              "ap": "50 mg comprimido",
+              "pos": "50 mg. Via VO. 8/8 h se necessário. Até 5 dias."
             }
           }
         ],

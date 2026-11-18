@@ -170,8 +170,6 @@
         "itens": [
           {
             "linha": 1,
-            "base": "prednisolona",
-            "pos": "1 gota. Via ocular. 4/4 h. 2 a 4 semanas, com desmame.",
             "posTodas": true,
             "motivo": "calázio persistente com inflamação local, quando a dexametasona não está disponível (alternativa)",
             "nota": "Agitar antes de usar; instilar 1 gota no olho afetado - monitorar: tamanho do nódulo; monitorar: pressão intraocular; monitorar: sinais de infecção · NÃO: hordéolo com pus ou secreção; ceratite herpética ou fúngica; glaucoma não controlado; olho vermelho sem biomicroscopia · Obs: Potência comparável à dexametasona 0,1%; a escolha é por disponibilidade local. Mesmas restrições: nunca em hordéolo com pus.",
@@ -196,12 +194,16 @@
               "duracao_texto": null,
               "motivos": []
             },
-            "ped": "compressa e higiene como base; evitar tetraciclina antes dos 8 anos e preferir antibiótico tópico"
+            "ped": "compressa e higiene como base; evitar tetraciclina antes dos 8 anos e preferir antibiótico tópico",
+            "novo": {
+              "id": "prednisolona_colirio",
+              "n": "Acetato de prednisolona (colírio)",
+              "ap": "10 mg/mL (1%) suspensão oftálmica",
+              "pos": "1 gota. Via ocular. 4/4 h. 2 a 4 semanas, com desmame."
+            }
           },
           {
             "linha": 2,
-            "base": "dexametasona",
-            "pos": "1 gota. Via ocular. 4/4 h. 2 a 4 semanas, com desmame.",
             "posTodas": true,
             "motivo": "calázio persistente com inflamação local, após excluir infecção ativa (condicional) calázio persistente com inflamação",
             "nota": "Agitar antes de usar; instilar 1 gota no olho afetado - monitorar: regressão do nódulo em 2 a 4 semanas; monitorar: pressão intraocular se uso acima de 4 semanas; monitorar: sinais de infecção secundária · NÃO: hordéolo com pus ou secreção; ceratite herpética ou fúngica; olho vermelho sem biomicroscopia; glaucoma não controlado · Obs: Só para calázio, nunca para hordéolo com pus: o corticoide mascara e agrava a infecção. Se não houver redução em 4 semanas, indicar excisão.",
@@ -226,7 +228,13 @@
               "duracao_texto": null,
               "motivos": []
             },
-            "ped": "compressa e higiene como base; evitar tetraciclina antes dos 8 anos e preferir antibiótico tópico"
+            "ped": "compressa e higiene como base; evitar tetraciclina antes dos 8 anos e preferir antibiótico tópico",
+            "novo": {
+              "id": "dexametasona_colirio",
+              "n": "Dexametasona (colírio)",
+              "ap": "1 mg/mL (0,1%) solução oftálmica",
+              "pos": "1 gota. Via ocular. 4/4 h. 2 a 4 semanas, com desmame."
+            }
           }
         ],
         "semPreset": true

@@ -124,10 +124,14 @@
         "itens": [
           {
             "linha": 1,
-            "base": "nifedipino",
-            "pos": "0,5 a 1 g (cerca de 1 cm de pomada) · tópica (canal anal e fissura) · 2 vezes ao dia · 6 a 8 semanas · máx: 2 aplicações/dia",
             "motivo": "fissura anal crônica com hipertonia do esfíncter interno",
-            "nota": "Absorção sistêmica baixa, mas cefaleia ocorre em até 20%; se intolerância, trocar para diltiazem 2%, que tem menos cefaleia · NÃO: hipotensão arterial; hipersensibilidade a diidropiridinas; gestação sem avaliação · Obs: Absorção sistêmica baixa, mas cefaleia ocorre em até 20%; se intolerância, trocar para diltiazem 2%, que tem menos cefaleia"
+            "nota": "Absorção sistêmica baixa, mas cefaleia ocorre em até 20%; se intolerância, trocar para diltiazem 2%, que tem menos cefaleia · NÃO: hipotensão arterial; hipersensibilidade a diidropiridinas; gestação sem avaliação · Obs: Absorção sistêmica baixa, mas cefaleia ocorre em até 20%; se intolerância, trocar para diltiazem 2%, que tem menos cefaleia",
+            "novo": {
+              "id": "nifedipino_pomada",
+              "n": "Nifedipino (pomada)",
+              "ap": "2 mg/g (0,2%) pomada",
+              "pos": "0,5 a 1 g (cerca de 1 cm de pomada) · tópica (canal anal e fissura) · 2 vezes ao dia · 6 a 8 semanas · máx: 2 aplicações/dia"
+            }
           }
         ]
       },

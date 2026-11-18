@@ -88,9 +88,13 @@
         "itens": [
           {
             "linha": 1,
-            "base": "tramadol",
-            "pos": "50–100 mg VO 8/8 h por até 3 dias se falha do AINE",
-            "motivo": "Resgate"
+            "motivo": "Resgate",
+            "novo": {
+              "id": "tramadol_vo",
+              "n": "Tramadol (comprimido)",
+              "ap": "50 mg comprimido",
+              "pos": "50–100 mg VO 8/8 h por até 3 dias se falha do AINE"
+            }
           },
           {
             "base": "codeina_paracetamol",

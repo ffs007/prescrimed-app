@@ -78,8 +78,6 @@
         "itens": [
           {
             "linha": 1,
-            "base": "clindamicina",
-            "pos": "600 mg. Via VO. Dose única 30 a 60 minutos antes do procedimento. Dose única.",
             "posTodas": true,
             "motivo": "profilaxia odontológica em paciente com alergia grave a penicilina (alternativa) alergia grave a penicilina",
             "nota": "Uso direto com um copo de água - monitorar: diarreia nos 30 dias seguintes; monitorar: reação alérgica · NÃO: colite pseudomembranosa prévia; diarreia ativa; alergia a lincosamida · Obs: Risco de colite por C. difficile; quando possível, preferir cefalexina 2 g ou azitromicina 500 mg como alternativa à penicilina",
@@ -103,6 +101,12 @@
               "duracao_dias": 0,
               "duracao_texto": "dose única",
               "motivos": []
+            },
+            "novo": {
+              "id": "clindamicina_vo",
+              "n": "Clindamicina (cápsula)",
+              "ap": "300 mg cápsula",
+              "pos": "600 mg. Via VO. Dose única 30 a 60 minutos antes do procedimento. Dose única."
             }
           }
         ],

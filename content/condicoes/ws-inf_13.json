@@ -142,8 +142,6 @@
         "itens": [
           {
             "linha": 1,
-            "base": "clindamicina",
-            "pos": "300 mg. Via VO. 6/6 h. 5 a 7 dias.",
             "posTodas": true,
             "motivo": "alergia a beta-lactâmico, suspeita de MRSA comunitário e ferida com produção de toxina (alternativa) alergia a beta-lactâmico",
             "nota": "Via oral em uso direto; via intravenosa diluir 600 mg em 100 mL de soro fisiológico 0,9% - monitorar: diarreia e dor abdominal; monitorar: hemograma em uso acima de 7 dias; monitorar: transaminases; monitorar: regressão da celulite · NÃO: colite pseudomembranosa prévia; alergia a lincosamida · Obs: No internado, 600 mg IV 8/8 h. Cobre MRSA comunitário e inibe toxina, mas não é rotina pelo risco de colite por C. difficile.",
@@ -167,6 +165,12 @@
               "duracao_dias": 7,
               "duracao_texto": "7 dias",
               "motivos": []
+            },
+            "novo": {
+              "id": "clindamicina_vo",
+              "n": "Clindamicina (cápsula)",
+              "ap": "300 mg cápsula",
+              "pos": "300 mg. Via VO. 6/6 h. 5 a 7 dias."
             }
           }
         ],

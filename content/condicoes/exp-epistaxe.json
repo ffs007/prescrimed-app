@@ -56,11 +56,15 @@
         "itens": [
           {
             "linha": 1,
-            "base": "tranexamico",
-            "pos": "500 mg embebido em gaze no adulto · tópica nasal · a cada tamponamento; repetir uma vez após 10 minutos se persistir · até 48 horas, enquanto durar o tamponamento · máx: 1 g por aplicação e 3 g por dia",
             "ped": "2 a 3 mL da solução 50 mg/mL",
             "motivo": "epistaxe anterior que persiste após compressão de 10 a 15 minutos, sobretudo em anticoagulado, antiagregado e telangiectasia hemorrágica hereditária",
-            "nota": "Reduz o tempo de sangramento e a recidiva em 24 horas e é a adição mais útil ao tamponamento anterior. Não substitui compressão nem cauterização, e não precisa de via intravenosa no caso anterior comum · NÃO: hipersensibilidade ao ácido tranexâmico; trombose venosa ou arterial ativa; histórico de convulsão com uso sistêmico; insuficiência renal grave sem ajuste na forma sistêmica · Obs: Reduz o tempo de sangramento e a recidiva em 24 horas e é a adição mais útil ao tamponamento anterior. Não substitui compressão nem cauterização, e não precisa de via intravenosa no caso anterior comum"
+            "nota": "Reduz o tempo de sangramento e a recidiva em 24 horas e é a adição mais útil ao tamponamento anterior. Não substitui compressão nem cauterização, e não precisa de via intravenosa no caso anterior comum · NÃO: hipersensibilidade ao ácido tranexâmico; trombose venosa ou arterial ativa; histórico de convulsão com uso sistêmico; insuficiência renal grave sem ajuste na forma sistêmica · Obs: Reduz o tempo de sangramento e a recidiva em 24 horas e é a adição mais útil ao tamponamento anterior. Não substitui compressão nem cauterização, e não precisa de via intravenosa no caso anterior comum",
+            "novo": {
+              "id": "tranexamico_topico",
+              "n": "Ácido tranexâmico (solução tópica)",
+              "ap": "100 mg/mL solução (uso tópico)",
+              "pos": "500 mg embebido em gaze no adulto · tópica nasal · a cada tamponamento; repetir uma vez após 10 minutos se persistir · até 48 horas, enquanto durar o tamponamento · máx: 1 g por aplicação e 3 g por dia"
+            }
           }
         ]
       },

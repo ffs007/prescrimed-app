@@ -69,10 +69,14 @@
             "motivo": "1ª geração 12/12 h"
           },
           {
-            "base": "clindamicina",
-            "pos": "300 mg VO a cada 6 h por 5–7 dias — alergia a penicilina",
             "ped": "10–20 mg/kg/dia dividido 8/8 h",
-            "motivo": "Alergia penicilina"
+            "motivo": "Alergia penicilina",
+            "novo": {
+              "id": "clindamicina_vo",
+              "n": "Clindamicina (cápsula)",
+              "ap": "300 mg cápsula",
+              "pos": "300 mg VO a cada 6 h por 5–7 dias — alergia a penicilina"
+            }
           },
           {
             "base": "azitromicina",
@@ -91,9 +95,13 @@
             "motivo": "Purulenta com fatores"
           },
           {
-            "base": "clindamicina",
-            "pos": "300 mg VO 6/6 h por 7 dias — cobertura CA-MRSA oral de escolha entre os disponíveis",
-            "motivo": "Cobertura MRSA oral"
+            "motivo": "Cobertura MRSA oral",
+            "novo": {
+              "id": "clindamicina_vo",
+              "n": "Clindamicina (cápsula)",
+              "ap": "300 mg cápsula",
+              "pos": "300 mg VO 6/6 h por 7 dias — cobertura CA-MRSA oral de escolha entre os disponíveis"
+            }
           },
           {
             "base": "ciprofloxacino",

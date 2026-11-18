@@ -77,8 +77,6 @@
         "itens": [
           {
             "linha": 1,
-            "base": "soro_nasal",
-            "pos": "6 a 10 g/dia de cloreto de sódio (cerca de 2,4 a 4 g de sódio). Via VO. Distribuído nas refeições ou em cápsulas ao longo do dia. Contínuo, com reavaliação em 4 semanas.",
             "posTodas": true,
             "motivo": "síncope ortostática e vasovagal recorrente, como parte do tratamento não farmacológico (1a linha) síncope ortostática sem hipertensão ou edema",
             "nota": "Diluir em água ou suco para reduzir o desconforto gástrico - monitorar: pressão arterial sentado e em ortostatismo; monitorar: peso e edema; monitorar: sódio sérico em 4 semanas; monitorar: adesão à ingestão hídrica · NÃO: hipertensão não controlada; insuficiência cardíaca; edema de qualquer causa; doença renal crônica avançada; cirrose com ascite · Obs: É a intervenção mais eficaz e mais barata na síncope ortostática; só funciona junto com 2 a 3 L de água por dia e com a retirada do fármaco que derruba a pressão · Renal: Evitar em TFG abaixo de 30 mL/min",
@@ -104,6 +102,12 @@
               "motivos": [
                 "sem frequencia nem duracao reconhecida"
               ]
+            },
+            "novo": {
+              "id": "nacl_vo",
+              "n": "Cloreto de sódio (comprimido)",
+              "ap": "1 g comprimido",
+              "pos": "6 a 10 g/dia de cloreto de sódio (cerca de 2,4 a 4 g de sódio). Via VO. Distribuído nas refeições ou em cápsulas ao longo do dia. Contínuo, com reavaliação em 4 semanas."
             }
           }
         ]

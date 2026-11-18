@@ -157,10 +157,14 @@
         "itens": [
           {
             "linha": 1,
-            "base": "nistatina_oral",
-            "pos": "100.000 UI por óvulo · vaginal · 1x/dia ao deitar · 14 noites (7 noites na apresentação de 200.000 UI) · máx: 100.000 UI/dia",
             "motivo": "candidíase vulvovaginal na gestação ou quando o imidazólico tópico não está disponível",
-            "nota": "Absorção sistêmica desprezível, o que a torna segura na gestação. Exige mais noites que o clotrimazol, e a adesão é o ponto crítico do esquema. · NÃO: alergia a nistatina; uso de preservativo de látex durante o tratamento · Obs: Absorção sistêmica desprezível, o que a torna segura na gestação. Exige mais noites que o clotrimazol, e a adesão é o ponto crítico do esquema."
+            "nota": "Absorção sistêmica desprezível, o que a torna segura na gestação. Exige mais noites que o clotrimazol, e a adesão é o ponto crítico do esquema. · NÃO: alergia a nistatina; uso de preservativo de látex durante o tratamento · Obs: Absorção sistêmica desprezível, o que a torna segura na gestação. Exige mais noites que o clotrimazol, e a adesão é o ponto crítico do esquema.",
+            "novo": {
+              "id": "nistatina_ovulo",
+              "n": "Nistatina (óvulo vaginal)",
+              "ap": "100.000 UI óvulo vaginal",
+              "pos": "100.000 UI por óvulo · vaginal · 1x/dia ao deitar · 14 noites (7 noites na apresentação de 200.000 UI) · máx: 100.000 UI/dia"
+            }
           }
         ]
       },

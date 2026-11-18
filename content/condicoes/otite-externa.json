@@ -72,16 +72,24 @@
         "itens": [
           {
             "linha": 1,
-            "base": "ciprofloxacino",
-            "pos": "4 gotas no adulto; 3 gotas na criança · otológica · 12/12 h · 7 dias · máx: 8 gotas por dia por ouvido",
             "motivo": "otite externa aguda difusa e otorreia com perfuração timpânica ou tubo de ventilação, por não ser ototóxico",
-            "nota": "É a gota de escolha quando há perfuração ou tubo de ventilação, porque não é ototóxica. Nunca trocar pela associação com neomicina ou gentamicina nesse cenário. Na otite externa com edema importante, usar mecha de gaze embebida para a gota alcançar o canal"
+            "nota": "É a gota de escolha quando há perfuração ou tubo de ventilação, porque não é ototóxica. Nunca trocar pela associação com neomicina ou gentamicina nesse cenário. Na otite externa com edema importante, usar mecha de gaze embebida para a gota alcançar o canal",
+            "novo": {
+              "id": "cipro_otico",
+              "n": "Ciprofloxacino (solução otológica)",
+              "ap": "2 mg/mL gotas otológicas",
+              "pos": "4 gotas no adulto; 3 gotas na criança · otológica · 12/12 h · 7 dias · máx: 8 gotas por dia por ouvido"
+            }
           },
           {
-            "base": "ofloxacino_col",
-            "pos": "5 gotas no adulto; 3 gotas na criança · otológica · 12/12 h · 7 dias · máx: 10 gotas por dia por ouvido",
             "motivo": "otite externa ou otorreia com perfuração quando o ciprofloxacino não está disponível",
-            "nota": "Mesma classe do ciprofloxacino e igualmente seguro na perfuração; é alternativa por disponibilidade, não por superioridade. Não associar as duas gotas de quinolona"
+            "nota": "Mesma classe do ciprofloxacino e igualmente seguro na perfuração; é alternativa por disponibilidade, não por superioridade. Não associar as duas gotas de quinolona",
+            "novo": {
+              "id": "ofloxacino_otico",
+              "n": "Ofloxacino (solução otológica)",
+              "ap": "3 mg/mL gotas otológicas",
+              "pos": "5 gotas no adulto; 3 gotas na criança · otológica · 12/12 h · 7 dias · máx: 10 gotas por dia por ouvido"
+            }
           }
         ]
       },
@@ -90,10 +98,14 @@
         "itens": [
           {
             "linha": 1,
-            "base": "dexametasona",
-            "pos": "3 a 4 gotas · otológica · 12/12 h · 7 dias · máx: 8 gotas por dia por ouvido",
             "motivo": "otite externa aguda com edema e dor, como adjuvante do antibiótico tópico para reduzir inflamação e melhorar a penetração",
-            "nota": "Corticoide tópico isolado não trata otite externa bacteriana: associar sempre ao antibiótico. Não tem papel na otite média com efusão e não substitui antibiótico sistêmico na otite média aguda"
+            "nota": "Corticoide tópico isolado não trata otite externa bacteriana: associar sempre ao antibiótico. Não tem papel na otite média com efusão e não substitui antibiótico sistêmico na otite média aguda",
+            "novo": {
+              "id": "dexametasona_otico",
+              "n": "Dexametasona (solução otológica)",
+              "ap": "1 mg/mL gotas otológicas",
+              "pos": "3 a 4 gotas · otológica · 12/12 h · 7 dias · máx: 8 gotas por dia por ouvido"
+            }
           }
         ]
       },

@@ -139,8 +139,6 @@
         "itens": [
           {
             "linha": 1,
-            "base": "lavagem_nasal",
-            "pos": "5 a 10 mL por olho, em jato suave. Via ocular (irrigação conjuntival). 3 a 4x/dia e sempre que houver secreção acumulada. Enquanto houver secreção, em geral 5 a 7 dias.",
             "posTodas": true,
             "motivo": "higiene ocular e remoção de secreção em qualquer tipo de conjuntivite, antes de instilar colírio (1a linha) todos os casos, para higiene da secreção antes do colírio",
             "nota": "Usar sempre solução estéril; irrigar da região medial para a lateral com gaze descartável, uma gaze para cada olho; nunca usar água de torneira nem soro caseiro no olho - monitorar: quantidade e aspecto da secreção antes e depois da irrigação; monitorar: hiperemia conjuntival; monitorar: conforto e ardência durante a l",
@@ -161,6 +159,12 @@
               "duracao_dias": 7,
               "duracao_texto": "7 dias",
               "motivos": []
+            },
+            "novo": {
+              "id": "soro_ocular",
+              "n": "Soro fisiológico 0,9% (irrigação ocular)",
+              "ap": "250 mL frasco estéril",
+              "pos": "5 a 10 mL por olho, em jato suave. Via ocular (irrigação conjuntival). 3 a 4x/dia e sempre que houver secreção acumulada. Enquanto houver secreção, em geral 5 a 7 dias."
             }
           }
         ]
@@ -305,8 +309,6 @@
         "itens": [
           {
             "linha": 1,
-            "base": "prednisolona",
-            "pos": "1 gota no olho afetado. Via ocular. 4x/dia. No máximo 2 semanas, com reavaliação oftalmológica obrigatória.",
             "posTodas": true,
             "motivo": "conjuntivite alérgica grave com quemose e refratária ao anti-histamínico tópico, somente após lâmpada de fenda e com acompanhamento oftalmológico (condicional)",
             "nota": "Agitar a suspensão antes de usar; instilar 1 gota no saco conjuntival inferior, sem tocar a ponta no olho; nunca manipular ou diluir - monitorar: acuidade visual e pressão intraocular antes de iniciar; monitorar: dor, fotofobia e hiperemia, que devem regredir; monitorar: pressão intraocular a cada 2 semanas em uso prol · NÃO: prescrição sem lâmpada de fenda prévia; ceratite herpética ou história de herpes ocular; ceratite fúngica; suspeita de glaucoma ou pressão intraocular elevada; infecção ocular bacteriana não tratada; perfuração ou afilamento corneal · Obs: É o item mais perigoso da lista quando usado sem exame: prescrição por…",
@@ -330,6 +332,12 @@
               "duracao_dias": null,
               "duracao_texto": null,
               "motivos": []
+            },
+            "novo": {
+              "id": "prednisolona_colirio",
+              "n": "Acetato de prednisolona (colírio)",
+              "ap": "10 mg/mL (1%) suspensão oftálmica",
+              "pos": "1 gota no olho afetado. Via ocular. 4x/dia. No máximo 2 semanas, com reavaliação oftalmológica obrigatória."
             }
           }
         ],

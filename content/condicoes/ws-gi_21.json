@@ -148,8 +148,6 @@
         "itens": [
           {
             "linha": 1,
-            "base": "budesonida_nasal",
-            "pos": "9 mg/dia. Via VO. 1x/dia pela manhã. 8 semanas, sem desmame obrigatório.",
             "posTodas": true,
             "motivo": "Crohn ileocecal leve a moderado e colite leve com risco de efeito sistêmico (alternativa)",
             "nota": "Uso direto, engolir inteiro, sem partir nem mastigar - monitorar: resposta em 4 semanas; monitorar: cortisol matinal se uso prolongado; monitorar: sinais de infecção · NÃO: obstrução intestinal; infecção não controlada; cirrose com hipertensão portal · Obs: Não substitui prednisona em colite extensa ou grave; 9 mg MMX é a apresentação para retocolite",
@@ -173,6 +171,12 @@
               "duracao_dias": null,
               "duracao_texto": null,
               "motivos": []
+            },
+            "novo": {
+              "id": "budesonida_vo",
+              "n": "Budesonida (cápsula)",
+              "ap": "3 mg cápsula",
+              "pos": "9 mg/dia. Via VO. 1x/dia pela manhã. 8 semanas, sem desmame obrigatório."
             }
           }
         ],

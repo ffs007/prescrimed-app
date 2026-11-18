@@ -77,8 +77,6 @@
         "itens": [
           {
             "linha": 1,
-            "base": "hidrocortisona_cr",
-            "pos": "15-25 mg/dia divididos em 10 mg ao acordar, 5 mg ao almoço e 5 mg no meio da tarde. Via VO. 2-3x/dia. Uso contínuo.",
             "posTodas": true,
             "motivo": "manutenção da insuficiência adrenal primária ou secundária (1a linha) manutenção",
             "nota": "Uso direto, com alimento - monitorar: pressão arterial; monitorar: peso; monitorar: glicemia; monitorar: sódio e potássio; monitorar: densitometria óssea anual",
@@ -99,6 +97,12 @@
               "duracao_dias": null,
               "duracao_texto": null,
               "motivos": []
+            },
+            "novo": {
+              "id": "hidrocortisona_vo",
+              "n": "Hidrocortisona (comprimido)",
+              "ap": "10 mg comprimido",
+              "pos": "15-25 mg/dia divididos em 10 mg ao acordar, 5 mg ao almoço e 5 mg no meio da tarde. Via VO. 2-3x/dia. Uso contínuo."
             }
           },
           {

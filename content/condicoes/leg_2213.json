@@ -81,10 +81,14 @@
         "itens": [
           {
             "linha": 1,
-            "base": "mometasona_nasal",
-            "pos": "1 g por 100 cm² (regra da ponta de dedo) · tópica · 1x/dia · 7–14 dias; manutenção 2x/semana por até 4 semanas · máx: 1 aplicação/dia; 30 g/semana no adulto",
             "motivo": "tronco, membros e lesões de gravidade moderada",
-            "nota": "Média potência: não usar em face, dobras ou genitais. Terapia proativa 2x/semana na pele já limpa reduz recidiva."
+            "nota": "Média potência: não usar em face, dobras ou genitais. Terapia proativa 2x/semana na pele já limpa reduz recidiva.",
+            "novo": {
+              "id": "mometasona_creme",
+              "n": "Furoato de mometasona (creme)",
+              "ap": "1 mg/g (0,1%) creme",
+              "pos": "1 g por 100 cm² (regra da ponta de dedo) · tópica · 1x/dia · 7–14 dias; manutenção 2x/semana por até 4 semanas · máx: 1 aplicação/dia; 30 g/semana no adulto"
+            }
           }
         ]
       },

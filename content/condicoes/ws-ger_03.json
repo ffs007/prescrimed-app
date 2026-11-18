@@ -427,8 +427,6 @@
         "itens": [
           {
             "linha": 1,
-            "base": "tramadol",
-            "pos": "25-50 mg. Via VO. 8/8 h; na retirada, reduzir 25 a 50% da dose a cada 1 a 2 semanas. Retirada em 2 a 4 semanas quando o uso passa de 4 semanas.",
             "posTodas": true,
             "motivo": "dor crônica em uso prolongado de opioide fraco no idoso - alvo de redução gradual e troca por analgesia não opioide (condicional)",
             "nota": "Uso direto; a solução em gotas permite reduzir 5 mg por vez no desmame - monitorar: sódio sérico; monitorar: nível de sedação; monitorar: função intestinal e constipação; monitorar: convulsão e sinais serotoninérgicos; monitorar: dor em escala 0 a 10; monitorar: sintomas de abstinência na redução · NÃO: epilepsia não controlada; uso de IMAO; intoxicação por depressores do sistema nervoso central; TFG abaixo de 30 sem ajuste; história de convulsão com tramadol · Obs: Beers aponta o tramadol como opioide a evitar no idoso: causa convulsão, hiponatremia e síndrome serotoninérgica, e a analgesia é fraca. Retirada abrupta em uso…",
@@ -452,6 +450,12 @@
               "duracao_dias": null,
               "duracao_texto": null,
               "motivos": []
+            },
+            "novo": {
+              "id": "tramadol_vo",
+              "n": "Tramadol (comprimido)",
+              "ap": "50 mg comprimido",
+              "pos": "25-50 mg. Via VO. 8/8 h; na retirada, reduzir 25 a 50% da dose a cada 1 a 2 semanas. Retirada em 2 a 4 semanas quando o uso passa de 4 semanas."
             }
           }
         ],

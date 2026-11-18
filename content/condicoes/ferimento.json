@@ -60,9 +60,13 @@
             "motivo": "1ª linha universal da mordedura"
           },
           {
-            "base": "clindamicina",
-            "pos": "300 mg VO 6/6 h + ciprofloxacino 500 mg 12/12 h — alergia à penicilina (cobrir anaeróbios + gram-negativos)",
-            "motivo": "Alergia penicilina"
+            "motivo": "Alergia penicilina",
+            "novo": {
+              "id": "clindamicina_vo",
+              "n": "Clindamicina (cápsula)",
+              "ap": "300 mg cápsula",
+              "pos": "300 mg VO 6/6 h + ciprofloxacino 500 mg 12/12 h — alergia à penicilina (cobrir anaeróbios + gram-negativos)"
+            }
           },
           {
             "base": "cefalexina",

@@ -208,8 +208,6 @@
         "itens": [
           {
             "linha": 1,
-            "base": "aciclovir",
-            "pos": "Aproximadamente 1 cm de pomada. Via ocular. 5x/dia. 7 a 10 dias, ou até a reepitelização completa.",
             "posTodas": true,
             "motivo": "ceratite herpética epitelial, com úlcera dendrítica ou geográfica (1a linha) ceratite herpética confirmada",
             "nota": "Aplicar dentro do saco conjuntival inferior, sem tocar a ponta da bisnaga no olho - monitorar: tamanho e formato da úlcera com fluoresceína a cada 2 a 3 dias; monitorar: dor e fotofobia; monitorar: sinais de acometimento estromal; monitorar: acuidade visual · NÃO: hipersensibilidade ao aciclovir; insuficiência renal grave sem ajuste; desidratação · Obs: Preferir a via oral na ceratite herpética extensa e no zoster oftálmico, pela concentração intraocular maior; no zoster, a dose sobe para 800 mg 5x/dia por 7 a 10 dias · Renal: ClCr 25 a 50: 400 mg 3x/dia; ClCr 10 a 25: 400 mg 2x/dia; ClCr abaixo de 10: 200 mg 2x/dia",
@@ -232,6 +230,12 @@
               "motivos": [
                 "sem valor numerico com unidade"
               ]
+            },
+            "novo": {
+              "id": "aciclovir_pom_oft",
+              "n": "Aciclovir (pomada oftálmica)",
+              "ap": "30 mg/g (3%) pomada oftálmica",
+              "pos": "Aproximadamente 1 cm de pomada. Via ocular. 5x/dia. 7 a 10 dias, ou até a reepitelização completa."
             }
           },
           {
@@ -450,8 +454,6 @@
         "itens": [
           {
             "linha": 1,
-            "base": "dexametasona",
-            "pos": "1 gota. Via ocular. 4/4 h. Conforme a oftalmologia, com desmame progressivo.",
             "posTodas": true,
             "motivo": "adjuvante em ceratite bacteriana em tratamento, com infiltrado estromal e resposta inflamatória desproporcional, exclusivamente por oftalmologista (condicional)",
             "nota": "Agitar antes de usar; instilar 1 gota no olho afetado - monitorar: pressão intraocular semanal; monitorar: biomicroscopia com fluoresceína a cada retorno; monitorar: tamanho do infiltrado; monitorar: sinais de recrudescência herpética · NÃO: ceratite herpética epitelial ativa; ceratite fúngica; ceratite bacteriana sem antibiótico eficaz em uso; prescrição sem biomicroscopia; perfuração ou ameaça de perfuração · Obs: Não é colírio de atenção primária e não entra em ceratite sem lâmpada de fenda. O corticoide só reduz cicatriz quando a infecção está coberta e o agente está identificado; fora disso, é o principal fator de agravamento…",
@@ -475,6 +477,12 @@
               "duracao_dias": null,
               "duracao_texto": null,
               "motivos": []
+            },
+            "novo": {
+              "id": "dexametasona_colirio",
+              "n": "Dexametasona (colírio)",
+              "ap": "1 mg/mL (0,1%) solução oftálmica",
+              "pos": "1 gota. Via ocular. 4/4 h. Conforme a oftalmologia, com desmame progressivo."
             }
           }
         ],

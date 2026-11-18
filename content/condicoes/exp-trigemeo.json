@@ -135,10 +135,14 @@
         "itens": [
           {
             "linha": 1,
-            "base": "tiamina",
-            "pos": "100 mg 1x/dia; em suspeita de Wernicke, 500 mg IV 8/8 h por 2 dias e depois 250 mg/dia · IV ou IM (preferir parenteral no alcoolista) · 1x/dia; 8/8 h na fase aguda de Wernicke · mínimo 5 dias; manter até melhora e durante toda a internação · máx: 1.500 mg/dia na fase aguda",
             "motivo": "neuropatia alcoólica, desnutrição, hiperêmese ou risco de encefalopatia de Wernicke",
-            "nota": "Sempre repor tiamina antes ou junto da glicose no alcoolista e no desnutrido: glicose sem tiamina precipita Wernicke. A dose oral é limitada pela absorção, por isso o alcoolista ativo precisa de via parenteral"
+            "nota": "Sempre repor tiamina antes ou junto da glicose no alcoolista e no desnutrido: glicose sem tiamina precipita Wernicke. A dose oral é limitada pela absorção, por isso o alcoolista ativo precisa de via parenteral",
+            "novo": {
+              "id": "tiamina_ev",
+              "n": "Tiamina (injetável)",
+              "ap": "100 mg/mL ampola",
+              "pos": "100 mg 1x/dia; em suspeita de Wernicke, 500 mg IV 8/8 h por 2 dias e depois 250 mg/dia · IV ou IM (preferir parenteral no alcoolista) · 1x/dia; 8/8 h na fase aguda de Wernicke · mínimo 5 dias; manter até melhora e durante toda a internação · máx: 1.500 mg/dia na fase aguda"
+            }
           }
         ]
       },
@@ -163,10 +167,14 @@
         "itens": [
           {
             "linha": 1,
-            "base": "tramadol",
-            "pos": "50 mg 12/12 h ou 50 mg 8/8 h · VO · 8/8 h a 12/12 h · máximo 4 semanas, com plano de retirada · máx: 400 mg/dia",
             "motivo": "dor neuropática intensa refratária a duas classes, por curto período, enquanto se ajusta o tratamento de base",
-            "nota": "Nunca é primeira linha em dor neuropática: a evidência é fraca, o benefício é transitório e o risco de dependência, convulsão e hiperalgesia é real. Usar apenas como ponte, com data de retirada escrita na receita · NÃO: risco de convulsão; uso de IMAO; uso de antidepressivo serotoninérgico em dose alta; insuficiência respiratória; intoxicação por álcool ou depressores; menores de 12 anos; pós-operatório de amigdalectomia em criança · Obs: Nunca é primeira linha em dor neuropática: a evidência é fraca, o benefício é transitório e o risco de dependência, convulsão e hiperalgesia é real. Usar apenas como ponte, com data de retirada…"
+            "nota": "Nunca é primeira linha em dor neuropática: a evidência é fraca, o benefício é transitório e o risco de dependência, convulsão e hiperalgesia é real. Usar apenas como ponte, com data de retirada escrita na receita · NÃO: risco de convulsão; uso de IMAO; uso de antidepressivo serotoninérgico em dose alta; insuficiência respiratória; intoxicação por álcool ou depressores; menores de 12 anos; pós-operatório de amigdalectomia em criança · Obs: Nunca é primeira linha em dor neuropática: a evidência é fraca, o benefício é transitório e o risco de dependência, convulsão e hiperalgesia é real. Usar apenas como ponte, com data de retirada…",
+            "novo": {
+              "id": "tramadol_vo",
+              "n": "Tramadol (comprimido)",
+              "ap": "50 mg comprimido",
+              "pos": "50 mg 12/12 h ou 50 mg 8/8 h · VO · 8/8 h a 12/12 h · máximo 4 semanas, com plano de retirada · máx: 400 mg/dia"
+            }
           }
         ]
       },

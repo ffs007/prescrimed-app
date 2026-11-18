@@ -330,8 +330,6 @@
         "itens": [
           {
             "linha": 1,
-            "base": "mupirocina",
-            "pos": "Uma aplicação em cada narina. Via intranasal. 2x/dia. 5 dias.",
             "posTodas": true,
             "motivo": "descolonização nasal de S. aureus em abscesso recorrente (condicional)",
             "nota": "Uso direto com cotonete ou dedo enluvado, aplicando pequena quantidade na parte interna de cada narina - monitorar: irritação nasal; monitorar: adesão ao esquema de 5 dias; monitorar: novos abscessos em 6 meses",
@@ -355,7 +353,13 @@
                 "sem valor numerico com unidade"
               ]
             },
-            "ped": "drenar quando flutuante e usar antibiótico apenas com fator de risco, em mg/kg: cefalexina 50 mg/kg/dia 6/6 h e clindamicina 20 a 30 mg/kg/dia 6/6 h"
+            "ped": "drenar quando flutuante e usar antibiótico apenas com fator de risco, em mg/kg: cefalexina 50 mg/kg/dia 6/6 h e clindamicina 20 a 30 mg/kg/dia 6/6 h",
+            "novo": {
+              "id": "mupirocina_nasal",
+              "n": "Mupirocina (pomada nasal)",
+              "ap": "20 mg/g (2%) pomada intranasal",
+              "pos": "Uma aplicação em cada narina. Via intranasal. 2x/dia. 5 dias."
+            }
           }
         ],
         "semPreset": true
