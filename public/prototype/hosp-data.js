@@ -207,6 +207,7 @@
 
   var classes = {
     analg_ev: { n: "Analgésicos e antitérmicos", d: ["dipirona_ev", "paracetamol_vo", "cetorolaco", "cetoprofeno_ev", "tenoxicam_ev", "diclofenaco_im"] },
+    analg_gest: { n: "Analgésicos e antitérmicos (GESTAÇÃO)", d: ["paracetamol_vo", "dipirona_ev"] },
     opioide_ev: { n: "Opioides", d: ["tramadol_ev", "morfina_ev", "naloxona"] },
     antiesp_ev: { n: "Antiespasmódicos", d: ["escopolamina_ev", "escopo_dipi_ev"] },
     antiem_ev: { n: "Antieméticos", d: ["ondansetrona_ev", "metoclopramida_ev", "bromoprida_ev", "dimenidrinato_ev", "prometazina_im"] },
@@ -214,6 +215,7 @@
     atb_resp: { n: "Antimicrobianos (pneumonia / sepse comunitária)", d: ["ceftriaxona_ev", "azitromicina_ev", "amp_sulb", "levofloxacino_ev", "ampicilina", "penicilina_crist", "oseltamivir_h"] },
     atb_pele_ev: { n: "Antimicrobianos (pele e partes moles)", d: ["cefazolina", "oxacilina", "clindamicina_ev", "ceftriaxona_ev", "penicilina_crist"] },
     atb_uro: { n: "Antimicrobianos (pielonefrite / ITU complicada)", d: ["ceftriaxona_ev", "gentamicina", "ciprofloxacino_ev", "cefepima", "amp_sulb"] },
+    atb_uro_gest: { n: "Antimicrobianos (ITU/pielonefrite na GESTAÇÃO)", d: ["ceftriaxona_ev", "cefepima", "amp_sulb"] },
     atb_abd: { n: "Antimicrobianos (abdominal / biliar)", d: ["ceftriaxona_ev", "metronidazol_ev", "amp_sulb", "ciprofloxacino_ev", "cefepima"] },
     atb_gin: { n: "Antimicrobianos (DIP / ginecológico)", d: ["ceftriaxona_ev", "metronidazol_ev", "clindamicina_ev", "gentamicina", "azitromicina_ev", "benzatina_im"] },
     atb_orl: { n: "Antimicrobianos (faringe / ouvido / face)", d: ["benzatina_im", "ceftriaxona_ev", "amp_sulb", "clindamicina_ev", "penicilina_crist"] },
@@ -230,7 +232,7 @@
     vert_h: { n: "Vertigem", d: ["dimenidrinato_ev", "prometazina_im", "ondansetrona_ev", "diazepam_ev"] },
     sca_h: { n: "Dor torácica — suspeita de SCA", d: ["aas_mast", "clopidogrel_vo", "isossorbida_sl", "enoxaparina", "morfina_ev"] },
     tev_prof: { n: "Profilaxia de TEV", d: ["enoxaparina", "heparina_sc"] },
-    has_h: { n: "Urgência hipertensiva / gestação", d: ["captopril_vo", "clonidina_vo", "hidralazina_ev", "furosemida_ev"] },
+    has_h: { n: "Urgência hipertensiva / gestação", d: ["hidralazina_ev", "clonidina_vo", "furosemida_ev"] },
     ic_h: { n: "Congestão / IC", d: ["furosemida_ev", "isossorbida_sl", "enoxaparina"] },
     dm_h: { n: "Hiperglicemia", d: ["insulina_reg_sc", "glicose50"] },
     hemost_h: { n: "Antifibrinolítico", d: ["acido_tranexamico_ev"] },
@@ -250,7 +252,7 @@
     "zoster": ["analg_ev", "opioide_ev"], "varicela": ["analg_ev"], "queimadura": ["analg_ev", "opioide_ev", "imuno"], "abrasao-cornea": ["analg_ev"],
     "odontalgia": ["analg_ev", "atb_orl"], "gengivoestomatite": ["analg_ev"], "dip": ["atb_gin", "analg_ev", "antiem_ev"], "sifilis": ["atb_gin"],
     "uretrite-cervicite": ["atb_gin"], "dismenorreia": ["analg_ev", "antiesp_ev"], "sangramento-uterino": ["hemost_h", "analg_ev"],
-    "violencia-sexual": ["atb_gin", "antiem_ev"], "emese-gestacao": ["antiem_ev", "gastro_ev"], "itu-gestante": ["atb_uro", "analg_ev"], "mastite": ["atb_pele_ev", "analg_ev"],
+    "violencia-sexual": ["atb_gin", "antiem_ev"], "emese-gestacao": ["antiem_ev", "gastro_ev"], "itu-gestante": ["atb_uro_gest", "analg_gest"], "mastite": ["atb_pele_ev", "analg_ev"],
     "prostatite": ["atb_uro", "analg_ev"], "orquiepididimite": ["atb_gin", "analg_ev"], "urgencia-hipertensiva": ["has_h", "analg_ev"],
     "hiperglicemia": ["dm_h"], "hipoglicemia": ["hipo_h"], "dor-toracica-baixo-risco": ["sca_h", "analg_ev", "gastro_ev"], "ic-ajuste": ["ic_h", "tev_prof"],
     "vertigem": ["vert_h", "antiem_ev"], "paralisia-facial": ["cortic_ev"], "ait": ["sca_h", "tev_prof"], "epilepsia": ["anticonv_ev"],
