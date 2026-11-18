@@ -235,7 +235,7 @@
         "itens": [
           {
             "linha": 1,
-            "base": "ciprofloxacino",
+            "base": "ciprofloxacino_col",
             "pos": "1 gota no olho afetado. Via ocular. 4/4 h enquanto acordado; em quadro grave, 1/1 h nas primeiras 6 h e depois 4/4 h. 5 a 7 dias.",
             "posTodas": true,
             "motivo": "conjuntivite bacteriana em usuário de lente de contato, falha ou intolerância à tobramicina, e suspeita de Pseudomonas (alternativa) usuário de lente de contato ou falha de tobramicina; suspender a lente",

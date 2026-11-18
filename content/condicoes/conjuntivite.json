@@ -86,7 +86,7 @@
             "nota": "Não prescrever para olho vermelho sem secreção purulenta. Se não houver melhora em 72 h, reavaliar com lâmpada de fenda em vez de trocar o colírio às cegas · NÃO: hipersensibilidade a aminoglicosídeo; ceratite fúngica ou viral sem diagnóstico definido · Obs: Não prescrever para olho vermelho sem secreção purulenta. Se não houver melhora em 72 h, reavaliar com lâmpada de fenda em vez de trocar o colírio às cegas"
           },
           {
-            "base": "ciprofloxacino",
+            "base": "ciprofloxacino_col",
             "pos": "1 gota · ocular · 4/4 h nos primeiros 2 dias, depois 4x/dia · 5 a 7 dias na conjuntivite; na ceratite, conforme a oftalmologia · máx: 1 gota de 2/2 h",
             "motivo": "conjuntivite bacteriana com falha da tobramicina, alergia a aminoglicosídeo ou suspeita de ceratite por lente de contato",
             "nota": "A cobertura para Pseudomonas é o motivo de escolhê-lo no usuário de lente de contato, mas a ceratite exige oftalmologista no mesmo dia: o colírio não substitui a avaliação · NÃO: hipersensibilidade a quinolonas; associação com corticoide tópico sem avaliação especializada · Obs: A cobertura para Pseudomonas é o motivo de escolhê-lo no usuário de lente de contato, mas a ceratite exige oftalmologista no mesmo dia: o colírio não substitui a avaliação"

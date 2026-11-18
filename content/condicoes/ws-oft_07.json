@@ -78,7 +78,7 @@
         "itens": [
           {
             "linha": 1,
-            "base": "ciprofloxacino",
+            "base": "ciprofloxacino_col",
             "pos": "1 gota. Via ocular. De hora em hora enquanto acordado nas primeiras 24 a 48 h; depois 4/4 h. Até 48 a 72 h após a melhora, com mínimo de 7 a 10 dias e seguimento oftalmológico.",
             "posTodas": true,
             "motivo": "ceratite bacteriana presumida, sobretudo em usuário de lente de contato, como ponte até a oftalmologia (1a linha) ceratite bacteriana presumida",

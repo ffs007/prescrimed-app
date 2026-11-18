@@ -108,7 +108,7 @@
           },
           {
             "linha": 2,
-            "base": "ciprofloxacino",
+            "base": "ciprofloxacino_col",
             "pos": "1 gota. Via ocular. 4/4 h nos primeiros 2 dias, depois 4x/dia. 5 a 7 dias.",
             "posTodas": true,
             "motivo": "abrasão em usuário de lente de contato, trauma com material orgânico ou falha da tobramicina (alternativa)",
