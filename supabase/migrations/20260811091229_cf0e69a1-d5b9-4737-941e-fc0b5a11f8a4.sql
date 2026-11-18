@@ -68,7 +68,7 @@ VALUES
 ON CONFLICT (lote_id, escore_nome, contexto) DO NOTHING;
 
 DROP FUNCTION IF EXISTS public.fn_validar_populacao_intervencionista(TEXT, INTEGER, TEXT);
-CREATE FUNCTION public.fn_validar_populacao_intervencionista(
+CREATE OR REPLACE FUNCTION public.fn_validar_populacao_intervencionista(
   p_escore_nome TEXT,
   p_idade_anos INTEGER DEFAULT NULL,
   p_contexto TEXT DEFAULT 'intervenção_coronariana_adulto'
@@ -99,7 +99,7 @@ END;
 $fn$;
 
 DROP FUNCTION IF EXISTS public.fn_validar_populacao_sangramento(TEXT, INTEGER, TEXT);
-CREATE FUNCTION public.fn_validar_populacao_sangramento(
+CREATE OR REPLACE FUNCTION public.fn_validar_populacao_sangramento(
   p_escore_nome TEXT,
   p_idade_anos INTEGER DEFAULT NULL,
   p_contexto TEXT DEFAULT 'fa_anticoagulada_adulto'

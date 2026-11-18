@@ -120,29 +120,70 @@
   }
   function renderHome() {
     app.textContent = "";
-    var res = h("div");
+    ensureHomeCss();
     var inp = h("input", { id: "homeQ", type: "search", placeholder: "Queixa, síndrome ou CID — ex.: dor lombar, febre em criança, J45, mordida de cão", autocomplete: "off", "aria-label": "Buscar condição", value: homeQ });
-    inp.addEventListener("input", function () { homeQ = inp.value; list(); });
+    inp.addEventListener("input", function () { homeQ = inp.value; drawHome(); });
     inp.addEventListener("keydown", function (e) { if (e.key === "Enter") { var r = searchProtos(homeQ); if (r.length) chooseProto(r[0].id); } });
-    var cats = h("div", { class: "cats" }, h("button", { class: "chip" + (!homeCat ? " on" : ""), type: "button", text: "Todas", onclick: function () { homeCat = ""; renderHome(); } }),
-      CAT_ORDER.map(function (c) { return h("button", { class: "chip" + (homeCat === c ? " on" : ""), type: "button", text: c, onclick: function () { homeCat = homeCat === c ? "" : c; renderHome(); } }); }));
-    app.append(h("section", { class: "hero" }, h("h1", { text: "Qual é o quadro?" }),
-      h("p", { text: "Escolha a condição. Anamnese, exame físico, escores, prescrição hospitalar, exames (APAC), receita de alta, encaminhamentos e transferência abrem já ajustados para ela e para o paciente." }),
-      h("div", { class: "search" }, h("span", { html: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>' }), inp), cats), res);
-    function list() {
-      res.textContent = ""; var r = searchProtos(homeQ);
-      if (!r.length) { res.appendChild(h("div", { class: "empty", text: "Nenhuma condição encontrada. Tente outro termo ou pergunte ao Assistente PrescriMed." })); return; }
-      var by = {}; r.forEach(function (p) { (by[p.cat] = by[p.cat] || []).push(p); });
-      CAT_ORDER.filter(function (c) { return by[c]; }).forEach(function (c) {
-        res.appendChild(h("section", { class: "catgroup" }, h("h2", { text: c + " · " + by[c].length }), h("div", { class: "conds" }, by[c].map(function (p) {
-          return h("button", { class: "cond", type: "button", onclick: function () { chooseProto(p.id); } }, h("b", { text: p.n }), h("small", { text: (p.cid || []).slice(0, 3).map(function (x) { return x[0]; }).join(" · ") }));
-        }))));
+    var searchBox = h("div", { class: "search" }, h("span", { html: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>' }), inp);
+    var shell = h("div", { class: "nt-home" });
+    app.append(h("section", { class: "hero" }, h("h1", { text: "Qual é o quadro?" }), searchBox), shell);
+    function drawHome() {
+      shell.textContent = "";
+      var q = fold(homeQ).trim(), found = 0, by = {};
+      D.protocols.forEach(function (p) { (by[p.cat] = by[p.cat] || []).push(p); });
+      var tree = h("aside", { class: "nt-tree", "aria-label": "Condições por categoria" });
+      CAT_ORDER.forEach(function (c) {
+        var all = by[c] || []; if (!all.length) return;
+        var shown = q ? searchProtos(homeQ).filter(function (p) { return p.cat === c; }) : all.slice();
+        if (!shown.length) return;
+        found += shown.length;
+        shown.sort(function (a, b) { return a.n.localeCompare(b.n); });
+        tree.appendChild(h("details", { class: "nt-cat", open: q ? "open" : (c === "Emergência" ? "open" : null) },
+          h("summary", null, h("span", { class: "nt-caret", "aria-hidden": "true" }), h("span", { class: "nt-catname", text: c }), h("span", { class: "nt-count", text: String(shown.length) })),
+          h("div", { class: "nt-items" }, shown.map(function (p) {
+            return h("button", { class: "nt-item", type: "button", onclick: function () { chooseProto(p.id); } },
+              h("span", { class: "nt-name", text: p.n }),
+              (p.cid && p.cid.length) ? h("span", { class: "nt-cid", text: p.cid[0][0] }) : null);
+          }))));
       });
+      var panel = h("section", { class: "nt-panel" });
+      if (!q) panel.appendChild(h("div", { class: "nt-empty" }, h("p", { class: "nt-empty-t", text: "Escolha uma condição na lista ao lado." }), h("p", { class: "nt-empty-s", text: "Anamnese, exame físico, escores, prescrição hospitalar, exames (APAC), receita de alta, encaminhamentos e transferência abrem já ajustados para a condição e para o paciente." })));
+      else if (!found) panel.appendChild(h("div", { class: "nt-empty" }, h("p", { class: "nt-empty-t", text: "Nenhuma condição encontrada." }), h("p", { class: "nt-empty-s", text: "Tente outro termo ou pergunte ao Assistente PrescriMed." })));
+      else panel.appendChild(h("div", { class: "nt-empty" }, h("p", { class: "nt-empty-t", text: found + (found === 1 ? " condição encontrada." : " condições encontradas.") }), h("p", { class: "nt-empty-s", text: "Selecione uma condição na lista lateral." })));
+      shell.append(tree, panel);
     }
-    list(); setTimeout(function () { try { inp.focus({ preventScroll: true }); } catch (e) {} }, 30);
+    drawHome();
+    setTimeout(function () { try { inp.focus({ preventScroll: true }); } catch (e) {} }, 30);
+  }
+  function ensureHomeCss() {
+    if (document.getElementById("nt-css")) return;
+    var s = document.createElement("style");
+    s.id = "nt-css";
+    s.textContent = [
+      ".nt-home{display:grid;grid-template-columns:minmax(260px,320px) minmax(0,1fr);gap:20px;align-items:start;margin-top:16px}",
+      ".nt-tree{position:sticky;top:calc(var(--ck-top,57px) + 12px);max-height:calc(100dvh - var(--ck-top,57px) - 28px);overflow:auto;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:6px}",
+      ".nt-cat>summary{display:flex;align-items:center;gap:8px;cursor:pointer;padding:10px 12px;font:700 12px/1.2 var(--f-display);letter-spacing:.05em;text-transform:uppercase;color:var(--muted);list-style:none;user-select:none;border-radius:8px}",
+      ".nt-cat>summary:hover{background:var(--soft);color:var(--ink)}",
+      ".nt-cat>summary::-webkit-details-marker{display:none}",
+      ".nt-caret{display:inline-block;width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-45deg);transition:transform .15s;flex:none}",
+      ".nt-cat[open]>summary .nt-caret{transform:rotate(45deg)}",
+      ".nt-count{margin-left:auto;font:600 11px var(--f-mono);color:var(--muted);background:var(--soft);border-radius:999px;padding:1px 8px}",
+      ".nt-items{display:flex;flex-direction:column;gap:1px;padding:2px 6px 8px}",
+      ".nt-item{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;text-align:left;padding:7px 10px;border:0;background:transparent;border-radius:7px;cursor:pointer;color:var(--ink)}",
+      ".nt-item:hover{background:var(--accent-soft)}",
+      ".nt-name{font-size:14px;font-weight:600;line-height:1.3}",
+      ".nt-cid{font:11px var(--f-mono);color:var(--muted);flex:none}",
+      ".nt-panel{min-height:220px}",
+      ".nt-empty{border:1px dashed var(--line);border-radius:12px;padding:22px;color:var(--muted);background:var(--surface)}",
+      ".nt-empty-t{font-size:16px;font-weight:700;color:var(--ink);margin:0 0 6px}",
+      ".nt-empty-s{font-size:14px;margin:0}",
+      "@media(max-width:900px){.nt-home{grid-template-columns:1fr}.nt-tree{position:static;max-height:none}}"
+    ].join("\n");
+    document.head.appendChild(s);
   }
 
-  /* ======================= PAINEL DA CONDIÇÃO ======================= */
+
+   /* ======================= PAINEL DA CONDIÇÃO ======================= */
   var IC = {
     anam: '<path d="M8 3h8l4 4v14H4V3h4"/><path d="M8 11h8M8 15h6"/>', ef: '<path d="M6 3v6a6 6 0 0 0 12 0V3"/><path d="M12 15v3a3 3 0 0 0 6 0v-1"/><circle cx="18" cy="15" r="2"/>',
     scores: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>', hosp: '<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M12 8v8M8 12h8"/>', lab: '<path d="M9 3v6L4 19a1.5 1.5 0 0 0 1.3 2h13.4a1.5 1.5 0 0 0 1.3-2L15 9V3M8 3h8"/>',
@@ -417,7 +458,8 @@
     var H = C.hosp; hospInit(p);
     if (!pesoN()) b.appendChild(h("div", { class: "alertbox" }, "Sem peso: doses por kg e hidratação não podem ser calculadas. ", h("button", { class: "btn sm", type: "button", text: "Informar", onclick: openPatient })));
     var prev = h("div", { class: "rxlist" });
-    function drawPrev() { prev.textContent = ""; var it = hospItems(); if (!it.length) prev.appendChild(h("div", { class: "note", text: "Nada prescrito ainda." })); it.forEach(function (x) { prev.appendChild(h("div", { class: "rxitem" }, h("span", { class: "n", text: x.n + "." }), h("span", { class: "t", text: x.text }), h("span"))); }); save(); }
+    var drawPrevT = null;
+    function drawPrev() { clearTimeout(drawPrevT); drawPrevT = setTimeout(function () { prev.textContent = ""; var it = hospItems(); if (!it.length) prev.appendChild(h("div", { class: "note", text: "Nada prescrito ainda." })); it.forEach(function (x) { prev.appendChild(h("div", { class: "rxitem" }, h("span", { class: "n", text: x.n + "." }), h("span", { class: "t", text: x.text }), h("span"))); }); save(); }, 0); }
     /* dieta */
     var dSel = h("select", { class: "sel", onchange: function (e) { H.dieta = e.target.value; drawPrev(); } }, h("option", { value: "", text: "— sem dieta na prescrição —" }), HD.dietas.map(function (d) { return h("option", { value: d, text: d }); })); dSel.value = H.dieta;
     b.appendChild(h("div", { class: "box" }, h("h3", { text: "Dieta" }), h("div", { class: "grid" }, dSel, h("input", { class: "in", placeholder: "complemento (ex.: liberar após 6 h)", value: H.dietaTxt, oninput: function (e) { H.dietaTxt = e.target.value; drawPrev(); } }))));

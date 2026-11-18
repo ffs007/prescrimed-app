@@ -6,6 +6,8 @@
   "use strict";
   function el(tag, a) { var e = document.createElement(tag); a = a || {}; Object.keys(a).forEach(function (k) { var v = a[k]; if (v == null) return; if (k === "text") e.textContent = v; else if (k.slice(0, 2) === "on") e.addEventListener(k.slice(2), v); else e.setAttribute(k, v); }); for (var i = 2; i < arguments.length; i++) [].concat(arguments[i]).forEach(function (c) { if (c != null) e.append(c); }); return e; }
 
+  (function () { if (document.getElementById("procImgCss")) return; var s = document.createElement("style"); s.id = "procImgCss"; s.textContent = ".proc-fig{margin:8px 0 4px;max-width:420px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--surface)}.proc-fig svg{display:block;width:100%;height:auto}.proc-fig figcaption{font:11px var(--f-mono);color:var(--muted);padding:4px 10px;border-top:1px solid var(--line);background:var(--soft)}"; document.head.appendChild(s); })();
+
   function renderCurado() {
     var P = window.PSX_PROCEDURES || [];
     if (!P.length) return null;
@@ -21,6 +23,8 @@
         if (p.dif) tags.push("dificuldade " + p.dif + "/5");
         var inner = el("div", { style: "margin:8px 0 4px;padding-left:14px;border-left:2px solid var(--line)" });
         inner.appendChild(el("strong", { text: p.n }));
+        var img = window.PSX_PROC_IMAGES && window.PSX_PROC_IMAGES[p.id];
+        if (img) { var fig = el("figure", { class: "proc-fig" }); fig.innerHTML = img; fig.appendChild(el("figcaption", { text: "Ilustração esquemática — não substitui a técnica descrita." })); inner.appendChild(fig); }
         if (tags.length) inner.appendChild(el("div", { class: "disc", text: tags.join(" · ") }));
         p.secoes.forEach(function (s) {
           inner.appendChild(el("div", { class: "disc", style: "margin-top:6px;font-weight:700", text: s[0] }));

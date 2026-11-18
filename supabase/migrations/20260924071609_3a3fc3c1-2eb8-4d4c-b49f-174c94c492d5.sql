@@ -80,7 +80,7 @@ GRANT SELECT ON public.vw_completude_condicao TO authenticated;
 GRANT SELECT ON public.vw_completude_condicao TO service_role;
 
 DROP FUNCTION IF EXISTS public.fn_sugestoes_terapeuticas(text, text, text, jsonb);
-CREATE FUNCTION public.fn_sugestoes_terapeuticas(p_condicao text DEFAULT NULL, p_sindrome text DEFAULT NULL, p_contexto text DEFAULT NULL, p_paciente jsonb DEFAULT '{}'::jsonb)
+CREATE OR REPLACE FUNCTION public.fn_sugestoes_terapeuticas(p_condicao text DEFAULT NULL, p_sindrome text DEFAULT NULL, p_contexto text DEFAULT NULL, p_paciente jsonb DEFAULT '{}'::jsonb)
  RETURNS TABLE(vinculo_id uuid, origem text, condicao_nome text, medicamento_id uuid, medicamento_nome text, principio_ativo text, classe_terapeutica text, apresentacao text, concentracao text, via text, dose_adulto text, dose_pediatrica text, frequencia text, duracao text, papel text, prioridade integer, care_context text, populacao text, notas text, vinculo_revisado boolean, medicamento_liberado boolean, apresentacao_utilizavel boolean, dose_incompleta boolean, tipo_receita text, alto_risco boolean, evitar_gestante boolean, ajuste_renal boolean, ajuste_hepatico boolean, alertas_paciente text[], grupo integer,
    opcao_chave text, subgrupo text, linha_tratamento text, nomes_comerciais text, idade_minima text, gestacao text, lactacao text, contraindicacoes text, interacoes text, monitorizacao text, ajuste_renal_texto text, ajuste_hepatico_texto text, fonte text, flags_populacao text[], nao_farmacologico boolean)
  LANGUAGE sql STABLE SET search_path TO 'public'
