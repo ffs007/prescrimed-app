@@ -302,7 +302,7 @@
     analg_dengue: { n: "Analgésicos e antitérmicos (seguros na dengue)", d: ["dipirona", "paracetamol"] },
     aine: { n: "Anti-inflamatórios não esteroides (AINEs)", d: ["ibuprofeno", "naproxeno", "diclofenaco", "cetoprofeno", "nimesulida", "meloxicam", "piroxicam", "tenoxicam", "celecoxibe", "etoricoxibe", "aceclofenaco", "cetorolaco"] },
     opio: { n: "Opioides fracos (receita de controle especial)", d: ["tramadol", "codeina_paracetamol", "codeina"] },
-    relax: { n: "Relaxantes musculares", d: ["ciclobenzaprina", "orfenadrina_comb", "carisoprodol_comb", "tizanidina", "baclofeno"] },
+    relax: { n: "Relaxantes musculares", d: ["ciclobenzaprina", "orfenadrina_comb", "tizanidina", "baclofeno"] },
     antiesp: { n: "Antiespasmódicos", d: ["escopolamina", "escopolamina_dipirona"] },
     antiem: { n: "Antieméticos e procinéticos", d: ["ondansetrona", "bromoprida", "metoclopramida", "dimenidrinato", "domperidona"] },
     ibp: { n: "Inibidores de bomba de prótons e anti-H2", d: ["omeprazol", "pantoprazol", "esomeprazol", "lansoprazol", "rabeprazol", "famotidina"] },
