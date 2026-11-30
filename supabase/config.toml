@@ -14,6 +14,9 @@ port = 54333
 [inbucket]
 port = 54334
 
+[analytics]
+port = 54337
+
 [functions.public-document-link]
 verify_jwt = false
 
