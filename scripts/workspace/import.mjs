@@ -11,7 +11,7 @@
 import { readFileSync, writeFileSync, readdirSync, mkdirSync } from "node:fs";
 import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { carregarMotor, resolverAmbulatorial, resolverHospitalar, viaHospitalar, norm } from "./lib/engine.mjs";
+import { carregarMotor, resolverAmbulatorial, resolverHospitalar, viaHospitalar, norm, separarViaDupla, assinaturaForma, viaHospOk } from "./lib/engine.mjs";
 import { parseDose, comporPos, humanizarClasse, limpar } from "./lib/dose.mjs";
 
 const raiz = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
@@ -24,9 +24,11 @@ const FORCAR = flag("--forcar");
 const MESCLAR = flag("--mesclar");
 const SUBSTITUIR_APROVADOS = flag("--substituir-aprovados");
 const LIMITE = valor("--limite", null) ? Number(valor("--limite")) : null;
-const WS_DIR = resolve(raiz, "default-workspace/sindromes");
-const OUT_DIR = resolve(raiz, "content/condicoes");
-const REL_DIR = resolve(raiz, "reports/workspace");
+/* --src/--out: rodar contra pastas alternativas (fixture de teste, dry-run em
+   pasta temporária) sem tocar default-workspace nem content/condicoes. */
+const WS_DIR = resolve(raiz, valor("--src", "default-workspace/sindromes"));
+const OUT_DIR = resolve(raiz, valor("--out", "content/condicoes"));
+const REL_DIR = resolve(raiz, valor("--rel", "reports/workspace"));
 const HOJE = "2026-11-06";
 
 const motor = carregarMotor();
@@ -66,13 +68,18 @@ function montar(s, arquivo) {
   const semMatch = [];
   let nBase = 0, nHosp = 0, nNovo = 0, parseOk = 0, parseFalha = 0, nDup = 0;
 
-  /* V4: a mesma molecula nao pode aparecer duas vezes na mesma classe */
+  /* V4: a mesma molecula NA MESMA FORMA nao pode aparecer duas vezes na mesma
+     classe (Fatia 3). Formas diferentes são produtos distintos — salbutamol
+     spray e salbutamol para nebulização convivem na mesma classe. gotas e
+     nebulização colapsam na mesma assinatura: são o mesmo produto (frasco-gota
+     diluído) e o V4 do build recusa a mesma base duas vezes na classe. */
   const vistosClasse = new Map();
-  const jaNaClasse = (classe, chave) => {
+  const jaNaClasse = (classe, chave, txt) => {
     if (!vistosClasse.has(classe)) vistosClasse.set(classe, new Set());
     const s = vistosClasse.get(classe);
-    if (s.has(chave)) return true;
-    s.add(chave);
+    const k = chave + "|" + assinaturaForma(txt);
+    if (s.has(k)) return true;
+    s.add(k);
     return false;
   };
 
@@ -82,12 +89,38 @@ function montar(s, arquivo) {
     return lista.find((i) => normNome(i.item).includes(alvo) || normNome(agente).includes(normNome(i.item).split(" ").slice(0, 2).join(" "))) || null;
   };
 
-  for (const m of meds) {
+  /* Fatia 3: via que cruza oral ↔ IV/EV ("VO ou IV") representa dois contextos
+     de uso — receita de alta (VO) e prescrição hospitalar (IV/EV). Expande o
+     medicamento em uma variante por camada; viaOriginal preserva o texto da
+     fonte para o gate e para a curadoria. */
+  const medsCamadas = [];
+  for (const m0 of meds) {
+    const dupla = separarViaDupla(m0.via);
+    if (!dupla) { medsCamadas.push(m0); continue; }
+    medsCamadas.push({ ...m0, via: dupla.hosp, _dupla: true, _viaOriginal: m0.via });
+    medsCamadas.push({ ...m0, via: dupla.oral, _dupla: true, _viaOriginal: m0.via });
+  }
+
+  for (const m of medsCamadas) {
     const agente = limpar(m.agente || m.nome || "");
+    /* apresentação da fonte × via da prescrição: se contradizem, a ap descreve
+       OUTRO produto e não entra no item (viria V11 no build) */
+    const apCompat = (apFonte) => {
+      const ap = limpar(apFonte || "");
+      if (!ap) return "";
+      const oralNaAp = /\b(comprimidos?|c[áa]psulas?|dr[áa]geas?|pastilhas?|suposit[óo]rios?)\b/i.test(ap);
+      const injNaAp = /\b(ampolas?|injet[áa]veis?|seringas?|frasco-ampola)\b/i.test(ap);
+      const viaInj = /\b(im|iv|ev|sc|intramuscular|intravenosa?|subcut[aâ]nea?|intra[oó]ssea?)\b/i.test((m.via || "") + " " + pos);
+      const viaOral = /\b(vo|oral)\b/i.test((m.via || "") + " " + pos);
+      if (oralNaAp && viaInj) return "";
+      if (injNaAp && viaOral) return "";
+      return ap;
+    };
     if (!agente) continue;
     const doseTxt = [m.dose, m.frequencia, m.duracao, m.dose_maxima ? "max. " + m.dose_maxima : ""].filter(Boolean).join("; ");
     const dose = parseDose(doseTxt);
-    if (dose.status === "ok") parseOk++; else parseFalha++;
+    /* via dupla duplica o medicamento em duas camadas: conta o parse uma vez só */
+    if (!m._dupla || m.via === "IV") { if (dose.status === "ok") parseOk++; else parseFalha++; }
     const ped = pedPop?.ajuste || dose.ped || null;
     const rx = casaReceita(agente, receitaAmb) || casaReceita(agente, receitaHosp);
 
@@ -105,22 +138,30 @@ function montar(s, arquivo) {
     const hosp = viaHospitalar(m.via);
 
     if (hosp) {
-      const hit = resolverHospitalar(motor, agente);
+      let hit = resolverHospitalar(motor, agente);
+      /* via dupla: a variante hospitalar exige apresentação injetável na base —
+         cápsula/comprimido hosp não recebe "Via IV" (cai para "novo"). */
+      if (hit && m._dupla && !viaHospOk(hit.bruto)) {
+        semMatch.push({ agente: agente + " [via dupla sem apresentação IV no motor]", classe: m.classe, via: m.via });
+        hit = null;
+      }
       let item;
-      if (hit && jaNaClasse(classeNome, hit.id)) { nDup++; continue; }
+      if (hit && jaNaClasse(classeNome, hit.id, agente)) { nDup++; continue; }
       if (hit) { nHosp++; item = { linha, hosp: hit.id, motivo, nota, dose }; }
       else {
         nNovo++; semMatch.push({ agente, classe: m.classe, via: m.via });
         let id = slug(agente); while (usadosNovo.has("h_" + id)) id += "_2"; usadosNovo.add("h_" + id);
-        item = { linha, novo: { id, n: agente.charAt(0).toUpperCase() + agente.slice(1), ap: limpar(m.apresentacoes?.[0] || ""), via: limpar(m.via || "IV"), pos }, motivo, nota, dose };
+        item = { linha, novo: { id, n: agente.charAt(0).toUpperCase() + agente.slice(1), ap: apCompat(m.apresentacoes?.[0]), via: limpar(m.via || "IV"), pos }, motivo, nota, dose };
       }
+      item.origemAgente = agente;
+      if (m._dupla) { item.viaDupla = true; item.viaOriginal = limpar(m._viaOriginal); }
       if (!classesHosp.has(classeNome)) classesHosp.set(classeNome, []);
       classesHosp.get(classeNome).push(item);
       continue;
     }
 
     const hit = resolverAmbulatorial(motor, agente);
-    if (hit && jaNaClasse(classeNome, hit.id)) { nDup++; continue; }
+    if (hit && jaNaClasse(classeNome, hit.id, agente)) { nDup++; continue; }
     if (hit) { nBase++; }
     else { nNovo++; semMatch.push({ agente, classe: m.classe, via: m.via }); }
 
@@ -130,9 +171,11 @@ function montar(s, arquivo) {
       if (ped) item.ped = ped;
     } else {
       let id = slug(agente); while (usadosNovo.has(id)) id += "_2"; usadosNovo.add(id);
-      item = { linha, novo: { id, n: agente.charAt(0).toUpperCase() + agente.slice(1), ap: limpar(m.apresentacoes?.[0] || ""), q: "", pos }, motivo, nota, dose };
+      item = { linha, novo: { id, n: agente.charAt(0).toUpperCase() + agente.slice(1), ap: apCompat(m.apresentacoes?.[0]), q: "", pos }, motivo, nota, dose };
       if (ped) item.ped = ped;
     }
+    item.origemAgente = agente;
+    if (m._dupla) { item.viaDupla = true; item.viaOriginal = limpar(m._viaOriginal); }
     if (!classesAmb.has(classeNome)) classesAmb.set(classeNome, []);
     classesAmb.get(classeNome).push(item);
   }

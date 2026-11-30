@@ -4,16 +4,26 @@
 // Regras do gate: ver content/MODELO.md. Uso:
 //   node scripts/content/build.mjs            → só aprovados
 //   node scripts/content/build.mjs --rascunho → inclui rascunhos (com aviso no console)
+//   node scripts/content/build.mjs --cond DIR --check → valida pasta alternativa
+//     (fixture/dry-run; exige --check: pasta alternativa NUNCA grava curated-data.js)
 import { readFileSync, writeFileSync, mkdirSync, readdirSync } from "node:fs";
 import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import vm from "node:vm";
+import { conflitoForma, identidadeOk, core } from "../workspace/lib/engine.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
 const includeDrafts = process.argv.includes("--rascunho");
 // --check: valida sem gravar nada · --revisao: grava só reports/curadoria/REVISAO-GATE.{json,csv}
 const checkOnly = process.argv.includes("--check");
 const reviewMode = process.argv.includes("--revisao");
+const valorFlag = (f) => { const i = process.argv.indexOf(f); return i >= 0 ? process.argv[i + 1] : null; };
+const condOverride = valorFlag("--cond");
+if (condOverride && !checkOnly) {
+  console.error("--cond exige --check: pasta alternativa (fixture/dry-run) nunca grava curated-data.js.");
+  process.exit(2);
+}
+const condDir = condOverride ? resolve(root, condOverride) : resolve(root, "content/condicoes");
 
 /* ---- V11: via/forma da apresentação × via implícita na posologia ---- */
 const VIA_AP = [
@@ -91,7 +101,6 @@ const err = (c, m) => errors.push(`[${c}] ${m}`);
 const warn = (c, m) => warns.push(`[${c}] ${m}`);
 
 /* ---- lê condições ---- */
-const condDir = resolve(root, "content/condicoes");
 const files = readdirSync(condDir).filter(f => f.endsWith(".json"));
 const conds = files.map(f => JSON.parse(readFileSync(resolve(condDir, f), "utf8")));
 
@@ -134,6 +143,36 @@ function checarVia(c, d, aps) {
   }
 }
 
+/* ---- V14: identidade fármaco × forma farmacêutica (auditoria 2026-11-30) ----
+   O que o item PRESCRIBE (pos + dose.texto) declara forma/rota (pomada, colírio,
+   nebulização, inalatória, intralesional, dispositivo intrauterino, via oral…).
+   A droga-base referenciada precisa declarar compatível: troca silenciosa de
+   forma/princípio é erro bloqueante. motivo/nota ficam FORA: são comentário, e
+   menções comparativas legítimas ("o DIU de cobre é mais eficaz", "quando a
+   pomada não está disponível") não são prescrição. */
+function textoItem(it) {
+  return semTransicao([it.pos, it.dose && it.dose.texto].filter(Boolean).join(" · "));
+}
+function v14(cond, it, droga, kind, ref) {
+  if (!droga) return;
+  const txt = textoItem(it);
+  const confl = conflitoForma(txt, droga);
+  if (confl) {
+    err(cond, `V14: ${kind} "${ref}" → droga_base "${droga.n}": ${confl} | posologia do item: "${txt.slice(0, 90)}"`);
+    REVISAO.push({ cond, regra: "V14", id: ref, droga: droga.n, detalhe: confl });
+  }
+  /* Fatia 3: identidade de molécula via proveniência (origemAgente gravado pelo
+     import). Todas as palavras significativas do agente-fonte precisam existir
+     na identidade da base — mata "amoxicilina-clavulanato → amoxicilina" no gate. */
+  if (it.origemAgente) {
+    const idf = identidadeOk(it.origemAgente, droga);
+    if (idf) {
+      err(cond, `V14: ${kind} "${ref}" → droga_base "${droga.n}": ${idf} | origemAgente: "${it.origemAgente}"`);
+      REVISAO.push({ cond, regra: "V14", id: ref, droga: droga.n, detalhe: "identidade: " + idf });
+    }
+  }
+}
+
 for (const c of conds) {
   const id = c.id;
   if (IDS_VISTOS.has(id)) err(id, `V10: id de protocolo duplicado (já declarado em ${IDS_VISTOS.get(id)}) — uma condição = um arquivo`);
@@ -151,6 +190,8 @@ for (const c of conds) {
   if (!anyPed) warn(id, "V8: nenhum item com pediatria");
 
   const clsKeys = [], hospKeys = [];
+  /* V15: proveniência por camada (Fatia 3) — { c: core do agente, dual: viaDupla } */
+  const ambOrigem = [], hospOrigem = [];
 
   /* ---- ambulatorial ---- */
   for (const [i, k] of (c.ambulatorial?.classes || []).entries()) {
@@ -162,6 +203,7 @@ for (const c of conds) {
     if (!firstLine && !k.semPreset) err(id, `V1: classe "${k.nome}" sem item linha:1`);
 
     for (const it of ordered) {
+      if (it.novo || it.base) ambOrigem.push({ c: core(it.origemAgente || (it.novo && it.novo.n) || (D.drugs[it.base] || {}).n || ""), dual: !!it.viaDupla });
       let drug = null;
       if (it.novo) {                       // item novo declarado inline
         drug = { id: `cur_${id}__${it.novo.id}`, n: it.novo.n, a: [{ ap: it.novo.ap || "", q: it.novo.q || "", pos: [{ t: it.novo.pos }] }], nota: [it.motivo, it.novo.nota, it.ped ? `Pediatria: ${it.ped}` : ""].filter(Boolean).join(" · "), origem: "curado" };
@@ -176,6 +218,7 @@ for (const c of conds) {
         const b = D.drugs[it.base];
         if (!b) { err(id, `V3: base inexistente "${it.base}"`); continue; }
         if (BANNED_RE.some(re => re.test(b.n))) { err(id, `V2: droga banida "${b.n}"`); continue; }
+        v14(id, it, b, "base", it.base);
         if (seen.has(it.base)) { err(id, `V4: molécula duplicada na classe (${b.n})`); continue; }
         seen.add(it.base);
         BASE_USE[it.base] = (BASE_USE[it.base] || 0) + 1;
@@ -206,6 +249,7 @@ for (const c of conds) {
     const key = `curh_${id}__c${i + 1}`;
     const ids = [];
     for (const it of (k.itens || [])) {
+      if (it.novo || it.hosp) hospOrigem.push({ c: core(it.origemAgente || (it.novo && it.novo.n) || (H.drugs[it.hosp] || {}).n || ""), dual: !!it.viaDupla });
       if (it.novo) {                       // droga hospitalar NOVA (não cadastrada no HOSP_DB)
         const d = { id: `curh_${id}__${it.novo.id}`, n: it.novo.n, a: [it.novo.pos || "Conforme protocolo"].filter(Boolean), ap: it.novo.ap || "", via: it.novo.via || "EV", nota: [it.motivo, it.ped ? `Pediatria: ${it.ped}` : ""].filter(Boolean).join(" · "), origem: "curado" };
         if (it.dose || it.novo.dose) d.dose = it.dose || it.novo.dose;
@@ -219,6 +263,7 @@ for (const c of conds) {
       else {
         const nat = H.drugs[it.hosp];
         if (BANNED_RE.some(re => re.test(nat.n))) { err(id, `V2: droga banida (hosp) "${nat.n}"`); continue; }
+        v14(id, it, nat, "hosp", it.hosp);
         if (it.pos || it.motivo || it.nota || it.dose) {
           /* variante da condição: posologia DA síndrome primeiro (pos explícita ou
              dose.texto do import estruturado), opções nativas do cadastro depois. */
@@ -243,6 +288,22 @@ for (const c of conds) {
     if (ids.length) { out.hospClasses.push({ key, nome: k.nome, d: ids }); hospKeys.push(key); }
   }
   if (hospKeys.length) out.hospMap[id] = hospKeys;
+
+  /* ---- V15: via dupla precisa existir nas DUAS camadas (Fatia 3) ----
+     Todo item marcado viaDupla pelo import (variante hospitalar IV + variante
+     ambulatorial VO do mesmo medicamento-fonte) exige a contraparte na outra
+     camada: a molécula não pode ter desaparecido nem da receita de alta nem da
+     prescrição hospitalar. Content antigo não tem viaDupla → gate silencioso
+     até o reimport (Fatia 4). */
+  const camadaTem = (lista, c) => lista.some((x) => x.c && x.c === c);
+  for (const x of ambOrigem) if (x.dual && x.c && !camadaTem(hospOrigem, x.c)) {
+    err(id, `V15: via dupla "${x.c}" presente só na camada ambulatorial — contraparte hospitalar ausente`);
+    REVISAO.push({ cond: id, regra: "V15", id: "", droga: x.c, detalhe: "via dupla só na camada ambulatorial" });
+  }
+  for (const x of hospOrigem) if (x.dual && x.c && !camadaTem(ambOrigem, x.c)) {
+    err(id, `V15: via dupla "${x.c}" presente só na camada hospitalar — contraparte ambulatorial (receita de alta) ausente`);
+    REVISAO.push({ cond: id, regra: "V15", id: "", droga: x.c, detalhe: "via dupla só na camada hospitalar" });
+  }
 
   /* ---- protocolo substituto ---- */
   const proto = {

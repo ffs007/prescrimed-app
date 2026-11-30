@@ -14,6 +14,7 @@
     "curadoria:loop": "node scripts/curadoria-loop.mjs",
     "curadoria:loop:self-test": "node scripts/curadoria-loop.mjs self-test",
     "test": "vitest run",
+    "test:pipeline": "node --test scripts/workspace/lib/*.test.mjs",
     "test:watch": "vitest"
   },
   "dependencies": {

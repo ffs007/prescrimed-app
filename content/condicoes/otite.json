@@ -1,130 +1,130 @@
 {
-  "id": "oma",
-  "nome": "Otite média aguda",
-  "cat": "Respiratório",
-  "alias": "dor de ouvido otite tm perfurada secrecao no ouvido ear pain otalgia",
-  "cid": [
-    [
-      "H660",
-      "Otite média aguda"
-    ]
+ "id": "oma",
+ "nome": "Otite média aguda",
+ "cat": "Respiratório",
+ "alias": "dor de ouvido otite tm perfurada secrecao no ouvido ear pain otalgia",
+ "cid": [
+  [
+   "H660",
+   "Otite média aguda"
+  ]
+ ],
+ "status": "aprovado",
+ "meta": {
+  "redigido": "ZCode",
+  "revisao": "Dr. Felipe — APROVADO em 2026-11-06",
+  "data": "2026-11-04",
+  "fontes": [
+   "AAP — AOM 2013; SBP — OMA"
   ],
-  "status": "aprovado",
-  "meta": {
-    "redigido": "ZCode",
-    "revisao": "Dr. Felipe — APROVADO em 2026-11-06",
-    "data": "2026-11-04",
-    "fontes": [
-      "AAP — AOM 2013; SBP — OMA"
-    ],
-    "assinatura": {
-      "nome": "Dr. Felipe",
-      "crm": "CRM-DF 34266 · CRM-GO 28469",
-      "data": "2026-11-06",
-      "escopo": "aprovação registrada em chat"
-    }
-  },
-  "alerta": "Diagnóstico: TM bulosa/hiperemiada com efusão + início agudo de otalgia (criança: irritabilidade, puxando o ouvido, choro noturno, febre). Otorreia (perfuração) NÃO muda o tratamento. Espectativa vigilante válida (> 2 anos, quadro leve, com retorno garantido em 48–72 h): analgesia + observação. ATB imediato: < 2 anos, bilateral, otorreia, quadra moderado-grave, sem condições de retorno. Durma: não há evidência para descongestionantes/antialérgicos mudarem o curso. Mastoidite (dor retroauricular, orelha abaulada) = complicação: EV + ORL.",
-  "redFlags": [
-    "Dor/inchaço retroauricular com orelha proeminente — mastoidite: ATB EV e ORL imediato",
-    "Paralisia facial / vertigem / nistagmo — complicações intratemporais: imagem",
-    "Otorreia com febre alta persistente > 48–72 h do ATB — falha: reavaliar (trocar ATB, cultura)",
-    "Lactente < 3 meses com febre — não é 'só otite': estudo completo",
-    "Otite recorrente (≥ 3 em 6 meses / 4 em 1 ano) — encaminhar ORL (tubos, adenoidectomia)",
-    "Imunossuprimido/diabético com dor intensa — otite externa necrosante suspeita: ORL"
-  ],
-  "naoUsar": [
-    "Antibiótico em todos os casos leves > 2 anos (espera vigilante é conduta)",
-    "Descongestionante/antialérgico como 'tratamento'",
-    "Gotas otológicas com corticoide se TM perfurada (exceto prescritas pelo ORL)",
-    "Amoxicilina em dose subterapêutica (usar dose alta se necessário)"
-  ],
-  "ambulatorial": {
-    "classes": [
-      {
-        "nome": "Antibiótico (quando indicado)",
-        "itens": [
-          {
-            "linha": 1,
-            "base": "amoxicilina",
-            "pos": "80–90 mg/kg/dia (criança; adulto 875 mg 12/12h) VO dividido em 2–3 tomadas por 10 dias (5 dias se > 6 anos e quadro leve)",
-            "ped": "80–90 mg/kg/dia — dose ALTA padrão",
-            "motivo": "1ª linha universal"
-          },
-          {
-            "base": "amoxclav",
-            "pos": "90 mg/kg/dia (amox) VO dividido 12/12 h por 10 dias — se usou amoxicilina nos últimos 30 dias, conjuntivite-otite ou falha em 48–72 h",
-            "ped": "Idem por peso",
-            "motivo": "Falha/uso recente de amox"
-          },
-          {
-            "base": "cefalexina",
-            "pos": "50 mg/kg/dia VO dividido 6/6 h por 10 dias — alergia leve à penicilina",
-            "ped": "Idem",
-            "motivo": "Alergia não grave"
-          },
-          {
-            "base": "azitromicina",
-            "pos": "10 mg/kg/dia VO 1x/dia por 3 dias (1º dia), depois 5 mg/kg por 2 dias — alergia verdadeira à penicilina (eficácia menor)",
-            "ped": "Idem por peso",
-            "motivo": "Alergia grave"
-          },
-          {
-            "base": "claritromicina",
-            "pos": "15 mg/kg/dia VO dividido 12/12 h por 10 dias",
-            "ped": "Idem",
-            "motivo": "Alternativa"
-          }
-        ]
-      },
-      {
-        "nome": "Analgésico (sempre)",
-        "itens": [
-          {
-            "linha": 1,
-            "base": "dipirona",
-            "pos": "10–15 mg/kg/dose VO a cada 6 h (adulto 1 g 6/6h; máx 4 doses/dia) — base do tratamento",
-            "ped": "10–15 mg/kg 6/6 h",
-            "motivo": "Analgesia é o que alivia a noite da família"
-          },
-          {
-            "base": "paracetamol",
-            "pos": "10–15 mg/kg/dose 6/6 h (adulto 1 g)",
-            "ped": "Idem",
-            "motivo": "Alternativa"
-          },
-          {
-            "base": "ibuprofeno",
-            "pos": "5–10 mg/kg/dose 8/8 h com alimento (> 6 meses) por até 3 dias",
-            "ped": "Idem",
-            "motivo": "Associação permitida, potência"
-          }
-        ]
-      },
-      {
-        "nome": "Orientações",
-        "itens": [
-          {
-            "linha": 1,
-            "novo": {
-              "id": "orient1",
-              "n": "Espera vigilante e retorno",
-              "ap": "",
-              "pos": "Se foi combinado esperar 48–72 h sem antibiótico: retorno SE piorar ou não melhorar. Com ATB: melhorar em 48–72 h; se não, VOLTAR (trocar esquema). NÃO colocar cotonete/objeto no ouvido; se houver secreção, limpar por fora; se perfurada, evitar entrar água (algodão com vaselina no banho)."
-            },
-            "motivo": "Falta de resposta muda conduta"
-          },
-          {
-            "novo": {
-              "id": "orient2",
-              "n": "Prevenção",
-              "ap": "",
-              "pos": "Amamentação, não fumar dentro de casa, vacinas em dia (pneumo 10/13, influenza), não deitar mamando com mamadeira. Otite de repetição (3 em 6 meses / 4 no ano): Otorrino — avaliar tubos de ventilação."
-            },
-            "motivo": "Recorrência"
-          }
-        ]
-      }
-    ]
+  "assinatura": {
+   "nome": "Dr. Felipe",
+   "crm": "CRM-DF 34266 · CRM-GO 28469",
+   "data": "2026-11-06",
+   "escopo": "aprovação registrada em chat"
   }
+ },
+ "alerta": "Diagnóstico: TM bulosa/hiperemiada com efusão + início agudo de otalgia (criança: irritabilidade, puxando o ouvido, choro noturno, febre). Otorreia (perfuração) NÃO muda o tratamento. Espectativa vigilante válida (> 2 anos, quadro leve, com retorno garantido em 48–72 h): analgesia + observação. ATB imediato: < 2 anos, bilateral, otorreia, quadra moderado-grave, sem condições de retorno. Durma: não há evidência para descongestionantes/antialérgicos mudarem o curso. Mastoidite (dor retroauricular, orelha abaulada) = complicação: EV + ORL.",
+ "redFlags": [
+  "Dor/inchaço retroauricular com orelha proeminente — mastoidite: ATB EV e ORL imediato",
+  "Paralisia facial / vertigem / nistagmo — complicações intratemporais: imagem",
+  "Otorreia com febre alta persistente > 48–72 h do ATB — falha: reavaliar (trocar ATB, cultura)",
+  "Lactente < 3 meses com febre — não é 'só otite': estudo completo",
+  "Otite recorrente (≥ 3 em 6 meses / 4 em 1 ano) — encaminhar ORL (tubos, adenoidectomia)",
+  "Imunossuprimido/diabético com dor intensa — otite externa necrosante suspeita: ORL"
+ ],
+ "naoUsar": [
+  "Antibiótico em todos os casos leves > 2 anos (espera vigilante é conduta)",
+  "Descongestionante/antialérgico como 'tratamento'",
+  "Gotas otológicas com corticoide se TM perfurada (exceto prescritas pelo ORL)",
+  "Amoxicilina em dose subterapêutica (usar dose alta se necessário)"
+ ],
+ "ambulatorial": {
+  "classes": [
+   {
+    "nome": "Antibiótico (quando indicado)",
+    "itens": [
+     {
+      "linha": 1,
+      "base": "amoxicilina",
+      "pos": "80–90 mg/kg/dia (criança; adulto 875 mg 12/12h) VO dividido em 2–3 tomadas por 10 dias (5 dias se > 6 anos e quadro leve)",
+      "ped": "80–90 mg/kg/dia — dose ALTA padrão",
+      "motivo": "1ª linha universal"
+     },
+     {
+      "base": "amoxclav",
+      "pos": "90 mg/kg/dia (amox) VO dividido 12/12 h por 10 dias — se usou amoxicilina nos últimos 30 dias, conjuntivite-otite ou falha em 48–72 h",
+      "ped": "Idem por peso",
+      "motivo": "Falha/uso recente de amox"
+     },
+     {
+      "base": "cefalexina",
+      "pos": "50 mg/kg/dia VO dividido 6/6 h por 10 dias — alergia leve à penicilina",
+      "ped": "Idem",
+      "motivo": "Alergia não grave"
+     },
+     {
+      "base": "azitromicina",
+      "pos": "10 mg/kg/dia VO 1x/dia por 3 dias (1º dia), depois 5 mg/kg por 2 dias — alergia verdadeira à penicilina (eficácia menor)",
+      "ped": "Idem por peso",
+      "motivo": "Alergia grave"
+     },
+     {
+      "base": "claritromicina",
+      "pos": "15 mg/kg/dia VO dividido 12/12 h por 10 dias",
+      "ped": "Idem",
+      "motivo": "Alternativa"
+     }
+    ]
+   },
+   {
+    "nome": "Analgésico (sempre)",
+    "itens": [
+     {
+      "linha": 1,
+      "base": "dipirona",
+      "pos": "10–15 mg/kg/dose VO a cada 6 h (adulto 1 g 6/6h; máx 4 doses/dia) — base do tratamento",
+      "ped": "10–15 mg/kg 6/6 h",
+      "motivo": "Analgesia é o que alivia a noite da família"
+     },
+     {
+      "base": "paracetamol",
+      "pos": "10–15 mg/kg/dose 6/6 h (adulto 1 g)",
+      "ped": "Idem",
+      "motivo": "Alternativa"
+     },
+     {
+      "base": "ibuprofeno",
+      "pos": "5–10 mg/kg/dose 8/8 h com alimento (> 6 meses) por até 3 dias",
+      "ped": "Idem",
+      "motivo": "Associação permitida, potência"
+     }
+    ]
+   },
+   {
+    "nome": "Orientações",
+    "itens": [
+     {
+      "linha": 1,
+      "novo": {
+       "id": "orient1",
+       "n": "Espera vigilante e retorno",
+       "ap": "",
+       "pos": "Se foi combinado esperar 48–72 h sem antibiótico: retorno SE piorar ou não melhorar. Com ATB: melhorar em 48–72 h; se não, VOLTAR (trocar esquema). NÃO colocar cotonete/objeto no ouvido; se houver secreção, limpar por fora; se perfurada, evitar entrar água (algodão com vaselina no banho)."
+      },
+      "motivo": "Falta de resposta muda conduta"
+     },
+     {
+      "novo": {
+       "id": "orient2",
+       "n": "Prevenção",
+       "ap": "",
+       "pos": "Amamentação, não fumar dentro de casa, vacinas em dia (pneumo 10/13, influenza), não deitar mamando com mamadeira. Otite de repetição (3 em 6 meses / 4 no ano): Otorrino — avaliar tubos de ventilação."
+      },
+      "motivo": "Recorrência"
+     }
+    ]
+   }
+  ]
+ }
 }
