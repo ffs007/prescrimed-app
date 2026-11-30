@@ -103,6 +103,19 @@ function montar(s, arquivo) {
 
   for (const m of medsCamadas) {
     const agente = limpar(m.agente || m.nome || "");
+    /* apresentação da fonte × via da prescrição: se contradizem, a ap descreve
+       OUTRO produto e não entra no item (viria V11 no build) */
+    const apCompat = (apFonte) => {
+      const ap = limpar(apFonte || "");
+      if (!ap) return "";
+      const oralNaAp = /\b(comprimidos?|c[áa]psulas?|dr[áa]geas?|pastilhas?|suposit[óo]rios?)\b/i.test(ap);
+      const injNaAp = /\b(ampolas?|injet[áa]veis?|seringas?|frasco-ampola)\b/i.test(ap);
+      const viaInj = /\b(im|iv|ev|sc|intramuscular|intravenosa?|subcut[aâ]nea?|intra[oó]ssea?)\b/i.test((m.via || "") + " " + pos);
+      const viaOral = /\b(vo|oral)\b/i.test((m.via || "") + " " + pos);
+      if (oralNaAp && viaInj) return "";
+      if (injNaAp && viaOral) return "";
+      return ap;
+    };
     if (!agente) continue;
     const doseTxt = [m.dose, m.frequencia, m.duracao, m.dose_maxima ? "max. " + m.dose_maxima : ""].filter(Boolean).join("; ");
     const dose = parseDose(doseTxt);
@@ -138,10 +151,7 @@ function montar(s, arquivo) {
       else {
         nNovo++; semMatch.push({ agente, classe: m.classe, via: m.via });
         let id = slug(agente); while (usadosNovo.has("h_" + id)) id += "_2"; usadosNovo.add("h_" + id);
-        /* via dupla sem base IV: a apresentação declarada na fonte descreve o
-           produto ORAL — não herdar no item hospitalar (evita V11 ap×via) */
-        const ap = m._dupla ? "" : limpar(m.apresentacoes?.[0] || "");
-        item = { linha, novo: { id, n: agente.charAt(0).toUpperCase() + agente.slice(1), ap, via: limpar(m.via || "IV"), pos }, motivo, nota, dose };
+        item = { linha, novo: { id, n: agente.charAt(0).toUpperCase() + agente.slice(1), ap: apCompat(m.apresentacoes?.[0]), via: limpar(m.via || "IV"), pos }, motivo, nota, dose };
       }
       item.origemAgente = agente;
       if (m._dupla) { item.viaDupla = true; item.viaOriginal = limpar(m._viaOriginal); }
@@ -161,7 +171,7 @@ function montar(s, arquivo) {
       if (ped) item.ped = ped;
     } else {
       let id = slug(agente); while (usadosNovo.has(id)) id += "_2"; usadosNovo.add(id);
-      item = { linha, novo: { id, n: agente.charAt(0).toUpperCase() + agente.slice(1), ap: limpar(m.apresentacoes?.[0] || ""), q: "", pos }, motivo, nota, dose };
+      item = { linha, novo: { id, n: agente.charAt(0).toUpperCase() + agente.slice(1), ap: apCompat(m.apresentacoes?.[0]), q: "", pos }, motivo, nota, dose };
       if (ped) item.ped = ped;
     }
     item.origemAgente = agente;

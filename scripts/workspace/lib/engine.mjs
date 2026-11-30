@@ -91,10 +91,14 @@ const FORMAS = [
   ["forma", "sublingual",    /sublingual/i],
   /* gotas/jato por último (spray_nasal vence quando há "spray nasal") e com
      guarda anti-dosagem: "instilar 2 gotas" / "2 jatos" contam dose, não forma. */
-  ["forma", "gotas",         /\b(?<!\/)(?<![\d.,]\s)gotas?\b/i],
+  /* "gotas" só no PLURAL: a forma é sempre "gotas" (nome de produto) ou precedida
+     de número; a DOENÇA "gota" ("evidência boa na gota") não é apresentação. */
+  ["forma", "gotas",         /\b(?<!\/)(?<![\d.,]\s)gotas\b/i],
   /* "spray" só é jato quando NÃO é "spray nasal"; "por jato(s)" e "mcg/jato"
      são contagem de dose, não forma — igual aos dígitos ("2 jatos"). */
   ["forma", "jato",          /\b(?<!\/)(?<![\d.,]\s)(?:spray(?!\s*nasal)|aeross?ol|(?<!por\s)jatos?)\b/i],
+  /* uso retal é administração distinta de comprimido (diazepam retal ≠ comp.) */
+  ["forma", "retal",         /\bretal\b/i],
   /* oral sólido DECLARA forma: sem isto, um comprimido da base "aceita" posologia
      de colírio/pomada em silêncio (V11 do build pegava — tarde demais) */
   ["forma", "oral_solido",   /\b(comprimidos?|c[áa]psulas?|dr[aá]geas?|pastilhas?)\b/i],
@@ -198,6 +202,7 @@ const SAL = new Set([
   "sodica", "sodico", "potassica", "potassico", "potassio", "cloridrato", "hcl",
   "maleato", "succinato", "hemissuccinato", "bitartato", "mesilato", "besilato",
   "fumarato", "acetato", "estearato", "xinafoato", "dihidratada", "anidra",
+  "sulfato", "brometo", "trometamol", "fosfato", "dissodico",
 ]);
 export function identidadeOk(agenteTxt, bruto) {
   if (!bruto) return null;
@@ -232,7 +237,8 @@ const NAO_DROGA = new Set([
   "bisnagas", "seringa", "seringas", "infusao", "oral", "sodica", "sodico",
   "potassica", "potassico", "potassio", "cloridrato", "maleato", "succinato",
   "hemissuccinato", "bitartato", "mesilato", "besilato", "fumarato", "acetato",
-  "estearato", "xinafoato", "dihidratada", "anidra", "sulfato", "brometo", "trometamol",
+  "estearato", "xinafoato", "dihidratada", "anidra", "sulfato", "brometo",
+  "trometamol", "fosfato", "dissodico",
 ]);
 const tokensDroga = (k) => k.split(" ").filter((t) => t.length >= 4 && !RUIDO.has(t) && !NAO_DROGA.has(t));
 
