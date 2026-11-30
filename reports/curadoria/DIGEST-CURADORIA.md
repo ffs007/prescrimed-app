@@ -1,6 +1,6 @@
 # DIGEST DE CURADORIA — para assinatura do Dr. Felipe
 
-_Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
+_Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 ## Abdome Agudo (`leg_2009`) — status: **aprovado**
 **Fontes:** WSES guidelines — apendicite e abdome agudo · ATLS 10ª ed. — avaliação abdominal · Toronto/ACS — dor abdominal aguda não traumática · UpToDate: Evaluation of acute abdomen in adults
@@ -29,7 +29,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - Simeticona — 40–75 mg VO após refeições se distensão/gases · _Ped: 20–40 mg por dose_ · _(Distensão gasosa residual)_
 
 **Opioide se dor refratária (uso curto)**
-- **[1ª linha]** Tramadol — 50 a 100 mg VO a cada 8h, no máximo 3 dias; reduzir dose em idoso/insuficiente renal · _Ped: ≥12 anos: 1–2 mg/kg/dose (máx 100 mg) a cada 8h_ · _(Dor moderada-grave na alta quando cirúrgico foi excluído)_
+- **[1ª linha]** Tramadol (comprimido) — 50 a 100 mg VO a cada 8h, no máximo 3 dias; reduzir dose em idoso/insuficiente renal · _Ped: ≥12 anos: 1–2 mg/kg/dose (máx 100 mg) a cada 8h_ · _(Dor moderada-grave na alta quando cirúrgico foi excluído)_
 
 **Antiemético**
 - **[1ª linha]** Metoclopramida — 10 mg VO a cada 8h se vômito (evitar se suspeita de obstrução — usar só na alta com causa definida) · _Ped: 0,1–0,15 mg/kg/dose (máx 10 mg) a cada 8h_ · _(Vômitos na alta com causa definida)_
@@ -330,12 +330,12 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - **[1ª linha]** Cefalexina — 500 mg VO a cada 6 h por 5–7 dias (comida não atrapalha) · _Ped: 25–50 mg/kg/dia dividido 6/6 h_ · _(Cefalosporina 1ª geração: alvo correto)_
 - Amoxicilina + clavulanato de potássio — 875/125 mg VO a cada 12 h por 5–7 dias — se comorbidade/diabetes/recorrência (cobre estafilococo adicional) · _Ped: 20–40 mg/kg/dia (amox) 8/8 h_ · _(Espectro ampliado)_
 - Cefadroxila — 1 g VO a cada 12 h por 5–7 dias · _Ped: 15 mg/kg/dose 12/12 h_ · _(1ª geração 12/12 h)_
-- Clindamicina — 300 mg VO a cada 6 h por 5–7 dias — alergia a penicilina · _Ped: 10–20 mg/kg/dia dividido 8/8 h_ · _(Alergia penicilina)_
+- Clindamicina (cápsula) — 300 mg VO a cada 6 h por 5–7 dias — alergia a penicilina · _Ped: 10–20 mg/kg/dia dividido 8/8 h_ · _(Alergia penicilina)_
 - Azitromicina — 500 mg VO 1x/dia por 3–5 dias — alternativa rara em alergia múltipla · _(Alternativa limitada)_
 
 **Antibiótico — purulenta (após drenagem, se indicado)**
 - **[1ª linha]** Amoxicilina + clavulanato de potássio — 875/125 mg VO a cada 12 h por 7 dias se abscesso associado/GRANDE/múltiplo · _(Purulenta com fatores)_
-- Clindamicina — 300 mg VO 6/6 h por 7 dias — cobertura CA-MRSA oral de escolha entre os disponíveis · _(Cobertura MRSA oral)_
+- Clindamicina (cápsula) — 300 mg VO 6/6 h por 7 dias — cobertura CA-MRSA oral de escolha entre os disponíveis · _(Cobertura MRSA oral)_
 - Ciprofloxacino — 500 mg VO 12/12 h por 7 dias + agente anaeróbio se mordedura (ver protocolo) · _(Contextos específicos)_
 
 **Antibiótico — ALWAYS SMZ-TMP com duração CORRETA (nunca 3 dias)** _(sem preset)_
@@ -549,7 +549,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - Butilbrometo de escopolamina — 10 mg VO 8/8 h se espasmo associado · _(Adjuvante espasmolítico)_
 
 **Dor refratária**
-- **[1ª linha]** Tramadol — 50–100 mg VO 8/8 h por até 3 dias se falha do AINE · _(Resgate)_
+- **[1ª linha]** Tramadol (comprimido) — 50–100 mg VO 8/8 h por até 3 dias se falha do AINE · _(Resgate)_
 - Codeína + paracetamol — 1 comprimido 6/6 h por até 3 dias · _(Alternativa de resgate)_
 
 **Orientações**
@@ -583,15 +583,15 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 
 **Antibiotico topico**
 - **[1ª linha]** Tobramicina (colírio) — 1 gota · ocular · 4/4 h enquanto acordado · 5 a 7 dias · máx: 1 gota 6x/dia · _(conjuntivite bacteriana presumida com secreção purulenta)_
-- Ciprofloxacino — 1 gota · ocular · 4/4 h nos primeiros 2 dias, depois 4x/dia · 5 a 7 dias na conjuntivite; na ceratite, conforme a oftalmologia · máx: 1 gota de 2/2 h · _(conjuntivite bacteriana com falha da tobramicina, alergia a aminoglicosídeo ou suspeita de ceratite por lente de contato)_
+- Ciprofloxacino (colírio) — 1 gota · ocular · 4/4 h nos primeiros 2 dias, depois 4x/dia · 5 a 7 dias na conjuntivite; na ceratite, conforme a oftalmologia · máx: 1 gota de 2/2 h · _(conjuntivite bacteriana com falha da tobramicina, alergia a aminoglicosídeo ou suspeita de ceratite por lente de contato)_
 - Acetato de retinol + aminoácidos + metionina + cloranfenicol — 1 gota · ocular · 4/4 h enquanto acordado · 5 a 7 dias · máx: 1 gota 6x/dia · _(conjuntivite bacteriana quando tobramicina e quinolona não estão disponíveis)_
 
 **Anti histaminico topico**
 - **[1ª linha]** Cloridrato de olopatadina — 1 gota · ocular · 12/12 h · 2 a 4 semanas durante a estação; até 6 semanas · máx: 2 gotas por dia no olho afetado · _(conjuntivite alérgica com prurido predominante)_
 
 **Corticoide topico**
-- **[1ª linha]** Dexametasona — 1 gota · ocular · 4/4 h · conforme a oftalmologia, com desmame progressivo · máx: 1 gota de 1/1 h sob supervisão especializada · _(uveíte anterior, ceratite não infecciosa e controle de inflamação pós-operatória, somente com diagnóstico por lâmpada de fenda)_
-- Prednisolona — 1 gota · ocular · 4/4 h · conforme a oftalmologia, com desmame · máx: 1 gota de 1/1 h sob supervisão especializada · _(alternativa à dexametasona em uveíte anterior e inflamação não infecciosa, com avaliação especializada)_
+- **[1ª linha]** Dexametasona (colírio) — 1 gota · ocular · 4/4 h · conforme a oftalmologia, com desmame progressivo · máx: 1 gota de 1/1 h sob supervisão especializada · _(uveíte anterior, ceratite não infecciosa e controle de inflamação pós-operatória, somente com diagnóstico por lâmpada de fenda)_
+- Acetato de prednisolona (colírio) — 1 gota · ocular · 4/4 h · conforme a oftalmologia, com desmame · máx: 1 gota de 1/1 h sob supervisão especializada · _(alternativa à dexametasona em uveíte anterior e inflamação não infecciosa, com avaliação especializada)_
 
 **Inibidor anidrase carbonica**
 - **[1ª linha]** Acetazolamida 250 mg — 250 mg · VO · 6/6 h · até 24 a 48 h, até a avaliação especializada · máx: 1 g/dia · _(glaucoma agudo de ângulo fechado, como ponte até a iridotomia)_
@@ -701,10 +701,10 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - **[1ª linha]** Ácido bórico — 600 mg · vaginal · 1x/dia ao deitar · 14 noites · máx: 600 mg/dia · _(candidíase vulvovaginal recorrente por Candida glabrata ou cepa resistente a azólico, com cultura positiva)_
 
 **Nitroimidazol topico**
-- **[1ª linha]** Metronidazol — 5 g (um aplicador cheio) · vaginal · 1x/dia ao deitar · 5 noites · máx: 5 g/dia · _(vaginose bacteriana com intolerância ao metronidazol oral ou preferência pela via vaginal)_
+- **[1ª linha]** Metronidazol (gel vaginal) — 5 g (um aplicador cheio) · vaginal · 1x/dia ao deitar · 5 noites · máx: 5 g/dia · _(vaginose bacteriana com intolerância ao metronidazol oral ou preferência pela via vaginal)_
 
 **Polieno topico**
-- **[1ª linha]** Nistatina — 100.000 UI por óvulo · vaginal · 1x/dia ao deitar · 14 noites (7 noites na apresentação de 200.000 UI) · máx: 100.000 UI/dia · _(candidíase vulvovaginal na gestação ou quando o imidazólico tópico não está disponível)_
+- **[1ª linha]** Nistatina (óvulo vaginal) — 100.000 UI por óvulo · vaginal · 1x/dia ao deitar · 14 noites (7 noites na apresentação de 200.000 UI) · máx: 100.000 UI/dia · _(candidíase vulvovaginal na gestação ou quando o imidazólico tópico não está disponível)_
 
 **Macrolideo**
 - **[1ª linha]** Azitromicina — 1 g · VO · dose única · 1 dia · máx: 1 g em dose única · _(cervicite por clamídia na gestação ou quando a adesão de 7 dias é inviável)_
@@ -805,7 +805,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - **[1ª linha]** Leuprorrelina — 3,75 mg · IM · 1x/mês · 6 meses, com terapia de add-back · máx: 11,25 mg a cada 3 meses ou 3,75 mg/mês por 6 meses · _(endometriose refratária a progestagênio e anticoncepcional, ou preparo pré-operatório)_
 
 **Opioide fraco**
-- **[1ª linha]** Tramadol — 50 mg · VO · 8/8 h · até 3 dias, sem renovação automática · máx: 400 mg/dia · _(dor refratária intensa enquanto a investigação etiológica está em curso)_
+- **[1ª linha]** Tramadol (comprimido) — 50 mg · VO · 8/8 h · até 3 dias, sem renovação automática · máx: 400 mg/dia · _(dor refratária intensa enquanto a investigação etiológica está em curso)_
 
 **Antiespasmódico**
 - **[1ª linha]** Hioscina butilbrometo — 10 a 20 mg · VO · 8/8 h · 3 dias, durante a crise · máx: 100 mg/dia · _(cólica intensa como adjuvante do AINE ou quando o AINE é contraindicado)_
@@ -1101,7 +1101,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - Gabapentina — 300 mg no primeiro dia, depois 300 mg 12/12 h e titular até 300 mg 8/8 h · VO · 8/8 h após a titulação · 4 semanas de teste; manter apenas se houver resposta · máx: 1.800 mg/dia · _(alternativa à amitriptilina para dor neuropática residual, quando há contraindicação ao tricíclico)_
 
 **Anestesico local**
-- **[1ª linha]** Cloridrato de lidocaína (gel) — 0,5 a 1 mL no trajeto de pele e subcutâneo · infiltração local · dose única por procedimento · efeito de 1 a 2 horas · máx: 4,5 mg/kg sem vasoconstritor; 300 mg em adulto · _(anestesia do trajeto cutâneo e subcutâneo antes da infiltração do túnel do carpo)_
+- **[1ª linha]** Lidocaína (solução injetável) — 0,5 a 1 mL no trajeto de pele e subcutâneo · infiltração local · dose única por procedimento · efeito de 1 a 2 horas · máx: 4,5 mg/kg sem vasoconstritor; 300 mg em adulto · _(anestesia do trajeto cutâneo e subcutâneo antes da infiltração do túnel do carpo)_
 
 **Ibp**
 - **[1ª linha]** Omeprazol — 20 mg; 40 mg se úlcera prévia ou anticoagulação · VO · 1x/dia em jejum · enquanto durar o AINE ou o corticoide · máx: 40 mg/dia · _(gastroproteção durante AINE ou corticoide sistêmico em paciente com fator de risco)_
@@ -1129,7 +1129,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 ### Ambulatorial (alta)
 
 **Antifibrinolitico**
-- **[1ª linha]** Ácido tranexâmico — 500 mg embebido em gaze no adulto · tópica nasal · a cada tamponamento; repetir uma vez após 10 minutos se persistir · até 48 horas, enquanto durar o tamponamento · máx: 1 g por aplicação e 3 g por dia · _Ped: 2 a 3 mL da solução 50 mg/mL_ · _(epistaxe anterior que persiste após compressão de 10 a 15 minutos, sobretudo em anticoagulado, antiagregado e telangiectasia hemorrágica hereditária)_
+- **[1ª linha]** Ácido tranexâmico (solução tópica) — 500 mg embebido em gaze no adulto · tópica nasal · a cada tamponamento; repetir uma vez após 10 minutos se persistir · até 48 horas, enquanto durar o tamponamento · máx: 1 g por aplicação e 3 g por dia · _Ped: 2 a 3 mL da solução 50 mg/mL_ · _(epistaxe anterior que persiste após compressão de 10 a 15 minutos, sobretudo em anticoagulado, antiagregado e telangiectasia hemorrágica hereditária)_
 
 **Vasoconstritor topico**
 - **[1ª linha]** Cloridrato de oximetazolina — 1 a 2 jatos em cada narina · nasal · dose única; repetir uma vez após 10 minutos se persistir · uma aplicação por atendimento · máx: 2 aplicações por narina em 24 horas · _(epistaxe anterior ativa, para reduzir o fluxo e permitir visualizar o ponto de sangramento antes da cauterização)_
@@ -1330,13 +1330,13 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - **[1ª linha]** Lidocaína 5% adesivo — 1 a 3 adesivos de 10 x 14 cm sobre a área dolorosa · tópica · aplicação por 12 h, com 12 h sem adesivo · até 4 semanas para avaliar resposta; uso contínuo se eficaz · máx: 3 adesivos por aplicação · _(neuralgia pós-herpética localizada e dor neuropática cutânea circunscrita)_
 
 **Vitamina b1**
-- **[1ª linha]** Cloridrato de tiamina (vitamina B1) — 100 mg 1x/dia; em suspeita de Wernicke, 500 mg IV 8/8 h por 2 dias e depois 250 mg/dia · IV ou IM (preferir parenteral no alcoolista) · 1x/dia; 8/8 h na fase aguda de Wernicke · mínimo 5 dias; manter até melhora e durante toda a internação · máx: 1.500 mg/dia na fase aguda · _(neuropatia alcoólica, desnutrição, hiperêmese ou risco de encefalopatia de Wernicke)_
+- **[1ª linha]** Tiamina (injetável) — 100 mg 1x/dia; em suspeita de Wernicke, 500 mg IV 8/8 h por 2 dias e depois 250 mg/dia · IV ou IM (preferir parenteral no alcoolista) · 1x/dia; 8/8 h na fase aguda de Wernicke · mínimo 5 dias; manter até melhora e durante toda a internação · máx: 1.500 mg/dia na fase aguda · _(neuropatia alcoólica, desnutrição, hiperêmese ou risco de encefalopatia de Wernicke)_
 
 **Vitamina b12**
 - **[1ª linha]** Cianocobalamina — 1.000 mcg IM 1x/dia por 7 dias; depois 1.000 mcg/semana por 4 semanas; depois 1.000 mcg/mês · IM ou VO em dose alta · diária, depois semanal, depois mensal · manutenção indefinida se a causa não for corrigida · máx: 1.000 mcg por aplicação · _(deficiência documentada ou suspeita de B12 com neuropatia, anemia macrocítica ou uso prolongado de metformina)_
 
 **Opioide fraco**
-- **[1ª linha]** Tramadol — 50 mg 12/12 h ou 50 mg 8/8 h · VO · 8/8 h a 12/12 h · máximo 4 semanas, com plano de retirada · máx: 400 mg/dia · _(dor neuropática intensa refratária a duas classes, por curto período, enquanto se ajusta o tratamento de base)_
+- **[1ª linha]** Tramadol (comprimido) — 50 mg 12/12 h ou 50 mg 8/8 h · VO · 8/8 h a 12/12 h · máximo 4 semanas, com plano de retirada · máx: 400 mg/dia · _(dor neuropática intensa refratária a duas classes, por curto período, enquanto se ajusta o tratamento de base)_
 
 **Agonista trpv1**
 - **[1ª linha]** Capsaicina 8% adesivo — 1 a 4 adesivos, aplicação única de 30 a 60 minutos · tópica · aplicação única; repetir no máximo a cada 3 meses · aplicação única por sessão · máx: 4 adesivos por aplicação · _(neuralgia pós-herpética refratária e dor neuropática periférica localizada)_
@@ -1476,7 +1476,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 
 **Antibiótico profilático (mordedura SEMPRE; PIC seletivo)**
 - **[1ª linha]** Amoxicilina + clavulanato de potássio — 875/125 mg VO a cada 12 h por 5–7 dias — TODA mordedura (flora oral animal/humana: Pasteurella, anaeróbios) · _Ped: 45 mg/kg/dia (amox) dividido 12/12 h_ · _(1ª linha universal da mordedura)_
-- Clindamicina — 300 mg VO 6/6 h + ciprofloxacino 500 mg 12/12 h — alergia à penicilina (cobrir anaeróbios + gram-negativos) · _(Alergia penicilina)_
+- Clindamicina (cápsula) — 300 mg VO 6/6 h + ciprofloxacino 500 mg 12/12 h — alergia à penicilina (cobrir anaeróbios + gram-negativos) · _(Alergia penicilina)_
 - Cefalexina — 500 mg VO 6/6 h por 5–7 dias — ferimento PIC LIMPO de baixo risco, sem mordedura · _Ped: 50 mg/kg/dia 6/6 h_ · _(Ferimento simples selecionado)_
 
 **Analgésico**
@@ -1527,7 +1527,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - **[1ª linha]** Paracetamol — 750 mg · VO · 6/6 h · 3 a 5 dias · máx: 3 g/dia · _(dor anal e pós-procedimento)_
 
 **Bloqueador canal calcio topico**
-- **[1ª linha]** Nifedipino (liberação prolongada) — 0,5 a 1 g (cerca de 1 cm de pomada) · tópica (canal anal e fissura) · 2 vezes ao dia · 6 a 8 semanas · máx: 2 aplicações/dia · _(fissura anal crônica com hipertonia do esfíncter interno)_
+- **[1ª linha]** Nifedipino (pomada) — 0,5 a 1 g (cerca de 1 cm de pomada) · tópica (canal anal e fissura) · 2 vezes ao dia · 6 a 8 semanas · máx: 2 aplicações/dia · _(fissura anal crônica com hipertonia do esfíncter interno)_
 
 **Corticoide topico**
 - **[1ª linha]** Acetato de hidrocortisona — camada fina · tópica · 2 vezes ao dia · máximo 7 dias · máx: 7 dias de uso · _(inflamação e prurido anal intensos por curto período)_
@@ -1560,7 +1560,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 ### Ambulatorial (alta)
 
 **Antibiotico topico**
-- **[1ª linha]** Mupirocina — camada fina sobre cada lesão; na descolonização nasal, pequena quantidade em cada narina · tópica · 3x/dia nas lesões; 2x/dia na narina · 5 a 7 dias nas lesões; 5 dias na descolonização · máx: 3 aplicações/dia por até 10 dias · _(impetigo localizado, foliculite superficial com pústulas isoladas e descolonização nasal de S. aureus)_
+- **[1ª linha]** Mupirocina (pomada nasal) — camada fina sobre cada lesão; na descolonização nasal, pequena quantidade em cada narina · tópica · 3x/dia nas lesões; 2x/dia na narina · 5 a 7 dias nas lesões; 5 dias na descolonização · máx: 3 aplicações/dia por até 10 dias · _(impetigo localizado, foliculite superficial com pústulas isoladas e descolonização nasal de S. aureus)_
 - Ácido fusídico — camada fina sobre a lesão · tópica · 3x/dia · 7 dias · máx: 3 aplicações/dia por até 14 dias · _(impetigo localizado e foliculite superficial quando não há mupirocina ou há intolerância)_
 
 **Cefalosporina primeira geracao**
@@ -1582,7 +1582,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - **[1ª linha]** Paracetamol — 750 mg · VO · 6/6 h se dor ou febre · 3 a 5 dias · máx: 4 g/dia, ou 2 g/dia em hepatopatia e etilismo · _(dor e febre associadas ao furúnculo, carbúnculo ou impetigo extenso)_
 
 **Lincosamida**
-- **[1ª linha]** Clindamicina — 300 mg · VO · 6/6 h · 7 dias · máx: 1.800 mg/dia por via oral · _(impetigo bolhoso, suspeita de MRSA comunitário e alergia a beta-lactâmico)_
+- **[1ª linha]** Clindamicina (cápsula) — 300 mg · VO · 6/6 h · 7 dias · máx: 1.800 mg/dia por via oral · _(impetigo bolhoso, suspeita de MRSA comunitário e alergia a beta-lactâmico)_
 
 **Antisseptico queratolitico**
 - **[1ª linha]** Peróxido de benzoíla 5% gel — camada fina nas áreas afetadas · tópica · 1x/dia, à noite · 4 a 8 semanas · máx: 1 aplicação/dia · _(foliculite superficial em tronco, ombros e coxas, isolada ou recorrente)_
@@ -1854,8 +1854,8 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 ### Ambulatorial (alta)
 
 **Antibiotico topico**
-- **[1ª linha]** Eritromicina (estearato) — 1 cm de pomada · ocular · 1 vez ao dia ao deitar; 2 vezes ao dia nos quadros intensos · 2 a 4 semanas, com reavaliação em 4 semanas · máx: 1 cm em cada aplicação, até 3 vezes ao dia · _(blefarite anterior estafilocócica com crostas e colarete na base dos cílios)_
-- **[1ª linha]** Azitromicina — 1 gota · ocular · 12/12 h por 2 dias, depois 1 vez ao dia · 7 dias por ciclo; repetir mensalmente por até 3 ciclos na DGM crônica · máx: 1 gota 2 vezes ao dia no olho afetado · _(blefarite posterior e disfunção de glândula de Meibomius, com ou sem rosácea)_
+- **[1ª linha]** Eritromicina (pomada oftálmica) — 1 cm de pomada · ocular · 1 vez ao dia ao deitar; 2 vezes ao dia nos quadros intensos · 2 a 4 semanas, com reavaliação em 4 semanas · máx: 1 cm em cada aplicação, até 3 vezes ao dia · _(blefarite anterior estafilocócica com crostas e colarete na base dos cílios)_
+- **[1ª linha]** Azitromicina (solução oftálmica) — 1 gota · ocular · 12/12 h por 2 dias, depois 1 vez ao dia · 7 dias por ciclo; repetir mensalmente por até 3 ciclos na DGM crônica · máx: 1 gota 2 vezes ao dia no olho afetado · _(blefarite posterior e disfunção de glândula de Meibomius, com ou sem rosácea)_
 - Tetraciclina 1% pomada oftálmica — 1 cm de pomada · ocular · 2 a 3 vezes ao dia · 7 a 14 dias; até 4 semanas na blefarite crônica · máx: 1 cm em cada aplicação, até 3 vezes ao dia · _(blefarite anterior quando a eritromicina não está disponível ou há intolerância a macrolídeo)_
 
 **Lubrificante ocular**
@@ -1865,13 +1865,13 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - **[1ª linha]** Doxiciclina — 100 mg · VO · 12/12 h nas primeiras 2 semanas, depois 1 vez ao dia · 6 a 12 semanas · máx: 200 mg/dia · _(blefarite com rosácea, meibomite crônica e disfunção de Meibomius refratária à higiene)_
 
 **Nitroimidazol topico**
-- **[1ª linha]** Metronidazol — camada fina sobre as áreas afetadas · cutânea · 2 vezes ao dia · 8 a 12 semanas · máx: duas aplicações diárias nas áreas afetadas · _(rosácea facial associada à blefarite, aplicada na pele da face e não no olho)_
+- **[1ª linha]** Metronidazol (gel) — camada fina sobre as áreas afetadas · cutânea · 2 vezes ao dia · 8 a 12 semanas · máx: duas aplicações diárias nas áreas afetadas · _(rosácea facial associada à blefarite, aplicada na pele da face e não no olho)_
 
 **Antiparasitario sistemico**
 - **[1ª linha]** Ivermectina — 200 mcg/kg · VO · dose única, repetida em 7 dias · 2 doses · máx: 12 mg por dose (cerca de 200 mcg/kg em adulto de 60 kg ou mais) · _(blefarite por Demodex refratária à higiene com óleo de melaleuca e à azitromicina tópica)_
 
 **Corticoide topico**
-- **[1ª linha]** Dexametasona — 1 gota · ocular · 4 vezes ao dia por 1 semana, depois 2 vezes ao dia por 1 semana · máximo 2 semanas, com desmame; nunca uso prolongado · máx: 1 gota 4 vezes ao dia e por no máximo 14 dias · _(crise inflamatória intensa da margem palpebral, sem infecção ativa, por período máximo de 2 semanas)_
+- **[1ª linha]** Dexametasona (colírio) — 1 gota · ocular · 4 vezes ao dia por 1 semana, depois 2 vezes ao dia por 1 semana · máximo 2 semanas, com desmame; nunca uso prolongado · máx: 1 gota 4 vezes ao dia e por no máximo 14 dias · _(crise inflamatória intensa da margem palpebral, sem infecção ativa, por período máximo de 2 semanas)_
 
 **Macrolideo sistemico**
 - **[1ª linha]** Azitromicina — 500 mg · VO · 1 vez ao dia por 3 dias, repetindo o pulso a cada 7 dias · 3 ciclos (3 semanas) · máx: 500 mg/dia por 3 dias por pulso · _(blefarite com rosácea ou Demodex em gestante, intolerância à doxiciclina ou falha desta)_
@@ -2247,7 +2247,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - **[1ª linha]** Acetato de hidrocortisona — 1 unidade de ponta de dedo por área de 2 palmas · tópica · 2x/dia · 5–7 dias na face; até 14 dias no corpo · máx: 2 aplicações/dia; no máximo 2 semanas contínuas na face · _(lesões leves e face, pálpebra, dobras e genitais)_
 
 **Corticoide topico media potencia**
-- **[1ª linha]** Furoato de mometasona (spray nasal) — 1 g por 100 cm² (regra da ponta de dedo) · tópica · 1x/dia · 7–14 dias; manutenção 2x/semana por até 4 semanas · máx: 1 aplicação/dia; 30 g/semana no adulto · _(tronco, membros e lesões de gravidade moderada)_
+- **[1ª linha]** Furoato de mometasona (creme) — 1 g por 100 cm² (regra da ponta de dedo) · tópica · 1x/dia · 7–14 dias; manutenção 2x/semana por até 4 semanas · máx: 1 aplicação/dia; 30 g/semana no adulto · _(tronco, membros e lesões de gravidade moderada)_
 
 **Inibidor calcineurina topico**
 - **[1ª linha]** Tacrolimo 0,1% pomada — camada fina · tópica · 2x/dia até a lesão limpar; depois 2x/semana · até 6 semanas de indução; manutenção por até 12 meses · máx: 2 aplicações/dia · _(face, pálpebra, pescoço e dobras; manutenção poupadora de corticoide)_
@@ -2474,7 +2474,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - **[1ª linha]** Acetato de hidrocortisona — 1 unidade de ponta de dedo por área de 2 palmas · tópica · 2x/dia · 5–7 dias na face; até 14 dias no corpo · máx: 2 aplicações/dia · _(lesões leves, face, pálpebra e dobras)_
 
 **Corticoide topico media potencia**
-- **[1ª linha]** Furoato de mometasona (spray nasal) — 1 g por 100 cm² · tópica · 1x/dia · 7–14 dias · máx: 30 g/semana · _(tronco, membros e mãos com lesão moderada)_
+- **[1ª linha]** Furoato de mometasona (creme) — 1 g por 100 cm² · tópica · 1x/dia · 7–14 dias · máx: 30 g/semana · _(tronco, membros e mãos com lesão moderada)_
 
 **Emoliente**
 - **[1ª linha]** Emoliente sem fragrância — 250 g/semana no adulto; aplicar após cada lavagem de mãos · tópica · 3–6x/dia, sobretudo após lavar as mãos · contínua enquanto durar a exposição · máx: sem limite superior · _(restauração da barreira e prevenção da recidiva irritativa)_
@@ -2522,7 +2522,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 ### Ambulatorial (alta)
 
 **Alilamina oral**
-- **[1ª linha]** Cloridrato de terbinafina — 250 mg · VO · 1x/dia · 2 semanas na tinea pedis e corporis; 4 a 6 semanas na tinea capitis; 3 meses na unha do pé e 6 semanas na unha da mão · máx: 500 mg/dia · _(dermatofitose extensa, tinea capitis, tinea pedis hiperceratótica e onicomicose por dermatófito)_
+- **[1ª linha]** Terbinafina (comprimido) — 250 mg · VO · 1x/dia · 2 semanas na tinea pedis e corporis; 4 a 6 semanas na tinea capitis; 3 meses na unha do pé e 6 semanas na unha da mão · máx: 500 mg/dia · _(dermatofitose extensa, tinea capitis, tinea pedis hiperceratótica e onicomicose por dermatófito)_
 
 **Azol oral**
 - **[1ª linha]** Itraconazol — 200 mg · VO · 1x/dia após o almoço; no pulso, 200 mg 12/12 h por 7 dias ao mês · 7 dias na pitiríase versicolor; 2 pulsos na unha da mão e 3 a 4 pulsos na unha do pé · máx: 400 mg/dia · _(pitiríase versicolor extensa, onicomicose inclusive por Candida e candidíase mucocutânea extensa)_
@@ -2539,7 +2539,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - **[1ª linha]** Cetoconazol — 5 a 10 mL · tópica (couro cabeludo e tronco) · 2 vezes por semana · 2 a 4 semanas · máx: 2 aplicações por semana · _(pitiríase versicolor extensa e adjuvante da tinea capitis, reduzindo a transmissão)_
 
 **Polieno topico**
-- **[1ª linha]** Nistatina — camada fina sobre a área afetada · tópica · 2 a 4 vezes ao dia · 7 a 14 dias · máx: 4 aplicações ao dia · _(candidíase cutânea de dobras, área de fralda e região perineal, inclusive na gestação)_
+- **[1ª linha]** Nistatina (creme) — camada fina sobre a área afetada · tópica · 2 a 4 vezes ao dia · 7 a 14 dias · máx: 4 aplicações ao dia · _(candidíase cutânea de dobras, área de fralda e região perineal, inclusive na gestação)_
 
 **Inibidor mitose oral**
 - **[1ª linha]** Griseofulvina — 500 mg · VO · 1x/dia com refeição gordurosa · 6 a 8 semanas na tinea capitis · máx: 1 g/dia · _(tinea capitis por Microsporum e dermatofitose extensa quando a terbinafina não está disponível)_
@@ -2651,7 +2651,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - Dipirona — 1 g · VO · 6/6 h, se dor · 5 a 7 dias · máx: 4 g/dia · _(dor aguda do zoster, isolada ou alternada com paracetamol)_
 
 **Opioide fraco**
-- **[1ª linha]** Tramadol — 50 mg · VO · 8/8 h · 7 a 14 dias, com desmame · máx: 400 mg/dia; 200 mg/dia acima de 75 anos · _(dor neuropática refratária a analgésico comum e a um adjuvante em dose adequada)_
+- **[1ª linha]** Tramadol (comprimido) — 50 mg · VO · 8/8 h · 7 a 14 dias, com desmame · máx: 400 mg/dia; 200 mg/dia acima de 75 anos · _(dor neuropática refratária a analgésico comum e a um adjuvante em dose adequada)_
 
 **Antidepressivo triciclico**
 - **[1ª linha]** Amitriptilina — 25 mg · VO · à noite, com aumento de 25 mg a cada 3 a 7 dias se necessário · 30 a 90 dias · máx: 75 mg/dia em idoso; 150 mg/dia em adulto jovem · _(dor neuropática do zoster e prevenção de cronificação em paciente acima de 50 anos)_
@@ -2753,7 +2753,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - Diazepam — 5 mg VO à noite por até 3–5 dias se espasmo intenso (sedação; evitar em idosos e quem dirige) · _(Opção de curto curso)_
 
 **Dor refratária (curto)**
-- **[1ª linha]** Tramadol — 50–100 mg VO 8/8 h por até 3 dias se falha do esquema acima · _(Refratária de verdade, dose mínima)_
+- **[1ª linha]** Tramadol (comprimido) — 50–100 mg VO 8/8 h por até 3 dias se falha do esquema acima · _(Refratária de verdade, dose mínima)_
 - Codeína + paracetamol — 1 comprimido 6/6 h por até 3 dias · _(Alternativa opioide fraca)_
 
 **Orientações (o 'remédio' principal)**
@@ -2897,11 +2897,11 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - **[1ª linha]** Amoxicilina — 80 a 90 mg/kg/dia na · VO · 12/12 h (duas tomadas) ou 8/8 h · 10 dias abaixo de 2 anos ou em quadro grave; 7 dias de 2 a 5 anos; 5 a 7 dias acima de 6 anos · máx: 4 g/dia · _Ped: ; 1 g por dose no adulto_ · _(otite média aguda com indicação de antibiótico, em paciente sem alergia a penicilina e sem uso recente de amoxicilina)_
 
 **Fluoroquinolona topica**
-- **[1ª linha]** Ciprofloxacino — 4 gotas no adulto; 3 gotas na criança · otológica · 12/12 h · 7 dias · máx: 8 gotas por dia por ouvido · _(otite externa aguda difusa e otorreia com perfuração timpânica ou tubo de ventilação, por não ser ototóxico)_
-- Ofloxacino (colírio) — 5 gotas no adulto; 3 gotas na criança · otológica · 12/12 h · 7 dias · máx: 10 gotas por dia por ouvido · _(otite externa ou otorreia com perfuração quando o ciprofloxacino não está disponível)_
+- **[1ª linha]** Ciprofloxacino (solução otológica) — 4 gotas no adulto; 3 gotas na criança · otológica · 12/12 h · 7 dias · máx: 8 gotas por dia por ouvido · _(otite externa aguda difusa e otorreia com perfuração timpânica ou tubo de ventilação, por não ser ototóxico)_
+- Ofloxacino (solução otológica) — 5 gotas no adulto; 3 gotas na criança · otológica · 12/12 h · 7 dias · máx: 10 gotas por dia por ouvido · _(otite externa ou otorreia com perfuração quando o ciprofloxacino não está disponível)_
 
 **Corticoide topico**
-- **[1ª linha]** Dexametasona — 3 a 4 gotas · otológica · 12/12 h · 7 dias · máx: 8 gotas por dia por ouvido · _(otite externa aguda com edema e dor, como adjuvante do antibiótico tópico para reduzir inflamação e melhorar a penetração)_
+- **[1ª linha]** Dexametasona (solução otológica) — 3 a 4 gotas · otológica · 12/12 h · 7 dias · máx: 8 gotas por dia por ouvido · _(otite externa aguda com edema e dor, como adjuvante do antibiótico tópico para reduzir inflamação e melhorar a penetração)_
 
 **Aine**
 - **[1ª linha]** Ibuprofeno — 400 mg no adulto; 10 mg/kg/dose na criança · VO · 8/8 h · até 3 dias · máx: 1.200 mg/dia no adulto; 40 mg/kg/dia na criança · _(otalgia intensa e febre, em paciente sem contraindicação digestiva, renal ou cardiovascular)_
@@ -4118,7 +4118,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - Não fazer — interromper o antibiótico por conta própria · _(evitar erro de manejo)_
 
 **Lincosamida** _(sem preset)_
-- **[1ª linha]** Clindamicina — 600 mg. Via VO. Dose única 30 a 60 minutos antes do procedimento. Dose única. · _(profilaxia odontológica em paciente com alergia grave a penicilina (alternativa) alergia grave a penicilina)_
+- **[1ª linha]** Clindamicina (cápsula) — 600 mg. Via VO. Dose única 30 a 60 minutos antes do procedimento. Dose única. · _(profilaxia odontológica em paciente com alergia grave a penicilina (alternativa) alergia grave a penicilina)_
 
 **Penicilina** _(sem preset)_
 - **[1ª linha]** Amoxicilina — 2 g. Via VO. Dose única 30 a 60 minutos antes do procedimento. Dose única. · _(profilaxia de endocardite em procedimento odontológico de alto risco (condicional) prótese valvar, endocardite prévia ou cardiopatia congênita de alto risco)_
@@ -4218,7 +4218,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - **[1ª linha]** Paracetamol — 750 mg. Via VO. 6/6 h, se dor ou febre. 3 a 5 dias. · _Ped: drenar quando flutuante e usar antibiótico apenas com fator de risco, em mg/kg: cefalexina 50 mg/kg/dia 6/6 h e clindamicina 20 a 30 mg/kg/dia 6/6 h_ · _(dor e febre após a drenagem (condicional) dor após drenagem)_
 
 **Antibiótico tópico** _(sem preset)_
-- **[1ª linha]** Mupirocina — Uma aplicação em cada narina. Via intranasal. 2x/dia. 5 dias. · _Ped: drenar quando flutuante e usar antibiótico apenas com fator de risco, em mg/kg: cefalexina 50 mg/kg/dia 6/6 h e clindamicina 20 a 30 mg/kg/dia 6/6 h_ · _(descolonização nasal de S. aureus em abscesso recorrente (condicional))_
+- **[1ª linha]** Mupirocina (pomada nasal) — Uma aplicação em cada narina. Via intranasal. 2x/dia. 5 dias. · _Ped: drenar quando flutuante e usar antibiótico apenas com fator de risco, em mg/kg: cefalexina 50 mg/kg/dia 6/6 h e clindamicina 20 a 30 mg/kg/dia 6/6 h_ · _(descolonização nasal de S. aureus em abscesso recorrente (condicional))_
 
 ### Hospitalar (EV)
 - **Oxazolidinona:** Linezolida — 600 mg. Via VO ou IV. 12/12 h. 7 a 14 dias. 60 a 120 minutos. (MRSA grave com falha ou intolerância à vancomicina, ou alta precoce com via oral (alternativa))
@@ -4318,7 +4318,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - **[1ª linha]** Mupirocina — Camada fina sobre o leito. Via tópica. 2 a 3 vezes ao dia. 5 a 10 dias. · _(infecção bacteriana localizada da ferida por Staphylococcus aureus ou estreptococo (condicional))_
 
 **Nitroimidazol tópico** _(sem preset)_
-- **[1ª linha]** Metronidazol — Camada fina sobre o leito. Via tópica. 1 a 2 vezes ao dia. Enquanto houver odor. · _(odor fétido por anaeróbios em ferida neoplásica, de pressão avançada ou fúngica (condicional) odor fétido)_
+- **[1ª linha]** Metronidazol (gel) — Camada fina sobre o leito. Via tópica. 1 a 2 vezes ao dia. Enquanto houver odor. · _(odor fétido por anaeróbios em ferida neoplásica, de pressão avançada ou fúngica (condicional) odor fétido)_
 
 **Tetraciclina** _(sem preset)_
 - **[1ª linha]** Doxiciclina — 100 mg. Via VO. 12/12 h. 7 dias. · _(infecção de ferida com suspeita de MRSA comunitário em paciente ambulatorial (condicional) suspeita de MRSA comunitário)_
@@ -4451,7 +4451,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - Não fazer — romper as bolhas, espremer ou lixar a lesão · _(evitar erro de manejo)_
 
 **Antiviral tópico**
-- **[1ª linha]** Aciclovir — Camada fina sobre a lesão. Via tópica. 5 vezes ao dia. 5 a 10 dias, até a crosta secar. · _(herpes labial típico, primeiro episódio ou recidiva leve, iniciado no pródromo ou nas primeiras 48 horas (1a linha) herpes labial iniciado no pródromo)_
+- **[1ª linha]** Aciclovir (creme) — Camada fina sobre a lesão. Via tópica. 5 vezes ao dia. 5 a 10 dias, até a crosta secar. · _(herpes labial típico, primeiro episódio ou recidiva leve, iniciado no pródromo ou nas primeiras 48 horas (1a linha) herpes labial iniciado no pródromo)_
 
 **Antiviral sistêmico**
 - **[1ª linha]** Aciclovir — 400 mg. Via VO. 8/8 h. 5 a 7 dias; 7 a 10 dias no herpes cutâneo e no imunossuprimido. · _(gengivoestomatite herpética, herpes cutâneo, herpes labial intenso e imunossuprimido com lesão limitada (1a linha) herpes labial iniciado no pródromo)_
@@ -4540,7 +4540,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - Não fazer — suspender o corticoide por conta própria · _(evitar erro de manejo)_
 
 **Corticoide**
-- **[1ª linha]** Acetato de hidrocortisona — 15-25 mg/dia divididos em 10 mg ao acordar, 5 mg ao almoço e 5 mg no meio da tarde. Via VO. 2-3x/dia. Uso contínuo. · _(manutenção da insuficiência adrenal primária ou secundária (1a linha) manutenção)_
+- **[1ª linha]** Hidrocortisona (comprimido) — 15-25 mg/dia divididos em 10 mg ao acordar, 5 mg ao almoço e 5 mg no meio da tarde. Via VO. 2-3x/dia. Uso contínuo. · _(manutenção da insuficiência adrenal primária ou secundária (1a linha) manutenção)_
 - Prednisona — 3-5 mg/dia na manutenção; 10 mg/dia em doença aguda leve. Via VO. 1x/dia pela manhã. Uso contínuo. · _(manutenção quando não há hidrocortisona; uso crônico que exige desmame e dose de estresse (alternativa))_
 
 **Mineralocorticoide**
@@ -4816,7 +4816,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - **[1ª linha]** Prednisona — 5-20 mg. Via VO. 1x/dia pela manhã; no desmame, reduzir 5 mg/semana acima de 20 mg, 2,5 mg/semana entre 5 e 20 mg e 1 mg a cada 2 a 4 semanas abaixo de 5 mg. Desmame em semanas a meses, conforme tempo de uso. · _(uso sistêmico prolongado por doença inflamatória, DPOC ou artrite - alvo de desmame estruturado (condicional))_
 
 **Opioide** _(sem preset)_
-- **[1ª linha]** Tramadol — 25-50 mg. Via VO. 8/8 h; na retirada, reduzir 25 a 50% da dose a cada 1 a 2 semanas. Retirada em 2 a 4 semanas quando o uso passa de 4 semanas. · _(dor crônica em uso prolongado de opioide fraco no idoso - alvo de redução gradual e troca por analgesia não opioide (condicional))_
+- **[1ª linha]** Tramadol (comprimido) — 25-50 mg. Via VO. 8/8 h; na retirada, reduzir 25 a 50% da dose a cada 1 a 2 semanas. Retirada em 2 a 4 semanas quando o uso passa de 4 semanas. · _(dor crônica em uso prolongado de opioide fraco no idoso - alvo de redução gradual e troca por analgesia não opioide (condicional))_
 
 **Vitamina** _(sem preset)_
 - **[1ª linha]** Colecalciferol (vitamina D) — 1.000 UI. Via VO. 1x/dia. Uso contínuo, reavaliar em 12 meses. · _(reposição em idoso com deficiência, risco de queda ou fratura - exemplo do que não se retira por 'polifarmácia' (condicional) manter na prevenção de queda)_
@@ -4903,7 +4903,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - Glicerina (supositório) — 1 supositório (2,4 g). Via retal. Dose única, podendo repetir após 1 h se não houver resposta. 1-2 aplicações. · _(impactação baixa e constipação com fezes no reto; primeiro passo da desimpactação no idoso (resgate) impactação baixa)_
 
 **Laxante lubrificante** _(sem preset)_
-- **[1ª linha]** Óleo mineral — 15-30 mL. Via VO. 1x/dia ao deitar. Máximo 1-2 semanas. · _(constipação com fezes ressecadas em paciente sem risco de aspiração, por curto prazo, como ponte até o osmótico fazer efeito (alternativa))_
+- **[1ª linha]** Óleo mineral (laxante oral) — 15-30 mL. Via VO. 1x/dia ao deitar. Máximo 1-2 semanas. · _(constipação com fezes ressecadas em paciente sem risco de aspiração, por curto prazo, como ponte até o osmótico fazer efeito (alternativa))_
 
 **Antagonista opioide periferico** _(sem preset)_
 - **[1ª linha]** Metilnaltrexona — 8 mg (0,15 mg/kg se peso abaixo de 38 kg ou acima de 114 kg). Via SC. 1x/dia ou em dias alternados, conforme resposta. Até 4 semanas, com reavaliação objetiva. Injeção subcutânea em 5-10 segundos. · _(constipação induzida por opioide sem resposta a osmótico em dose otimizada, após exclusão de obstrução (condicional))_
@@ -4948,7 +4948,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - **[1ª linha]** Sulfadiazina de prata — Camada de 3 a 5 mm. Via tópica. 1 a 2x/dia. Máximo 2 semanas. · _(ferida infectada com exsudato purulento quando o curativo de prata não está disponível (alternativa))_
 
 **Lincosamida** _(sem preset)_
-- **[1ª linha]** Clindamicina — 300 mg. Via VO. 8/8 h. 7 a 10 dias. · _(infecção de ferida com suspeita de MRSA, alergia a penicilina ou necessidade de cobertura de anaeróbio (alternativa))_
+- **[1ª linha]** Clindamicina (cápsula) — 300 mg. Via VO. 8/8 h. 7 a 10 dias. · _(infecção de ferida com suspeita de MRSA, alergia a penicilina ou necessidade de cobertura de anaeróbio (alternativa))_
 
 **Curativo alginato** _(sem preset)_
 - **[1ª linha]** Alginato de cálcio — Preencher a cavidade sem compactar. Via tópica. Troca a cada 1 a 3 dias, conforme o exsudato. Até a redução do exsudato e a granulação do leito. · _(estágio 3 e 4 com exsudato abundante e cavidade; leito com sangramento leve (condicional))_
@@ -5218,7 +5218,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - Não fazer — alimentos gordurosos e álcool · _(evitar erro de manejo)_
 
 **Fenotiazina** _(sem preset)_
-- **[1ª linha]** Cloridrato de prometazina — 25 mg. Via IM. 6/6 h se necessário. Até 72 h. 15 minutos (IV diluído); IM não se aplica. · _Ped: Ondansetrona 0,15 mg/kg IV (máximo 4 mg); evitar metoclopramida de rotina e proibir prometazina abaixo de 2 anos_ · _(vômito vestibular e vômito refratário quando dimenidrinato indisponível (alternativa))_
+- **[1ª linha]** Prometazina (injetável) — 25 mg. Via IM. 6/6 h se necessário. Até 72 h. 15 minutos (IV diluído); IM não se aplica. · _Ped: Ondansetrona 0,15 mg/kg IV (máximo 4 mg); evitar metoclopramida de rotina e proibir prometazina abaixo de 2 anos_ · _(vômito vestibular e vômito refratário quando dimenidrinato indisponível (alternativa))_
 
 **Antagonista dopaminergico periferico** _(sem preset)_
 - **[1ª linha]** Domperidona — 10 mg. Via VO. 8/8 h antes das refeições. Até 7 dias. · _Ped: Ondansetrona 0,15 mg/kg IV (máximo 4 mg); evitar metoclopramida de rotina e proibir prometazina abaixo de 2 anos_ · _(gastroparesia diabética e náusea com esvaziamento gástrico lentificado (condicional) gastroparesia)_
@@ -5325,7 +5325,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - Glicerina (supositório) — 1 supositório (2,4 g). Via retal. Dose única, podendo repetir após 1 h se não houver resposta. 1-2 aplicações. · _Ped: PEG 0,4 g/kg/dia na manutenção e 1–1,5 g/kg/dia na desimpactação; lactulose 1–2 mL/kg/dia_ · _(impactação baixa e constipação com fezes no reto (resgate))_
 
 **Laxante lubrificante** _(sem preset)_
-- **[1ª linha]** Óleo mineral — 15-30 mL. Via VO. 1x/dia ao deitar. Máximo 1-2 semanas. · _Ped: PEG 0,4 g/kg/dia na manutenção e 1–1,5 g/kg/dia na desimpactação; lactulose 1–2 mL/kg/dia_ · _(constipação com fezes ressecadas em paciente sem risco de aspiração, por curto prazo (alternativa))_
+- **[1ª linha]** Óleo mineral (laxante oral) — 15-30 mL. Via VO. 1x/dia ao deitar. Máximo 1-2 semanas. · _Ped: PEG 0,4 g/kg/dia na manutenção e 1–1,5 g/kg/dia na desimpactação; lactulose 1–2 mL/kg/dia_ · _(constipação com fezes ressecadas em paciente sem risco de aspiração, por curto prazo (alternativa))_
 
 **Amolecedor fecal** _(sem preset)_
 - **[1ª linha]** Docusato de sódio — 100 mg. Via VO. 12/12 h ou 200 mg 1x/dia. Até 7 dias. · _Ped: PEG 0,4 g/kg/dia na manutenção e 1–1,5 g/kg/dia na desimpactação; lactulose 1–2 mL/kg/dia_ · _(fezes endurecidas com esforço, como adjuvante em curto prazo (condicional))_
@@ -5729,7 +5729,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - **[1ª linha]** Prednisona — 40 mg/dia. Via VO. 1x/dia pela manhã. 7-14 dias na dose plena, depois desmame de 5 mg por semana. · _(surto moderado de DII, indução de remissão (1a linha) indução do surto)_
 
 **Corticosteroide intestinal** _(sem preset)_
-- **[1ª linha]** Budesonida (spray nasal) — 9 mg/dia. Via VO. 1x/dia pela manhã. 8 semanas, sem desmame obrigatório. · _(Crohn ileocecal leve a moderado e colite leve com risco de efeito sistêmico (alternativa))_
+- **[1ª linha]** Budesonida (cápsula) — 9 mg/dia. Via VO. 1x/dia pela manhã. 8 semanas, sem desmame obrigatório. · _(Crohn ileocecal leve a moderado e colite leve com risco de efeito sistêmico (alternativa))_
 
 **Tiopurina** _(sem preset)_
 - **[1ª linha]** Azatioprina — 2-2,5 mg/kg/dia. Via VO. 1x/dia. Manutenção prolongada, com reavaliação anual. · _(manutenção e poupança de corticoide na DII (condicional) poupança de corticoide)_
@@ -5904,7 +5904,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - **[1ª linha]** Nifedipino (liberação prolongada) — 10 mg na crise; manutenção 30-60 mg/dia de liberação prolongada. Via VO. 10 mg a cada 20-30 minutos até 3 doses na crise; manutenção 1 vez ao dia. Crise: até 3 doses; manutenção: até o parto e no puerpério. · _(crise hipertensiva quando não há acesso venoso e manutenção da pressão na pré-eclâmpsia (1a linha) manutenção da pressão)_
 
 **Corticoide** _(sem preset)_
-- **[1ª linha]** Dexametasona — 6 mg. Via IM. 4 doses com 12 horas de intervalo. 2 dias. · _(maturidade pulmonar quando a betametasona não está disponível (alternativa))_
+- **[1ª linha]** Dexametasona (injetável) — 6 mg. Via IM. 4 doses com 12 horas de intervalo. 2 dias. · _(maturidade pulmonar quando a betametasona não está disponível (alternativa))_
 - Betametasona — 12 mg. Via IM. 2 doses com 24 horas de intervalo. 2 dias. · _(maturidade pulmonar fetal entre 24 e 34 semanas, com extensão até 36 semanas e 6 dias (condicional))_
 
 **Agonista alfa 2 central** _(sem preset)_
@@ -5946,7 +5946,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 
 **Corticoide**
 - **[1ª linha]** Betametasona — 12 mg. Via IM. 2 doses com 24 horas de intervalo. 2 dias. · _(maturidade pulmonar fetal entre 24 e 34 semanas, com extensão até 36 semanas e 6 dias (1a linha))_
-- Dexametasona — 6 mg. Via IM. 4 doses com 12 horas de intervalo. 2 dias. · _(maturidade pulmonar quando a betametasona não está disponível (alternativa))_
+- Dexametasona (injetável) — 6 mg. Via IM. 4 doses com 12 horas de intervalo. 2 dias. · _(maturidade pulmonar quando a betametasona não está disponível (alternativa))_
 
 **Bloqueador de canal de cálcio**
 - **[1ª linha]** Nifedipino (liberação prolongada) — 20 mg no ataque, depois 10-20 mg. Via VO. 20 mg, repetir 20 mg após 30 minutos se persistir a contração; manutenção 10-20 mg a cada 6-8 horas. 48 horas. · _(tocólise na ameaça de parto prematuro entre 24 e 34 semanas (1a linha) hipertensão associada na gestação)_
@@ -6474,7 +6474,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - **[1ª linha]** Amoxicilina — 875/125 mg. Via VO. 12/12 h. 5 a 7 dias no tratamento; 3 a 5 dias na profilaxia de mordedura. · _(mordedura animal ou humana, ferida com terra ou material orgânico e ferida cirúrgica com anaeróbios (1a linha) mordedura ou ferida com terra)_
 
 **Lincosamida** _(sem preset)_
-- **[1ª linha]** Clindamicina — 300 mg. Via VO. 6/6 h. 5 a 7 dias. · _(alergia a beta-lactâmico, suspeita de MRSA comunitário e ferida com produção de toxina (alternativa) alergia a beta-lactâmico)_
+- **[1ª linha]** Clindamicina (cápsula) — 300 mg. Via VO. 6/6 h. 5 a 7 dias. · _(alergia a beta-lactâmico, suspeita de MRSA comunitário e ferida com produção de toxina (alternativa) alergia a beta-lactâmico)_
 
 **Sulfonamida** _(sem preset)_
 - **[1ª linha]** Sulfametoxazol + trimetoprima — 800/160 mg. Via VO. 12/12 h. 5 a 7 dias. · _(suspeita ou confirmação de MRSA comunitário em ferida, com ou sem drenagem (condicional) suspeita de MRSA comunitário)_
@@ -6607,7 +6607,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - **[1ª linha]** Diclofenaco dietilamônio (gel) — 2 a 4 g no local afetado. Via tópica. 4x/dia. 7 a 14 dias. · _(tendinopatia superficial (epicondilite, tendinopatia patelar, punho) e bursite superficial, com menos efeito sistêmico (1a linha) tendinopatia superficial em idoso ou renal crônico)_
 
 **Antibiótico lincosamida** _(sem preset)_
-- **[1ª linha]** Clindamicina — 300 a 450 mg. Via VO. 6/6 h. 7 a 10 dias. 30 minutos na via venosa. · _(bursite séptica com risco de MRSA (drogas injetáveis, hospitalização recente, diálise, falha de cefalexina) e alergia a betalactâmico (alternativa))_
+- **[1ª linha]** Clindamicina (cápsula) — 300 a 450 mg. Via VO. 6/6 h. 7 a 10 dias. 30 minutos na via venosa. · _(bursite séptica com risco de MRSA (drogas injetáveis, hospitalização recente, diálise, falha de cefalexina) e alergia a betalactâmico (alternativa))_
 
 **Analgésico** _(sem preset)_
 - **[1ª linha]** Paracetamol — 750 mg a 1 g. Via VO. 6/6 h. 5 a 7 dias. · _(analgesia quando o AINE é contraindicado ou como adjuvante para reduzir a dose de AINE (condicional) analgesia quando AINE contraindicado, máximo 3 g/dia)_
@@ -6625,7 +6625,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - **[1ª linha]** Cefalexina — 500 mg. Via VO. 6/6 h. 7 a 10 dias. · _(bursite séptica ambulatorial por Staphylococcus aureus sensível, após aspiração com Gram e cultura (condicional) bursite séptica após aspiração)_
 
 **Anestésico local** _(sem preset)_
-- **[1ª linha]** Cloridrato de lidocaína (gel) — 1 a 3 mL. Via infiltração local. Dose única por procedimento. Efeito de 1 a 2 horas. Infiltração local; aguardar 3 a 5 minutos antes da punção. · _(anestesia do trajeto da agulha antes de aspiração de bursa ou infiltração de corticoide (condicional))_
+- **[1ª linha]** Lidocaína (solução injetável) — 1 a 3 mL. Via infiltração local. Dose única por procedimento. Efeito de 1 a 2 horas. Infiltração local; aguardar 3 a 5 minutos antes da punção. · _(anestesia do trajeto da agulha antes de aspiração de bursa ou infiltração de corticoide (condicional))_
 
 ---
 
@@ -6718,7 +6718,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - **[1ª linha]** Amitriptilina — 12,5 a 25 mg. Via VO. À noite. 4 a 8 semanas, com reavaliação em 4. · _(dor miofascial crônica com sono não reparador, ou quadro com componente de sensibilização central sem critério de fibromialgia completa (condicional))_
 
 **Opioide fraco** _(sem preset)_
-- **[1ª linha]** Tramadol — 50 mg. Via VO. 8/8 h se necessário. Até 5 dias. · _(crise de dor intensa com falha de AINE e paracetamol, por no máximo 5 dias, sem alternativa (resgate))_
+- **[1ª linha]** Tramadol (comprimido) — 50 mg. Via VO. 8/8 h se necessário. Até 5 dias. · _(crise de dor intensa com falha de AINE e paracetamol, por no máximo 5 dias, sem alternativa (resgate))_
 
 ---
 
@@ -6746,7 +6746,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 
 **Opioide fraco** _(sem preset)_
 - **[1ª linha]** Codeína + paracetamol — 30 mg. Via VO. 6/6 h se necessário. Até 3 dias. · _(dor intensa quando o tramadol é contraindicado por epilepsia ou uso de ISRS, por curto prazo (alternativa))_
-- Tramadol — 50 mg. Via VO. 8/8 h se necessário. Até 5 dias. · _(dor intensa por lesão de joelho com falha de AINE e paracetamol, por curto prazo, enquanto se organiza a reabilitação (resgate))_
+- Tramadol (comprimido) — 50 mg. Via VO. 8/8 h se necessário. Até 5 dias. · _(dor intensa por lesão de joelho com falha de AINE e paracetamol, por curto prazo, enquanto se organiza a reabilitação (resgate))_
 
 **AINE tópico** _(sem preset)_
 - **[1ª linha]** Diclofenaco dietilamônio (gel) — 2 a 4 g de gel (4 a 8 cm de bisnaga) por aplicação. Via tópica. 8/8 h. 2 a 4 semanas. · _(dor articular localizada, como adjuvante para reduzir a dose oral ou em paciente com risco digestivo (alternativa) dor articular localizada)_
@@ -6956,7 +6956,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - Não fazer — Dirigir até a investigação concluída · _(evitar erro de manejo)_
 
 **Eletrólito**
-- **[1ª linha]** Cloreto de sódio 0,9% — 6 a 10 g/dia de cloreto de sódio (cerca de 2,4 a 4 g de sódio). Via VO. Distribuído nas refeições ou em cápsulas ao longo do dia. Contínuo, com reavaliação em 4 semanas. · _(síncope ortostática e vasovagal recorrente, como parte do tratamento não farmacológico (1a linha) síncope ortostática sem hipertensão ou edema)_
+- **[1ª linha]** Cloreto de sódio (comprimido) — 6 a 10 g/dia de cloreto de sódio (cerca de 2,4 a 4 g de sódio). Via VO. Distribuído nas refeições ou em cápsulas ao longo do dia. Contínuo, com reavaliação em 4 semanas. · _(síncope ortostática e vasovagal recorrente, como parte do tratamento não farmacológico (1a linha) síncope ortostática sem hipertensão ou edema)_
 
 **Mineralocorticoide** _(sem preset)_
 - **[1ª linha]** Fludrocortisona — 0,1 mg. Via VO. 1x/dia pela manhã. 4 a 8 semanas, com reavaliação antes de manter. · _(síncope ortostática e vasovagal recorrente refratárias a água, sal e meia de compressão (condicional) síncope vasovagal ou ortostática refratária)_
@@ -7417,7 +7417,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 
 **Antibiótico tópico**
 - **[1ª linha]** Tobramicina (colírio) — 1 gota. Via ocular. 4/4 h enquanto acordado. 5 a 7 dias. · _Ped: avaliar coerência entre a história e o mecanismo e considerar trauma não acidental_ · _(abrasão corneal e profilaxia de infecção após trauma fechado (1a linha) abrasão e profilaxia)_
-- Ciprofloxacino — 1 gota. Via ocular. 4/4 h nos primeiros 2 dias, depois 4x/dia. 5 a 7 dias. · _Ped: avaliar coerência entre a história e o mecanismo e considerar trauma não acidental_ · _(abrasão em usuário de lente de contato, trauma com material orgânico ou falha da tobramicina (alternativa))_
+- Ciprofloxacino (colírio) — 1 gota. Via ocular. 4/4 h nos primeiros 2 dias, depois 4x/dia. 5 a 7 dias. · _Ped: avaliar coerência entre a história e o mecanismo e considerar trauma não acidental_ · _(abrasão em usuário de lente de contato, trauma com material orgânico ou falha da tobramicina (alternativa))_
 - Acetato de retinol + aminoácidos + metionina + cloranfenicol — 1 gota. Via ocular. 4/4 h enquanto acordado. 5 a 7 dias. · _Ped: avaliar coerência entre a história e o mecanismo e considerar trauma não acidental_ · _(profilaxia de abrasão quando não há aminoglicosídeo nem quinolona disponíveis (alternativa))_
 
 **Solução irrigacao**
@@ -7448,7 +7448,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - **[1ª linha]** Timolol 0,5% colírio — 1 gota. Via ocular. 12/12 h. Até a reabsorção do hifema. · _Ped: avaliar coerência entre a história e o mecanismo e considerar trauma não acidental_ · _(hipertensão ocular no hifema e no trauma contuso (condicional) hifema com hipertensão ocular)_
 
 **Opioide** _(sem preset)_
-- **[1ª linha]** Tramadol — 50 mg. Via VO. 6/6 h. 24 a 48 h. · _Ped: avaliar coerência entre a história e o mecanismo e considerar trauma não acidental_ · _(dor intensa refratária a paracetamol no trauma ocular fechado (resgate))_
+- **[1ª linha]** Tramadol (comprimido) — 50 mg. Via VO. 6/6 h. 24 a 48 h. · _Ped: avaliar coerência entre a história e o mecanismo e considerar trauma não acidental_ · _(dor intensa refratária a paracetamol no trauma ocular fechado (resgate))_
 
 ---
 
@@ -7637,7 +7637,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - Não fazer — usar lente de contato até liberação oftalmológica · _(evitar erro de manejo)_
 
 **Antibiótico tópico**
-- **[1ª linha]** Ciprofloxacino — 1 gota. Via ocular. De hora em hora enquanto acordado nas primeiras 24 a 48 h; depois 4/4 h. Até 48 a 72 h após a melhora, com mínimo de 7 a 10 dias e seguimento oftalmológico. · _(ceratite bacteriana presumida, sobretudo em usuário de lente de contato, como ponte até a oftalmologia (1a linha) ceratite bacteriana presumida)_
+- **[1ª linha]** Ciprofloxacino (colírio) — 1 gota. Via ocular. De hora em hora enquanto acordado nas primeiras 24 a 48 h; depois 4/4 h. Até 48 a 72 h após a melhora, com mínimo de 7 a 10 dias e seguimento oftalmológico. · _(ceratite bacteriana presumida, sobretudo em usuário de lente de contato, como ponte até a oftalmologia (1a linha) ceratite bacteriana presumida)_
 - Tobramicina (colírio) — 1 gota. Via ocular. 1/1 h enquanto acordado nas primeiras 24 h, depois 4/4 h. 7 a 10 dias, com reavaliação oftalmológica. · _(ceratite bacteriana periférica leve ou quando a quinolona não está disponível (alternativa))_
 
 **Antibiótico fortificado**
@@ -7645,7 +7645,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - **[1ª linha]** Cefazolina fortificada 50 mg/mL colírio — 1 gota. Via ocular. De hora em hora, alternada com a tobramicina fortificada. Até melhora clínica, com desmame conforme a oftalmologia. · _(ceratite bacteriana grave, cobertura de Gram-positivo, associada à tobramicina fortificada (1a linha) ceratite bacteriana grave)_
 
 **Antiviral tópico**
-- **[1ª linha]** Aciclovir — Aproximadamente 1 cm de pomada. Via ocular. 5x/dia. 7 a 10 dias, ou até a reepitelização completa. · _(ceratite herpética epitelial, com úlcera dendrítica ou geográfica (1a linha) ceratite herpética confirmada)_
+- **[1ª linha]** Aciclovir (pomada oftálmica) — Aproximadamente 1 cm de pomada. Via ocular. 5x/dia. 7 a 10 dias, ou até a reepitelização completa. · _(ceratite herpética epitelial, com úlcera dendrítica ou geográfica (1a linha) ceratite herpética confirmada)_
 - Ganciclovir gel 0,15% — 1 gota. Via ocular. 5x/dia enquanto acordado. 7 a 14 dias, até a reepitelização. · _(ceratite herpética epitelial quando a pomada de aciclovir não está disponível ou há intolerância (alternativa))_
 
 **Antifúngico**
@@ -7662,7 +7662,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - **[1ª linha]** Paracetamol — 750 mg. Via VO. 6/6 h. 3 a 5 dias. · _(dor ocular da ceratite (condicional) dor)_
 
 **Corticoide tópico** _(sem preset)_
-- **[1ª linha]** Dexametasona — 1 gota. Via ocular. 4/4 h. Conforme a oftalmologia, com desmame progressivo. · _(adjuvante em ceratite bacteriana em tratamento, com infiltrado estromal e resposta inflamatória desproporcional, exclusivamente por oftalmologista (condicional))_
+- **[1ª linha]** Dexametasona (colírio) — 1 gota. Via ocular. 4/4 h. Conforme a oftalmologia, com desmame progressivo. · _(adjuvante em ceratite bacteriana em tratamento, com infiltrado estromal e resposta inflamatória desproporcional, exclusivamente por oftalmologista (condicional))_
 
 ---
 
@@ -7727,8 +7727,8 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - Não fazer — usar colírio de corticoide por conta própria ou de outra pessoa · _(evitar erro de manejo)_
 
 **Corticoide tópico**
-- **[1ª linha]** Prednisolona — 1 gota. Via ocular. 1/1 h enquanto acordado na fase aguda; reduzir para 4/4 h conforme melhora. 4 a 8 semanas com desmame progressivo; casos crônicos por meses. · _(uveíte anterior não infecciosa, com células e flare na câmara anterior (1a linha) uveíte anterior confirmada por biomicroscopia)_
-- Dexametasona — 1 gota. Via ocular. 4/4 h na fase aguda, com redução progressiva. 2 a 8 semanas com desmame. · _(uveíte anterior quando a prednisolona 1% não está disponível ou há intolerância ao conservante (alternativa))_
+- **[1ª linha]** Acetato de prednisolona (colírio) — 1 gota. Via ocular. 1/1 h enquanto acordado na fase aguda; reduzir para 4/4 h conforme melhora. 4 a 8 semanas com desmame progressivo; casos crônicos por meses. · _(uveíte anterior não infecciosa, com células e flare na câmara anterior (1a linha) uveíte anterior confirmada por biomicroscopia)_
+- Dexametasona (colírio) — 1 gota. Via ocular. 4/4 h na fase aguda, com redução progressiva. 2 a 8 semanas com desmame. · _(uveíte anterior quando a prednisolona 1% não está disponível ou há intolerância ao conservante (alternativa))_
 
 **Cicloplegico**
 - **[1ª linha]** Atropina 1% colírio — 1 gota. Via ocular. 12/12 h. 1 a 2 semanas, até o controle da inflamação. · _(cicloplegia e midríase para aliviar a dor e prevenir ou romper sinequia posterior (1a linha) uveíte grave ou sinequia incipiente)_
@@ -7739,7 +7739,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - Metotrexato 2,5 mg comprimido — 15 a 25 mg. Via VO ou SC. 1x/semana (nunca diária). 6 a 12 meses, com reavaliação a cada 3 meses. · _(uveíte recidivante associada a HLA-B27 ou espondiloartrite, uveíte crônica corticodependente ou refratária (condicional) uveíte recidivante corticodependente)_
 
 **AINE tópico** _(sem preset)_
-- **[1ª linha]** Cetorolaco de trometamol — 1 gota. Via ocular. 6/6 h. 2 a 4 semanas. · _(adjuvante no controle da dor e da inflamação, para poupar corticoide em olho com risco de hipertensão ocular (condicional) adjuvante analgésico)_
+- **[1ª linha]** Cetorolaco trometamol (colírio) — 1 gota. Via ocular. 6/6 h. 2 a 4 semanas. · _(adjuvante no controle da dor e da inflamação, para poupar corticoide em olho com risco de hipertensão ocular (condicional) adjuvante analgésico)_
 
 **Corticoide sistêmico** _(sem preset)_
 - **[1ª linha]** Prednisona — 1 mg/kg. Via VO. 1x/dia pela manhã. 2 a 4 semanas na dose plena, com desmame em 8 a 12 semanas. · _(uveíte anterior grave com risco visual, uveíte bilateral, intermediária ou posterior, ou refratária ao tratamento tópico (condicional) uveíte bilateral, posterior ou refratária, com oftalmologia)_
@@ -7775,12 +7775,12 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 
 **Antibiótico tópico**
 - **[1ª linha]** Tobramicina (colírio) — 1 cm de pomada. Via ocular. 3 a 4x/dia; obrigatória ao deitar. 7 a 10 dias. · _Ped: compressa e higiene como base; evitar tetraciclina antes dos 8 anos e preferir antibiótico tópico_ · _(hordéolo com pus ou secreção, e higiene da borda palpebral (1a linha) hordéolo com pus ou secreção)_
-- Ciprofloxacino — 1 gota. Via ocular. 4/4 h enquanto acordado. 7 dias. · _Ped: compressa e higiene como base; evitar tetraciclina antes dos 8 anos e preferir antibiótico tópico_ · _(hordéolo quando a pomada não está disponível ou há intolerância à tobramicina (alternativa))_
+- Ciprofloxacino (colírio) — 1 gota. Via ocular. 4/4 h enquanto acordado. 7 dias. · _Ped: compressa e higiene como base; evitar tetraciclina antes dos 8 anos e preferir antibiótico tópico_ · _(hordéolo quando a pomada não está disponível ou há intolerância à tobramicina (alternativa))_
 - Acetato de retinol + aminoácidos + metionina + cloranfenicol — 1 gota. Via ocular. 4/4 h enquanto acordado. 5 a 7 dias. · _Ped: compressa e higiene como base; evitar tetraciclina antes dos 8 anos e preferir antibiótico tópico_ · _(hordéolo em serviço com disponibilidade restrita de antibiótico tópico (alternativa))_
 
 **Corticoide tópico** _(sem preset)_
-- **[1ª linha]** Prednisolona — 1 gota. Via ocular. 4/4 h. 2 a 4 semanas, com desmame. · _Ped: compressa e higiene como base; evitar tetraciclina antes dos 8 anos e preferir antibiótico tópico_ · _(calázio persistente com inflamação local, quando a dexametasona não está disponível (alternativa))_
-- Dexametasona — 1 gota. Via ocular. 4/4 h. 2 a 4 semanas, com desmame. · _Ped: compressa e higiene como base; evitar tetraciclina antes dos 8 anos e preferir antibiótico tópico_ · _(calázio persistente com inflamação local, após excluir infecção ativa (condicional) calázio persistente com inflamação)_
+- **[1ª linha]** Acetato de prednisolona (colírio) — 1 gota. Via ocular. 4/4 h. 2 a 4 semanas, com desmame. · _Ped: compressa e higiene como base; evitar tetraciclina antes dos 8 anos e preferir antibiótico tópico_ · _(calázio persistente com inflamação local, quando a dexametasona não está disponível (alternativa))_
+- Dexametasona (colírio) — 1 gota. Via ocular. 4/4 h. 2 a 4 semanas, com desmame. · _Ped: compressa e higiene como base; evitar tetraciclina antes dos 8 anos e preferir antibiótico tópico_ · _(calázio persistente com inflamação local, após excluir infecção ativa (condicional) calázio persistente com inflamação)_
 
 **Cefalosporina** _(sem preset)_
 - **[1ª linha]** Cefalexina — 500 mg. Via VO. 6/6 h. 7 dias. · _Ped: compressa e higiene como base; evitar tetraciclina antes dos 8 anos e preferir antibiótico tópico_ · _(hordéolo com celulite pré-septal em paciente alérgico a penicilina sem anafilaxia (alternativa) celulite pré-septal em alérgico a penicilina)_
@@ -8030,7 +8030,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - Não fazer — Conter a criança à força durante a crise, o que causa fratura, luxação e mordedura · _(evitar erro de manejo)_
 
 **Benzodiazepínico**
-- **[1ª linha]** Diazepam — 0,5 mg/kg. Via retal. Dose única; repetir uma vez após 5 minutos se a crise persistir. Dose única no episódio. · _Ped: não tratar como convulsão febril: punção lombar, hemocultura, antibiótico empírico e internação, com investigação de causa metabólica e estrutural_ · _(crise febril em atividade por mais de 5 minutos, sem acesso venoso, no hospital ou em casa com cuidador treinado (1a linha))_
+- **[1ª linha]** Diazepam (solução retal) — 0,5 mg/kg. Via retal. Dose única; repetir uma vez após 5 minutos se a crise persistir. Dose única no episódio. · _Ped: não tratar como convulsão febril: punção lombar, hemocultura, antibiótico empírico e internação, com investigação de causa metabólica e estrutural_ · _(crise febril em atividade por mais de 5 minutos, sem acesso venoso, no hospital ou em casa com cuidador treinado (1a linha))_
 - Midazolam — 0,2 mg/kg. Via IM ou bucal. Dose única; repetir uma vez após 5 a 10 minutos se a crise persistir. Dose única no episódio. · _Ped: não tratar como convulsão febril: punção lombar, hemocultura, antibiótico empírico e internação, com investigação de causa metabólica e estrutural_ · _(crise febril em atividade por mais de 5 minutos, por via intramuscular ou bucal, quando o diazepam retal não está disponível ou a via retal é inviável (alternativa))_
 
 **Antitérmico**
@@ -8253,7 +8253,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - **[1ª linha]** Enema de fosfato de sódio — 6 mL abaixo de 12 kg e 12 mL acima de 12 kg. Via retal. Dose única. Aplicação única, repetir após 24 h se necessário. Aplicação retal em 1 a 2 min. · _Ped: manter o laxante durante todo o treino, sentar após as refeições com apoio para os pés e reforço positivo_ · _(desimpactação em criança acima de 2 anos quando o enema glicerinado não resolve (alternativa))_
 
 **Laxante lubrificante** _(sem preset)_
-- **[1ª linha]** Óleo mineral — 1-3 mL/kg/dia. Via VO. 1 a 2 tomadas ao dia. Até 3 meses, com reavaliação da necessidade. · _Ped: manter o laxante durante todo o treino, sentar após as refeições com apoio para os pés e reforço positivo_ · _(desimpactação e manutenção em criança acima de 1 ano, com fezes ressecadas e dor à evacuação, sem risco de aspiração (condicional) somente acima de 1 ano e sem risco de aspiração)_
+- **[1ª linha]** Óleo mineral (laxante oral) — 1-3 mL/kg/dia. Via VO. 1 a 2 tomadas ao dia. Até 3 meses, com reavaliação da necessidade. · _Ped: manter o laxante durante todo o treino, sentar após as refeições com apoio para os pés e reforço positivo_ · _(desimpactação e manutenção em criança acima de 1 ano, com fezes ressecadas e dor à evacuação, sem risco de aspiração (condicional) somente acima de 1 ano e sem risco de aspiração)_
 
 **Fibra soluvel** _(sem preset)_
 - **[1ª linha]** Psyllium (Plantago ovata) — 1,25 g/dia de 2 a 6 anos; 2,5 g/dia acima de 6 anos. Via VO. 1 a 2 tomadas, sempre com bastante líquido. Contínuo enquanto a dieta for pobre em fibras. · _Ped: manter o laxante durante todo o treino, sentar após as refeições com apoio para os pés e reforço positivo_ · _(complemento da manutenção quando a ingestão de fibras é baixa e a criança aceita líquidos, sempre após a desimpactação (condicional) nunca iniciar antes de esvaziar o fecaloma e nunca dar o pó seco)_
@@ -8413,7 +8413,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - Quetiapina — 25 mg. Via VO. À noite; 12/12 h se necessário. Pelo menor tempo possível, com reavaliação diária em delirium e trimestral em manutenção. · _(delirium em idoso, psicose em Parkinson ou corpos de Lewy e insônia associada à psicose (condicional))_
 
 **Anti-histaminico** _(sem preset)_
-- **[1ª linha]** Cloridrato de prometazina — 25 a 50 mg. Via IM. Dose única; repetir após 30 minutos se a distonia persistir. 1 a 2 doses. IM profunda em aplicação única; não se aplica infusão. · _(distonia aguda e potencialização da sedação na agitação grave, em associação com haloperidol (condicional))_
+- **[1ª linha]** Prometazina (injetável) — 25 a 50 mg. Via IM. Dose única; repetir após 30 minutos se a distonia persistir. 1 a 2 doses. IM profunda em aplicação única; não se aplica infusão. · _(distonia aguda e potencialização da sedação na agitação grave, em associação com haloperidol (condicional))_
 
 **Agonista dopaminergico** _(sem preset)_
 - **[1ª linha]** Bromocriptina — 2,5 mg. Via VO ou sonda nasoenteral. 8/8 h ou 12/12 h. Até 48 h após a resolução da rigidez e da febre, com retirada gradual. · _(síndrome neuroléptica maligna confirmada ou altamente suspeita, em ambiente de UTI (resgate))_
@@ -8567,13 +8567,13 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - **[1ª linha]** Solução fisiológica 0,9% para irrigação — 20 a 50 mL por irrigação no adulto; 10 a 20 mL na criança. Via otológica, por irrigação. Até 3 a 5 tentativas na mesma sessão. Sessão única. · _Ped: preparar o ambiente, reduzir estímulos, usar contenção adequada e considerar remoção sob anestesia mais cedo, após no máximo duas tentativas_ · _(irrigação do conduto auditivo para corpo estranho liso e arredondado, não vegetal, não bateria e com membrana timpânica íntegra (1a linha))_
 
 **Corticoide tópico** _(sem preset)_
-- **[1ª linha]** Dexametasona — 3 a 4 gotas. Via otológica. 12/12 h. 3 a 5 dias, até reduzir o edema. · _Ped: preparar o ambiente, reduzir estímulos, usar contenção adequada e considerar remoção sob anestesia mais cedo, após no máximo duas tentativas_ · _(edema do canal auditivo que impede a visualização e a remoção do corpo estranho (alternativa))_
+- **[1ª linha]** Dexametasona (solução otológica) — 3 a 4 gotas. Via otológica. 12/12 h. 3 a 5 dias, até reduzir o edema. · _Ped: preparar o ambiente, reduzir estímulos, usar contenção adequada e considerar remoção sob anestesia mais cedo, após no máximo duas tentativas_ · _(edema do canal auditivo que impede a visualização e a remoção do corpo estranho (alternativa))_
 
 **Anestésico local** _(sem preset)_
 - **[1ª linha]** Cloridrato de lidocaína (gel) — 1 a 2 mL no ouvido; 1 a 2 jatos ou 1 mL no nariz. Via tópica otológica ou nasal. Dose única. Uma aplicação, com espera de 2 a 5 minutos. · _Ped: preparar o ambiente, reduzir estímulos, usar contenção adequada e considerar remoção sob anestesia mais cedo, após no máximo duas tentativas_ · _(imobilizar e anestesiar inseto vivo em conduto auditivo ou fossa nasal antes da extração, e anestesiar a mucosa nasal para instrumentação (condicional))_
 
 **Lubrificante otológico** _(sem preset)_
-- **[1ª linha]** Óleo mineral — 2 a 3 mL no ouvido; 1 a 2 mL no nariz. Via tópica. Dose única. Uma aplicação, com espera de 5 minutos. · _Ped: preparar o ambiente, reduzir estímulos, usar contenção adequada e considerar remoção sob anestesia mais cedo, após no máximo duas tentativas_ · _(imobilizar e sufocar inseto em conduto auditivo ou fossa nasal quando a lidocaína não está disponível, e lubrificar instrumentos (condicional))_
+- **[1ª linha]** Óleo mineral (vaselina líquida) — 2 a 3 mL no ouvido; 1 a 2 mL no nariz. Via tópica. Dose única. Uma aplicação, com espera de 5 minutos. · _Ped: preparar o ambiente, reduzir estímulos, usar contenção adequada e considerar remoção sob anestesia mais cedo, após no máximo duas tentativas_ · _(imobilizar e sufocar inseto em conduto auditivo ou fossa nasal quando a lidocaína não está disponível, e lubrificar instrumentos (condicional))_
 
 **Vasoconstritor tópico** _(sem preset)_
 - **[1ª linha]** Cloridrato de oximetazolina — 1 a 2 jatos na narina afetada. Via nasal. Dose única; repetir após 10 minutos se necessário. Uma aplicação por atendimento. · _Ped: preparar o ambiente, reduzir estímulos, usar contenção adequada e considerar remoção sob anestesia mais cedo, após no máximo duas tentativas_ · _(descongestionar a mucosa nasal e reduzir sangramento para visualizar e remover corpo estranho (condicional))_
@@ -8582,7 +8582,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - **[1ª linha]** Amoxicilina — 50 mg/kg/dia na criança; 500 mg por dose no adulto. Via VO. 8/8 h. 7 dias. · _Ped: preparar o ambiente, reduzir estímulos, usar contenção adequada e considerar remoção sob anestesia mais cedo, após no máximo duas tentativas_ · _(infecção secundária após corpo estranho antigo, com rinossinusite ou otite externa difusa (condicional) infecção secundária com rinossinusite ou otite externa difusa)_
 
 **Fluoroquinolona topica** _(sem preset)_
-- **[1ª linha]** Ciprofloxacino — 4 gotas no adulto; 3 gotas na criança. Via otológica. 12/12 h. 7 dias. · _Ped: preparar o ambiente, reduzir estímulos, usar contenção adequada e considerar remoção sob anestesia mais cedo, após no máximo duas tentativas_ · _(otite externa difusa após trauma do canal por tentativa de remoção, ou otorreia com perfuração timpânica (condicional))_
+- **[1ª linha]** Ciprofloxacino (solução otológica) — 4 gotas no adulto; 3 gotas na criança. Via otológica. 12/12 h. 7 dias. · _Ped: preparar o ambiente, reduzir estímulos, usar contenção adequada e considerar remoção sob anestesia mais cedo, após no máximo duas tentativas_ · _(otite externa difusa após trauma do canal por tentativa de remoção, ou otorreia com perfuração timpânica (condicional))_
 
 ### Hospitalar (EV)
 - **Analgésico antitérmico:** Paracetamol (1ª linha) (dor e febre após trauma de mucosa ou manipulação do conduto (condicional) dor após trauma de mucosa ou manipulação)
@@ -8614,7 +8614,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - Hialuronato de sódio 0,2% colírio — 1 gota em cada olho. Via ocular. 3 a 4x/dia. 7 a 14 dias. · _(conjuntivite com ressecamento importante, ceratoconjuntivite seca associada ou intolerância à carmelose (alternativa))_
 
 **Solução salina**
-- **[1ª linha]** Lavagem nasal com soro fisiológico 0,9% — 5 a 10 mL por olho, em jato suave. Via ocular (irrigação conjuntival). 3 a 4x/dia e sempre que houver secreção acumulada. Enquanto houver secreção, em geral 5 a 7 dias. · _(higiene ocular e remoção de secreção em qualquer tipo de conjuntivite, antes de instilar colírio (1a linha) todos os casos, para higiene da secreção antes do colírio)_
+- **[1ª linha]** Soro fisiológico 0,9% (irrigação ocular) — 5 a 10 mL por olho, em jato suave. Via ocular (irrigação conjuntival). 3 a 4x/dia e sempre que houver secreção acumulada. Enquanto houver secreção, em geral 5 a 7 dias. · _(higiene ocular e remoção de secreção em qualquer tipo de conjuntivite, antes de instilar colírio (1a linha) todos os casos, para higiene da secreção antes do colírio)_
 
 **Antibiótico tópico aminoglicosídeo**
 - **[1ª linha]** Tobramicina (colírio) — 1 gota no olho afetado. Via ocular. 4/4 h enquanto acordado; nos primeiros 2 dias, até 6x/dia. 5 a 7 dias. · _(conjuntivite bacteriana provável, com secreção purulenta e sem sinais de gravidade (1a linha) conjuntivite bacteriana provável, com secreção purulenta e sem sinais de gravidade)_
@@ -8623,13 +8623,13 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - **[1ª linha]** Cloridrato de olopatadina — 1 gota em cada olho. Via ocular. 12/12 h; a apresentação 0,2% é 1x/dia. 2 a 4 semanas na sazonal; até 6 semanas na perene, com reavaliação. · _(conjuntivite alérgica com prurido, lacrimejamento e hiperemia, sazonal ou perene (1a linha) conjuntivite alérgica com prurido e hiperemia; retirar a lente antes)_
 
 **Antibiótico tópico fluoroquinolona** _(sem preset)_
-- **[1ª linha]** Ciprofloxacino — 1 gota no olho afetado. Via ocular. 4/4 h enquanto acordado; em quadro grave, 1/1 h nas primeiras 6 h e depois 4/4 h. 5 a 7 dias. · _(conjuntivite bacteriana em usuário de lente de contato, falha ou intolerância à tobramicina, e suspeita de Pseudomonas (alternativa) usuário de lente de contato ou falha de tobramicina; suspender a lente)_
+- **[1ª linha]** Ciprofloxacino (colírio) — 1 gota no olho afetado. Via ocular. 4/4 h enquanto acordado; em quadro grave, 1/1 h nas primeiras 6 h e depois 4/4 h. 5 a 7 dias. · _(conjuntivite bacteriana em usuário de lente de contato, falha ou intolerância à tobramicina, e suspeita de Pseudomonas (alternativa) usuário de lente de contato ou falha de tobramicina; suspender a lente)_
 
 **Anti-histamínico oral** _(sem preset)_
 - **[1ª linha]** Loratadina — 10 mg. Via VO. 1x/dia. 2 a 4 semanas, com reavaliação. · _(conjuntivite alérgica com rinite, urticária ou sintoma nasal associado, ou prurido refratário ao colírio (alternativa) rinite ou urticária associada à conjuntivite alérgica)_
 
 **Corticoide tópico** _(sem preset)_
-- **[1ª linha]** Prednisolona — 1 gota no olho afetado. Via ocular. 4x/dia. No máximo 2 semanas, com reavaliação oftalmológica obrigatória. · _(conjuntivite alérgica grave com quemose e refratária ao anti-histamínico tópico, somente após lâmpada de fenda e com acompanhamento oftalmológico (condicional))_
+- **[1ª linha]** Acetato de prednisolona (colírio) — 1 gota no olho afetado. Via ocular. 4x/dia. No máximo 2 semanas, com reavaliação oftalmológica obrigatória. · _(conjuntivite alérgica grave com quemose e refratária ao anti-histamínico tópico, somente após lâmpada de fenda e com acompanhamento oftalmológico (condicional))_
 
 ### Hospitalar (EV)
 - **Antibiótico sistêmico cefalosporina:** Ceftriaxona (1ª linha) (conjuntivite neonatal por gonococo suspeita ou confirmada, com internação e coleta de cultura (condicional))
@@ -8970,7 +8970,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - **[1ª linha]** Oxigênio — 10-15 L/min em máscara com reservatório, titulando para saturação entre 94% e 98%. Via inalatória. Contínuo. Até resolução radiológica ou alta. · _(todo pneumotórax com hipoxemia; alto fluxo para acelerar a reabsorção do ar pleural (1a linha))_
 
 **Anestésico local** _(sem preset)_
-- **[1ª linha]** Cloridrato de lidocaína (gel) — 15-20 mL de solução a 1%. Via infiltração local. Dose única por procedimento. Procedimento. · _(infiltração da parede torácica antes da drenagem, da aspiração simples ou da agulha de alívio (condicional))_
+- **[1ª linha]** Lidocaína (solução injetável) — 15-20 mL de solução a 1%. Via infiltração local. Dose única por procedimento. Procedimento. · _(infiltração da parede torácica antes da drenagem, da aspiração simples ou da agulha de alívio (condicional))_
 
 **Agonista nicotinico parcial** _(sem preset)_
 - **[1ª linha]** Vareniclina — 0,5 mg 1x/dia nos dias 1 a 3, 0,5 mg 12/12 h nos dias 4 a 7 e 1 mg 12/12 h a partir do dia 8. Via VO. 1x/dia e depois 12/12 h. 12 semanas. · _(cessação do tabagismo no paciente com pneumotórax, iniciada antes da alta (condicional) cessação do tabagismo)_
@@ -9193,7 +9193,7 @@ _Gerado em 2026-11-06T05:38:56.522Z; build: 235 condição(ões)._
 - **[1ª linha]** Gluconato de cálcio gel 2,5% — Massagem de 15 minutos em toda a área atingida, repetida a cada 4 horas. Via tópica. A cada 4 h, ou a cada 15 a 20 minutos até a dor ceder. Até 24 a 48 horas, conforme a dor. · _Ped: irrigar com água morna, contenção adequada e analgesia precoce; suspeitar de ingestão de produto de limpeza_ · _(queimadura por ácido fluorídrico (1a linha))_
 
 **Solução irrigacao**
-- **[1ª linha]** Lavagem nasal com soro fisiológico 0,9% — 500 a 2.000 mL por olho, em fluxo contínuo. Via irrigação tópica / lavagem conjuntival. Contínua por 20 a 30 minutos, ou 60 minutos no álcali. Até o pH conjuntival normalizar. Irrigação contínua por 20 a 30 minutos, sem interrupção para transporte. · _Ped: irrigar com água morna, contenção adequada e analgesia precoce; suspeitar de ingestão de produto de limpeza_ · _(lavagem ocular contínua e irrigação complementar quando não há água corrente disponível (1a linha))_
+- **[1ª linha]** Soro fisiológico 0,9% (irrigação ocular) — 500 a 2.000 mL por olho, em fluxo contínuo. Via irrigação tópica / lavagem conjuntival. Contínua por 20 a 30 minutos, ou 60 minutos no álcali. Até o pH conjuntival normalizar. Irrigação contínua por 20 a 30 minutos, sem interrupção para transporte. · _Ped: irrigar com água morna, contenção adequada e analgesia precoce; suspeitar de ingestão de produto de limpeza_ · _(lavagem ocular contínua e irrigação complementar quando não há água corrente disponível (1a linha))_
 
 **Anestésico local** _(sem preset)_
 - **[1ª linha]** Cloridrato de lidocaína (gel) — Camada fina sobre a área lesada, em extensão máxima de 10% da superfície corporal. Via tópica. Até 4 vezes ao dia, antes dos procedimentos. Alívio por 30 a 60 minutos. · _Ped: irrigar com água morna, contenção adequada e analgesia precoce; suspeitar de ingestão de produto de limpeza_ · _(analgesia tópica para curativo e desbridamento de área pequena (alternativa))_
