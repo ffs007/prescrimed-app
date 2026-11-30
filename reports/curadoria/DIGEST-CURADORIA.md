@@ -1,6 +1,6 @@
 # DIGEST DE CURADORIA — para assinatura do Dr. Felipe
 
-_Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
+_Gerado em 2026-11-30T14:29:51.680Z; build: 235 condição(ões)._
 
 ## Abdome Agudo (`leg_2009`) — status: **aprovado**
 **Fontes:** WSES guidelines — apendicite e abdome agudo · ATLS 10ª ed. — avaliação abdominal · Toronto/ACS — dor abdominal aguda não traumática · UpToDate: Evaluation of acute abdomen in adults
@@ -799,7 +799,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Dienogeste — 2 mg · VO · 1x/dia, contínuo · mínimo de 6 meses; manter enquanto houver benefício · máx: 2 mg/dia · _(endometriose confirmada ou suspeita clínica com dismenorreia)_
 
 **Progestagenio intrauterino**
-- **[1ª linha]** Levonorgestrel — 52 mg (dispositivo) · intrauterino · inserção única; troca a cada 5 a 8 anos · 5 anos · máx: 1 dispositivo · _(dismenorreia com adenomiose, mioma ou endometriose, sobretudo com menorragia associada)_
+- **[1ª linha]** SIU de levonorgestrel 52 mg — 52 mg (dispositivo) · intrauterino · inserção única; troca a cada 5 a 8 anos · 5 anos · máx: 1 dispositivo · _(dismenorreia com adenomiose, mioma ou endometriose, sobretudo com menorragia associada)_
 
 **Analogo gnrh**
 - **[1ª linha]** Leuprorrelina — 3,75 mg · IM · 1x/mês · 6 meses, com terapia de add-back · máx: 11,25 mg a cada 3 meses ou 3,75 mg/mês por 6 meses · _(endometriose refratária a progestagênio e anticoncepcional, ou preparo pré-operatório)_
@@ -1614,7 +1614,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - Sulfato de zinco — 20 mg VO 1x/dia por 10–14 dias SOMENTE em crianças < 5 anos (OMS: reduz duração e recorrência) · _Ped: < 6 meses: 10 mg/dia_ · _(Pediatria OMS)_
 
 **Antiemético (se vômitos impedirem SRO)**
-- **[1ª linha]** Ondansetrona — 8 mg VO (ou sublingual) a cada 8 h por até 2 dias, 30 min antes de tentar SRO · _Ped: 0,15 mg/kg/dose (máx 8 mg) 8/8 h_ · _(Permite reidratar; segurança melhor que metoclopramida em criança)_
+- **[1ª linha]** Ondansetrona (VO ou sublingual) — 8 mg VO (ou sublingual) a cada 8 h por até 2 dias, 30 min antes de tentar SRO · _Ped: 0,15 mg/kg/dose (máx 8 mg) 8/8 h_ · _(Permite reidratar; segurança melhor que metoclopramida em criança)_
 - Dimenidrinato + piridoxina — 50 mg VO 6/6 h se vômito/náusea · _Ped: 12,5–25 mg 6/6 h_ · _(Alternativa)_
 - Metoclopramida — 10 mg VO 8/8 h por até 2 dias (adulto; risco extrapiramidal) · _(Alternativa adulto)_
 - Bromoprida — 10 mg VO 8/8 h por até 2 dias · _(Alternativa)_
@@ -1952,7 +1952,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Gabapentina — 300 mg (100 mg em idoso ou renal crônico) · VO · 1x/dia, 1 a 2 h antes de deitar · 4 a 12 semanas, conforme o controle da dor · máx: 600 mg à noite para insônia; 3.600 mg/dia como anticonvulsivante · _(insônia secundária a dor neuropática ou a síndrome das pernas inquietas, quando o tratamento da causa já está em curso)_
 
 **Hipnotico z**
-- **[1ª linha]** Hemitartarato de zolpidem — 5 mg (2,5 mg em idoso frágil ou hepatopatia; 10 mg apenas se 5 mg insuficiente e sem fator de risco) · VO ou sublingual · 1x/dia, imediatamente antes de deitar, com 7 a 8 h de sono disponíveis · máximo 4 semanas, com data de retirada registrada na prescrição · máx: 10 mg/dia · _(insônia inicial com prejuízo diurno, uso de curto prazo quando TCC-I não está disponível ou não respondeu, em adulto sem apneia)_
+- **[1ª linha]** Zolpidem (VO ou sublingual) — 5 mg (2,5 mg em idoso frágil ou hepatopatia; 10 mg apenas se 5 mg insuficiente e sem fator de risco) · VO ou sublingual · 1x/dia, imediatamente antes de deitar, com 7 a 8 h de sono disponíveis · máximo 4 semanas, com data de retirada registrada na prescrição · máx: 10 mg/dia · _(insônia inicial com prejuízo diurno, uso de curto prazo quando TCC-I não está disponível ou não respondeu, em adulto sem apneia)_
 
 **Antihistaminico h1**
 - **[1ª linha]** Cloridrato de hidroxizina — 25 mg (10 a 25 mg em idoso) · VO · 1x/dia, ao deitar · até 7 dias · máx: 50 mg/dia · _(insônia aguda com ansiedade associada, uso curto quando não se quer hipnótico Z)_
@@ -3457,7 +3457,13 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — suspender o fármaco suspeito e levar a lista de medicamentos em uso · _(cuidados e plano de ação)_
+- Orientação ao paciente — informar a alergia em toda consulta e procedimento · _(cuidados e plano de ação)_
+- Orientação ao paciente — retornar imediatamente se surgirem bolhas, febre ou feridas na boca ou nos olhos · _(cuidados e plano de ação)_
+- Orientação ao paciente — hidratar a pele e usar protetor solar durante a descamação · _(cuidados e plano de ação)_
 - Não fazer — voltar a usar o fármaco ou outro da mesma classe · _(evitar erro de manejo)_
+- Não fazer — automedicação com anti-inflamatório ou antibiótico · _(evitar erro de manejo)_
+- Não fazer — exposição solar direta na área afetada · _(evitar erro de manejo)_
+- Não fazer — interromper o corticoide por conta própria no DRESS · _(evitar erro de manejo)_
 
 **Anti-histamínico H1**
 - **[1ª linha]** Cetirizina — 10 mg; criança de 6 a 11 anos 5 mg, de 2 a 5 anos 2,5 mg. Via VO. 1x/dia. 5 a 7 dias. · _Ped: doses por peso; não usar prometazina abaixo de 2 anos e vigiar desidratação no SJS_ · _(urticária e exantema pruriginoso leve a moderado (1a linha) urticária ou exantema pruriginoso)_
@@ -3469,12 +3475,15 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 **Corticoide tópico** _(sem preset)_
 - **[1ª linha]** Acetato de hidrocortisona — Camada fina sobre a área afetada. Via tópica. 2x/dia. 7 a 10 dias. · _Ped: doses por peso; não usar prometazina abaixo de 2 anos e vigiar desidratação no SJS_ · _(exantema localizado, pouco extenso e sem erosão (condicional) lesão localizada sem erosão)_
 
+**Imunossupressor** _(sem preset)_
+- **[1ª linha]** Ciclosporina — 3-5 mg/kg/dia. Via VO. 12/12 h por via oral; 1x/dia por via IV. 7 a 14 dias. Infusão IV em 2 a 3 h. · _Ped: doses por peso; não usar prometazina abaixo de 2 anos e vigiar desidratação no SJS_ · _(SJS/NET com progressão nas primeiras 48 a 72 h, em decisão conjunta com dermatologia (condicional))_
+
 **Adrenalina simpatomimetica** _(sem preset)_
 - **[1ª linha]** Adrenalina (epinefrina) — 0,3-0,5 mg; criança 0,01 mg/kg (máximo 0,5 mg). Via IM no vasto lateral. Repetir a cada 5-15 min se necessário. Até estabilização. Bolus IM imediato. · _Ped: doses por peso; não usar prometazina abaixo de 2 anos e vigiar desidratação no SJS_ · _(anafilaxia durante reação a medicamento (resgate))_
 
 ### Hospitalar (EV)
 - **Corticoide sistêmico:** Succinato de metilprednisolona (1ª linha) (reação grave com necessidade de corticoide parenteral: DRESS, exantema extenso com disfagia ou intolerância oral (condicional))
-- **Imunossupressor:** Ciclosporina — 3-5 mg/kg/dia. Via VO ou IV. 12/12 h por via oral; 1x/dia por via IV. 7 a 14 dias. Infusão IV em 2 a 3 h. (SJS/NET com progressão nas primeiras 48 a 72 h, em decisão conjunta com dermatologia (condicional))
+- **Imunossupressor:** Ciclosporina — 3-5 mg/kg/dia. Via IV. 12/12 h por via oral; 1x/dia por via IV. 7 a 14 dias. Infusão IV em 2 a 3 h. (SJS/NET com progressão nas primeiras 48 a 72 h, em decisão conjunta com dermatologia (condicional))
 - **Imunoglobulina:** Imunoglobulina humana intravenosa — 2-3 g/kg no total, divididos em 3 a 5 dias (0,5-1 g/kg/dia). Via IV. 1x/dia por 3 a 5 dias. 3 a 5 dias. Iniciar 0,5-1 mL/kg/h e aumentar até 3-4 mL/kg/h conforme tolerância (6 a 12 h por frasco). (SJS/NET grave com progressão rápida, discutida caso a caso (condicional))
 - **Cristaloide:** Cloreto de sódio 0,9% — 2-4 mL/kg por porcentagem de superfície corporal acometida nas primeiras 24 h (metade nas primeiras 8 h). Via IV. Infusão contínua com reavaliação horária. 24 a 48 h. Contínuo. (reposição volêmica no SJS/NET, cuja perda cutânea se comporta como queimadura (condicional))
 
@@ -3497,7 +3506,14 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — portar adrenalina e plano de emergência · _(cuidados e plano de ação)_
+- Orientação ao paciente — ler rótulos em toda compra · _(cuidados e plano de ação)_
+- Orientação ao paciente — aplicar o autoinjetor ao primeiro sinal de anafilaxia e chamar o serviço · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter follow-up com alergista · _(cuidados e plano de ação)_
+- Orientação ao paciente — informar escola e trabalho por escrito · _(cuidados e plano de ação)_
 - Não fazer — anti-histamínico como única medida em anafilaxia · _(evitar erro de manejo)_
+- Não fazer — dieta restritiva sem confirmação · _(evitar erro de manejo)_
+- Não fazer — reintroduzir alimento em casa após reação grave · _(evitar erro de manejo)_
+- Não fazer — leite de cabra ou vegetal como substituto da fórmula · _(evitar erro de manejo)_
 
 **Simpatomimético**
 - **[1ª linha]** Adrenalina (epinefrina) — 0,5 mg (adulto); 0,01 mg/kg na criança, máx. 0,5 mg. Via IM no vasto lateral da coxa. Repetir a cada 5-15 min se não houver resposta, até 3 doses. Até estabilização clínica. Bolus IM único; sem infusão na via IM. · _Ped: adrenalina 0,01 mg/kg, anti-H1 em solução oral e autoinjetor de 0,15 mg_ · _(anafilaxia por alimento, incluindo broncoespasmo e hipotensão (1a linha) anafilaxia alimentar)_
@@ -3540,10 +3556,23 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — informar em todo exame que já reagiu a contraste · _(cuidados e plano de ação)_
+- Orientação ao paciente — portar o laudo da reação com o nome do contraste · _(cuidados e plano de ação)_
+- Orientação ao paciente — cumprir o esquema de pré-medicação completo · _(cuidados e plano de ação)_
+- Orientação ao paciente — avisar o serviço de imagem antes da data do exame · _(cuidados e plano de ação)_
+- Orientação ao paciente — beber líquidos nas 24 h seguintes quando não houver restrição · _(cuidados e plano de ação)_
 - Não fazer — repetir exame contrastado sem preparo · _(evitar erro de manejo)_
+- Não fazer — tomar anti-H1 por conta própria como proteção · _(evitar erro de manejo)_
+- Não fazer — considerar a pré-medicação como garantia de segurança · _(evitar erro de manejo)_
+- Não fazer — massagear ou aquecer o local do extravasamento · _(evitar erro de manejo)_
 
 **Corticoide**
 - **[1ª linha]** Prednisona — 50 mg (adulto) 13, 7 e 1 h antes; alternativa 40 mg 12-24 h antes e 1 h antes; criança 1 mg/kg. Via VO. Esquema de 2 a 3 tomadas antes do exame. Até o dia do exame. · _Ped: dose de adrenalina 0,01 mg/kg e volume de contraste pelo peso_ · _(pré-medicação de paciente com reação prévia ao contraste iodado (1a linha) pré-medicação para contraste)_
+
+**Anti-histamínico H1**
+- **[1ª linha]** Difenidramina — 50 mg (pré-medicação, 1 h antes); 25-50 mg no tratamento; criança 1 mg/kg, máx. 50 mg. Via VO. Dose única; repetir em 6 h se necessário. 1-3 doses. 5-10 min (IV lenta). · _Ped: dose de adrenalina 0,01 mg/kg e volume de contraste pelo peso_ · _(pré-medicação e tratamento de urticária e prurido por contraste (1a linha) pré-medicação para contraste)_
+
+**Anti-histamínico H2** _(sem preset)_
+- **[1ª linha]** Famotidina — 20 mg IV ou 40 mg VO, 1 h antes do exame. Dose única. 1 dose. 2-5 min (IV lento). · _Ped: dose de adrenalina 0,01 mg/kg e volume de contraste pelo peso_ · _(pré-medicação associada ao anti-H1 em paciente com reação prévia (condicional) pré-medicação para contraste)_
 
 **Broncodilatador beta-2** _(sem preset)_
 - **[1ª linha]** Salbutamol spray — 4-8 jatos de 100 mcg com espaçador (adulto); 2-4 jatos na criança. Via inalatória. A cada 20 min na primeira hora, depois 4/4-6 h. 24-48 h. Nebulização em 10-15 min. · _Ped: dose de adrenalina 0,01 mg/kg e volume de contraste pelo peso_ · _(broncoespasmo por contraste, persistente após adrenalina (condicional))_
@@ -3573,13 +3602,21 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 • dor pleurítica, atrito pericárdico e hipotensão -> ecocardiograma à beira-leito e pericardiocentese  
 • uso de cocaína, anfetamina ou energético antes da dor -> benzodiazepínico e nitrato; betabloqueador contraindicado  
 • dor em repouso por mais de 20 min refratária a nitrato -> cateterismo urgente e antiagregante duplo
-**Não usar:** alergia a salicilato · sangramento ativo · suspeita de dissecção de aorta · úlcera péptica com sangramento recente · asma com intolerância a AINE · pressão sistólica < 90 mmHg · sildenafila nas últimas 24 h ou tadalafila nas últimas 48 h · infarto de ventrículo direito · AAS/antiagregante/anticoagulante antes de excluir dissecção de aorta (dor em rasgo, assimetria de pulsos, alargamento de mediastino) · Anticoagulante se dor + tosse com sangue e fator de TEP sem TC — eco/TC primeiro · AINE como conduta única em dor torácica não diagnosticada — pode mascarar pericardite em evolução e atrasar ACS real
+**Não usar:** alergia a salicilato · sangramento ativo · suspeita de dissecção de aorta · úlcera péptica com sangramento recente · asma com intolerância a AINE · pressão sistólica < 90 mmHg · sildenafila nas últimas 24 h ou tadalafila nas últimas 48 h · infarto de ventrículo direito
 
 ### Ambulatorial (alta)
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — tomar AAS 100 mg 1x/dia se prescrito e não suspender por conta própria · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer à reavaliação em 48-72 h com ECG · _(cuidados e plano de ação)_
+- Orientação ao paciente — retornar imediatamente se a dor voltar · _(cuidados e plano de ação)_
+- Orientação ao paciente — controlar pressão, glicemia e tabagismo · _(cuidados e plano de ação)_
+- Orientação ao paciente — carregar o resumo de alta com o nome dos stents e do antiagregante · _(cuidados e plano de ação)_
 - Não fazer — esforço físico até liberação · _(evitar erro de manejo)_
+- Não fazer — suspender antiagregante sem orientação · _(evitar erro de manejo)_
+- Não fazer — usar nitrato com sildenafila ou tadalafila · _(evitar erro de manejo)_
+- Não fazer — cocaína e energético · _(evitar erro de manejo)_
+- Não fazer — dirigir na primeira semana após SCA · _(evitar erro de manejo)_
 
 **Antiagregante plaquetário**
 - **[1ª linha]** Ácido acetilsalicílico — 150-300 mg. Via VO (mastigável). Dose única de ataque; depois 100 mg 1x/dia. Ataque único, manutenção indefinida. · _(suspeita de síndrome coronariana aguda, antes de qualquer exame confirmatório (1a linha) após SCA confirmada)_
@@ -3588,8 +3625,14 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 **Nitrato**
 - **[1ª linha]** Nitroglicerina sublingual — 0,4-0,5 mg. Via sublingual. A cada 5 min, até 3 doses. 15 minutos. · _(dor isquêmica com pressão arterial segura (1a linha))_
 
+**Betabloqueador**
+- **[1ª linha]** Metoprolol — 5 mg IV, repetir a cada 5 min até 3 doses; manutenção 25-50 mg VO 6/6 h. 5/5 min na fase aguda; 6/6 h na manutenção. Até atingir frequência cardíaca alvo, depois manutenção. Bolus lento em 1-2 min. · _(SCA sem supra com frequência alta e pressão preservada, ou dissecção de aorta (1a linha) após SCA sem contraindicação)_
+
 **Anticoagulante heparina baixo peso**
 - **[1ª linha]** Enoxaparina — 1 mg/kg. Via SC. 12/12 h. Até revascularização ou 8 dias. · _(SCA sem supra ou TEP confirmado ou de alta probabilidade (1a linha))_
+
+**Inibidor de bomba de protons** _(sem preset)_
+- **[1ª linha]** Omeprazol — 40 mg. Via VO. 1x/dia. 8 semanas por via oral; durante a internação por via IV. VO não se aplica; IV 20-30 min. · _(gastroproteção adjunta em duplo antiagregante, histórico de úlcera ou sangramento digestivo (condicional))_
 
 **Antiácido** _(sem preset)_
 - **[1ª linha]** Hidróxido de alumínio com hidróxido de magnésio — 10-20 mL. Via VO. Após as refeições e ao deitar, ou 1 h antes do AAS. Até controle dos sintomas, máximo 14 dias. · _(antiácido adjunto para alívio de dispepsia e proteção gástrica quando o paciente não tolera inibidor de bomba de prótons (condicional))_
@@ -3601,8 +3644,6 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **Inibidor de bomba de protons:** Omeprazol sódico (1ª linha) (gastroproteção adjunta em duplo antiagregante, histórico de úlcera ou sangramento digestivo (condicional))
 - **Benzodiazepínico:** Diazepam (1ª linha) (dor torácica por cocaína ou anfetamina com hipertensão, taquicardia e agitação (condicional))
 - **Opioide:** Sulfato de morfina (1ª linha) (dor isquêmica refratária a nitrato e betabloqueador (resgate))
-- **Antiagregante (após excluir dissecção):** Ácido acetilsalicílico (1ª linha) (Se SCA é possibilidade: 160–325 mg mastigado — mas NÃO dar antes de excluir dissecção de aorta (piora o prognóstico cirúrgico))
-- **Conforme etiologia (não rotular sem ECG/troponina/imagem):** Esmolol (dissecção de aorta) — Bolus 500 mcg/kg + 50–300 mcg/kg/min — controlar FC < 60 ANTES do vasodilatador; nunca antiagregante/anticoagulante na dissecção · Colchicina (pericardite) — 0,5 mg VO 12/12 h (3 dias, depois 1x/dia) + AINE (ibuprofeno 600 mg 8/8 h) — com gastrproteção
 
 ---
 
@@ -3623,7 +3664,15 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — manter o anti-hipertensivo oral todos os dias, mesmo assintomático · _(cuidados e plano de ação)_
+- Orientação ao paciente — medir a pressão em casa e levar o registro na consulta · _(cuidados e plano de ação)_
+- Orientação ao paciente — reduzir sal e peso e caminhar 30 min na maioria dos dias · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer à reavaliação em 7 dias com exames · _(cuidados e plano de ação)_
+- Orientação ao paciente — procurar emergência se dor no peito, falta de ar, déficit ou visão turva · _(cuidados e plano de ação)_
 - Não fazer — nifedipino sublingual de ação rápida · _(evitar erro de manejo)_
+- Não fazer — tomar comprimido extra por conta própria quando a medida está alta e não há sintoma · _(evitar erro de manejo)_
+- Não fazer — suspender clonidina de uma vez · _(evitar erro de manejo)_
+- Não fazer — cocaína, energético e descongestionante nasal · _(evitar erro de manejo)_
+- Não fazer — AINE de uso contínuo sem orientação · _(evitar erro de manejo)_
 
 **Inibidor da eca**
 - **[1ª linha]** Captopril — 25 mg. Via VO. Dose única; reavaliar em 1-2 h. Dose única na urgência; manutenção 12/12 h. · _(urgência hipertensiva sem lesão de órgão-alvo (1a linha))_
@@ -3633,6 +3682,9 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Agonista alfa 2 central** _(sem preset)_
 - **[1ª linha]** Clonidina — 0,1-0,2 mg. Via VO. Dose única; repetir 0,1 mg após 1 h se necessário. Dose única na urgência; manutenção 12/12 h. · _(urgência hipertensiva com ansiedade, tremor ou abstinência de anti-hipertensivo de ação central (alternativa))_
+
+**Betabloqueador** _(sem preset)_
+- **[1ª linha]** Metoprolol — 5 mg IV a cada 5 min, até 3 doses; manutenção 25-50 mg VO 6/6 h. 5/5 min na fase aguda. Fase aguda, com transição para via oral em 24-48 h. Bolus lento em 1-2 min. · _(dissecção de aorta, síndrome coronariana associada e taquicardia com pressão elevada (condicional) cardiopatia associada)_
 
 ### Hospitalar (EV)
 - **Vasodilatador arterial venoso:** Nitroprussiato de sódio — 0,3-0,5 mcg/kg/min, titular. Via IV. Infusão contínua. Até 24-48 horas, com transição para via oral. Infusão contínua; titular a cada 5 min. (emergência hipertensiva com lesão de órgão-alvo, exceto gestação e dissecção como monoterapia (1a linha))
@@ -3662,7 +3714,15 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — Tomar o comprimido no mesmo horário todos os dias e trazer as caixas na consulta · _(cuidados e plano de ação)_
+- Orientação ao paciente — Medir a pressão em casa 5-7 dias antes do retorno e anotar os valores · _(cuidados e plano de ação)_
+- Orientação ao paciente — Reduzir sal, perder peso e caminhar 30 minutos em 5 dias da semana · _(cuidados e plano de ação)_
+- Orientação ao paciente — Fazer creatinina e potássio 1-2 semanas após iniciar IECA, BRA ou espironolactona · _(cuidados e plano de ação)_
+- Orientação ao paciente — Voltar em 4 semanas para reavaliar a meta · _(cuidados e plano de ação)_
 - Não fazer — Tomar nifedipino de liberação imediata para baixar a pressão na hora · _(evitar erro de manejo)_
+- Não fazer — Usar anti-inflamatório, descongestionante nasal ou corticoide sem avisar · _(evitar erro de manejo)_
+- Não fazer — Suspender o remédio por conta própria quando a pressão normaliza · _(evitar erro de manejo)_
+- Não fazer — Bebida alcoólica em excesso e excesso de sal em temperos prontos · _(evitar erro de manejo)_
+- Não fazer — Engravidar em uso de IECA, BRA ou espironolactona · _(evitar erro de manejo)_
 
 **Tiazidico**
 - **[1ª linha]** Hidroclorotiazida — 12,5 a 25 mg. Via VO. 1x/dia pela manhã. Contínuo. · _(hipertensão arterial, hipertensão resistente, paciente negro, idoso (1a linha) hipertensão estágio 2 ou meta não atingida com monoterapia)_
@@ -3678,7 +3738,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Anlodipino — 5 mg. Via VO. 1x/dia. Contínuo. · _(hipertensão arterial, hipertensão sistólica isolada do idoso, paciente negro (1a linha) paciente negro, idoso ou necessidade de terceira classe)_
 
 **Combinacao dose fixa**
-- **[1ª linha]** Hidroclorotiazida — 50/12,5 mg. Via VO. 1x/dia. Contínuo. · _(hipertensão estágio 2 ou meta não atingida com monoterapia (1a linha) hipertensão estágio 2 ou meta não atingida com monoterapia)_
+- **[1ª linha]** Losartana + hidroclorotiazida — 50/12,5 mg. Via VO. 1x/dia. Contínuo. · _(hipertensão estágio 2 ou meta não atingida com monoterapia (1a linha) hipertensão estágio 2 ou meta não atingida com monoterapia)_
 
 **Betabloqueador** _(sem preset)_
 - **[1ª linha]** Succinato de metoprolol — 50 mg. Via VO. 1x/dia. Contínuo. · _(hipertensão com coronariopatia, pós-IAM, IC com fração de ejeção reduzida ou necessidade de controle de frequência (condicional))_
@@ -3704,7 +3764,15 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — Fazer o ECG e levar o traçado ao retorno · _(cuidados e plano de ação)_
+- Orientação ao paciente — Anotar a duração e o horário das palpitações em um diário · _(cuidados e plano de ação)_
+- Orientação ao paciente — Retirar cafeína, energético e álcool e dormir 7-8 horas · _(cuidados e plano de ação)_
+- Orientação ao paciente — Tratar tireoide, anemia e distúrbio eletrolítico antes de repetir antiarrítmico · _(cuidados e plano de ação)_
+- Orientação ao paciente — Retomar atividade física leve após liberação, se não houver cardiopatia · _(cuidados e plano de ação)_
 - Não fazer — Dirigir ou operar máquinas após síncope até avaliação · _(evitar erro de manejo)_
+- Não fazer — Automedicar antiarrítmico ou betabloqueador de outra pessoa · _(evitar erro de manejo)_
+- Não fazer — Usar descongestionante, cocaína ou anfetamina · _(evitar erro de manejo)_
+- Não fazer — Ingerir bebida alcoólica em excesso (gatilho de fibrilação atrial) · _(evitar erro de manejo)_
+- Não fazer — Suspender betabloqueador de forma abrupta · _(evitar erro de manejo)_
 
 ### Hospitalar (EV)
 - **Anticolinergico:** Atropina — 1 mg. Via IV. A cada 3-5 minutos. Até resposta ou dose máxima. Bolus rápido. (bradicardia sintomática com instabilidade e ritmo com bloqueio nodal (1a linha))
@@ -3735,7 +3803,16 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — pesar-se todo dia no mesmo horário e anotar · _(cuidados e plano de ação)_
+- Orientação ao paciente — elevar as pernas 3-4 vezes ao dia por 30-60 min · _(cuidados e plano de ação)_
+- Orientação ao paciente — usar meia de compressão todos os dias, colocando pela manhã antes de levantar · _(cuidados e plano de ação)_
+- Orientação ao paciente — reduzir sal e evitar embutido, tempero pronto e conserva · _(cuidados e plano de ação)_
+- Orientação ao paciente — levar a lista completa de medicamentos em toda consulta · _(cuidados e plano de ação)_
+- Orientação ao paciente — retornar com exames em 7-14 dias após iniciar diurético · _(cuidados e plano de ação)_
 - Não fazer — tomar diurético por conta própria ou para emagrecer · _(evitar erro de manejo)_
+- Não fazer — usar anlodipino, AINE, corticoide ou pioglitazona sem revisar a indicação · _(evitar erro de manejo)_
+- Não fazer — ficar muito tempo sentado ou em pé sem se movimentar · _(evitar erro de manejo)_
+- Não fazer — apertar a meia ou usar atadura mal aplicada, que faz torniquete · _(evitar erro de manejo)_
+- Não fazer — ignorar ganho de peso rápido ou falta de ar ao deitar · _(evitar erro de manejo)_
 
 **Diurético de de alça**
 - **[1ª linha]** Furosemida — 40 mg (20-80 mg). Via VO. 1x/dia pela manhã; 2x/dia se necessário, evitando a noite. Até atingir o peso seco e o edema residual menor que 1+/4+. · _(edema por hipervolemia com causa cardíaca, renal ou hepática já definida (1a linha) edema com hipervolemia e causa definida)_
@@ -3744,7 +3821,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Hidroclorotiazida — 25 mg (12,5-50 mg). Via VO. 1x/dia pela manhã. Enquanto durar a resistência, com reavaliação em 2-4 semanas. · _(edema leve a moderado e resistência diurética em associação com furosemida (alternativa))_
 
 **Venotonico flavonoide** _(sem preset)_
-- **[1ª linha]** Diosmina com hesperidina — 450 mg + 50 mg. Via VO. 12/12 h. 8-12 semanas, com reavaliação clínica. · _(insuficiência venosa crônica e linfedema com peso, dor e turgência (alternativa))_
+- **[1ª linha]** Diosmina + hesperidina — 450 mg + 50 mg. Via VO. 12/12 h. 8-12 semanas, com reavaliação clínica. · _(insuficiência venosa crônica e linfedema com peso, dor e turgência (alternativa))_
 
 **Diurético poupador de potássio** _(sem preset)_
 - **[1ª linha]** Espironolactona — 25 mg (12,5-50 mg); na ascite, 100 mg. Via VO. 1x/dia. Indefinida na insuficiência cardíaca; enquanto houver ascite. · _(ascite cirrótica, edema com hiperaldosteronismo e insuficiência cardíaca com fração de ejeção reduzida (condicional) ascite ou insuficiência cardíaca com fração de ejeção reduzida)_
@@ -3780,7 +3857,17 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — manter a anticoagulação no horário exato e não interromper por conta própria · _(cuidados e plano de ação)_
+- Orientação ao paciente — usar meia elástica 30-40 mmHg durante o dia após 48-72 h · _(cuidados e plano de ação)_
+- Orientação ao paciente — caminhar progressivamente assim que a dor permitir · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter a perna elevada nos períodos de repouso · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer ao retorno em 7 dias com o resultado do Doppler · _(cuidados e plano de ação)_
+- Orientação ao paciente — carregar cartão de anticoagulado e informar o uso antes de qualquer procedimento · _(cuidados e plano de ação)_
 - Não fazer — massagear, ordenhar ou alongar a perna com força · _(evitar erro de manejo)_
+- Não fazer — deambular forçando a perna dolorida · _(evitar erro de manejo)_
+- Não fazer — AINE por conta própria · _(evitar erro de manejo)_
+- Não fazer — parar o anticoagulante sem orientação · _(evitar erro de manejo)_
+- Não fazer — viagens prolongadas sentado sem movimentar as pernas · _(evitar erro de manejo)_
+- Não fazer — terapia hormonal sem reavaliação · _(evitar erro de manejo)_
 
 **Anticoagulante inibidor direto do fator xa**
 - **[1ª linha]** Rivaroxabana — 15 mg 12/12 h por 21 dias; depois 20 mg 1x/dia. Via VO. 12/12 h na fase inicial; 1x/dia na manutenção. 3-6 meses; estender se trombose não provocada ou recidivante. · _(TVP confirmada em paciente estável, sem gestação e sem contraindicação, com monoterapia desde o diagnóstico (1a linha) TVP confirmada sem câncer e sem gestação)_
@@ -3798,18 +3885,21 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 **Anticoagulante inibidor direto da trombina** _(sem preset)_
 - **[1ª linha]** Dabigatrana — 150 mg. Via VO. 12/12 h. 3-6 meses. · _(TVP em paciente estável, com função renal preservada, após pelo menos 5 dias de anticoagulação parenteral (alternativa))_
 
+**Analgésico antipiretico** _(sem preset)_
+- **[1ª linha]** Paracetamol — 750 mg-1 g. Via VO. 6/6 h. Até 5 dias. VO não se aplica; IV 15 minutos. · _(dor de panturrilha; analgésico de escolha no paciente anticoagulado (alternativa) analgesia)_
+
 **AINE** _(sem preset)_
 - **[1ª linha]** Ibuprofeno — 400 mg. Via VO. 8/8 h. Até 3 dias. · _(dor intensa de panturrilha sem sangramento, sem úlcera e sem doença renal avançada, por curto prazo (condicional))_
 
 ### Hospitalar (EV)
 - **Anticoagulante heparina não fracionada:** Heparina não fracionada — 80 UI/kg em bolus, seguido de 18 UI/kg/h. Via IV. Bolus seguido de infusão contínua. Até estabilização clínica e transição para oral. Bolus IV lento; infusão contínua. (TVP com ClCr < 30 mL/min, instabilidade, alto risco de sangramento, necessidade de reversão rápida ou cirurgia iminente (alternativa))
-- **Analgésico antipiretico:** Paracetamol (1ª linha) (dor de panturrilha; analgésico de escolha no paciente anticoagulado (alternativa) analgesia)
+- **Analgésico antipiretico:** Paracetamol — 750 mg-1 g. Via IV. 6/6 h. Até 5 dias. VO não se aplica; IV 15 minutos. (dor de panturrilha; analgésico de escolha no paciente anticoagulado (alternativa) analgesia)
 - **Trombolítico:** Alteplase — 100 mg. Via IV. Infusão única. 2 horas. (Flegmasia cerúlea dolens com isquemia iminente ou TVP ileofemoral com risco de perda do membro, quando trombectomia não está disponível de imediato (resgate))
 
 ---
 
 ## Síndrome coronariana aguda (`ws-car_09`) — status: **aprovado**
-**Fontes:** protocolo_institucional: fluxo porta-ECG, porta-balão e porta-agulha e disponibilidade de hemodinâmica · sociedade_cardiologia: critérios de STEMI e NSTEMI, duplo antiagregante e janela de reperfusão · diretriz_de_fibrinólise: lista de contraindicações e doses de tenecteplase por peso · anvisa: apresentações e concentrações disponíveis no serviço · WeMEDS — SCA com supra (web.wemeds.app/disease/394) · Diretriz SBC de SCA
+**Fontes:** [verificar] protocolo_institucional: fluxo porta-ECG, porta-balão e porta-agulha e disponibilidade de hemodinâmica · [verificar] sociedade_cardiologia: critérios de STEMI e NSTEMI, duplo antiagregante e janela de reperfusão · [verificar] diretriz_de_fibrinólise: lista de contraindicações e doses de tenecteplase por peso · [verificar] anvisa: apresentações e concentrações disponíveis no serviço
 **Conduta:** Sinais de alarme: supra de ST em duas derivações contíguas ou BRE novo -> reperfusão imediata: cateterismo em até 90 min ou tenecteplase em até 30 min; hipotensão, taquicardia, pele fria ou confusão -> sala vermelha, ecocardiograma à beira-leito e hemodinâmica de urgência; dor refratária a nitrato e betabloqueador -> cateterismo urgente e morfina titulada; arritmia ventricular, bradicardia extrema ou bloqueio atrioventricular -> monitorização contínua, desfibrilador ao lado e marca-passo provisório se BAV. 1) Triagem em até 10 minutos: dor ativa ou recente entra em sala de emergência monitorizada 2) ECG de 12 derivações em até 10 minutos; repetir em 15-30 min se o primeiro não for diagnóstico 3) Separar o eixo: supra de ST (STEMI), sem supra com troponina (NSTEMI) ou sem supra com troponina negativa seriada (angina instável) 4) Checar antes de prescrever: assimetria de pulsos (dissecção), inibidor de PDE5 (nitrato), cocaína (betabloqueador) e sangramento ativo (antitrombótico) 5) STEMI: acionar cateterismo em até 90 min ou administrar tenecteplase em até 30 min se não houver sala; dar AAS, P2Y12 e anticoagulante 6) Sem supra: AAS, segundo antiagregante e enoxaparina, troponina seriada e escore de risco; cateterismo em 24 h no alto risco 7) Tratar complicações: hipotensão, arritmia, congestão e dor refratária, com ecocardiograma se instável 8) Alta apenas com ECG e troponina normais, estratificação documentada, prescrição de estatina, betabloqueador e IECA quando indicado, e r
 **Red flags:** • supra de ST em duas derivações contíguas ou BRE novo -> reperfusão imediata: cateterismo em até 90 min ou tenecteplase em até 30 min  
 • hipotensão, taquicardia, pele fria ou confusão -> sala vermelha, ecocardiograma à beira-leito e hemodinâmica de urgência  
@@ -3818,15 +3908,22 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 • dispneia com estertores, ortopneia ou saturação abaixo de 90% -> nitrato IV, diurético e ventilação conforme necessário  
 • sopro novo, turgência jugular ou colapso após infarto -> ecocardiograma imediato e cirurgia  
 • uso de sildenafila nas últimas 24 h ou tadalafila nas últimas 48 h -> não prescrever nitrato  
-• uso de cocaína ou anfetamina antes da dor -> benzodiazepínico e nitrato; betabloqueador contraindicado na fase aguda  
-• Supra em V3R–V4R com hipotensão — infarto de ventrículo direito: NÃO dar nitrato/morfina/diurético/betabloqueador; repor volume com SF 0,9% (1–2 L) e dobutamina se refratário
-**Não usar:** alergia a salicilato · sangramento ativo · suspeita de dissecção de aorta · úlcera péptica com sangramento recente · plaquetas abaixo de 30.000/mm³ · asma com intolerância a AINE · hipersensibilidade · insuficiência hepática grave Child C · Morfina como rotina — apenas dor refratária (piora prognóstico; evitar no infarto de VD) · Ticagrelor ou prasugrel associados à fibrinólise — nessa estratégia usar AAS + clopidogrel · Prasugrel se AVC/AIT prévio; evitar se ≥ 75 anos ou peso < 60 kg · Trombólise com contraindicação absoluta: AVC isquêmico < 3 meses, sangramento intracraniano prévio, trauma craniano < 3 meses, sangramento ativo, dissecção de aorta, malformação vascular intracraniana · Betabloqueador na fase aguda se FC < 60, PAS < 100, choque cardiogênico, BAV avançado ou asma grave · Espironolactona se K ≥ 5 mEq/L ou Cr ≥ 2–2,5 mg/dL
+• uso de cocaína ou anfetamina antes da dor -> benzodiazepínico e nitrato; betabloqueador contraindicado na fase aguda
+**Não usar:** alergia a salicilato · sangramento ativo · suspeita de dissecção de aorta · úlcera péptica com sangramento recente · plaquetas abaixo de 30.000/mm³ · asma com intolerância a AINE · hipersensibilidade · insuficiência hepática grave Child C
 
 ### Ambulatorial (alta)
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — tomar AAS 100 mg 1x/dia e o segundo antiagregante sem interrupção · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer à reavaliação em 48-72 h com ECG · _(cuidados e plano de ação)_
+- Orientação ao paciente — carregar o resumo de alta com o nome dos stents e dos antiagregantes · _(cuidados e plano de ação)_
+- Orientação ao paciente — controlar pressão, glicemia, colesterol e tabagismo · _(cuidados e plano de ação)_
+- Orientação ao paciente — iniciar reabilitação cardíaca supervisionada após liberação · _(cuidados e plano de ação)_
 - Não fazer — suspender antiagregante por conta própria · _(evitar erro de manejo)_
+- Não fazer — usar AINE ou automedicação com anti-inflamatório · _(evitar erro de manejo)_
+- Não fazer — usar nitrato com sildenafila ou tadalafila · _(evitar erro de manejo)_
+- Não fazer — cocaína, anfetamina e energético · _(evitar erro de manejo)_
+- Não fazer — esforço físico intenso e dirigir na primeira semana · _(evitar erro de manejo)_
 
 **Antiagregante plaquetário**
 - **[1ª linha]** Ácido acetilsalicílico — 150-300 mg no ataque; 100 mg/dia na manutenção. Via VO (mastigável no ataque). Dose única no ataque; depois 100 mg 1x/dia. Ataque único; manutenção indefinida. · _(suspeita de SCA, na primeira abordagem e antes da troponina (1a linha) após SCA confirmada)_
@@ -3836,29 +3933,22 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 **Nitrato**
 - **[1ª linha]** Nitroglicerina sublingual — 0,4-0,5 mg. Via sublingual. A cada 5 min, até 3 doses. 15 minutos. · _(dor isquêmica com pressão arterial segura (1a linha))_
 
+**Betabloqueador**
+- **[1ª linha]** Metoprolol — 5 mg IV, repetir a cada 5 min até 3 doses; manutenção 25-50 mg VO 6/6 h. 5/5 min na fase aguda; 6/6 h na manutenção. Até atingir a frequência alvo; manutenção indefinida. Bolus lento em 1-2 min. · _(SCA sem contraindicação, iniciado por via oral nas primeiras 24 h; via IV reservada à dor refratária com pressão alta e sem congestão (1a linha) após SCA sem contraindicação)_
+
 **Estatina**
-- **[1ª linha]** Atorvastatina cálcica — 80 mg. Via VO. 1x/dia, à noite. Indefinida. · _(todos com SCA, independentemente do LDL basal (1a linha) após SCA, alvo de LDL abaixo de 55 mg/dL)_
+- **[1ª linha]** Atorvastatina — 80 mg. Via VO. 1x/dia, à noite. Indefinida. · _(todos com SCA, independentemente do LDL basal (1a linha) após SCA, alvo de LDL abaixo de 55 mg/dL)_
 
 **Ieca** _(sem preset)_
 - **[1ª linha]** Captopril — 6,25 mg; titular para 12,5-25 mg 8/8 h. Via VO. 8/8 h. Indefinida. · _(SCA estável com infarto anterior, FE abaixo de 40%, hipertensão ou diabetes, iniciado nas primeiras 24 h (condicional) FE abaixo de 40%, hipertensão ou diabetes)_
-- Enalapril — 5–10 mg VO 12/12 h (titular até 40 mg/dia). Não se PAS < 80, Cr ≥ 3, K ≥ 5,5, estenose renal bilateral, angioedema prévio · _(Alternativa IECA)_
-
-**Betabloqueador (alta — manter indefinidamente)**
-- **[1ª linha]** Succinato de metoprolol — 50 mg VO 1x/dia, titular conforme FC/PA. Evitar pindolol (simpaticomimético). Não iniciar na fase aguda se risco de choque (FC > 110, idade > 70, PAS < 120) · _(Reduz reinfarto e mortalidade)_
 
 ### Hospitalar (EV)
-- **Antiagregante plaquetário:** Ácido acetilsalicílico (1ª linha) (Ataque 160–325 mg mastigado (BR: 300 mg) imediato, antes da troponina; manutenção 100 mg/dia) · Clopidogrel (1ª linha) (Segundo antiagregante — preferencial na fibrinólise) · Ticagrelor — 180 mg VO de ataque; 90 mg 12/12 h por 12 meses. Só em estratégia invasiva/ICP — nunca com fibrinólise (Preferencial na ICP primária) · Prasugrel — 60 mg VO de ataque + 10 mg/dia. Contraindicado: AVC/AIT prévio. Evitar: ≥ 75 anos ou < 60 kg. Somente estratégia invasiva
 - **Anticoagulante heparina baixo peso:** Enoxaparina sódica (1ª linha) (SCA sem supra, STEMI com fibrinólise ou ponte até a revascularização (1a linha))
 - **Betabloqueador:** Metoprolol — 5 mg IV, repetir a cada 5 min até 3 doses; manutenção 25-50 mg VO 6/6 h. 5/5 min na fase aguda; 6/6 h na manutenção. Até atingir a frequência alvo; manutenção indefinida. Bolus lento em 1-2 min. (SCA sem contraindicação, iniciado por via oral nas primeiras 24 h; via IV reservada à dor refratária com pressão alta e sem congestão (1a linha) após SCA sem contraindicação)
 - **Anticoagulante heparina não fracionada:** Heparina não fracionada — 60 UI/kg IV em bolus (máximo 4.000 UI), seguido de 12 UI/kg/h (máximo 1.000 UI/h). Bolus seguido de infusão contínua. 48 h ou até a revascularização. Bolus IV; infusão contínua. (SCA com ClCr abaixo de 30 mL/min, instabilidade hemodinâmica, cirurgia cardíaca provável ou necessidade de reversão rápida (alternativa))
 - **Nitrato:** Nitroglicerina intravenosa — 5-10 mcg/min, titular conforme pressão. Via IV. Infusão contínua. 24-48 h conforme controle. Infusão contínua; titular a cada 5 min. (SCA com dor persistente, hipertensão associada ou edema agudo de pulmão (condicional))
-- **Fibrinolitico:** Tenecteplase — Peso abaixo de 60 kg: 30 mg; 60-69 kg: 35 mg; 70-79 kg: 40 mg; 80-89 kg: 45 mg; 90 kg ou mais: 50 mg. Via IV. Dose única em bolus. Dose única. Bolus único em 5-10 segundos. (STEMI com início até 12 h e impossibilidade de cateterismo em 90-120 min, sem contraindicação (condicional)) · Alteplase (tPA) — 15 mg EV bolus → 0,75 mg/kg (máx 50 mg) em 30 min → 0,5 mg/kg (máx 35 mg) em 60 min (Alternativa de fibrinólise) · Estreptoquinase (SK) — 1.500.000 UI em 100 mL SG 5% ou SF 0,9%, EV lenta em 30–60 min. Evitar reexposição (anafilaxia) (Alternativa de fibrinólise)
+- **Fibrinolitico:** Tenecteplase — Peso abaixo de 60 kg: 30 mg; 60-69 kg: 35 mg; 70-79 kg: 40 mg; 80-89 kg: 45 mg; 90 kg ou mais: 50 mg. Via IV. Dose única em bolus. Dose única. Bolus único em 5-10 segundos. (STEMI com início até 12 h e impossibilidade de cateterismo em 90-120 min, sem contraindicação (condicional))
 - **Opioide:** Sulfato de morfina (1ª linha) (dor isquêmica refratária a nitrato e betabloqueador (resgate))
-- **Proteção gástrica e glicemia:** Omeprazol sódico (1ª linha) (Proteção gástrica) · Insulina humana regular (1ª linha) (Controle glicêmico apertado) · Glicose 50% (Reversão de hipoglicemia do esquema)
-- **Antialdosterônico (FE ≤ 40% ou DM):** Espironolactona — 25 mg VO 1x/dia (até 50 mg). CONTRAINDICADO: K ≥ 5, Cr ≥ 2–2,5, ClCr < 30 (Reduz remodelamento com o IECA)
-- **GpIIb/IIIa — centro de hemodinâmica:** Tirofiban — 0,4 mcg/kg/min por 30 min → 0,1 mcg/kg/min por 12 h (contexto de angioplastia) (Alto risco submetido à ICP) · Eptifibatide — 180 mcg/kg EV bolus → 2 mcg/kg/min por 18–24 h (contexto de angioplastia)
-- **Estatina (alta potência):** Atorvastatina — 80 mg VO 1x/dia, iniciada nas primeiras 24–48 h. Meta LDL < 70 mg/dL
-- **IECA:** Enalapril — 10 mg VO 12/12 h (iniciar 2,5–5 mg se instável; titular). CONTRAINDICADO: PAS < 80, Cr ≥ 3, K ≥ 5,5, estenose renal bilateral, angioedema prévio · Captopril (Alternativa VO)
 
 ---
 
@@ -3879,7 +3969,18 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — manter betabloqueador e controle rigoroso de pressão todos os dias · _(cuidados e plano de ação)_
+- Orientação ao paciente — medir a pressão nos dois braços e anotar para levar à consulta · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer ao seguimento com cirurgia vascular e cardiologia em 7-14 dias · _(cuidados e plano de ação)_
+- Orientação ao paciente — fazer angio-TC de controle nos prazos definidos pela equipe · _(cuidados e plano de ação)_
+- Orientação ao paciente — reconhecer e relatar dor nova imediatamente · _(cuidados e plano de ação)_
 - Não fazer — esforço físico intenso e carregar peso · _(evitar erro de manejo)_
+- Não fazer — suspender o betabloqueador por conta própria · _(evitar erro de manejo)_
+- Não fazer — cocaína e estimulantes · _(evitar erro de manejo)_
+- Não fazer — anti-inflamatórios sem orientação · _(evitar erro de manejo)_
+- Não fazer — dirigir e atividades de risco até liberação · _(evitar erro de manejo)_
+
+**Betabloqueador** _(sem preset)_
+- **[1ª linha]** Metoprolol — 5 mg IV a cada 5 min até 3 doses; manutenção 25-50 mg VO 6/6 h. 5/5 min na fase aguda; 6/6 h na manutenção. Até atingir a frequência alvo; manutenção indefinida. Bolus lento em 1-2 minutos. · _(controle inicial quando esmolol não está disponível e manutenção oral após a estabilização (alternativa) após dissecção, alvo de FC abaixo de 60 bpm)_
 
 ### Hospitalar (EV)
 - **Betabloqueador:** Esmolol — 500 mcg/kg em bolus, seguido de 50 mcg/kg/min; titular de 50 em 50 mcg/kg/min. Via IV. Bolus único seguido de infusão contínua. Até controle de frequência e pressão ou até a cirurgia. Bolus em 1 minuto; infusão contínua. (controle titulável de frequência cardíaca e pressão na dissecção aguda (1a linha)) · Labetalol — 10-20 mg IV em 2 min, repetir a cada 10 min; ou infusão de 0,5-2 mg/min. A cada 10 min ou infusão contínua. Até controle ou até a cirurgia. Bolus em 2 minutos; infusão contínua. (controle de frequência e pressão na dissecção, sobretudo com hipertensão importante ou gestação (1a linha)) · Metoprolol — 5 mg IV a cada 5 min até 3 doses; manutenção 25-50 mg VO 6/6 h. 5/5 min na fase aguda; 6/6 h na manutenção. Até atingir a frequência alvo; manutenção indefinida. Bolus lento em 1-2 minutos. (controle inicial quando esmolol não está disponível e manutenção oral após a estabilização (alternativa) após dissecção, alvo de FC abaixo de 60 bpm)
@@ -3906,15 +4007,24 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — tomar AAS e estatina todos os dias, mesmo sem dor · _(cuidados e plano de ação)_
+- Orientação ao paciente — carregar o nitrato sublingual e saber usar sentado · _(cuidados e plano de ação)_
+- Orientação ao paciente — caminhar 30 a 45 minutos na maioria dos dias · _(cuidados e plano de ação)_
+- Orientação ao paciente — parar de fumar com apoio e data marcada · _(cuidados e plano de ação)_
+- Orientação ao paciente — levar o registro das crises e a pressão para a consulta · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer à reavaliação em 4 a 6 semanas · _(cuidados e plano de ação)_
 - Não fazer — usar nitrato após sildenafila ou tadalafila · _(evitar erro de manejo)_
+- Não fazer — tomar nitrato de longa duração sem a janela livre noturna · _(evitar erro de manejo)_
+- Não fazer — usar anti-inflamatório de forma contínua · _(evitar erro de manejo)_
+- Não fazer — praticar esforço intenso em jejum ou no frio sem aquecimento · _(evitar erro de manejo)_
+- Não fazer — interromper o AAS por conta própria após stent · _(evitar erro de manejo)_
 
 **Antiagregante plaquetário**
 - **[1ª linha]** Ácido acetilsalicílico — 75-100 mg. Via VO. 1x/dia. Uso contínuo. · _(angina estável com doença arterial coronariana confirmada ou suspeita, sem contraindicação (1a linha) doença arterial coronariana)_
 - Clopidogrel — 75 mg. Via VO. 1x/dia. Uso contínuo quando isolado; 6-12 meses após stent. · _(intolerância ou alergia ao AAS; dupla antiagregação após angioplastia com stent (alternativa))_
 
 **Estatina**
-- **[1ª linha]** Atorvastatina cálcica — 40-80 mg. Via VO. 1x/dia. Uso contínuo. · _(doença arterial coronariana estabelecida, com meta de LDL abaixo de 55 mg/dL (1a linha) meta de LDL abaixo de 55 mg/dL)_
-- Rosuvastatina cálcica — 20-40 mg. Via VO. 1x/dia. Uso contínuo. · _(doença arterial coronariana estabelecida, quando há intolerância ou resposta insuficiente à atorvastatina (alternativa))_
+- **[1ª linha]** Atorvastatina — 40-80 mg. Via VO. 1x/dia. Uso contínuo. · _(doença arterial coronariana estabelecida, com meta de LDL abaixo de 55 mg/dL (1a linha) meta de LDL abaixo de 55 mg/dL)_
+- Rosuvastatina — 20-40 mg. Via VO. 1x/dia. Uso contínuo. · _(doença arterial coronariana estabelecida, quando há intolerância ou resposta insuficiente à atorvastatina (alternativa))_
 
 **Betabloqueador**
 - **[1ª linha]** Metoprolol — 25-100 mg. Via VO. 12/12 h (succinato 1x/dia). Uso contínuo. · _(angina estável sintomática; primeira escolha para reduzir crises e para pós-infarto (1a linha) angina sintomática)_
@@ -3935,7 +4045,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Trimetazidina — 35 mg. Via VO. 12/12 h (liberação modificada) ou 20 mg 8/8 h. Uso contínuo. · _(adjuvante na angina refratária quando ranolazina é indisponível ou contraindicada (alternativa))_
 
 **Nitrato de ação prolongada** _(sem preset)_
-- **[1ª linha]** Isossorbida — 20 mg. Via VO. 2x/dia, às 8 h e às 14 h, com 10-12 h de janela livre noturna. Uso contínuo. · _(angina refratária a betabloqueador e BCC enquanto se aguarda revascularização (condicional) angina refratária, com janela livre noturna)_
+- **[1ª linha]** Mononitrato de isossorbida — 20 mg. Via VO. 2x/dia, às 8 h e às 14 h, com 10-12 h de janela livre noturna. Uso contínuo. · _(angina refratária a betabloqueador e BCC enquanto se aguarda revascularização (condicional) angina refratária, com janela livre noturna)_
 
 **Inibidor da eca** _(sem preset)_
 - **[1ª linha]** Ramipril — 2,5-10 mg. Via VO. 1x/dia. Uso contínuo. · _(angina estável com insuficiência cardíaca, disfunção de ventrículo esquerdo, diabetes ou hipertensão associada (condicional) diabetes, hipertensão ou disfunção ventricular)_
@@ -3962,17 +4072,38 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — tomar o anticoagulante todos os dias no mesmo horário · _(cuidados e plano de ação)_
+- Orientação ao paciente — informar qualquer procedimento ou cirurgia antes de suspender o anticoagulante · _(cuidados e plano de ação)_
+- Orientação ao paciente — pesar-se e controlar a dispneia em casa · _(cuidados e plano de ação)_
+- Orientação ao paciente — reduzir álcool e tratar apneia do sono · _(cuidados e plano de ação)_
+- Orientação ao paciente — levar a lista de medicamentos e o valor do INR nas consultas · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer ao seguimento em 7 a 14 dias · _(cuidados e plano de ação)_
 - Não fazer — suspender o anticoagulante por conta própria · _(evitar erro de manejo)_
+- Não fazer — usar anti-inflamatório sem orientação · _(evitar erro de manejo)_
+- Não fazer — beber álcool em excesso · _(evitar erro de manejo)_
+- Não fazer — tomar verapamil ou diltiazem se tiver insuficiência cardíaca de fração de ejeção reduzida · _(evitar erro de manejo)_
+- Não fazer — fazer exercício intenso enquanto a frequência estiver acima de 110 bpm · _(evitar erro de manejo)_
 
 **Doac inibidor do fator xa**
 - **[1ª linha]** Apixabana — 5 mg. Via VO. 12/12 h. Uso contínuo. · _(anticoagulação de FA não valvar com CHA2DS2-VASc ≥ 2 em homem ou ≥ 3 em mulher (1a linha) CHA2DS2-VASc de indicação)_
 - Rivaroxabana — 20 mg. Via VO. 1x/dia, junto com alimento. Uso contínuo. · _(anticoagulação de FA não valvar com CHA2DS2-VASc de indicação (alternativa))_
+
+**Betabloqueador**
+- **[1ª linha]** Metoprolol — 2,5-5 mg IV; manutenção 25-100 mg VO. IV a cada 5 minutos até 3 doses; VO 12/12 h. Fase aguda com transição para via oral em 24-48 h. Bolus lento em 1-2 minutos. · _(controle de frequência na FA com resposta rápida sem insuficiência cardíaca descompensada (1a linha) controle de frequência)_
+
+**Bloqueador de canal de cálcio não diidropiridinico** _(sem preset)_
+- **[1ª linha]** Diltiazem — 0,25 mg/kg IV (20 mg) em 2 minutos; repetir 0,35 mg/kg após 15 minutos; manutenção 120-360 mg/dia VO. IV a cada 15 minutos; VO 8/8 h ou liberação prolongada 1x/dia. Fase aguda e manutenção. 2 minutos. · _(controle de frequência na FA rápida sem insuficiência cardíaca de fração de ejeção reduzida e sem pré-excitação (alternativa))_
 
 **Betabloqueador com ação alfa** _(sem preset)_
 - **[1ª linha]** Carvedilol — 3,125-25 mg. Via VO. 12/12 h. Uso contínuo. · _(FA rápida com insuficiência cardíaca de fração de ejeção reduzida, para controle de frequência e tratamento da insuficiência cardíaca (alternativa))_
 
 **Doac inibidor direto da trombina** _(sem preset)_
 - **[1ª linha]** Dabigatrana — 150 mg. Via VO. 12/12 h. Uso contínuo. · _(anticoagulação de FA não valvar em paciente com função renal preservada (alternativa))_
+
+**Glicosideo digitalico** _(sem preset)_
+- **[1ª linha]** Digoxina — 0,25-0,5 mg IV de ataque; manutenção 0,125-0,25 mg/dia. Via VO. Ataque em dose única ou dividida; manutenção 1x/dia. Uso contínuo. 5 minutos (IV lento). · _(FA rápida com insuficiência cardíaca de fração de ejeção reduzida ou hipotensão que impede betabloqueador e diltiazem (condicional) insuficiência cardíaca com controle de frequência insuficiente)_
+
+**Antiarrítmico classe iii** _(sem preset)_
+- **[1ª linha]** Amiodarona — 150 mg IV em 10 minutos, depois 1 mg/min por 6 h e 0,5 mg/min por 18 h; manutenção 200 mg/dia VO. Bolus único seguido de infusão contínua. 24 horas de infusão; manutenção oral conforme indicação. 10 minutos em bolus; infusão contínua por 24 horas. · _(FA rápida com insuficiência cardíaca grave, choque ou refratária a betabloqueador e digoxina (condicional))_
 
 **Antagonista da vitamina k** _(sem preset)_
 - **[1ª linha]** Varfarina — 5 mg. Via VO. 1x/dia, com ajuste pelo INR. Uso contínuo. · _(FA com prótese valvar mecânica, estenose mitral reumática moderada ou grave, ou ClCr abaixo de 15 mL/min (condicional) prótese valvar mecânica ou estenose mitral reumática)_
@@ -4005,7 +4136,15 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — Fazer o ECG e levar o traçado ao retorno ou à consulta de cardiologia · _(cuidados e plano de ação)_
+- Orientação ao paciente — Anotar duração, horário e o que estava fazendo durante as palpitações · _(cuidados e plano de ação)_
+- Orientação ao paciente — Retirar cafeína, energético e álcool e dormir de 7 a 8 horas · _(cuidados e plano de ação)_
+- Orientação ao paciente — Tratar tireoide, anemia e distúrbio eletrolítico antes de repetir antiarrítmico · _(cuidados e plano de ação)_
+- Orientação ao paciente — Retomar atividade física leve após liberação, se não houver cardiopatia estrutural · _(cuidados e plano de ação)_
 - Não fazer — Dirigir ou operar máquinas após síncope até avaliação · _(evitar erro de manejo)_
+- Não fazer — Automedicar betabloqueador ou antiarrítmico de outra pessoa · _(evitar erro de manejo)_
+- Não fazer — Usar descongestionante, cocaína ou anfetamina · _(evitar erro de manejo)_
+- Não fazer — Ingerir bebida alcoólica em excesso · _(evitar erro de manejo)_
+- Não fazer — Suspender betabloqueador de forma abrupta · _(evitar erro de manejo)_
 
 ### Hospitalar (EV)
 - **Antiarrítmico nucleosideo:** Adenosina — 6 mg. Via IV. Bolus rápido; se não converter em 1-2 min, 12 mg; repetir 12 mg uma vez. 1 a 3 doses. Bolus em 1-2 segundos (meia-vida menor que 10 segundos). (TSV de QRS estreito, regular e estável, após falha da manobra vagal; também serve de teste diagnóstico, pois a pausa transitória revela flutter ou taquicardia atrial (1a linha))
@@ -4035,14 +4174,22 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — Fazer o ECG e levar o traçado ao retorno ou à consulta de cardiologia · _(cuidados e plano de ação)_
+- Orientação ao paciente — Anotar os episódios de tontura, escurecimento visual e síncope, com horário · _(cuidados e plano de ação)_
+- Orientação ao paciente — Revisar com o médico todos os fármacos que baixam a frequência cardíaca · _(cuidados e plano de ação)_
+- Orientação ao paciente — Tratar hipotireoidismo, anemia e distúrbio eletrolítico · _(cuidados e plano de ação)_
+- Orientação ao paciente — Manter acompanhamento de marca-passo a cada 6 a 12 meses, se implantado · _(cuidados e plano de ação)_
 - Não fazer — Usar atropina como solução única em Mobitz II ou BAV total · _(evitar erro de manejo)_
+- Não fazer — Atrasar o marca-passo transcutâneo aguardando exames, vaga de UTI ou parecer · _(evitar erro de manejo)_
+- Não fazer — Repetir atropina além de 3 mg ou usar dose menor que 0,5 mg · _(evitar erro de manejo)_
+- Não fazer — Usar isoproterenol em isquemia coronariana ativa · _(evitar erro de manejo)_
+- Não fazer — Tratar bradicardia assintomática de atleta ou de paciente com marca-passo que captura · _(evitar erro de manejo)_
 
 ### Hospitalar (EV)
 - **Anticolinergico:** Atropina — 1 mg. Via IV. A cada 3-5 minutos. Até resposta ou dose máxima. Bolus rápido. (bradicardia sintomática com instabilidade e bloqueio nodal (sinusal, BAV de 1º grau ou Mobitz I) (1a linha))
 - **Catecolamina:** Dopamina — 5 a 20 mcg/kg/min. Via IV. Infusão contínua. Até marca-passo definitivo. (bradicardia refratária com hipotensão, como ponte para o marca-passo (alternativa)) · Adrenalina — 2 a 10 mcg/min. Via IV. Infusão contínua. Até marca-passo definitivo ou reversão da causa. (bradicardia refratária à atropina e ao marca-passo transcutâneo, ou choque associado (resgate))
 - **Agonista beta:** Isoproterenol — 2 a 10 mcg/min. Via IV. Infusão contínua. Até marca-passo definitivo. (bradicardia por disfunção sinusal ou bloqueio AV como ponte para o marca-passo, quando não há choque (alternativa))
 - **Eletrólito:** Gluconato de cálcio 10% — 1 g (10 mL da solução a 10%). Via IV. Repetir a cada 5-10 minutos se o ECG não melhorar. 1 a 3 doses. 5 a 10 minutos. (hipercalemia com bradicardia e alteração de ECG (condicional))
-- **Hormonio metabolico:** Glicose 50% (1ª linha) (hipercalemia com bradicardia, após o cálcio, para transferir potássio para o intracelular (condicional))
+- **Hormonio metabolico:** Insulina regular com glicose — 10 U de insulina regular com 25 g de glicose (50 mL de glicose 50%). Via IV. Dose única; repetir conforme potássio sérico. 1 a 2 doses. 15 a 30 minutos. (hipercalemia com bradicardia, após o cálcio, para transferir potássio para o intracelular (condicional))
 - **Antídoto:** Glucagon — 3 mg. Via IV. Bolus; manutenção em infusão de 1 a 5 mg/h. Até reversão ou desmame do fármaco causal. Bolus em 3 a 5 minutos; infusão contínua. (bradicardia e hipotensão por intoxicação com betabloqueador ou bloqueador de canal de cálcio (condicional))
 - **Hormonio tireoidiano:** Levotiroxina — 200 a 400 mcg. Via IV. Dose de ataque; manutenção 50 a 100 mcg/dia. Ataque e manutenção diária. 5 a 10 minutos. (bradicardia por hipotireoidismo grave ou coma mixedematoso (condicional) bradicardia por hipotireoidismo)
 - **Antagonista opioide:** Cloridrato de naloxona (1ª linha) (bradicardia com depressão respiratória por opioide (condicional))
@@ -4066,7 +4213,15 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — manter repouso e não fazer exercício por 3 a 6 meses, com liberação apenas por escrito · _(cuidados e plano de ação)_
+- Orientação ao paciente — tomar a medicação da insuficiência cardíaca todos os dias e não suspender por conta própria · _(cuidados e plano de ação)_
+- Orientação ao paciente — pesar-se diariamente e avisar ganho acima de 2 kg em 3 dias · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer à reavaliação com ecocardiograma e Holter em 4 a 6 semanas · _(cuidados e plano de ação)_
+- Orientação ao paciente — informar qualquer nova palpitação, desmaio ou falta de ar · _(cuidados e plano de ação)_
 - Não fazer — atividade física, academia e esporte competitivo · _(evitar erro de manejo)_
+- Não fazer — AINE e anti-inflamatório por conta própria · _(evitar erro de manejo)_
+- Não fazer — álcool, cocaína e energético · _(evitar erro de manejo)_
+- Não fazer — automedicação com descongestionante ou suplemento estimulante · _(evitar erro de manejo)_
+- Não fazer — retomar treino sem reavaliação · _(evitar erro de manejo)_
 
 **Inibidor da eca**
 - **[1ª linha]** Enalapril — 2,5 mg. Via VO. 12/12 h, com titulação a cada 1-2 semanas até 10-20 mg 12/12 h. Indefinida enquanto houver disfunção. · _(disfunção ventricular com fração de ejeção reduzida após estabilização hemodinâmica (1a linha) fração de ejeção reduzida após estabilização)_
@@ -4115,10 +4270,21 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — completar todo o tempo de antibiótico, mesmo se a febre passar, sem faltar dose · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter o acesso venoso limpo e seco e avisar dor, vermelhidão ou secreção no local · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer à reavaliação e aos exames de controle nas datas marcadas · _(cuidados e plano de ação)_
+- Orientação ao paciente — informar ao dentista e ao médico que tem endocardite prévia antes de qualquer procedimento · _(cuidados e plano de ação)_
+- Orientação ao paciente — tratar o foco de entrada: dentes, pele e feridas · _(cuidados e plano de ação)_
 - Não fazer — interromper o antibiótico por conta própria · _(evitar erro de manejo)_
+- Não fazer — usar droga injetável e compartilhar agulha · _(evitar erro de manejo)_
+- Não fazer — procedimento odontológico sem avisar o cardiologista · _(evitar erro de manejo)_
+- Não fazer — automedicação com antibiótico · _(evitar erro de manejo)_
+- Não fazer — esforço físico intenso enquanto houver insuficiência cardíaca · _(evitar erro de manejo)_
 
 **Lincosamida** _(sem preset)_
-- **[1ª linha]** Clindamicina (cápsula) — 600 mg. Via VO. Dose única 30 a 60 minutos antes do procedimento. Dose única. · _(profilaxia odontológica em paciente com alergia grave a penicilina (alternativa) alergia grave a penicilina)_
+- **[1ª linha]** Clindamicina — 600 mg. Via VO. Dose única 30 a 60 minutos antes do procedimento. Dose única. · _(profilaxia odontológica em paciente com alergia grave a penicilina (alternativa) alergia grave a penicilina)_
+
+**Rifamicina** _(sem preset)_
+- **[1ª linha]** Rifampicina — 300 mg. Via VO. 8/8 h. 4 a 6 semanas, iniciada após 3 a 5 dias de culturas negativas. 30-60 minutos (via IV). · _(endocardite de prótese valvar por estafilococo, após redução da bacteremia (condicional))_
 
 **Penicilina** _(sem preset)_
 - **[1ª linha]** Amoxicilina — 2 g. Via VO. Dose única 30 a 60 minutos antes do procedimento. Dose única. · _(profilaxia de endocardite em procedimento odontológico de alto risco (condicional) prótese valvar, endocardite prévia ou cardiopatia congênita de alto risco)_
@@ -4130,7 +4296,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **Aminoglicosídeo:** Sulfato de gentamicina (1ª linha) (sinergia no tratamento de endocardite estafilocócica em valva nativa ou enterocócica (condicional))
 - **Glicopeptideo:** Vancomicina — 15-20 mg/kg. Via IV. 8 a 12 h, ajustada por função renal e nível sérico. 4 a 6 semanas. 60 minutos; não exceder 10 mg/min. (MRSA, alergia grave a penicilina, prótese valvar ou suspeita com risco de resistência (condicional))
 - **Aminopenicilina:** Ampicilina (1ª linha) (endocardite enterocócica, em associação com ceftriaxona ou gentamicina (condicional))
-- **Rifamicina:** Rifampicina — 300 mg. Via VO ou IV. 8/8 h. 4 a 6 semanas, iniciada após 3 a 5 dias de culturas negativas. 30-60 minutos (via IV). (endocardite de prótese valvar por estafilococo, após redução da bacteremia (condicional))
+- **Rifamicina:** Rifampicina — 300 mg. Via IV. 8/8 h. 4 a 6 semanas, iniciada após 3 a 5 dias de culturas negativas. 30-60 minutos (via IV). (endocardite de prótese valvar por estafilococo, após redução da bacteremia (condicional))
 - **Cefalosporina de quarta geração:** Cefepime — 2 g. Via IV. 8/8 h. Até identificação do agente, em geral 5 a 7 dias. 30 minutos. (cobertura empírica de bacilos gram-negativos na endocardite de prótese valvar precoce (condicional))
 - **Diurético de de alça:** Furosemida (1ª linha) (insuficiência cardíaca congestiva por lesão valvar na endocardite (condicional))
 
@@ -4153,7 +4319,17 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — tomar o anti-inflamatório em dose plena, sempre com alimento, sem pular doses · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter colchicina 0,5 mg 12/12 h por 3 meses completos · _(cuidados e plano de ação)_
+- Orientação ao paciente — fazer repouso relativo e não praticar exercício intenso por 3 meses · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer à reavaliação em 7 dias com exames de controle · _(cuidados e plano de ação)_
+- Orientação ao paciente — retornar imediatamente se faltar ar, desmaiar ou a pressão cair · _(cuidados e plano de ação)_
+- Orientação ao paciente — avisar o médico se tiver diarreia com colchicina, antes de suspendê-la · _(cuidados e plano de ação)_
 - Não fazer — AINE por conta própria além do prazo prescrito · _(evitar erro de manejo)_
+- Não fazer — corticoide sem indicação formal, pelo risco de recidiva · _(evitar erro de manejo)_
+- Não fazer — exercício competitivo durante o tratamento · _(evitar erro de manejo)_
+- Não fazer — álcool durante o uso de AINE e corticoide · _(evitar erro de manejo)_
+- Não fazer — anticoagulante sem reavaliação cardiológica · _(evitar erro de manejo)_
+- Não fazer — automediação com anti-inflamatório para novas dores · _(evitar erro de manejo)_
 
 **AINE**
 - **[1ª linha]** Ibuprofeno — 600-800 mg. Via VO. 8/8 h. 1-2 semanas em dose plena, com desmame em 2-4 semanas. · _(pericardite aguda sem contraindicação a AINE, primeiro episódio (1a linha) pericardite aguda sem contraindicação a AINE)_
@@ -4168,6 +4344,9 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Inibidor de bomba de protons** _(sem preset)_
 - **[1ª linha]** Omeprazol — 20 mg. Via VO. 1x/dia em jejum. Enquanto durar o AINE ou o corticoide. · _(gastroproteção durante AINE em dose alta, corticoide ou história de úlcera (condicional) gastroproteção)_
+
+**Analgésico antitérmico** _(sem preset)_
+- **[1ª linha]** Dipirona — 1 g. Via VO. 6/6 h se necessário. Até 3 dias, enquanto o AINE não faz efeito pleno. IV em 5 minutos (não exceder 1 g/min). · _(dor pericárdica refratária ao AINE e febre associada (resgate) resgate de dor)_
 
 **Antagonista de il1** _(sem preset)_
 - **[1ª linha]** Anakinra — 100 mg. Via SC. 1x/dia. 3 meses, com desmame gradual. · _(pericardite refratária ao AINE e à colchicina, recidiva corticodependente ou contraindicação a ambas (resgate))_
@@ -4194,7 +4373,14 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — manter o curativo limpo e trocar diariamente · _(cuidados e plano de ação)_
+- Orientação ao paciente — retirar o packing em 48 a 72 horas · _(cuidados e plano de ação)_
+- Orientação ao paciente — retornar em 24 a 48 horas para reavaliação · _(cuidados e plano de ação)_
+- Orientação ao paciente — completar o antibiótico quando prescrito · _(cuidados e plano de ação)_
+- Orientação ao paciente — lavar as mãos e não compartilhar toalhas · _(cuidados e plano de ação)_
 - Não fazer — espremer a lesão · _(evitar erro de manejo)_
+- Não fazer — oclusão com esparadrapo sem troca · _(evitar erro de manejo)_
+- Não fazer — piscina e banheira até a ferida fechar · _(evitar erro de manejo)_
+- Não fazer — compartilhar lâminas e agulhas · _(evitar erro de manejo)_
 
 **Anestésico local**
 - **[1ª linha]** Lidocaína com adrenalina — 3 a 5 mL de lidocaína 1% com adrenalina 1:100.000. Via infiltração subcutânea. Dose única por procedimento. 60 a 120 minutos de bloqueio. · _Ped: drenar quando flutuante e usar antibiótico apenas com fator de risco, em mg/kg: cefalexina 50 mg/kg/dia 6/6 h e clindamicina 20 a 30 mg/kg/dia 6/6 h_ · _(anestesia local para incisão e drenagem (1a linha))_
@@ -4205,6 +4391,9 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 **Lincosamida** _(sem preset)_
 - **[1ª linha]** Clindamicina — 300 mg. Via VO. 6/6 h. 5 a 7 dias. Via oral não se aplica; via intravenosa 30 minutos, sem ultrapassar 30 mg por minuto. · _Ped: drenar quando flutuante e usar antibiótico apenas com fator de risco, em mg/kg: cefalexina 50 mg/kg/dia 6/6 h e clindamicina 20 a 30 mg/kg/dia 6/6 h_ · _(MRSA comunitário, alergia a beta-lactâmico e carbúnculo com sinais de toxina (alternativa) alergia a penicilina ou carbúnculo)_
 
+**Oxazolidinona** _(sem preset)_
+- **[1ª linha]** Linezolida — 600 mg. Via VO. 12/12 h. 7 a 14 dias. 60 a 120 minutos. · _Ped: drenar quando flutuante e usar antibiótico apenas com fator de risco, em mg/kg: cefalexina 50 mg/kg/dia 6/6 h e clindamicina 20 a 30 mg/kg/dia 6/6 h_ · _(MRSA grave com falha ou intolerância à vancomicina, ou alta precoce com via oral (alternativa))_
+
 **Alcalinizante** _(sem preset)_
 - **[1ª linha]** Bicarbonato de sódio 8,4% — 1 mL para cada 9 mL de lidocaína. Via na mesma seringa do anestésico. Dose única por procedimento. Usar a mistura em até 1 hora. · _Ped: drenar quando flutuante e usar antibiótico apenas com fator de risco, em mg/kg: cefalexina 50 mg/kg/dia 6/6 h e clindamicina 20 a 30 mg/kg/dia 6/6 h_ · _(reduzir a dor da infiltração de lidocaína (condicional))_
 
@@ -4212,16 +4401,16 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Cefalexina — 500 mg. Via VO. 6/6 h. 5 a 7 dias. · _Ped: drenar quando flutuante e usar antibiótico apenas com fator de risco, em mg/kg: cefalexina 50 mg/kg/dia 6/6 h e clindamicina 20 a 30 mg/kg/dia 6/6 h_ · _(adjuvante após drenagem em paciente com fator de risco (condicional) abscesso drenado com fator de risco)_
 
 **Penicilina com inibidor de betalactamase** _(sem preset)_
-- **[1ª linha]** Amoxicilina — 875/125 mg. Via VO. 12/12 h. 7 dias. · _Ped: drenar quando flutuante e usar antibiótico apenas com fator de risco, em mg/kg: cefalexina 50 mg/kg/dia 6/6 h e clindamicina 20 a 30 mg/kg/dia 6/6 h_ · _(abscesso com mordida, diabetes, região perineal ou celulite extensa (condicional) mordida, diabetes ou região perineal)_
+- **[1ª linha]** Amoxicilina + clavulanato de potássio — 875/125 mg. Via VO. 12/12 h. 7 dias. · _Ped: drenar quando flutuante e usar antibiótico apenas com fator de risco, em mg/kg: cefalexina 50 mg/kg/dia 6/6 h e clindamicina 20 a 30 mg/kg/dia 6/6 h_ · _(abscesso com mordida, diabetes, região perineal ou celulite extensa (condicional) mordida, diabetes ou região perineal)_
 
 **Analgésico** _(sem preset)_
 - **[1ª linha]** Paracetamol — 750 mg. Via VO. 6/6 h, se dor ou febre. 3 a 5 dias. · _Ped: drenar quando flutuante e usar antibiótico apenas com fator de risco, em mg/kg: cefalexina 50 mg/kg/dia 6/6 h e clindamicina 20 a 30 mg/kg/dia 6/6 h_ · _(dor e febre após a drenagem (condicional) dor após drenagem)_
 
 **Antibiótico tópico** _(sem preset)_
-- **[1ª linha]** Mupirocina (pomada nasal) — Uma aplicação em cada narina. Via intranasal. 2x/dia. 5 dias. · _Ped: drenar quando flutuante e usar antibiótico apenas com fator de risco, em mg/kg: cefalexina 50 mg/kg/dia 6/6 h e clindamicina 20 a 30 mg/kg/dia 6/6 h_ · _(descolonização nasal de S. aureus em abscesso recorrente (condicional))_
+- **[1ª linha]** Mupirocina 2% intranasal — Uma aplicação em cada narina. Via intranasal. 2x/dia. 5 dias. · _Ped: drenar quando flutuante e usar antibiótico apenas com fator de risco, em mg/kg: cefalexina 50 mg/kg/dia 6/6 h e clindamicina 20 a 30 mg/kg/dia 6/6 h_ · _(descolonização nasal de S. aureus em abscesso recorrente (condicional))_
 
 ### Hospitalar (EV)
-- **Oxazolidinona:** Linezolida — 600 mg. Via VO ou IV. 12/12 h. 7 a 14 dias. 60 a 120 minutos. (MRSA grave com falha ou intolerância à vancomicina, ou alta precoce com via oral (alternativa))
+- **Oxazolidinona:** Linezolida — 600 mg. Via IV. 12/12 h. 7 a 14 dias. 60 a 120 minutos. (MRSA grave com falha ou intolerância à vancomicina, ou alta precoce com via oral (alternativa))
 - **Glicopeptideo:** Vancomicina — 15 a 20 mg/kg. Via IV. 8/8 a 12/12 h, guiada por AUC ou nível sérico. 7 a 14 dias conforme o foco. 60 a 120 minutos, sem ultrapassar 10 mg por minuto. (abscesso grave com internação, face central, imunossupressão ou sepse (condicional))
 
 ---
@@ -4243,7 +4432,15 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — suspender o fármaco suspeito e levar a lista completa de medicamentos ao retorno · _(cuidados e plano de ação)_
+- Orientação ao paciente — usar emoliente após o banho e anti-H1 se houver prurido · _(cuidados e plano de ação)_
+- Orientação ao paciente — agendar e comparecer à reavaliação em 24 a 48 h · _(cuidados e plano de ação)_
+- Orientação ao paciente — fotografar as lesões diariamente para comparar a progressão · _(cuidados e plano de ação)_
+- Orientação ao paciente — informar a alergia em toda consulta e procedimento · _(cuidados e plano de ação)_
 - Não fazer — voltar a usar o fármaco suspeito ou outro da mesma classe · _(evitar erro de manejo)_
+- Não fazer — AINE e ácido acetilsalicílico durante a erupção · _(evitar erro de manejo)_
+- Não fazer — sol, água quente, bucha e sabonete com fragrância · _(evitar erro de manejo)_
+- Não fazer — corticoide por conta própria ou uso de anti-H1 tópico · _(evitar erro de manejo)_
+- Não fazer — interromper o corticoide abruptamente quando ele foi prescrito para DRESS · _(evitar erro de manejo)_
 
 **Anti-histamínico H1**
 - **[1ª linha]** Cetirizina — 10 mg; criança de 2 a 5 anos 2,5 mg, de 6 a 11 anos 5 mg. Via VO. 1x/dia. 5 a 7 dias. · _Ped: predominam exantemas virais; doses por peso, evitar AAS e avaliar Kawasaki se febre por mais de 5 dias com conjuntivite e língua em framboesa_ · _(exantema pruriginoso leve a moderado, com ou sem suspeita viral (1a linha) prurido)_
@@ -4258,12 +4455,15 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 **Corticoide sistêmico** _(sem preset)_
 - **[1ª linha]** Prednisona — 40 a 60 mg (0,5 a 1 mg/kg/dia); no DRESS 1 mg/kg/dia. Via VO. 1x/dia pela manhã. 5 a 7 dias no exantema; 6 a 8 semanas com desmame no DRESS. · _Ped: predominam exantemas virais; doses por peso, evitar AAS e avaliar Kawasaki se febre por mais de 5 dias com conjuntivite e língua em framboesa_ · _(exantema maculopapular extenso e muito sintomático sem critérios de SJS/NET, e DRESS leve sem lesão de órgão grave (condicional) exantema extenso sem critérios de SJS/NET)_
 
+**Imunossupressor** _(sem preset)_
+- **[1ª linha]** Ciclosporina — 3 a 5 mg/kg/dia. Via VO. 12/12 h por via oral; 1x/dia por via IV. 7 a 14 dias. 2 a 3 horas. · _Ped: predominam exantemas virais; doses por peso, evitar AAS e avaliar Kawasaki se febre por mais de 5 dias com conjuntivite e língua em framboesa_ · _(SJS/NET com progressão nas primeiras 48 a 72 h, em decisão conjunta com dermatologia (condicional))_
+
 **Antibiótico** _(sem preset)_
 - **[1ª linha]** Benzilpenicilina benzatina — 2,4 milhões UI; criança 50.000 UI/kg (máximo 2,4 milhões UI). Via IM profunda. Dose única. Dose única na sífilis recente; 3 doses semanais na sífilis tardia ou de duração ignorada. Bolus IM profundo, sem diluição adicional. · _Ped: predominam exantemas virais; doses por peso, evitar AAS e avaliar Kawasaki se febre por mais de 5 dias com conjuntivite e língua em framboesa_ · _(sífilis secundária confirmada ou provável, incluindo gestante (condicional))_
 
 ### Hospitalar (EV)
 - **Corticoide sistêmico:** Succinato de metilprednisolona (1ª linha) (DRESS grave ou exantema extenso com intolerância oral, disfagia ou vômitos (condicional))
-- **Imunossupressor:** Ciclosporina — 3 a 5 mg/kg/dia. Via VO ou IV. 12/12 h por via oral; 1x/dia por via IV. 7 a 14 dias. 2 a 3 horas. (SJS/NET com progressão nas primeiras 48 a 72 h, em decisão conjunta com dermatologia (condicional))
+- **Imunossupressor:** Ciclosporina — 3 a 5 mg/kg/dia. Via IV. 12/12 h por via oral; 1x/dia por via IV. 7 a 14 dias. 2 a 3 horas. (SJS/NET com progressão nas primeiras 48 a 72 h, em decisão conjunta com dermatologia (condicional))
 - **Antibiótico:** Ceftriaxona (1ª linha) (suspeita de meningococcemia com febre, petéquias, púrpura ou toxemia (resgate))
 
 ---
@@ -4285,7 +4485,17 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — limpar a ferida com soro fisiológico a cada troca · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter a compressão todos os dias na úlcera venosa · _(cuidados e plano de ação)_
+- Orientação ao paciente — usar o calçado de descarga em todos os passos · _(cuidados e plano de ação)_
+- Orientação ao paciente — medir a ferida a cada 2 semanas · _(cuidados e plano de ação)_
+- Orientação ao paciente — retornar em 4 semanas ou antes se piorar · _(cuidados e plano de ação)_
+- Orientação ao paciente — hidratar a pele ao redor e manter a glicemia controlada · _(cuidados e plano de ação)_
 - Não fazer — compressão por conta própria sem avaliação vascular · _(evitar erro de manejo)_
+- Não fazer — água oxigenada, álcool e iodopovidona no leito · _(evitar erro de manejo)_
+- Não fazer — prata por tempo prolongado e em grande área · _(evitar erro de manejo)_
+- Não fazer — apoiar a ferida no chão ou na cadeira · _(evitar erro de manejo)_
+- Não fazer — antibiótico guardado sem sinal de infecção · _(evitar erro de manejo)_
+- Não fazer — curativo trocado todos os dias sem necessidade · _(evitar erro de manejo)_
 
 **Antisseptico**
 - **[1ª linha]** Polihexanida 0,1% — Aplicar 50 a 100 mL sobre o leito, deixando agir por 2 a 3 minutos. Via tópica. A cada troca de curativo. Até a limpeza do leito e o controle do exsudato. · _(limpeza de ferida crônica com tecido desvitalizado ou risco de contaminação (1a linha))_
@@ -4297,7 +4507,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Colagenase 0,6 U/g — Camada fina de 2 mm sobre o tecido desvitalizado. Via tópica. 1 vez ao dia. Até a limpeza do leito. · _(desbridamento de tecido necrótico aderido em paciente sem condição cirúrgica (1a linha) tecido necrótico aderido)_
 
 **Penicilina com inibidor de betalactamase**
-- **[1ª linha]** Amoxicilina — 875/125 mg. Via VO. 12/12 h. 7 a 10 dias. · _(infecção de ferida crônica com celulite, exsudato purulento ou pé diabético infectado leve (1a linha) infecção de ferida com celulite)_
+- **[1ª linha]** Amoxicilina + clavulanato de potássio — 875/125 mg. Via VO. 12/12 h. 7 a 10 dias. · _(infecção de ferida crônica com celulite, exsudato purulento ou pé diabético infectado leve (1a linha) infecção de ferida com celulite)_
 
 **Analgésico**
 - **[1ª linha]** Paracetamol — 750 mg. Via VO. 6/6 h, se dor. 5 dias. · _(dor nociceptiva da ferida e dor durante a troca de curativo (1a linha) dor na ferida e na troca)_
@@ -4318,7 +4528,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Mupirocina — Camada fina sobre o leito. Via tópica. 2 a 3 vezes ao dia. 5 a 10 dias. · _(infecção bacteriana localizada da ferida por Staphylococcus aureus ou estreptococo (condicional))_
 
 **Nitroimidazol tópico** _(sem preset)_
-- **[1ª linha]** Metronidazol (gel) — Camada fina sobre o leito. Via tópica. 1 a 2 vezes ao dia. Enquanto houver odor. · _(odor fétido por anaeróbios em ferida neoplásica, de pressão avançada ou fúngica (condicional) odor fétido)_
+- **[1ª linha]** Metronidazol (gel vaginal) — Camada fina sobre o leito. Via tópica. 1 a 2 vezes ao dia. Enquanto houver odor. · _(odor fétido por anaeróbios em ferida neoplásica, de pressão avançada ou fúngica (condicional) odor fétido)_
 
 **Tetraciclina** _(sem preset)_
 - **[1ª linha]** Doxiciclina — 100 mg. Via VO. 12/12 h. 7 dias. · _(infecção de ferida com suspeita de MRSA comunitário em paciente ambulatorial (condicional) suspeita de MRSA comunitário)_
@@ -4345,10 +4555,22 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — resfriar com água corrente por 20 minutos · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter o curativo limpo e seco · _(cuidados e plano de ação)_
+- Orientação ao paciente — tomar o analgésico 30 minutos antes da troca · _(cuidados e plano de ação)_
+- Orientação ao paciente — beber líquidos com frequência · _(cuidados e plano de ação)_
+- Orientação ao paciente — retornar em 48 horas para reavaliação · _(cuidados e plano de ação)_
+- Orientação ao paciente — atualizar a vacina antitetânica · _(cuidados e plano de ação)_
+- Orientação ao paciente — proteger do sol por 12 meses · _(cuidados e plano de ação)_
 - Não fazer — gelo, pasta de dente, manteiga, borra de café, clara de ovo ou pomada caseira · _(evitar erro de manejo)_
+- Não fazer — romper bolha por conta própria · _(evitar erro de manejo)_
+- Não fazer — corticoide tópico ou sistêmico · _(evitar erro de manejo)_
+- Não fazer — curativo compressivo · _(evitar erro de manejo)_
+- Não fazer — exposição solar na área · _(evitar erro de manejo)_
+- Não fazer — tocar a ferida com as mãos sujas · _(evitar erro de manejo)_
 
 **Analgésico**
 - **[1ª linha]** Paracetamol — 750 mg. Via VO. 6/6 h, se dor. 5 a 7 dias. · _Ped: regra de Lund-Browder para superfície, paracetamol 15 mg/kg, dipirona 15 mg/kg e morfina 0,1 mg/kg; internar acima de 5% e em qualquer queimadura de face ou mão_ · _(dor de queimadura de primeiro e segundo grau (1a linha) dor)_
+- Dipirona — 1 g. Via VO. 6/6 h, se dor ou febre. 5 dias. Via oral não se aplica; via intravenosa 2 a 3 minutos, lentamente. · _Ped: regra de Lund-Browder para superfície, paracetamol 15 mg/kg, dipirona 15 mg/kg e morfina 0,1 mg/kg; internar acima de 5% e em qualquer queimadura de face ou mão_ · _(dor e febre da queimadura, sobretudo quando há necessidade de via intravenosa (alternativa) dor e febre)_
 
 **Sulfonamida topica**
 - **[1ª linha]** Sulfadiazina de prata — Camada de 3 a 5 mm sobre todo o leito. Via tópica. 1 a 2 vezes ao dia. Até a reepitelização, no máximo 14 dias de uso contínuo. · _Ped: regra de Lund-Browder para superfície, paracetamol 15 mg/kg, dipirona 15 mg/kg e morfina 0,1 mg/kg; internar acima de 5% e em qualquer queimadura de face ou mão_ · _(queimadura de segundo grau superficial e profunda com exsudato (1a linha) queimadura de segundo grau com exsudato)_
@@ -4358,6 +4580,9 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Antisseptico**
 - **[1ª linha]** Clorexidina degermante 2% — 5 a 10 mL diluídos em 500 mL de soro fisiológico. Via tópica. Na primeira avaliação e a cada troca de curativo. Até a reepitelização. · _Ped: regra de Lund-Browder para superfície, paracetamol 15 mg/kg, dipirona 15 mg/kg e morfina 0,1 mg/kg; internar acima de 5% e em qualquer queimadura de face ou mão_ · _(limpeza inicial da queimadura e antissepsia da pele ao redor (1a linha))_
+
+**Opioide** _(sem preset)_
+- **[1ª linha]** Tramadol — 50 a 100 mg. Via VO. 6/6 h, se dor. 3 a 5 dias. Via oral não se aplica; via intravenosa 30 minutos. · _Ped: regra de Lund-Browder para superfície, paracetamol 15 mg/kg, dipirona 15 mg/kg e morfina 0,1 mg/kg; internar acima de 5% e em qualquer queimadura de face ou mão_ · _(dor moderada a intensa quando a morfina não está disponível ou no ambulatório (alternativa) dor refratária)_
 
 **AINE** _(sem preset)_
 - **[1ª linha]** Ibuprofeno — 400 mg. Via VO. 8/8 h, com alimento. 3 a 5 dias. · _Ped: regra de Lund-Browder para superfície, paracetamol 15 mg/kg, dipirona 15 mg/kg e morfina 0,1 mg/kg; internar acima de 5% e em qualquer queimadura de face ou mão_ · _(dor e componente inflamatório de queimadura pequena em paciente estável (alternativa))_
@@ -4373,6 +4598,9 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Imunoglobulina** _(sem preset)_
 - **[1ª linha]** Imunoglobulina humana antitetânica — 250 UI. Via IM. Dose única. Dose única, com proteção imediata e curta. · _Ped: regra de Lund-Browder para superfície, paracetamol 15 mg/kg, dipirona 15 mg/kg e morfina 0,1 mg/kg; internar acima de 5% e em qualquer queimadura de face ou mão_ · _(queimadura contaminada, profunda ou com esquema vacinal desconhecido, para imunização passiva (condicional))_
+
+**Antiemético** _(sem preset)_
+- **[1ª linha]** Ondansetrona — 4 a 8 mg. Via VO. 8/8 h, se necessário. Até cessar o estímulo. 2 a 5 minutos em injeção lenta; 15 minutos quando diluída. · _Ped: regra de Lund-Browder para superfície, paracetamol 15 mg/kg, dipirona 15 mg/kg e morfina 0,1 mg/kg; internar acima de 5% e em qualquer queimadura de face ou mão_ · _(náusea e vômito induzidos por opioide (condicional) náusea por opioide)_
 
 ### Hospitalar (EV)
 - **Opioide:** Sulfato de morfina (1ª linha) (dor intensa, queimadura extensa ou troca de curativo dolorosa (1a linha)) · Cloridrato de tramadol (dor moderada a intensa quando a morfina não está disponível ou no ambulatório (alternativa) dor refratária)
@@ -4398,13 +4626,20 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — aplicar compressa fria por 10 a 15 minutos · _(cuidados e plano de ação)_
+- Orientação ao paciente — tomar o anti-histamínico no horário prescrito · _(cuidados e plano de ação)_
+- Orientação ao paciente — lavar a área com água e sabão · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter a unha curta · _(cuidados e plano de ação)_
+- Orientação ao paciente — retornar se surgir febre ou vermelhidão que avança · _(cuidados e plano de ação)_
 - Não fazer — coçar ou furar a pápula · _(evitar erro de manejo)_
+- Não fazer — aplicar pasta de dente, álcool ou produto caseiro · _(evitar erro de manejo)_
+- Não fazer — usar corticoide em lesão com pus ou crosta · _(evitar erro de manejo)_
+- Não fazer — expor a área ao sol e ao calor intenso · _(evitar erro de manejo)_
 
 **Anti-histaminico H1 2geracao**
 - **[1ª linha]** Loratadina — 10 mg. Via VO. 1x/dia. 5 a 7 dias; até 4 semanas na papular urticária. · _Ped: anti-H1 em dose por peso, corticoide tópico por no máximo 5 dias e adrenalina 0,01 mg/kg IM_ · _(prurido da reação local comum, reação extensa, urticária e papular urticária (1a linha) prurido da reação local)_
 
 **Corticoide tópico**
-- **[1ª linha]** Mometasona furoato creme 0,1% — Camada fina sobre a lesão. Via tópica. 1x/dia. 5 a 7 dias, no máximo 2 semanas. · _Ped: anti-H1 em dose por peso, corticoide tópico por no máximo 5 dias e adrenalina 0,01 mg/kg IM_ · _(reação local comum e papular urticária em pele íntegra e sem infecção (1a linha) lesão em pele íntegra, sem infecção)_
+- **[1ª linha]** Furoato de mometasona — Camada fina sobre a lesão. Via tópica. 1x/dia. 5 a 7 dias, no máximo 2 semanas. · _Ped: anti-H1 em dose por peso, corticoide tópico por no máximo 5 dias e adrenalina 0,01 mg/kg IM_ · _(reação local comum e papular urticária em pele íntegra e sem infecção (1a linha) lesão em pele íntegra, sem infecção)_
 
 **Anestésico local**
 - **[1ª linha]** Lidocaína 1% sem vasoconstritor — 1 a 3 mL de lidocaína 1% (10 a 30 mg) para bloqueio digital; até 10 mL na infiltração perilesional. Via infiltração local ou bloqueio do nervo digital. Dose única, repetível após 60 a 90 minutos se a dor retornar. Dose única. · _Ped: anti-H1 em dose por peso, corticoide tópico por no máximo 5 dias e adrenalina 0,01 mg/kg IM_ · _(dor intensa por picada de aranha ou marimbondo, sem sinais sistêmicos (1a linha))_
@@ -4448,7 +4683,17 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — iniciar o antiviral o quanto antes, idealmente no pródromo ou nas primeiras 48 horas · _(cuidados e plano de ação)_
+- Orientação ao paciente — lavar as mãos antes e depois de tocar a lesão e manter a lesão coberta · _(cuidados e plano de ação)_
+- Orientação ao paciente — beber líquidos em pequenos volumes ao longo do dia na gengivoestomatite · _(cuidados e plano de ação)_
+- Orientação ao paciente — tomar a analgesia em horários fixos, não só quando a dor apertar · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer à avaliação oftalmológica se houver dor ocular, vermelhidão ou queda de visão · _(cuidados e plano de ação)_
+- Orientação ao paciente — retornar em 7 dias se a lesão não estiver secando · _(cuidados e plano de ação)_
 - Não fazer — romper as bolhas, espremer ou lixar a lesão · _(evitar erro de manejo)_
+- Não fazer — usar corticoide tópico ou pomada com corticoide por conta própria · _(evitar erro de manejo)_
+- Não fazer — beijos e contato íntimo com lesão ativa, sobretudo com recém-nascido e gestante · _(evitar erro de manejo)_
+- Não fazer — compartilhar toalhas, copos, talheres e batom durante a fase de vesículas · _(evitar erro de manejo)_
+- Não fazer — usar antibiótico sem sinal de pus, crosta melicérica ou febre · _(evitar erro de manejo)_
+- Não fazer — esperar a lesão piorar para procurar atendimento · _(evitar erro de manejo)_
 
 **Antiviral tópico**
 - **[1ª linha]** Aciclovir (creme) — Camada fina sobre a lesão. Via tópica. 5 vezes ao dia. 5 a 10 dias, até a crosta secar. · _(herpes labial típico, primeiro episódio ou recidiva leve, iniciado no pródromo ou nas primeiras 48 horas (1a linha) herpes labial iniciado no pródromo)_
@@ -4470,7 +4715,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Cloridrato de lidocaína (gel) — Aplicar camada fina na mucosa afetada. Via tópica (mucosa oral). Antes das refeições, até 4 vezes ao dia. 3 a 5 dias. · _(gengivoestomatite herpética com dor que impede a alimentação (condicional) gengivoestomatite com dor à deglutição)_
 
 **Antisseptico** _(sem preset)_
-- **[1ª linha]** Digluconato de clorexidina (colutório) — 15 mL. Via bochecho. 2 a 3 vezes ao dia. 7 a 10 dias. · _(higiene oral adjuvante na gengivoestomatite com múltiplas ulcerações (condicional) higiene oral adjuvante)_
+- **[1ª linha]** Clorexidina 0,12% — 15 mL. Via bochecho. 2 a 3 vezes ao dia. 7 a 10 dias. · _(higiene oral adjuvante na gengivoestomatite com múltiplas ulcerações (condicional) higiene oral adjuvante)_
 
 ### Hospitalar (EV)
 - **Antiviral sistêmico intravenoso:** Aciclovir intravenoso — 10 mg/kg. Via IV. 8/8 h. 7 a 14 dias; 14 a 21 dias na encefalite. 60 minutos, com hidratação concomitante; nunca em bolus. (eczema herpético, herpes simples grave ou disseminado, imunossuprimido com lesão extensa, encefalite e impossibilidade de via oral (condicional) gengivoestomatite ou herpes cutâneo)
@@ -4493,7 +4738,16 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — Tomar metformina com a refeição e subir a dose devagar, uma vez por semana · _(cuidados e plano de ação)_
+- Orientação ao paciente — Medir a glicemia em jejum e 2 h depois do almoço em 2 ou 3 dias da semana e anotar · _(cuidados e plano de ação)_
+- Orientação ao paciente — Caminhar 30 minutos em 5 dias da semana e fazer resistência 2 vezes · _(cuidados e plano de ação)_
+- Orientação ao paciente — Perder 5 a 10% do peso em 6 meses · _(cuidados e plano de ação)_
+- Orientação ao paciente — Fazer exames de controle (HbA1c, creatinina, albuminúria, fundo de olho) na data marcada · _(cuidados e plano de ação)_
+- Orientação ao paciente — Reconhecer e tratar hipoglicemia: 15 g de glicose e repetir em 15 minutos · _(cuidados e plano de ação)_
 - Não fazer — Tomar insulina por conta própria porque a glicemia estava alta · _(evitar erro de manejo)_
+- Não fazer — Suspender o remédio quando a glicemia normaliza · _(evitar erro de manejo)_
+- Não fazer — Bebida açucarada, suco de caixinha e ultraprocessado diários · _(evitar erro de manejo)_
+- Não fazer — Usar corticoide ou descongestionante sem avisar a equipe · _(evitar erro de manejo)_
+- Não fazer — Engravidar em uso de orais sem planejamento · _(evitar erro de manejo)_
 
 **Inibidor sglt2**
 - **[1ª linha]** Dapagliflozina — 10 mg 1x/dia. Via VO. 1x/dia pela manhã. Contínuo. · _(diabetes tipo 2 com doença cardiovascular aterosclerótica, insuficiência cardíaca ou DRC com albuminúria (1a linha) doença cardiovascular, insuficiência cardíaca ou DRC com albuminúria)_
@@ -4503,7 +4757,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Metformina — Iniciar 500 mg 1x/dia com a refeição; subir 500 mg por semana até 1.000 mg 12/12 h. Via VO. 12/12 h após titulação. Contínuo. · _(diabetes tipo 2, pré-diabetes selecionado, base de qualquer esquema combinado (1a linha) diabetes tipo 2 com TFG ≥ 45)_
 
 **Sulfonilureia** _(sem preset)_
-- **[1ª linha]** Gliclazida (liberação modificada) — 30 mg 1x/dia pela manhã, com o café. Via VO. 1x/dia. Contínuo. · _(diabetes tipo 2 sem controle com metformina, custo limitado, sem doença cardiovascular estabelecida (alternativa) necessidade de segunda classe com custo limitado)_
+- **[1ª linha]** Gliclazida de liberação modificada — 30 mg 1x/dia pela manhã, com o café. Via VO. 1x/dia. Contínuo. · _(diabetes tipo 2 sem controle com metformina, custo limitado, sem doença cardiovascular estabelecida (alternativa) necessidade de segunda classe com custo limitado)_
 - Glibenclamida — 2,5 a 5 mg 1x/dia. Via VO. 1x/dia antes do café da manhã. Contínuo. · _(diabetes tipo 2 quando gliclazida não está disponível e não há alternativa de custo (condicional))_
 
 **Insulina basal** _(sem preset)_
@@ -4537,10 +4791,18 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — usar o cartão de adrenal em todos os atendimentos · _(cuidados e plano de ação)_
+- Orientação ao paciente — dobrar a dose oral por 2-3 dias em febre ou infecção leve · _(cuidados e plano de ação)_
+- Orientação ao paciente — aplicar hidrocortisona intramuscular 100 mg se houver vômito e procurar o serviço · _(cuidados e plano de ação)_
+- Orientação ao paciente — avisar qualquer cirurgião ou dentista sobre a necessidade de dose de estresse · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter fludrocortisona todos os dias na forma primária · _(cuidados e plano de ação)_
 - Não fazer — suspender o corticoide por conta própria · _(evitar erro de manejo)_
+- Não fazer — reduzir a dose durante infecção ou cirurgia · _(evitar erro de manejo)_
+- Não fazer — usar apenas analgésico e antitérmico sem ajustar o corticoide · _(evitar erro de manejo)_
+- Não fazer — iniciar fitoterápico ou suplemento sem avisar o médico · _(evitar erro de manejo)_
+- Não fazer — esperar melhora em casa com vômitos persistentes · _(evitar erro de manejo)_
 
 **Corticoide**
-- **[1ª linha]** Hidrocortisona (comprimido) — 15-25 mg/dia divididos em 10 mg ao acordar, 5 mg ao almoço e 5 mg no meio da tarde. Via VO. 2-3x/dia. Uso contínuo. · _(manutenção da insuficiência adrenal primária ou secundária (1a linha) manutenção)_
+- **[1ª linha]** Hidrocortisona comprimido — 15-25 mg/dia divididos em 10 mg ao acordar, 5 mg ao almoço e 5 mg no meio da tarde. Via VO. 2-3x/dia. Uso contínuo. · _(manutenção da insuficiência adrenal primária ou secundária (1a linha) manutenção)_
 - Prednisona — 3-5 mg/dia na manutenção; 10 mg/dia em doença aguda leve. Via VO. 1x/dia pela manhã. Uso contínuo. · _(manutenção quando não há hidrocortisona; uso crônico que exige desmame e dose de estresse (alternativa))_
 
 **Mineralocorticoide**
@@ -4548,7 +4810,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 ### Hospitalar (EV)
 - **Corticoide:** Hidrocortisona (succinato) intravenosa — 100 mg agora, depois 50 mg a cada 6 h. Via IV. 100 mg no ataque, depois 50 mg 6/6 h. Até estabilidade hemodinâmica, em geral 24-72 h. Bolus IV em 2-3 min; dose de manutenção em 5 min. (crise adrenal (1a linha)) · Fosfato dissódico de dexametasona (crise adrenal quando é necessário realizar o teste de estímulo com ACTH (alternativa))
-- **Cristaloide glicosado:** Glicose 50% (1ª linha) (reposição volêmica da crise adrenal com prevenção de hipoglicemia (1a linha))
+- **Cristaloide glicosado:** Solução fisiológica 0,9% com glicose 5% — 1.000 mL na primeira hora; depois 500-1.000 mL conforme pressão e diurese. Via IV. Infusão contínua titulada. 24-48 h. Primeira hora rápida (30-60 min); depois 250-500 mL/h. (reposição volêmica da crise adrenal com prevenção de hipoglicemia (1a linha))
 - **Carboidrato:** Glicose 50% (1ª linha) (hipoglicemia na crise adrenal (condicional))
 - **Vasopressor:** Noradrenalina — 0,05-0,5 mcg/kg/min. Via IV central. Infusão contínua titulada pela pressão média. Até pressão média de 65 mmHg ou mais sem a droga. Contínua. (choque refratário após volume e hidrocortisona (condicional))
 
@@ -4570,10 +4832,20 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — tomar a estatina todos os dias, mesmo quando o exame melhora · _(cuidados e plano de ação)_
+- Orientação ao paciente — medir a circunferência mensalmente na mesma altura · _(cuidados e plano de ação)_
+- Orientação ao paciente — caminhar 30 min em pelo menos 5 dias da semana · _(cuidados e plano de ação)_
+- Orientação ao paciente — trazer os exames e o peso anotado em cada retorno · _(cuidados e plano de ação)_
+- Orientação ao paciente — aplicar o GLP-1 no mesmo dia da semana e guardar na geladeira antes de abrir · _(cuidados e plano de ação)_
+- Orientação ao paciente — avisar imediatamente dor abdominal intensa em uso de GLP-1 · _(cuidados e plano de ação)_
 - Não fazer — anfetamina, anorexígeno e fórmula manipulada para emagrecer · _(evitar erro de manejo)_
+- Não fazer — bebida açucarada e ultraprocessado diário · _(evitar erro de manejo)_
+- Não fazer — suspender estatina por conta própria · _(evitar erro de manejo)_
+- Não fazer — usar sal substituto com potássio sem controle · _(evitar erro de manejo)_
+- Não fazer — iniciar suplemento ou hormônio para emagrecer sem avaliação · _(evitar erro de manejo)_
+- Não fazer — jejum prolongado sem acompanhamento em uso de insulina ou sulfonilureia · _(evitar erro de manejo)_
 
 **Estatina**
-- **[1ª linha]** Atorvastatina cálcica — 40-80 mg. Via VO. 1x/dia, em qualquer horário. Uso contínuo, com reavaliação em 8-12 semanas e depois anual. · _(risco cardiovascular alto ou muito alto, diabetes tipo 2 e LDL acima da meta (1a linha) risco cardiovascular alto com LDL acima da meta)_
+- **[1ª linha]** Atorvastatina — 40-80 mg. Via VO. 1x/dia, em qualquer horário. Uso contínuo, com reavaliação em 8-12 semanas e depois anual. · _(risco cardiovascular alto ou muito alto, diabetes tipo 2 e LDL acima da meta (1a linha) risco cardiovascular alto com LDL acima da meta)_
 - Sinvastatina — 20-40 mg. Via VO. 1x/dia à noite. Uso contínuo. · _(risco cardiovascular intermediário e dislipidemia sem doença aterosclerótica (alternativa))_
 
 **Glp1**
@@ -4625,7 +4897,15 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — aplicar a insulina basal todos os dias, mesmo sem comer · _(cuidados e plano de ação)_
+- Orientação ao paciente — beber água em horários programados, sobretudo se a sede estiver reduzida · _(cuidados e plano de ação)_
+- Orientação ao paciente — medir a glicemia 4 vezes ao dia e anotar · _(cuidados e plano de ação)_
+- Orientação ao paciente — reconhecer poliúria, confusão e sonolência como sinal de recidiva · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer à reavaliação em 48-72 h · _(cuidados e plano de ação)_
 - Não fazer — usar comprimido de diabetes no lugar da insulina durante a doença aguda · _(evitar erro de manejo)_
+- Não fazer — suspender a insulina basal por falta de apetite · _(evitar erro de manejo)_
+- Não fazer — beber álcool · _(evitar erro de manejo)_
+- Não fazer — tomar diurético por conta própria · _(evitar erro de manejo)_
+- Não fazer — esperar em casa com vômitos ou rebaixamento · _(evitar erro de manejo)_
 
 **Insulina**
 - **[1ª linha]** Insulina glargina — 0,2-0,3 UI/kg. Via SC. 1x/dia a cada 24 h. Uso contínuo. · _(insulina basal na transição para via subcutânea (1a linha) alta após estado hiperosmolar)_
@@ -4662,7 +4942,15 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — respeitar o limite diário de água prescrito · _(cuidados e plano de ação)_
+- Orientação ao paciente — pesar-se todos os dias no mesmo horário · _(cuidados e plano de ação)_
+- Orientação ao paciente — anotar os sintomas neurológicos e avisar a equipe · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter a reposição hormonal quando a causa é tireoide ou adrenal · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer à dosagem de sódio em 48-72 h · _(cuidados e plano de ação)_
 - Não fazer — beber água em excesso por sede ou por orientação genérica · _(evitar erro de manejo)_
+- Não fazer — usar soro caseiro ou isotônico sem orientação · _(evitar erro de manejo)_
+- Não fazer — manter tiazídico ou antidepressivo sem revisão · _(evitar erro de manejo)_
+- Não fazer — beber álcool · _(evitar erro de manejo)_
+- Não fazer — tomar desmopressina sem controle de sódio · _(evitar erro de manejo)_
 
 **Soluto osmotico** _(sem preset)_
 - **[1ª linha]** Ureia — 15-30 g/dia divididos em 2-3 tomadas. Via VO ou sonda. 8/8 h ou 12/12 h. Enquanto a causa persistir. · _(SIADH crônico quando tolvaptana não está disponível ou é contraindicada (alternativa) SIADH sem tolvaptana)_
@@ -4702,7 +4990,17 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — levantar devagar, sentando na beira da cama por 1 minuto antes de ficar de pé · _(cuidados e plano de ação)_
+- Orientação ao paciente — usar sapato fechado com solado antiderrapante dentro de casa · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter luz noturna no caminho até o banheiro · _(cuidados e plano de ação)_
+- Orientação ao paciente — fazer exercício de equilíbrio e força 3 vezes por semana · _(cuidados e plano de ação)_
+- Orientação ao paciente — levar a lista completa de remédios em toda consulta · _(cuidados e plano de ação)_
+- Orientação ao paciente — usar a bengala ou o andador conforme o treino da fisioterapia · _(cuidados e plano de ação)_
 - Não fazer — tapete solto, fio no chão e piso molhado sem tapete antiderrapante · _(evitar erro de manejo)_
+- Não fazer — subir em banco, cadeira ou caixa para alcançar objetos · _(evitar erro de manejo)_
+- Não fazer — tomar benzodiazepínico ou zolpidem para dormir · _(evitar erro de manejo)_
+- Não fazer — andar no escuro ou sem os óculos · _(evitar erro de manejo)_
+- Não fazer — ficar de repouso absoluto por medo de cair · _(evitar erro de manejo)_
+- Não fazer — tomar remédio para pressão sem medir a pressão em pé · _(evitar erro de manejo)_
 
 **Vitamina d**
 - **[1ª linha]** Colecalciferol (vitamina D3) — 800-1.000 UI. Via VO. 1x/dia. Contínuo. · _(deficiência de vitamina D, prevenção de queda e de fratura (1a linha) prevenção de queda e fratura)_
@@ -4710,8 +5008,14 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 **Bisfosfonato**
 - **[1ª linha]** Alendronato de sódio — 70 mg. Via VO. 1x/semana. 5 anos, com reavaliação. · _(osteoporose com fratura por fragilidade ou T-score ≤ -2,5 (1a linha) osteoporose confirmada)_
 
+**Analgésico**
+- **[1ª linha]** Paracetamol — 500-750 mg. Via VO. 6/6 h em horário fixo. Até 5 dias. · _(dor leve a moderada após trauma, contusão ou fratura (1a linha) dor pós-trauma)_
+
 **Anticorpo antirrankl** _(sem preset)_
 - **[1ª linha]** Denosumabe — 60 mg. Via SC. A cada 6 meses. 3 anos, com reavaliação. Injeção subcutânea em cerca de 30 segundos. · _(osteoporose com contraindicação ou intolerância a bisfosfonato, ou com TFG muito reduzida (alternativa))_
+
+**Analgésico pirazolona** _(sem preset)_
+- **[1ª linha]** Dipirona — 500 mg-1 g. Via VO. 6/6 h. Até 3 dias. · _(dor ou febre quando o paracetamol é insuficiente ou indisponível (alternativa))_
 
 **Mineralocorticoide** _(sem preset)_
 - **[1ª linha]** Fludrocortisona — 0,05-0,1 mg. Via VO. 1x/dia pela manhã. 2-4 semanas, com reavaliação. · _(hipotensão postural refratária, sobretudo neurogênica (alternativa))_
@@ -4719,11 +5023,14 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 **Suplemento mineral** _(sem preset)_
 - **[1ª linha]** Carbonato de cálcio — 500 mg de cálcio elementar. Via VO. 12/12 h, junto das refeições. Contínuo. · _(ingestão dietética de cálcio abaixo de 1.000-1.200 mg/dia em osteoporose ou fratura por fragilidade (condicional) ingestão dietética insuficiente)_
 
+**Opioide** _(sem preset)_
+- **[1ª linha]** Tramadol — 50 mg. Via VO. 8/8 h. Até 3-5 dias. · _(dor moderada a intensa por fratura ou pós-operatório, quando paracetamol e dipirona não controlam (condicional))_
+
 **Agonista alfa1** _(sem preset)_
 - **[1ª linha]** Midodrina — 2,5 mg. Via VO. 8/8 h, última dose até 4 h antes de deitar. 4 semanas, com reavaliação. · _(hipotensão postural sintomática persistente após retirada de fármacos e medidas não farmacológicas (condicional))_
 
 ### Hospitalar (EV)
-- **Analgésico:** Paracetamol (1ª linha) (dor leve a moderada após trauma, contusão ou fratura (1a linha) dor pós-trauma)
+- **Analgésico:** Paracetamol — 500-750 mg. Via IV. 6/6 h em horário fixo. Até 5 dias. (dor leve a moderada após trauma, contusão ou fratura (1a linha) dor pós-trauma)
 - **Analgésico pirazolona:** Dipirona (1ª linha) (dor ou febre quando o paracetamol é insuficiente ou indisponível (alternativa))
 - **Opioide:** Cloridrato de tramadol (1ª linha) (dor moderada a intensa por fratura ou pós-operatório, quando paracetamol e dipirona não controlam (condicional))
 - **Antídoto:** Fitomenadiona (vitamina K) — 5-10 mg. Via IV. Dose única. 1 dose, com repetição conforme INR. 20-30 minutos. (usuário de varfarina que caiu com trauma craniano, hematoma em TC ou sangramento ativo (condicional))
@@ -4747,17 +5054,40 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — iniciar o pacote de prevenção já na admissão, antes de qualquer sintoma · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter acompanhante ou cuidador conhecido durante o dia · _(cuidados e plano de ação)_
+- Orientação ao paciente — trazer óculos, aparelho auditivo e lista completa de remédios · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter luz natural de dia e ambiente escuro e silencioso à noite · _(cuidados e plano de ação)_
+- Orientação ao paciente — estimular sentar fora da cama e caminhar com apoio todos os dias · _(cuidados e plano de ação)_
+- Orientação ao paciente — oferecer água e alimentação com assistência · _(cuidados e plano de ação)_
+- Orientação ao paciente — avisar a equipe a cada mudança de comportamento ou de sonolência · _(cuidados e plano de ação)_
 - Não fazer — conter o paciente no leito por conveniência da equipe · _(evitar erro de manejo)_
+- Não fazer — usar benzodiazepínico para 'acalmar' · _(evitar erro de manejo)_
+- Não fazer — deixar sonda, cateter e acesso sem indicação · _(evitar erro de manejo)_
+- Não fazer — acordar à noite para exame ou medicação sem necessidade · _(evitar erro de manejo)_
+- Não fazer — trocar de quarto e de equipe várias vezes · _(evitar erro de manejo)_
+- Não fazer — tratar a confusão como se fosse demência ou 'coisa da idade' · _(evitar erro de manejo)_
+
+**Antipsicótico tipico**
+- **[1ª linha]** Haloperidol — 0,5 mg. Via VO. 12/12 h; repetir a cada 2 h se necessário, sempre com reavaliação. Até 72 h, com tentativa de retirada diária. · _(delirium hiperativo com risco imediato, após medidas não farmacológicas (1a linha))_
+
+**Analgésico**
+- **[1ª linha]** Paracetamol — 500-750 mg. Via VO. 6/6 h em horário fixo. Até 5 dias. · _(dor como causa ou agravante do delirium (1a linha) dor como gatilho de delirium)_
 
 **Antipsicótico atípico** _(sem preset)_
 - **[1ª linha]** Quetiapina — 12,5-25 mg. Via VO. 1x à noite; 12/12 h se necessário. Até 72 h. · _(delirium em Parkinson ou demência com corpos de Lewy, ou intolerância ao haloperidol (alternativa))_
 
+**Opioide** _(sem preset)_
+- **[1ª linha]** Morfina — 2,5 mg. Via VO. 4/4 h, com dose de resgate. Até 72 h. · _(dor intensa não controlada por analgésico simples (fratura, isquemia, pós-operatório) (condicional))_
+
 **Laxante** _(sem preset)_
 - **[1ª linha]** Lactulose — 15-30 mL. Via VO ou sonda. 1-2x/dia, titulando até 1-2 evacuações pastosas. Até regularização do hábito intestinal. · _(constipação como causa ou agravante do delirium (condicional) constipação)_
 
+**Benzodiazepínico** _(sem preset)_
+- **[1ª linha]** Diazepam — 5-10 mg. Via VO. Conforme escala de abstinência (CIWA-Ar), a cada 1-4 h. 3-5 dias, com retirada gradual. · _(delirium por abstinência alcoólica ou de benzodiazepínico - nunca como sedativo de rotina (condicional))_
+
 ### Hospitalar (EV)
-- **Antipsicótico tipico:** Haloperidol (1ª linha) (delirium hiperativo com risco imediato, após medidas não farmacológicas (1a linha))
-- **Analgésico:** Paracetamol (1ª linha) (dor como causa ou agravante do delirium (1a linha) dor como gatilho de delirium)
+- **Antipsicótico tipico:** Haloperidol — 0,5 mg. Via IV. 12/12 h; repetir a cada 2 h se necessário, sempre com reavaliação. Até 72 h, com tentativa de retirada diária. (delirium hiperativo com risco imediato, após medidas não farmacológicas (1a linha))
+- **Analgésico:** Paracetamol — 500-750 mg. Via IV. 6/6 h em horário fixo. Até 5 dias. (dor como causa ou agravante do delirium (1a linha) dor como gatilho de delirium)
 - **Opioide:** Sulfato de morfina (1ª linha) (dor intensa não controlada por analgésico simples (fratura, isquemia, pós-operatório) (condicional))
 - **Antídoto:** Cloridrato de naloxona (1ª linha) (suspeita de intoxicação por opioide com depressão respiratória ou rebaixamento (condicional))
 - **Vitamina:** Cloridrato de tiamina (1ª linha) (etilismo, desnutrição, vômitos prolongados ou risco de Wernicke (condicional) etilismo ou desnutrição)
@@ -4783,7 +5113,21 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — trazer todas as caixas, inclusive colírio, pomada, chá e remédio de farmácia, na próxima consulta · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter uma lista única atualizada no celular ou na carteira, com dose e horário · _(cuidados e plano de ação)_
+- Orientação ao paciente — avisar todo prescritor sobre os remédios que já usa, inclusive os de outro médico · _(cuidados e plano de ação)_
+- Orientação ao paciente — registrar no calendário as datas de redução do desmame combinado · _(cuidados e plano de ação)_
+- Orientação ao paciente — contar ao médico qualquer sintoma novo nas duas semanas seguintes a uma retirada · _(cuidados e plano de ação)_
+- Orientação ao paciente — usar caixa organizadora de comprimidos e alarme no celular · _(cuidados e plano de ação)_
+- Orientação ao paciente — informar imediatamente queda, tontura ao levantar, confusão ou sangramento · _(cuidados e plano de ação)_
 - Não fazer — tomar remédio emprestado de outra pessoa ou indicado por vizinho e balconista · _(evitar erro de manejo)_
+- Não fazer — parar um remédio por conta própria, sobretudo corticoide, remédio para dormir, para convulsão e para o coração · _(evitar erro de manejo)_
+- Não fazer — aumentar a dose do remédio para dormir quando a noite é ruim · _(evitar erro de manejo)_
+- Não fazer — usar AINE por conta própria, ainda mais com anticoagulante ou 'remédio para o rim' · _(evitar erro de manejo)_
+- Não fazer — acumular receitas de vários médicos sem mostrar todas ao mesmo profissional · _(evitar erro de manejo)_
+- Não fazer — guardar remédio vencido e continuar usando a cartela antiga · _(evitar erro de manejo)_
+
+**Analgésico**
+- **[1ª linha]** Paracetamol — 500-750 mg. Via VO. 6/6 h em horário fixo, se dor. Enquanto houver dor; reavaliar em 2 semanas. · _(analgesia de substituição que viabiliza a retirada do AINE e do tramadol (1a linha) substituição do AINE ou do tramadol)_
 
 **Biguanida** _(sem preset)_
 - **[1ª linha]** Metformina — 500 mg. Via VO. 1 a 2x/dia, com alimento. Uso contínuo, reavaliar a cada 6 meses. · _(manutenção do controle glicêmico depois da retirada da sulfonilureia, se a função renal permitir (alternativa) após retirada da sulfonilureia, com TFG acima de 30)_
@@ -4816,13 +5160,13 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Prednisona — 5-20 mg. Via VO. 1x/dia pela manhã; no desmame, reduzir 5 mg/semana acima de 20 mg, 2,5 mg/semana entre 5 e 20 mg e 1 mg a cada 2 a 4 semanas abaixo de 5 mg. Desmame em semanas a meses, conforme tempo de uso. · _(uso sistêmico prolongado por doença inflamatória, DPOC ou artrite - alvo de desmame estruturado (condicional))_
 
 **Opioide** _(sem preset)_
-- **[1ª linha]** Tramadol (comprimido) — 25-50 mg. Via VO. 8/8 h; na retirada, reduzir 25 a 50% da dose a cada 1 a 2 semanas. Retirada em 2 a 4 semanas quando o uso passa de 4 semanas. · _(dor crônica em uso prolongado de opioide fraco no idoso - alvo de redução gradual e troca por analgesia não opioide (condicional))_
+- **[1ª linha]** Tramadol — 25-50 mg. Via VO. 8/8 h; na retirada, reduzir 25 a 50% da dose a cada 1 a 2 semanas. Retirada em 2 a 4 semanas quando o uso passa de 4 semanas. · _(dor crônica em uso prolongado de opioide fraco no idoso - alvo de redução gradual e troca por analgesia não opioide (condicional))_
 
 **Vitamina** _(sem preset)_
 - **[1ª linha]** Colecalciferol (vitamina D) — 1.000 UI. Via VO. 1x/dia. Uso contínuo, reavaliar em 12 meses. · _(reposição em idoso com deficiência, risco de queda ou fratura - exemplo do que não se retira por 'polifarmácia' (condicional) manter na prevenção de queda)_
 
 ### Hospitalar (EV)
-- **Analgésico:** Paracetamol (1ª linha) (analgesia de substituição que viabiliza a retirada do AINE e do tramadol (1a linha) substituição do AINE ou do tramadol)
+- **Analgésico:** Paracetamol — 500-750 mg. Via IV. 6/6 h em horário fixo, se dor. Enquanto houver dor; reavaliar em 2 semanas. (analgesia de substituição que viabiliza a retirada do AINE e do tramadol (1a linha) substituição do AINE ou do tramadol)
 
 ---
 
@@ -4843,7 +5187,21 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — anotar por 3 dias quando urina, quanto perde e o que bebeu · _(cuidados e plano de ação)_
+- Orientação ao paciente — urinar por horário, a cada 2 a 3 horas, sem esperar a vontade apertar · _(cuidados e plano de ação)_
+- Orientação ao paciente — treinar a musculatura pélvica todos os dias, mesmo sem vontade de urinar · _(cuidados e plano de ação)_
+- Orientação ao paciente — reduzir café, chá preto, mate, refrigerante e álcool · _(cuidados e plano de ação)_
+- Orientação ao paciente — beber 1,5 a 2 L de água por dia, concentrando até o início da tarde · _(cuidados e plano de ação)_
+- Orientação ao paciente — usar creme de barreira e trocar o absorvente a cada 2 a 4 horas · _(cuidados e plano de ação)_
+- Orientação ao paciente — deixar comadre, urinol ou trajeto iluminado para a noite · _(cuidados e plano de ação)_
+- Orientação ao paciente — tratar a prisão de ventre e evacuar regularmente · _(cuidados e plano de ação)_
+- Orientação ao paciente — levar o diário miccional no retorno · _(cuidados e plano de ação)_
 - Não fazer — parar de beber água para não perder urina · _(evitar erro de manejo)_
+- Não fazer — tomar remédio para bexiga por conta própria ou emprestado · _(evitar erro de manejo)_
+- Não fazer — usar fralda e deixar de ir ao banheiro por comodidade · _(evitar erro de manejo)_
+- Não fazer — tomar diurético à noite · _(evitar erro de manejo)_
+- Não fazer — beber líquido em grande quantidade antes de dormir · _(evitar erro de manejo)_
+- Não fazer — ignorar sangramento na urina ou febre · _(evitar erro de manejo)_
+- Não fazer — manter contenção física ou sedativo que impeça chegar ao banheiro · _(evitar erro de manejo)_
 
 **Antimuscarinico**
 - **[1ª linha]** Solifenacina — 5 mg. Via VO. 1x/dia. 4 a 8 semanas para avaliar resposta; reavaliar a necessidade a cada 6 meses. · _(bexiga hiperativa com urgência, frequência e noctúria, após medidas comportamentais (1a linha) bexiga hiperativa sem contraindicação anticolinérgica)_
@@ -4885,7 +5243,19 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — beber pelo menos 1,5 L de líquido por dia, salvo restrição médica, e aumentar a fibra de forma gradual · _(cuidados e plano de ação)_
+- Orientação ao paciente — sentar no vaso todos os dias no mesmo horário, 20 a 30 minutos após o café da manhã, com apoio para os pés · _(cuidados e plano de ação)_
+- Orientação ao paciente — caminhar 20 a 30 minutos por dia e sair da cama sempre que possível · _(cuidados e plano de ação)_
+- Orientação ao paciente — anotar as evacuações e o aspecto das fezes para mostrar na consulta · _(cuidados e plano de ação)_
+- Orientação ao paciente — trazer todas as caixas de remédio na próxima consulta para revisar o que causa constipação · _(cuidados e plano de ação)_
+- Orientação ao paciente — usar o laxante osmótico todos os dias, no mesmo horário, mesmo sem vontade de evacuar · _(cuidados e plano de ação)_
+- Orientação ao paciente — avisar o cuidador ou o serviço de saúde se houver escape de fezes líquidas, distensão ou parada de eliminação · _(cuidados e plano de ação)_
 - Não fazer — usar laxante estimulante todos os dias por conta própria · _(evitar erro de manejo)_
+- Não fazer — tomar óleo mineral se tiver dificuldade para engolir, estiver acamado ou tiver histórico de pneumonia por aspiração · _(evitar erro de manejo)_
+- Não fazer — repetir enema de fosfato em casa ou em série · _(evitar erro de manejo)_
+- Não fazer — tomar remédio para prender o intestino quando o que sai é líquido e a barriga está inchada · _(evitar erro de manejo)_
+- Não fazer — aumentar fibra sem aumentar a água · _(evitar erro de manejo)_
+- Não fazer — usar fralda como substituto do banheiro · _(evitar erro de manejo)_
+- Não fazer — comprar laxante por indicação de balconista ou vizinho · _(evitar erro de manejo)_
 
 **Laxante osmoticos**
 - **[1ª linha]** Macrogol — 17 g. Via VO. 1x/dia pela manhã, diluído em 240 mL de água; ajustar a cada 3-5 dias até 1 evacuação pastosa por dia. Uso contínuo na constipação crônica; reavaliar em 4 semanas. · _(constipação crônica no idoso, inclusive acamado, institucionalizado e com trânsito lento; manutenção após desimpactação (1a linha) constipação crônica sem impactação)_
@@ -4930,7 +5300,21 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — mudar de posição a cada 2 horas no leito e a cada 15 minutos na cadeira, com ajuda de quem cuida · _(cuidados e plano de ação)_
+- Orientação ao paciente — examinar a pele todos os dias em sacro, quadril, calcanhares, tornozelos, ombros e nuca · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter a pele limpa e seca, trocar a fralda logo após a eliminação e usar creme de barreira · _(cuidados e plano de ação)_
+- Orientação ao paciente — limpar a ferida com soro fisiológico e usar o curativo indicado, trocando no intervalo prescrito · _(cuidados e plano de ação)_
+- Orientação ao paciente — comer bem, com proteína em todas as refeições, e aceitar o suplemento quando indicado · _(cuidados e plano de ação)_
+- Orientação ao paciente — tomar o analgésico 30 a 60 minutos antes da troca do curativo · _(cuidados e plano de ação)_
+- Orientação ao paciente — fotografar a ferida a cada troca de curativo prescrita e levar as fotos na consulta · _(cuidados e plano de ação)_
+- Orientação ao paciente — elevar os calcanhares com travesseiro sob a panturrilha, deixando o calcanhar livre · _(cuidados e plano de ação)_
 - Não fazer — massagear a vermelhidão ou a área de pressão · _(evitar erro de manejo)_
+- Não fazer — usar álcool, água oxigenada, iodopovidona, hipoclorito ou produto caseiro na ferida · _(evitar erro de manejo)_
+- Não fazer — manter gaze seca ou curativo seco em ferida que drena · _(evitar erro de manejo)_
+- Não fazer — usar almofada em rosca ou colchão de água sem controle · _(evitar erro de manejo)_
+- Não fazer — aplicar calor local, secador de cabelo ou bolsa de água quente · _(evitar erro de manejo)_
+- Não fazer — desbridar ou furar a bolha e a casquinha preta por conta própria · _(evitar erro de manejo)_
+- Não fazer — usar antibiótico ou pomada sem prescrição e mantê-los por semanas · _(evitar erro de manejo)_
+- Não fazer — arrastar o paciente na cama em vez de transferir com lençol · _(evitar erro de manejo)_
 
 **Curativo hidrocoloide**
 - **[1ª linha]** Hidrocoloide (placa) — Aplicar placa recortada 2 cm além da borda da lesão. Via tópica. Troca a cada 3 a 7 dias, ou antes se a borda levantar ou extravasar. Até a epitelização ou mudança de estágio. · _(estágio 1 e 2 com exsudato leve a moderado; proteção de pele íntegra sobre proeminência óssea (1a linha) estágio 1 e 2 com pouco exsudato)_
@@ -4941,14 +5325,17 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 **Desbridante enzimatico**
 - **[1ª linha]** Colagenase 0,6 U/g — Camada fina de 2 mm sobre o tecido desvitalizado. Via tópica. 1x/dia. Até a limpeza do leito. · _(necrose úmida aderida e esfacelo em paciente sem condição cirúrgica ou como adjuvante do desbridamento cortante (1a linha) necrose aderida)_
 
+**Analgésico**
+- **[1ª linha]** Paracetamol — 500-750 mg. Via VO. 6/6 h, com dose 30 a 60 minutos antes do procedimento. Conforme a necessidade, reavaliar em 2 semanas. · _(dor na troca de curativo e no desbridamento; analgesia de base da úlcera (1a linha) dor no curativo)_
+
 **Penicilina com inibidor de betalactamase**
-- **[1ª linha]** Amoxicilina — 875/125 mg. Via VO. 12/12 h. 7 a 10 dias na celulite; 6 semanas na osteomielite, guiado por cultura. · _(celulite perilesional, infecção de úlcera com febre ou sinais sistêmicos e cobertura polimicrobiana (1a linha))_
+- **[1ª linha]** Amoxicilina + clavulanato de potássio — 875/125 mg. Via VO. 12/12 h. 7 a 10 dias na celulite; 6 semanas na osteomielite, guiado por cultura. · _(celulite perilesional, infecção de úlcera com febre ou sinais sistêmicos e cobertura polimicrobiana (1a linha))_
 
 **Sulfonamida topica** _(sem preset)_
 - **[1ª linha]** Sulfadiazina de prata — Camada de 3 a 5 mm. Via tópica. 1 a 2x/dia. Máximo 2 semanas. · _(ferida infectada com exsudato purulento quando o curativo de prata não está disponível (alternativa))_
 
 **Lincosamida** _(sem preset)_
-- **[1ª linha]** Clindamicina (cápsula) — 300 mg. Via VO. 8/8 h. 7 a 10 dias. · _(infecção de ferida com suspeita de MRSA, alergia a penicilina ou necessidade de cobertura de anaeróbio (alternativa))_
+- **[1ª linha]** Clindamicina — 300 mg. Via VO. 8/8 h. 7 a 10 dias. · _(infecção de ferida com suspeita de MRSA, alergia a penicilina ou necessidade de cobertura de anaeróbio (alternativa))_
 
 **Curativo alginato** _(sem preset)_
 - **[1ª linha]** Alginato de cálcio — Preencher a cavidade sem compactar. Via tópica. Troca a cada 1 a 3 dias, conforme o exsudato. Até a redução do exsudato e a granulação do leito. · _(estágio 3 e 4 com exsudato abundante e cavidade; leito com sangramento leve (condicional))_
@@ -4966,10 +5353,10 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Suplemento nutricional hipercalórico hiperproteico — 200 mL de suplemento com 1,5 a 2,0 kcal/mL. Via VO ou sonda. 2x/dia, entre as refeições. Até a cicatrização ou a recuperação nutricional. 15 a 20 minutos em bolus por sonda; não se aplica por via oral. · _(desnutrição ou risco nutricional em úlcera de estágio 3 e 4, perda de peso ou albumina baixa (condicional) desnutrição ou estágio 3 e 4)_
 
 **Protetor cutaneo** _(sem preset)_
-- **[1ª linha]** Óxido de zinco (pasta/pomada) — Camada fina sobre pele íntegra perilesional. Via tópica. Após cada episódio de incontinência e a cada troca de curativo. Uso contínuo enquanto houver incontinência. · _(prevenção de dermatite por umidade e de maceração da pele perilesional em paciente com incontinência (condicional) incontinência e risco de dermatite)_
+- **[1ª linha]** Creme barreira de óxido de zinco — Camada fina sobre pele íntegra perilesional. Via tópica. Após cada episódio de incontinência e a cada troca de curativo. Uso contínuo enquanto houver incontinência. · _(prevenção de dermatite por umidade e de maceração da pele perilesional em paciente com incontinência (condicional) incontinência e risco de dermatite)_
 
 ### Hospitalar (EV)
-- **Analgésico:** Paracetamol (1ª linha) (dor na troca de curativo e no desbridamento; analgesia de base da úlcera (1a linha) dor no curativo)
+- **Analgésico:** Paracetamol — 500-750 mg. Via IV. 6/6 h, com dose 30 a 60 minutos antes do procedimento. Conforme a necessidade, reavaliar em 2 semanas. (dor na troca de curativo e no desbridamento; analgesia de base da úlcera (1a linha) dor no curativo)
 
 ---
 
@@ -4990,7 +5377,17 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — levantar devagar, sentando na beira da cama por 1 minuto antes de ficar de pé · _(cuidados e plano de ação)_
+- Orientação ao paciente — beber de 2 a 2,5 litros de água por dia, com maior volume pela manhã · _(cuidados e plano de ação)_
+- Orientação ao paciente — usar meia de compressão todos os dias, colocada antes de sair da cama · _(cuidados e plano de ação)_
+- Orientação ao paciente — medir a pressão sentado e em pé e anotar no diário, junto com tonturas · _(cuidados e plano de ação)_
+- Orientação ao paciente — levar a lista completa de remédios em toda consulta · _(cuidados e plano de ação)_
+- Orientação ao paciente — avisar a família ou o cuidador quando sentir tontura ou visão escurecendo · _(cuidados e plano de ação)_
 - Não fazer — ficar muito tempo em pé parado ou em fila · _(evitar erro de manejo)_
+- Não fazer — banho muito quente e bebida alcoólica · _(evitar erro de manejo)_
+- Não fazer — refeição muito volumosa antes de atividade · _(evitar erro de manejo)_
+- Não fazer — dirigir até a investigação terminar · _(evitar erro de manejo)_
+- Não fazer — tomar remédio para pressão sem medir a pressão em pé · _(evitar erro de manejo)_
+- Não fazer — subir em banco ou cadeira para alcançar objetos · _(evitar erro de manejo)_
 
 **Mineralocorticoide** _(sem preset)_
 - **[1ª linha]** Fludrocortisona — 0,05-0,1 mg. Via VO. 1x/dia pela manhã. 2-4 semanas, com reavaliação. · _(hipotensão postural refratária, sobretudo neurogênica (alternativa) hipotensão postural refratária neurogênica)_
@@ -5030,7 +5427,17 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — comer pequenas porções várias vezes ao dia, com lanche à noite · _(cuidados e plano de ação)_
+- Orientação ao paciente — adicionar azeite, leite em pó e queijo às preparações habituais · _(cuidados e plano de ação)_
+- Orientação ao paciente — tomar o suplemento entre as refeições, nunca no lugar delas · _(cuidados e plano de ação)_
+- Orientação ao paciente — pesar-se uma vez por semana e anotar o peso · _(cuidados e plano de ação)_
+- Orientação ao paciente — sentar à mesa, sem televisão, e comer com companhia · _(cuidados e plano de ação)_
+- Orientação ao paciente — levar a lista completa de remédios em toda consulta · _(cuidados e plano de ação)_
 - Não fazer — pular refeições por falta de apetite ou de companhia · _(evitar erro de manejo)_
+- Não fazer — tomar líquido em grande volume antes das refeições · _(evitar erro de manejo)_
+- Não fazer — comer deitado ou com pressa · _(evitar erro de manejo)_
+- Não fazer — dieta restritiva sem indicação médica · _(evitar erro de manejo)_
+- Não fazer — comprar suplemento sem orientação e sem calcular a meta · _(evitar erro de manejo)_
+- Não fazer — ficar sem prótese dentária ou com prótese que machuca · _(evitar erro de manejo)_
 
 **Suplemento nutricional oral**
 - **[1ª linha]** Suplemento nutricional oral hipercalórico e hiperproteico (1,5 kcal/mL) — 2 frascos de 200 mL. Via VO. 2 a 3 vezes ao dia, entre as refeições. Mínimo de 4 semanas, com reavaliação. · _(ingestão oral abaixo de 75% das necessidades por mais de uma semana ou perda ponderal em curso (1a linha))_
@@ -5040,6 +5447,9 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Suplemento proteico** _(sem preset)_
 - **[1ª linha]** Módulo de proteína do soro do leite (whey protein) — 20-30 g de proteína. Via VO. 1 a 2 vezes ao dia, junto das refeições. Até atingir e manter a meta. · _(meta proteica de 1,2-1,5 g/kg/dia não atingida com dieta e suplemento padrão (condicional))_
+
+**Vitamina b1** _(sem preset)_
+- **[1ª linha]** Cloridrato de tiamina (vitamina B1) — 100 mg. Via VO. 1x/dia. 7 a 14 dias. · _(etilismo crônico, vômitos prolongados ou risco de deficiência em desnutrido grave (condicional))_
 
 **Suplemento mineral** _(sem preset)_
 - **[1ª linha]** Sulfato de zinco — 30 mg de zinco elementar. Via VO. 1x/dia. 8 a 12 semanas. · _(deficiência de zinco com disgeusia, dermatite, diarreia crônica ou ferida de difícil cicatrização (condicional) deficiência de zinco ou ferida de difícil cicatrização)_
@@ -5078,11 +5488,24 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — tomar o cálcio com a refeição e a vitamina D todos os dias · _(cuidados e plano de ação)_
+- Orientação ao paciente — tomar o alendronato em jejum, com um copo de água, e ficar sentado por 30 minutos · _(cuidados e plano de ação)_
+- Orientação ao paciente — levantar e caminhar com andador todos os dias, conforme a orientação da fisioterapia · _(cuidados e plano de ação)_
+- Orientação ao paciente — usar a meia elástica e receber a profilaxia de trombose até completar o tempo prescrito · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter consulta com ortopedia e com o clínico em 7 a 15 dias · _(cuidados e plano de ação)_
+- Orientação ao paciente — adaptar o banheiro com barra de apoio e retirar tapetes soltos · _(cuidados e plano de ação)_
 - Não fazer — ficar na cama sem se movimentar por causa da dor · _(evitar erro de manejo)_
+- Não fazer — tomar anti-inflamatório para dor óssea sem conversar com o médico · _(evitar erro de manejo)_
+- Não fazer — interromper o tratamento da osteoporose por conta própria · _(evitar erro de manejo)_
+- Não fazer — tomar remédio para dormir ou calmante por conta própria · _(evitar erro de manejo)_
+- Não fazer — carregar peso ou subir escadas sem apoio no primeiro mês · _(evitar erro de manejo)_
+- Não fazer — fumar e beber álcool em excesso · _(evitar erro de manejo)_
 
 **Anticoagulante**
 - **[1ª linha]** Enoxaparina — 40 mg. Via SC. 1x/dia. Desde a admissão até 35 dias após a cirurgia. Injeção subcutânea. · _(profilaxia de tromboembolismo venoso em fratura de fêmur, pelve ou cirurgia de quadril (1a linha))_
 - Heparina não fracionada — 5.000 UI. Via SC. 8/8 h ou 12/12 h. Até a alta ou até 35 dias após a cirurgia. Injeção subcutânea. · _(profilaxia de tromboembolismo venoso quando TFG abaixo de 30 ou enoxaparina indisponível (alternativa))_
+
+**Analgésico**
+- **[1ª linha]** Paracetamol — 500-750 mg. Via VO. 6/6 h em horário fixo. Enquanto houver dor, com reavaliação diária. · _(analgesia multimodal de base em fratura de fragilidade (1a linha) dor residual após a alta)_
 
 **Suplemento mineral**
 - **[1ª linha]** Carbonato de cálcio — 500-600 mg de cálcio elementar. Via VO. 12/12 h, junto às refeições. Contínuo. · _(suplementação de cálcio em osteoporose após fratura de fragilidade (1a linha) osteoporose após fratura)_
@@ -5093,6 +5516,9 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 **Anticorpo monoclonal** _(sem preset)_
 - **[1ª linha]** Denosumabe — 60 mg. Via SC. 6/6 meses. Contínuo, com reavaliação anual. Injeção subcutânea. · _(osteoporose após fratura com contraindicação ou intolerância a bisfosfonato, sobretudo em TFG baixa (alternativa))_
 
+**Opioide** _(sem preset)_
+- **[1ª linha]** Morfina — 2,5 mg. Via VO. 4/4 h ou 6/6 h, com dose de resgate. Até a cirurgia e nas primeiras 48-72 h do pós-operatório. · _(dor intensa de fratura não controlada por paracetamol e bloqueio (condicional))_
+
 **Anestésico local** _(sem preset)_
 - **[1ª linha]** Bupivacaína — 20-30 mL de solução 0,25% (50-75 mg). Via infiltração perineural guiada por ultrassom. Dose única; repetir em 6-12 h se cateter perineural instalado. 6-12 h por dose. · _(bloqueio de fáscia ilíaca para analgesia de fratura de fêmur proximal (condicional))_
 
@@ -5100,7 +5526,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Alendronato — 70 mg. Via VO. 1x/semana, no mesmo dia e horário. 3-5 anos, com reavaliação anual. · _(tratamento da osteoporose após fratura de fragilidade, em paciente com TFG acima de 35 e sem contraindicação esofágica (condicional) TFG acima de 35 e sem contraindicação esofágica)_
 
 ### Hospitalar (EV)
-- **Analgésico:** Paracetamol (1ª linha) (analgesia multimodal de base em fratura de fragilidade (1a linha) dor residual após a alta)
+- **Analgésico:** Paracetamol — 500-750 mg. Via IV. 6/6 h em horário fixo. Enquanto houver dor, com reavaliação diária. (analgesia multimodal de base em fratura de fragilidade (1a linha) dor residual após a alta)
 - **Bisfosfonato:** Ácido zoledrônico — 5 mg. Via IV. 1x/ano. 3 anos, com reavaliação anual. 15-30 minutos. (osteoporose após fratura quando há intolerância ou contraindicação ao alendronato, ou preferência por dose anual (alternativa))
 - **Opioide:** Sulfato de morfina (1ª linha) (dor intensa de fratura não controlada por paracetamol e bloqueio (condicional))
 
@@ -5123,7 +5549,21 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — manter horários fixos de acordar, comer, tomar banho e dormir · _(cuidados e plano de ação)_
+- Orientação ao paciente — levar o paciente para a luz do dia pela manhã e caminhar com ele · _(cuidados e plano de ação)_
+- Orientação ao paciente — oferecer música, fotos e atividades simples todos os dias · _(cuidados e plano de ação)_
+- Orientação ao paciente — chamar pelo nome, falar devagar e não discutir com o paciente · _(cuidados e plano de ação)_
+- Orientação ao paciente — anotar os episódios de agitação, o horário e o que aconteceu antes · _(cuidados e plano de ação)_
+- Orientação ao paciente — avisar a equipe sobre dor, febre, prisão de ventre ou dificuldade para urinar · _(cuidados e plano de ação)_
+- Orientação ao paciente — cuidar também do cuidador: descanso, apoio e grupos de familiares · _(cuidados e plano de ação)_
 - Não fazer — dar calmante ou remédio para dormir por conta própria · _(evitar erro de manejo)_
+- Não fazer — discutir, corrigir ou confrontar o paciente · _(evitar erro de manejo)_
+- Não fazer — mudar de casa, de quarto ou de cuidador sem preparo · _(evitar erro de manejo)_
+- Não fazer — conter o paciente na cama ou na cadeira por comodidade · _(evitar erro de manejo)_
+- Não fazer — deixar o paciente sem óculos e sem aparelho auditivo · _(evitar erro de manejo)_
+- Não fazer — levar a lugares com muito barulho, muita gente ou muita luz à noite · _(evitar erro de manejo)_
+
+**Analgésico**
+- **[1ª linha]** Paracetamol — 500 mg. Via VO. 6/6 h em horário fixo. Até identificar e tratar a causa, com reavaliação semanal. · _(dor como causa ou agravante da agitação em demência (1a linha) dor como gatilho de agitação)_
 
 **Antipsicótico atípico** _(sem preset)_
 - **[1ª linha]** Quetiapina — 12,5 mg. Via VO. 1x à noite; 12/12 h se necessário. 4-12 semanas, com tentativa de retirada. · _(agitação em demência com corpos de Lewy ou Parkinson, ou intolerância à risperidona (alternativa))_
@@ -5134,6 +5574,9 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Hipnotico** _(sem preset)_
 - **[1ª linha]** Melatonina — 1-3 mg. Via VO. 1x/dia, 1-2 h antes de dormir. 4-8 semanas, com reavaliação. · _(insônia e inversão do ciclo sono-vigília em demência (alternativa) insônia e inversão do ciclo sono-vigília)_
+
+**Opioide** _(sem preset)_
+- **[1ª linha]** Morfina — 2,5 mg. Via VO. 6/6 h ou 4/4 h, com dose de resgate. Até controle da dor, com reavaliação diária. · _(dor intensa não controlada por paracetamol, sobretudo em fratura, úlcera por pressão ou pós-operatório (condicional))_
 
 **ISRS** _(sem preset)_
 - **[1ª linha]** Citalopram — 10 mg. Via VO. 1x/dia. Mínimo 6-12 semanas, com reavaliação em 4-6 semanas. · _(agitação com sintomas depressivos, apatia ou choro fácil em demência (condicional) agitação com sintomas depressivos)_
@@ -5148,7 +5591,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Haloperidol — 0,5 mg. Via VO ou IM. Dose única; repetir após 30-60 min se necessário. Até 72 h, com reavaliação diária. · _(agitação grave refratária com risco imediato, em paciente sem Parkinson e sem demência com corpos de Lewy (resgate))_
 
 ### Hospitalar (EV)
-- **Analgésico:** Paracetamol (1ª linha) (dor como causa ou agravante da agitação em demência (1a linha) dor como gatilho de agitação)
+- **Analgésico:** Paracetamol — 500 mg. Via IV. 6/6 h em horário fixo. Até identificar e tratar a causa, com reavaliação semanal. (dor como causa ou agravante da agitação em demência (1a linha) dor como gatilho de agitação)
 - **Opioide:** Sulfato de morfina (1ª linha) (dor intensa não controlada por paracetamol, sobretudo em fratura, úlcera por pressão ou pós-operatório (condicional))
 
 ---
@@ -5169,10 +5612,16 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — beber SRO em colheradas · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter alimentação leve · _(cuidados e plano de ação)_
+- Orientação ao paciente — lavar as mãos · _(cuidados e plano de ação)_
+- Orientação ao paciente — voltar se sangue nas fezes ou febre alta · _(cuidados e plano de ação)_
 - Não fazer — antidiarreico se houver febre ou sangue · _(evitar erro de manejo)_
+- Não fazer — refrigerante e suco concentrado · _(evitar erro de manejo)_
+- Não fazer — antibiótico por conta própria · _(evitar erro de manejo)_
+- Não fazer — leite em excesso nas primeiras 24 h · _(evitar erro de manejo)_
 
 **Reidratante oral**
-- **[1ª linha]** Sais de reidratação oral (SRO) — 50-100 mL/kg em 4 h, fraccionado. Via VO. Pequenos volumes a cada 5-10 min. Até restabelecer diurese clara. · _Ped: SRO 50 mL/kg em 4 h, zinco 20 mg/dia por 10–14 dias_ · _(desidratação leve a moderada com via oral preservada (1a linha) reidratação)_
+- **[1ª linha]** Solução de reidratação oral (SRO) — 50-100 mL/kg em 4 h, fraccionado. Via VO. Pequenos volumes a cada 5-10 min. Até restabelecer diurese clara. · _Ped: SRO 50 mL/kg em 4 h, zinco 20 mg/dia por 10–14 dias_ · _(desidratação leve a moderada com via oral preservada (1a linha) reidratação)_
 
 **Antibiótico macrolídeo** _(sem preset)_
 - **[1ª linha]** Azitromicina — 1 g. Via VO. Dose única. · _Ped: SRO 50 mL/kg em 4 h, zinco 20 mg/dia por 10–14 dias_ · _(disenteria em gestante, criança ou intolerância a quinolona (alternativa))_
@@ -5215,10 +5664,17 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — beber líquidos em pequenos goles · _(cuidados e plano de ação)_
+- Orientação ao paciente — preferir alimentos leves e secos · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter repouso relativo · _(cuidados e plano de ação)_
+- Orientação ao paciente — informar-se sobre a causa provável · _(cuidados e plano de ação)_
+- Orientação ao paciente — voltar imediatamente se novo sinal de alarme · _(cuidados e plano de ação)_
 - Não fazer — alimentos gordurosos e álcool · _(evitar erro de manejo)_
+- Não fazer — antiemético por conta própria e em excesso · _(evitar erro de manejo)_
+- Não fazer — canabinoide · _(evitar erro de manejo)_
+- Não fazer — dirigir após antiemético sedativo · _(evitar erro de manejo)_
 
 **Fenotiazina** _(sem preset)_
-- **[1ª linha]** Prometazina (injetável) — 25 mg. Via IM. 6/6 h se necessário. Até 72 h. 15 minutos (IV diluído); IM não se aplica. · _Ped: Ondansetrona 0,15 mg/kg IV (máximo 4 mg); evitar metoclopramida de rotina e proibir prometazina abaixo de 2 anos_ · _(vômito vestibular e vômito refratário quando dimenidrinato indisponível (alternativa))_
+- **[1ª linha]** Cloridrato de prometazina (injetável) — 25 mg. Via IM. 6/6 h se necessário. Até 72 h. 15 minutos (IV diluído); IM não se aplica. · _Ped: Ondansetrona 0,15 mg/kg IV (máximo 4 mg); evitar metoclopramida de rotina e proibir prometazina abaixo de 2 anos_ · _(vômito vestibular e vômito refratário quando dimenidrinato indisponível (alternativa))_
 
 **Antagonista dopaminergico periferico** _(sem preset)_
 - **[1ª linha]** Domperidona — 10 mg. Via VO. 8/8 h antes das refeições. Até 7 dias. · _Ped: Ondansetrona 0,15 mg/kg IV (máximo 4 mg); evitar metoclopramida de rotina e proibir prometazina abaixo de 2 anos_ · _(gastroparesia diabética e náusea com esvaziamento gástrico lentificado (condicional) gastroparesia)_
@@ -5230,12 +5686,12 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Capsaicina tópica 0,075% — 1-2 cm de creme. Via tópica. 8/8 h. Até 48 h. · _Ped: Ondansetrona 0,15 mg/kg IV (máximo 4 mg); evitar metoclopramida de rotina e proibir prometazina abaixo de 2 anos_ · _(hiperêmese por canabinoides (condicional))_
 
 **Vitamina** _(sem preset)_
-- **[1ª linha]** Dimenidrinato + piridoxina — 25 mg. Via VO. 8/8 h. Até 7 dias. · _Ped: Ondansetrona 0,15 mg/kg IV (máximo 4 mg); evitar metoclopramida de rotina e proibir prometazina abaixo de 2 anos_ · _(náusea e vômito da gestação, associada ao dimenidrinato (condicional) náusea da gestação)_
+- **[1ª linha]** Piridoxina (vitamina B6) — 25 mg. Via VO. 8/8 h. Até 7 dias. · _Ped: Ondansetrona 0,15 mg/kg IV (máximo 4 mg); evitar metoclopramida de rotina e proibir prometazina abaixo de 2 anos_ · _(náusea e vômito da gestação, associada ao dimenidrinato (condicional) náusea da gestação)_
 
 ### Hospitalar (EV)
 - **Antagonista 5ht3:** Cloridrato de ondansetrona (1ª linha) (vômito agudo, pós-operatório, induzido por quimioterapia ou gastroenterite (1a linha) náusea e vômito)
 - **Antagonista dopaminergico procinético:** Cloridrato de metoclopramida (1ª linha) (vômito com estase gástrica ou gastroparesia, sem obstrução (alternativa) estase gástrica sem obstrução)
-- **Anti-histaminico H1:** Dimenidrinato + piridoxina (1ª linha) (vômito vestibular e náusea da gestação (alternativa) causa vestibular ou gestação)
+- **Anti-histaminico H1:** Dimenidrinato — 50 mg. Via IV. 6/6 h. Até 72 h. 5 minutos (IV). (vômito vestibular e náusea da gestação (alternativa) causa vestibular ou gestação)
 - **Corticoide:** Fosfato dissódico de dexametasona (1ª linha) (hipertensão intracraniana, hiperêmese canabinoide e vômito refratário (condicional))
 - **Butirofenona:** Haloperidol (1ª linha) (vômito refratário e hiperêmese por canabinoides (resgate) vômito refratário ou hiperêmese canabinoide)
 
@@ -5258,7 +5714,15 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — tomar o IBP 30 minutos antes do café da manhã, todos os dias, no mesmo horário · _(cuidados e plano de ação)_
+- Orientação ao paciente — completar os 14 dias do antibiótico, mesmo se os sintomas melhorarem · _(cuidados e plano de ação)_
+- Orientação ao paciente — fracionar as refeições e não deitar nas 2-3 horas seguintes · _(cuidados e plano de ação)_
+- Orientação ao paciente — voltar para confirmar a erradicação de H. pylori após o tratamento · _(cuidados e plano de ação)_
+- Orientação ao paciente — anotar tempo de uso do IBP antes de pedir renovação da receita · _(cuidados e plano de ação)_
 - Não fazer — AINE e AAS por conta própria · _(evitar erro de manejo)_
+- Não fazer — tomar IBP só quando sente dor: perde o efeito · _(evitar erro de manejo)_
+- Não fazer — álcool durante o metronidazol e por 72 horas depois · _(evitar erro de manejo)_
+- Não fazer — leite, antiácido ou ferro junto com tetraciclina · _(evitar erro de manejo)_
+- Não fazer — deitar após refeições volumosas · _(evitar erro de manejo)_
 
 **IBP**
 - **[1ª linha]** Omeprazol — 20 mg. Via VO. 1x/dia, 30 minutos antes do café da manhã. 4-8 semanas. · _(dispepsia tipo úlcera, DRGE e proteção gástrica em uso de AINE (1a linha) dispepsia ou DRGE sem alarme)_
@@ -5307,7 +5771,15 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — beber 1,5-2 L de água por dia · _(cuidados e plano de ação)_
+- Orientação ao paciente — aumentar fibra e atividade física gradualmente · _(cuidados e plano de ação)_
+- Orientação ao paciente — sentar no vaso 5-10 min após o café ou almoço · _(cuidados e plano de ação)_
+- Orientação ao paciente — usar o laxante na dose e no prazo prescritos · _(cuidados e plano de ação)_
+- Orientação ao paciente — anotar as evacuações na escala de Bristol · _(cuidados e plano de ação)_
 - Não fazer — usar laxante estimulante todos os dias como primeira escolha · _(evitar erro de manejo)_
+- Não fazer — tomar laxante oral sem tratar impactação · _(evitar erro de manejo)_
+- Não fazer — usar óleo mineral se houver risco de aspiração · _(evitar erro de manejo)_
+- Não fazer — usar enema de fosfato por conta própria ou repetido · _(evitar erro de manejo)_
+- Não fazer — ignorar vômitos, distensão ou parada de gases · _(evitar erro de manejo)_
 
 **Laxante osmotico**
 - **[1ª linha]** Polietilenoglicol 3350 — 17 g. Via VO. 1x/dia, diluído em 240 mL de água. Até 7 dias na constipação aguda; manutenção na crônica. · _Ped: PEG 0,4 g/kg/dia na manutenção e 1–1,5 g/kg/dia na desimpactação; lactulose 1–2 mL/kg/dia_ · _(constipação aguda e crônica, inclusive em idoso, acamado e gestante (1a linha) manutenção ou falha da fibra)_
@@ -5354,7 +5826,12 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — jejum até endoscopia · _(cuidados e plano de ação)_
+- Orientação ao paciente — avisar recidiva de melena · _(cuidados e plano de ação)_
+- Orientação ao paciente — tratar H. pylori após alta · _(cuidados e plano de ação)_
+- Orientação ao paciente — evitar AINE · _(cuidados e plano de ação)_
 - Não fazer — AINE · _(evitar erro de manejo)_
+- Não fazer — álcool · _(evitar erro de manejo)_
+- Não fazer — automedicação com AAS · _(evitar erro de manejo)_
 
 **Laxante** _(sem preset)_
 - **[1ª linha]** Lactulose — 30-45 mL. Via VO ou sonda. 4/4 h até 2-3 evacuações pastosas, depois ajustar. Até resolução. · _(encefalopatia hepática (condicional))_
@@ -5388,7 +5865,13 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — manter jejum até definição · _(cuidados e plano de ação)_
+- Orientação ao paciente — avisar a equipe sobre novo sangramento · _(cuidados e plano de ação)_
+- Orientação ao paciente — retomar anticoagulante apenas com orientação e data marcada · _(cuidados e plano de ação)_
+- Orientação ao paciente — tomar ferro conforme prescrição · _(cuidados e plano de ação)_
+- Orientação ao paciente — trazer exames anteriores · _(cuidados e plano de ação)_
 - Não fazer — AINE e antiagregante por conta própria · _(evitar erro de manejo)_
+- Não fazer — atrasar o retorno se houver tontura · _(evitar erro de manejo)_
+- Não fazer — assumir que é só hemorroida sem colonoscopia · _(evitar erro de manejo)_
 
 **Repositor ferro**
 - **[1ª linha]** Sulfato ferroso — 40 a 60 mg de ferro elementar. Via VO. 1 vez ao dia ou em dias alternados. 3 a 6 meses, até normalizar a ferritina. · _(anemia ferropriva por sangramento crônico, após controle do sangramento (1a linha) anemia ferropriva)_
@@ -5424,10 +5907,19 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — manter dieta pobre em gordura e fracionada · _(cuidados e plano de ação)_
+- Orientação ao paciente — tomar a analgesia prescrita na crise · _(cuidados e plano de ação)_
+- Orientação ao paciente — agendar avaliação com cirurgia geral · _(cuidados e plano de ação)_
+- Orientação ao paciente — retornar imediatamente se febre ou icterícia · _(cuidados e plano de ação)_
 - Não fazer — refeições gordurosas e frituras · _(evitar erro de manejo)_
+- Não fazer — AINE por conta própria em uso repetido · _(evitar erro de manejo)_
+- Não fazer — jejum prolongado sem orientação · _(evitar erro de manejo)_
+- Não fazer — adiar a cirurgia após a segunda crise · _(evitar erro de manejo)_
 
 **Antiespasmodico intestinal** _(sem preset)_
 - **[1ª linha]** Brometo de otilônio — 40 mg. Via VO. 8/8 h. Até 7 dias. · _(cólica biliar leve recorrente em regime ambulatorial (alternativa) cólica recorrente leve)_
+
+**Opioide fraco** _(sem preset)_
+- **[1ª linha]** Tramadol — 50-100 mg. Via VO. 6/6 h ou 8/8 h. Até 48 h. 30 minutos (IV); não usar bolus rápido. · _(dor biliar moderada quando morfina indisponível ou como transição oral (alternativa))_
 
 ### Hospitalar (EV)
 - **AINE derivado arilpropionico:** Diclofenaco sódico (1ª linha) (crise de cólica biliar em adulto sem contraindicação a AINE (1a linha) crise de cólica biliar) · Cetoprofeno (crise de cólica biliar quando diclofenaco indisponível ou como alternativa de classe (alternativa))
@@ -5457,14 +5949,20 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — beber água quando tolerar · _(cuidados e plano de ação)_
+- Orientação ao paciente — retomar dieta leve em 24-48 h · _(cuidados e plano de ação)_
+- Orientação ao paciente — tratar a causa (colecistectomia, álcool, triglicerídeos) · _(cuidados e plano de ação)_
+- Orientação ao paciente — retornar se febre ou piora da dor · _(cuidados e plano de ação)_
 - Não fazer — álcool por 6 meses · _(evitar erro de manejo)_
+- Não fazer — refeição gordurosa · _(evitar erro de manejo)_
+- Não fazer — AINE se injúria renal · _(evitar erro de manejo)_
+- Não fazer — jejum prolongado sem indicação · _(evitar erro de manejo)_
 
 ### Hospitalar (EV)
 - **Opioide forte:** Sulfato de morfina (1ª linha) (dor intensa (1a linha)) · Fentanil — 25-50 mcg. Via IV. A cada 10-15 min até conforto, depois infusão. Até controle. Bolus lento; infusão contínua. (dor intensa em paciente hipotenso ou com injúria renal (alternativa))
 - **Cristaloide balanceado:** Ringer lactato — 5-10 mL/kg/h nas primeiras 24-48 h. Via IV. Infusão contínua. 24-48 h, com reavaliação a cada 6 h. Infusão contínua em bomba. (reposição volêmica inicial (1a linha))
 - **Antiemético antagonista 5ht3:** Cloridrato de ondansetrona (1ª linha) (náusea e vômito (1a linha) náusea)
 - **Antiemético procinético:** Cloridrato de metoclopramida (1ª linha) (vômito sem íleo, quando ondansetrona indisponível (alternativa))
-- **Fluorquinolona associada:** Ciprofloxacino (1ª linha) (necrose infectada quando carbapenêmico indisponível (alternativa))
+- **Fluorquinolona associada:** Ciprofloxacino + metronidazol — Ciprofloxacino 400 mg + metronidazol 500 mg. Via IV. Cipro 12/12 h; metronidazol 8/8 h. 7-14 dias. Cipro 60 min; metronidazol 30-60 min. (necrose infectada quando carbapenêmico indisponível (alternativa))
 - **Carbapenemico:** Meropenem — 1 g. Via IV. 8/8 h. 7-14 dias, conforme foco. 30 minutos (ou 3 h em infusão estendida). (necrose infectada ou colangite grave (condicional))
 - **Insulina:** Insulina regular — 0,1-0,3 UI/kg/h. Via IV. Infusão contínua. Até TG < 500 mg/dL. Infusão contínua em bomba. (pancreatite por hipertrigliceridemia (condicional))
 - **Inibidor bomba proton:** Pantoprazol sódico (1ª linha) (profilaxia de úlcera de estresse em ventilação ou coagulopatia (condicional))
@@ -5488,10 +5986,20 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — permanecer em jejum até a definição cirúrgica · _(cuidados e plano de ação)_
+- Orientação ao paciente — retornar imediatamente se a dor piorar ou vier febre alta · _(cuidados e plano de ação)_
+- Orientação ao paciente — tomar o antibiótico nos horários e completar o tempo prescrito · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer à reavaliação agendada, mesmo sem dor · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter repouso relativo e hidratação oral após liberação · _(cuidados e plano de ação)_
 - Não fazer — laxante, enema ou chá laxativo · _(evitar erro de manejo)_
+- Não fazer — AINE por conta própria · _(evitar erro de manejo)_
+- Não fazer — alimentação pesada antes da definição · _(evitar erro de manejo)_
+- Não fazer — alta sem reavaliação por melhora da dor com analgésico · _(evitar erro de manejo)_
+
+**Analgésico antitérmico** _(sem preset)_
+- **[1ª linha]** Paracetamol — 1 g. Via VO. 6/6 h. Até 72 h. · _(dor leve a moderada e febre, como adjuvante para poupar opioide (alternativa) dor e febre)_
 
 **Penicilina inibidor betalactamase** _(sem preset)_
-- **[1ª linha]** Amoxicilina — 875/125 mg. Via VO. 12/12 h. 7 dias. · _(fase oral do tratamento conservador de apendicite não complicada selecionada (condicional) fase oral do tratamento conservador de apendicite não complicada)_
+- **[1ª linha]** Amoxicilina + clavulanato de potássio — 875/125 mg. Via VO. 12/12 h. 7 dias. · _(fase oral do tratamento conservador de apendicite não complicada selecionada (condicional) fase oral do tratamento conservador de apendicite não complicada)_
 
 ### Hospitalar (EV)
 - **Cefalosporina 3a geração:** Ceftriaxona (1ª linha) (cobertura de Gram-negativos na apendicite suspeita, em associação ao metronidazol (1a linha))
@@ -5500,7 +6008,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **Opioide forte:** Sulfato de morfina (1ª linha) (dor moderada a intensa antes e após a definição cirúrgica (1a linha))
 - **Antiemético antagonista 5ht3:** Cloridrato de ondansetrona (1ª linha) (náusea e vômito que impedem exame ou hidratação oral (1a linha))
 - **Cristaloide balanceado:** Ringer lactato — 500-1.000 mL em bolus; depois 1-2 mL/kg/h. Via IV. Conforme resposta clínica. Até estabilização e retomada de dieta. Bolus em 15-30 minutos; manutenção contínua. (reposição volêmica no jejum e na sepse abdominal (1a linha))
-- **Analgésico antitérmico:** Paracetamol (1ª linha) (dor leve a moderada e febre, como adjuvante para poupar opioide (alternativa) dor e febre)
+- **Analgésico antitérmico:** Paracetamol — 1 g. Via IV. 6/6 h. Até 72 h. (dor leve a moderada e febre, como adjuvante para poupar opioide (alternativa) dor e febre)
 - **Antiemético procinético:** Cloridrato de metoclopramida (1ª linha) (vômito sem sinais de obstrução, quando ondansetrona indisponível (alternativa))
 - **Lincosamida:** Clindamicina (1ª linha) (alergia grave a beta-lactâmico, em associação com gentamicina (alternativa))
 - **Penicilina inibidor betalactamase:** Piperacilina-tazobactam — 4,5 g. Via IV. 6/6 h. 7-10 dias conforme o foco. 30 minutos; 4 horas em infusão estendida em UTI. (apendicite complicada, peritonite difusa, sepse ou choque (condicional))
@@ -5523,16 +6031,33 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — manter dieta líquida e avançar conforme a dor cede · _(cuidados e plano de ação)_
+- Orientação ao paciente — beber 2 a 2,5 litros de líquido por dia, se não houver restrição · _(cuidados e plano de ação)_
+- Orientação ao paciente — completar o antibiótico quando prescrito · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer à reavaliação em 48-72 h, mesmo sem sintomas · _(cuidados e plano de ação)_
+- Orientação ao paciente — agendar colonoscopia em 6 semanas · _(cuidados e plano de ação)_
+- Orientação ao paciente — aumentar fibras e perder peso após a resolução · _(cuidados e plano de ação)_
 - Não fazer — AINE e automedicação com anti-inflamatório · _(evitar erro de manejo)_
+- Não fazer — laxante forte e enema · _(evitar erro de manejo)_
+- Não fazer — colonoscopia antes de 6 semanas · _(evitar erro de manejo)_
+- Não fazer — álcool durante o metronidazol e por 72 h após · _(evitar erro de manejo)_
 
 **Fluoroquinolona**
 - **[1ª linha]** Ciprofloxacino — 500 mg. Via VO. 12/12 h. 7 dias. · _(diverticulite não complicada com indicação de antibiótico, via oral (1a linha) diverticulite não complicada com indicação de antibiótico)_
 
+**Nitroimidazol**
+- **[1ª linha]** Metronidazol — 500 mg. Via VO. 8/8 h. 7 dias. · _(cobertura de anaeróbios, sempre em associação (1a linha) cobertura de anaeróbios)_
+
+**Analgésico antitérmico**
+- **[1ª linha]** Dipirona — 1 g. Via VO. 6/6 h. 3-5 dias. · _(dor e febre na diverticulite não complicada e como adjuvante no hospital (1a linha) analgesia)_
+
 **Penicilina inibidor betalactamase** _(sem preset)_
-- **[1ª linha]** Amoxicilina — 875/125 mg. Via VO. 12/12 h. 7 dias. · _(monoterapia oral da diverticulite não complicada (alternativa))_
+- **[1ª linha]** Amoxicilina + clavulanato de potássio — 875/125 mg. Via VO. 12/12 h. 7 dias. · _(monoterapia oral da diverticulite não complicada (alternativa))_
 
 **Sulfonamida** _(sem preset)_
 - **[1ª linha]** Sulfametoxazol + trimetoprima — 800/160 mg. Via VO. 12/12 h. 7 dias. · _(alergia a beta-lactâmico e a quinolona, em associação com metronidazol (alternativa))_
+
+**Antiemético antagonista 5ht3** _(sem preset)_
+- **[1ª linha]** Ondansetrona — 4 mg. Via VO. 8/8 h. Até 48 h. 2-5 minutos. · _(náusea e vômito que impedem a dieta oral (alternativa))_
 
 ### Hospitalar (EV)
 - **Nitroimidazol:** Metronidazol (1ª linha) (cobertura de anaeróbios, sempre em associação (1a linha) cobertura de anaeróbios)
@@ -5562,10 +6087,22 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — beber SRO em colheradas · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter alimentação leve · _(cuidados e plano de ação)_
+- Orientação ao paciente — lavar as mãos e higienizar a cozinha · _(cuidados e plano de ação)_
+- Orientação ao paciente — voltar imediatamente se visão dupla ou fraqueza · _(cuidados e plano de ação)_
 - Não fazer — antidiarreico se houver febre ou sangue · _(evitar erro de manejo)_
+- Não fazer — antibiótico por conta própria · _(evitar erro de manejo)_
+- Não fazer — alimento deixado fora da geladeira por mais de 2 h · _(evitar erro de manejo)_
+- Não fazer — leite não pasteurizado e conserva caseira · _(evitar erro de manejo)_
 
 **Reidratante oral**
-- **[1ª linha]** Sais de reidratação oral (SRO) — 50 a 100 mL/kg em 4 h; manutenção de 200 a 400 mL após cada evacuação líquida. Via VO. Colheradas a cada 5 a 10 min. Até diurese clara e sede resolvida. · _Ped: SRO 50 mL/kg em 4 h, ondansetrona 0,15 mg/kg e zinco 20 mg/dia por 10 a 14 dias_ · _(desidratação leve a moderada com via oral preservada (1a linha) reidratação)_
+- **[1ª linha]** Solução de reidratação oral (SRO) — 50 a 100 mL/kg em 4 h; manutenção de 200 a 400 mL após cada evacuação líquida. Via VO. Colheradas a cada 5 a 10 min. Até diurese clara e sede resolvida. · _Ped: SRO 50 mL/kg em 4 h, ondansetrona 0,15 mg/kg e zinco 20 mg/dia por 10 a 14 dias_ · _(desidratação leve a moderada com via oral preservada (1a linha) reidratação)_
+
+**Antiemético antagonista 5ht3**
+- **[1ª linha]** Ondansetrona — 4 mg. Via VO. 8/8 h se necessário. Até 24 a 48 h. 2 a 5 minutos (IV lento). · _Ped: SRO 50 mL/kg em 4 h, ondansetrona 0,15 mg/kg e zinco 20 mg/dia por 10 a 14 dias_ · _(vômitos que impedem a reidratação oral (1a linha) vômito)_
+
+**Antiemético procinético** _(sem preset)_
+- **[1ª linha]** Metoclopramida — 10 mg. Via VO. 8/8 h. Até 24 h. 2 a 3 minutos (lento, para evitar distonia). · _Ped: SRO 50 mL/kg em 4 h, ondansetrona 0,15 mg/kg e zinco 20 mg/dia por 10 a 14 dias_ · _(vômito com intolerância oral quando ondansetrona indisponível (alternativa))_
 
 **Antibiótico macrolídeo** _(sem preset)_
 - **[1ª linha]** Azitromicina — 1 g. Via VO. Dose única (Salmonella: 500 mg 1x/dia por 3 dias). 1 a 3 dias. · _Ped: SRO 50 mL/kg em 4 h, ondansetrona 0,15 mg/kg e zinco 20 mg/dia por 10 a 14 dias_ · _(disenteria por Shigella, infecção por Campylobacter e alternativa em gestante (alternativa) disenteria bacteriana)_
@@ -5599,10 +6136,18 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — beber SRO em colheradas após cada evacuação · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter alimentação leve e fracionada · _(cuidados e plano de ação)_
+- Orientação ao paciente — lavar as mãos e higienizar o banheiro · _(cuidados e plano de ação)_
+- Orientação ao paciente — retornar imediatamente se sangue aumentar, febre persistir ou urina diminuir · _(cuidados e plano de ação)_
+- Orientação ao paciente — completar o antibiótico no prazo prescrito · _(cuidados e plano de ação)_
 - Não fazer — loperamida e qualquer antidiarreico · _(evitar erro de manejo)_
+- Não fazer — AINE e ácido acetilsalicílico · _(evitar erro de manejo)_
+- Não fazer — antibiótico por conta própria · _(evitar erro de manejo)_
+- Não fazer — alimento cru, leite não pasteurizado e água de origem duvidosa · _(evitar erro de manejo)_
+- Não fazer — preparar alimentos para outras pessoas durante a diarreia · _(evitar erro de manejo)_
 
 **Reidratante oral**
-- **[1ª linha]** Sais de reidratação oral (SRO) — 50 a 100 mL/kg em 4 h; 200 a 400 mL após cada evacuação líquida. Via VO. Colheradas a cada 5 a 10 min. Até diurese clara e sede resolvida. · _Ped: Azitromicina 20 mg/kg dose única ou ceftriaxona 50 a 75 mg/kg/dia; zinco 20 mg/dia por 10 a 14 dias_ · _(desidratação leve a moderada com via oral preservada na disenteria (1a linha) reidratação)_
+- **[1ª linha]** Solução de reidratação oral (SRO) — 50 a 100 mL/kg em 4 h; 200 a 400 mL após cada evacuação líquida. Via VO. Colheradas a cada 5 a 10 min. Até diurese clara e sede resolvida. · _Ped: Azitromicina 20 mg/kg dose única ou ceftriaxona 50 a 75 mg/kg/dia; zinco 20 mg/dia por 10 a 14 dias_ · _(desidratação leve a moderada com via oral preservada na disenteria (1a linha) reidratação)_
 
 **Fluorquinolona**
 - **[1ª linha]** Ciprofloxacino — 500 mg. Via VO. 12/12 h. 3 dias. 60 minutos (via IV); não se aplica por via oral. · _Ped: Azitromicina 20 mg/kg dose única ou ceftriaxona 50 a 75 mg/kg/dia; zinco 20 mg/dia por 10 a 14 dias_ · _(disenteria bacteriana leve a moderada em adulto, sem sinais de gravidade (1a linha) disenteria bacteriana leve a moderada em adulto)_
@@ -5639,7 +6184,17 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — tomar o IBP 30 a 60 min antes do café e do jantar · _(cuidados e plano de ação)_
+- Orientação ao paciente — completar os 14 dias de antibiótico mesmo sem dor · _(cuidados e plano de ação)_
+- Orientação ao paciente — tomar tetraciclina com água, sentado, e não deitar por 30 min · _(cuidados e plano de ação)_
+- Orientação ao paciente — avisar fezes escuras pelo bismuto não é sangramento · _(cuidados e plano de ação)_
+- Orientação ao paciente — fazer o teste de cura 4 semanas após o antibiótico · _(cuidados e plano de ação)_
+- Orientação ao paciente — trazer todas as caixas na consulta de revisão · _(cuidados e plano de ação)_
 - Não fazer — AAS e AINE sem gastroproteção · _(evitar erro de manejo)_
+- Não fazer — álcool durante o tratamento · _(evitar erro de manejo)_
+- Não fazer — suspender antibiótico quando a dor melhora · _(evitar erro de manejo)_
+- Não fazer — leite e antiácido junto com tetraciclina · _(evitar erro de manejo)_
+- Não fazer — manter IBP por anos sem reavaliar a indicação · _(evitar erro de manejo)_
+- Não fazer — tratar H. pylori sem teste que confirme · _(evitar erro de manejo)_
 
 **IBP**
 - **[1ª linha]** Omeprazol — 20 mg (esquema de erradicação) ou 40 mg (úlcera ativa e gastroproteção). Via VO. 12/12 h durante a erradicação; depois 1x/dia em jejum. 14 dias no esquema, seguido de 4 a 8 semanas na úlcera duodenal e 8 a 12 semanas na gástrica. · _(base de todos os esquemas de erradicação e cicatrização da úlcera (1a linha) erradicação de H. pylori com úlcera)_
@@ -5685,7 +6240,17 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — tomar o antibiótico até o fim quando não operar · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter dieta pobre em gordura por 4 semanas · _(cuidados e plano de ação)_
+- Orientação ao paciente — retornar para colecistectomia eletiva se saiu com drenagem · _(cuidados e plano de ação)_
+- Orientação ao paciente — procurar atendimento se febre, icterícia ou piora da dor · _(cuidados e plano de ação)_
+- Orientação ao paciente — informar alergias antes da cirurgia · _(cuidados e plano de ação)_
 - Não fazer — tratar como cólica biliar e mandar para casa · _(evitar erro de manejo)_
+- Não fazer — AINE em injúria renal ou suspeita de perfuração · _(evitar erro de manejo)_
+- Não fazer — refeição gordurosa nas primeiras semanas · _(evitar erro de manejo)_
+- Não fazer — alta sem plano cirúrgico definido · _(evitar erro de manejo)_
+
+**Penicilina inibidor betalactamase** _(sem preset)_
+- **[1ª linha]** Amoxicilina + clavulanato de potássio — 1,2 g (IV) ou 875/125 mg (VO). IV 8/8 h; VO 12/12 h. 7 dias. 30 minutos (IV); não se aplica (VO). · _(colecistite leve quando ceftriaxona indisponível, ou passo-down oral (alternativa) passo-down após alta sem cirurgia)_
 
 **Heparina baixo peso molecular** _(sem preset)_
 - **[1ª linha]** Enoxaparina — 40 mg. Via SC. 1x/dia. Enquanto internado. · _(profilaxia de trombose venosa profunda em paciente internado e acamado (condicional))_
@@ -5720,7 +6285,15 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — manter o tratamento de manutenção mesmo quando assintomático · _(cuidados e plano de ação)_
+- Orientação ao paciente — completar o desmame do corticoide · _(cuidados e plano de ação)_
+- Orientação ao paciente — tomar vacinas antes de iniciar biológico · _(cuidados e plano de ação)_
+- Orientação ao paciente — retornar em 48-72 h se piora · _(cuidados e plano de ação)_
+- Orientação ao paciente — informar febre ou piora da diarreia imediatamente · _(cuidados e plano de ação)_
 - Não fazer — loperamida em colite grave ou com febre · _(evitar erro de manejo)_
+- Não fazer — AINE e ácido acetilsalicílico · _(evitar erro de manejo)_
+- Não fazer — antibiótico empírico sem cultura ou teste de C. difficile · _(evitar erro de manejo)_
+- Não fazer — parar o corticoide abruptamente · _(evitar erro de manejo)_
+- Não fazer — vacinas vivas em uso de biológico · _(evitar erro de manejo)_
 
 **Aminossalicilato**
 - **[1ª linha]** Mesalazina — 2,4-4,8 g/dia VO, divididos; tópico 1 g supositório ou 4 g enema 1x/dia. VO 2-3x/dia; tópico 1x/dia. Indução 4-8 semanas; manutenção contínua. · _(surto leve a moderado de retocolite ulcerativa e manutenção (1a linha) manutenção de retocolite)_
@@ -5729,7 +6302,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Prednisona — 40 mg/dia. Via VO. 1x/dia pela manhã. 7-14 dias na dose plena, depois desmame de 5 mg por semana. · _(surto moderado de DII, indução de remissão (1a linha) indução do surto)_
 
 **Corticosteroide intestinal** _(sem preset)_
-- **[1ª linha]** Budesonida (cápsula) — 9 mg/dia. Via VO. 1x/dia pela manhã. 8 semanas, sem desmame obrigatório. · _(Crohn ileocecal leve a moderado e colite leve com risco de efeito sistêmico (alternativa))_
+- **[1ª linha]** Budesonida (via oral) — 9 mg/dia. Via VO. 1x/dia pela manhã. 8 semanas, sem desmame obrigatório. · _(Crohn ileocecal leve a moderado e colite leve com risco de efeito sistêmico (alternativa))_
 
 **Tiopurina** _(sem preset)_
 - **[1ª linha]** Azatioprina — 2-2,5 mg/kg/dia. Via VO. 1x/dia. Manutenção prolongada, com reavaliação anual. · _(manutenção e poupança de corticoide na DII (condicional) poupança de corticoide)_
@@ -5739,6 +6312,9 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Glicopeptideo oral** _(sem preset)_
 - **[1ª linha]** Vancomicina oral — 125 mg. Via VO. 6/6 h. 10 dias. · _(colite por C. difficile documentada no surto (condicional))_
+
+**Nitroimidazol** _(sem preset)_
+- **[1ª linha]** Metronidazol — 500 mg. Via VO. 8/8 h. 7-14 dias. · _(doença perianal fistulizante em Crohn ou abscesso drenado (condicional))_
 
 ### Hospitalar (EV)
 - **Corticosteroide venoso:** Succinato sódico de hidrocortisona (1ª linha) (colite grave hospitalar (1a linha))
@@ -5766,16 +6342,33 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — tomar o antibiótico até o fim quando prescrito · _(cuidados e plano de ação)_
+- Orientação ao paciente — fazer banho de assento morno 2 a 3 vezes ao dia · _(cuidados e plano de ação)_
+- Orientação ao paciente — beber 2 litros de água por dia e comer fibra · _(cuidados e plano de ação)_
+- Orientação ao paciente — retornar em 24 a 48 horas para reavaliação · _(cuidados e plano de ação)_
+- Orientação ao paciente — lavar a região com água após evacuar e secar com gaze · _(cuidados e plano de ação)_
 - Não fazer — espremer ou furar o abscesso em casa · _(evitar erro de manejo)_
+- Não fazer — papel higiênico abrasivo na ferida · _(evitar erro de manejo)_
+- Não fazer — constipação e esforço evacuatório · _(evitar erro de manejo)_
+- Não fazer — permanecer sentado por longos períodos · _(evitar erro de manejo)_
+- Não fazer — álcool durante o uso de metronidazol · _(evitar erro de manejo)_
 
 **Anestésico local**
 - **[1ª linha]** Lidocaína 2% com adrenalina — 5 a 10 mL de lidocaína 2% com adrenalina 1:200.000. Via infiltração local. Dose única por procedimento. 60 a 120 minutos de bloqueio. · _(anestesia para incisão e drenagem do abscesso perianal superficial (1a linha))_
 
 **Penicilina com inibidor de betalactamase**
-- **[1ª linha]** Amoxicilina — 875/125 mg. Via VO. 12/12 h. 5 a 7 dias. · _(adjuvante após drenagem de abscesso perianal ambulatorial (1a linha) após drenagem ambulatorial)_
+- **[1ª linha]** Amoxicilina + clavulanato de potássio — 875/125 mg. Via VO. 12/12 h. 5 a 7 dias. · _(adjuvante após drenagem de abscesso perianal ambulatorial (1a linha) após drenagem ambulatorial)_
+
+**Analgésico**
+- **[1ª linha]** Dipirona — 1 g. Via VO. 6/6 h. 3 a 5 dias. 1 a 2 minutos em injeção lenta; diluído, 5 a 10 minutos. · _(dor perianal e febre (1a linha) dor e febre)_
+
+**Lincosamida** _(sem preset)_
+- **[1ª linha]** Clindamicina — 300 mg VO ou 600 mg IV. VO 6/6 h; IV 8/8 h. 7 dias. 30 minutos na via intravenosa, sem ultrapassar 30 mg por minuto. · _(alergia a penicilina e gangrena de Fournier pelo efeito antitoxina (alternativa))_
 
 **Fluoroquinolona** _(sem preset)_
 - **[1ª linha]** Ciprofloxacino — 500 mg. Via VO. 12/12 h. 7 dias. · _(alergia a penicilina ou indisponibilidade de amoxicilina-clavulanato (alternativa) alergia a penicilina, associado a metronidazol)_
+
+**Nitroimidazol** _(sem preset)_
+- **[1ª linha]** Metronidazol — 500 mg. Via VO. 8/8 h. 7 a 10 dias. 30 a 60 minutos. · _(cobertura de anaeróbios em abscesso perianal grave ou internado (condicional) associação ao ciprofloxacino)_
 
 **Laxante osmotico** _(sem preset)_
 - **[1ª linha]** Lactulose — 30 mL. Via VO. 1 a 2x/dia, titulando até evacuação pastosa. 7 a 14 dias. · _(prevenção de constipação e de dor à evacuação após a drenagem (condicional) prevenção de constipação)_
@@ -5808,13 +6401,24 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — tomar o ferro todos os dias, de preferência em dias alternados e com suco de fruta · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter o método de controle prescrito mesmo sem sangramento · _(cuidados e plano de ação)_
+- Orientação ao paciente — anotar na agenda os dias de sangramento para a próxima consulta · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer ao retorno em 7 dias com hemograma · _(cuidados e plano de ação)_
+- Orientação ao paciente — procurar emergência se tontura, desmaio ou sangramento intenso · _(cuidados e plano de ação)_
 - Não fazer — usar AINE por conta própria enquanto a gestação não estiver afastada · _(evitar erro de manejo)_
+- Não fazer — usar absorvente interno durante o sangramento intenso · _(evitar erro de manejo)_
+- Não fazer — relação sexual enquanto houver sangramento ativo · _(evitar erro de manejo)_
+- Não fazer — suspender o hormônio no meio da cartela sem orientação · _(evitar erro de manejo)_
+- Não fazer — esperar o sangramento passar para procurar ajuda se houver tontura · _(evitar erro de manejo)_
+
+**Antifibrinolítico**
+- **[1ª linha]** Ácido tranexâmico — 1 g. Via VO. 8/8 h. Até 5 dias por via oral; 24 a 48 horas por via intravenosa. 20 minutos por via intravenosa; não se aplica por via oral. · _(sangramento uterino agudo volumoso, inclusive pós-parto, sem trombose ativa (1a linha) sangramento ativo sem trombose)_
 
 **Anticoncepcional combinado**
 - **[1ª linha]** Etinilestradiol + levonorgestrel — 30 mcg de etinilestradiol + 150 mcg de levonorgestrel. Via VO. 8/8 h por 7 dias, depois 12/12 h por 7 dias, depois 1x/dia até completar 21 dias. 21 dias, com pausa ou placebo. · _(sangramento uterino anovulatório agudo sem instabilidade e com gestação excluída (1a linha) sangramento anovulatório)_
 
 **Progestagenio intrauterino**
-- **[1ª linha]** Levonorgestrel — 52 mg (dispositivo). Via intrauterino. Inserção única; troca a cada 5 a 8 anos. 5 anos com redução de fluxo a partir de 3 meses. · _(menorragia por adenomiose, mioma, coagulopatia ou disfuncional, e prevenção de recidiva (1a linha))_
+- **[1ª linha]** Sistema intrauterino de levonorgestrel 52 mg — 52 mg (dispositivo). Via intrauterino. Inserção única; troca a cada 5 a 8 anos. 5 anos com redução de fluxo a partir de 3 meses. · _(menorragia por adenomiose, mioma, coagulopatia ou disfuncional, e prevenção de recidiva (1a linha))_
 
 **AINE** _(sem preset)_
 - **[1ª linha]** Ibuprofeno — 600 mg. Via VO. 8/8 h. 5 dias, a partir do primeiro dia de fluxo. · _(menorragia ovulatória com gestação excluída e sem contraindicação (alternativa) menorragia ovulatória com gestação excluída)_
@@ -5854,10 +6458,33 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — comparecer ao retorno em 48 a 72 horas com o resultado do beta-hCG · _(cuidados e plano de ação)_
+- Orientação ao paciente — dosar beta-hCG nos dias 4 e 7 quando usar metotrexato · _(cuidados e plano de ação)_
+- Orientação ao paciente — usar preservativo até a alta e discutir contracepção · _(cuidados e plano de ação)_
+- Orientação ao paciente — medir a temperatura se houver febre ou corrimento · _(cuidados e plano de ação)_
+- Orientação ao paciente — levar o cartão de Rh e a via do exame para qualquer atendimento · _(cuidados e plano de ação)_
 - Não fazer — relação sexual e absorvente interno enquanto houver sangramento · _(evitar erro de manejo)_
+- Não fazer — AINE por conta própria após metotrexato · _(evitar erro de manejo)_
+- Não fazer — álcool durante o tratamento com metotrexato · _(evitar erro de manejo)_
+- Não fazer — esforço físico intenso nas primeiras 48 horas · _(evitar erro de manejo)_
+- Não fazer — engravidar nos 3 meses seguintes ao metotrexato · _(evitar erro de manejo)_
+
+**Analgésico**
+- **[1ª linha]** Paracetamol — 750 mg a 1 g. Via VO. 6/6 h. Até 3 a 5 dias. 15 minutos por via intravenosa; não se aplica por via oral. · _(dor pélvica leve a moderada, inclusive na gestação (1a linha) dor pélvica)_
+
+**Tetraciclina**
+- **[1ª linha]** Doxiciclina — 100 mg. Via VO. 12/12 h. 14 dias. 60 a 120 minutos por via intravenosa. · _(doença inflamatória pélvica por clamídia, em associação (1a linha) doença inflamatória pélvica)_
+
+**Nitroimidazol**
+- **[1ª linha]** Metronidazol — 500 mg. Via VO. 12/12 h. 14 dias. 30 a 60 minutos por via intravenosa. · _(cobertura de anaeróbios na doença inflamatória pélvica e em abscessos (1a linha) doença inflamatória pélvica)_
 
 **Prostaglandina**
 - **[1ª linha]** Misoprostol — 800 mcg. Via vaginal ou sublingual. Dose única; repetir em 24 h se não houver expulsão. Até 48 horas, com reavaliação ecográfica em 7 a 14 dias. · _(abortamento incompleto e abortamento retido ou ovo anembrionado, com ectópica excluída (1a linha))_
+
+**Analgésico pirazolona** _(sem preset)_
+- **[1ª linha]** Dipirona — 1 g. Via VO. 6/6 h. Até 3 a 5 dias. Bolus lento em 5 minutos; nunca em injeção rápida. · _(dor pélvica moderada a intensa e febre associada (alternativa))_
+
+**Antiespasmoidico** _(sem preset)_
+- **[1ª linha]** Escopolamina (Buscopan) — 20 mg. Via VO. 8/8 h. Até 3 dias. Bolus lento em 2 a 3 minutos. · _(dor pélvica com componente cólico, dismenorreia e cólica associada à expulsão de restos (alternativa))_
 
 **AINE** _(sem preset)_
 - **[1ª linha]** Ibuprofeno — 400 a 600 mg. Via VO. 8/8 h. Até 5 dias. · _(dor pélvica de causa definida, como dismenorreia e cisto ovariano estável, sem gestação (condicional))_
@@ -5872,12 +6499,12 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Imunoglobulina anti-D — 300 mcg (1.500 UI). Via IM. Dose única. 1 dose por evento, até 72 horas. · _(mulher Rh negativo com sangramento na gestação, abortamento, ectópica ou procedimento uterino (condicional))_
 
 ### Hospitalar (EV)
-- **Analgésico:** Paracetamol (1ª linha) (dor pélvica leve a moderada, inclusive na gestação (1a linha) dor pélvica)
+- **Analgésico:** Paracetamol — 750 mg a 1 g. Via IV. 6/6 h. Até 3 a 5 dias. 15 minutos por via intravenosa; não se aplica por via oral. (dor pélvica leve a moderada, inclusive na gestação (1a linha) dor pélvica)
 - **Cefalosporina:** Ceftriaxona (1ª linha) (doença inflamatória pélvica, leve ou grave, e abscesso tubo-ovariano (1a linha) doença inflamatória pélvica leve)
-- **Tetraciclina:** Doxiciclina — 100 mg. Via VO ou IV. 12/12 h. 14 dias. 60 a 120 minutos por via intravenosa. (doença inflamatória pélvica por clamídia, em associação (1a linha) doença inflamatória pélvica)
+- **Tetraciclina:** Doxiciclina — 100 mg. Via IV. 12/12 h. 14 dias. 60 a 120 minutos por via intravenosa. (doença inflamatória pélvica por clamídia, em associação (1a linha) doença inflamatória pélvica)
 - **Nitroimidazol:** Metronidazol (1ª linha) (cobertura de anaeróbios na doença inflamatória pélvica e em abscessos (1a linha) doença inflamatória pélvica)
 - **Analgésico pirazolona:** Dipirona (1ª linha) (dor pélvica moderada a intensa e febre associada (alternativa))
-- **Antiespasmoidico:** Butilbrometo de escopolamina (1ª linha) (dor pélvica com componente cólico, dismenorreia e cólica associada à expulsão de restos (alternativa))
+- **Antiespasmoidico:** Escopolamina (hioscina) — 20 mg. Via IV. 8/8 h. Até 3 dias. Bolus lento em 2 a 3 minutos. (dor pélvica com componente cólico, dismenorreia e cólica associada à expulsão de restos (alternativa))
 
 ---
 
@@ -5898,7 +6525,17 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — manter repouso relativo e comparecer a todas as reavaliações de pressão, exames e cardiotocografia · _(cuidados e plano de ação)_
+- Orientação ao paciente — medir a pressão em casa duas vezes ao dia e levar o registro nas consultas · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter o anti-hipertensivo prescrito todos os dias, mesmo sem sintoma · _(cuidados e plano de ação)_
+- Orientação ao paciente — procurar a maternidade imediatamente se cefaleia forte, visão turva, dor epigástrica, falta de ar ou redução de movimentos fetais · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter aleitamento materno e consulta de reavaliação em 7 dias e em 6 semanas no puerpério · _(cuidados e plano de ação)_
+- Orientação ao paciente — informar em toda consulta futura que teve pré-eclâmpsia, para profilaxia com AAS na próxima gestação · _(cuidados e plano de ação)_
 - Não fazer — IECA e BRA durante a gestação em qualquer idade gestacional · _(evitar erro de manejo)_
+- Não fazer — nitroprussiato de sódio por período prolongado na gestação · _(evitar erro de manejo)_
+- Não fazer — diurético para tratar edema de membros ou pressão alta sem congestão pulmonar · _(evitar erro de manejo)_
+- Não fazer — nifedipino por via sublingual · _(evitar erro de manejo)_
+- Não fazer — AINE no puerpério de paciente hipertensa ou com plaquetopenia, pelo risco renal e de sangramento · _(evitar erro de manejo)_
+- Não fazer — automedicação com anti-hipertensivo de uso prévio ou de familiar · _(evitar erro de manejo)_
 
 **Bloqueador de canal de cálcio**
 - **[1ª linha]** Nifedipino (liberação prolongada) — 10 mg na crise; manutenção 30-60 mg/dia de liberação prolongada. Via VO. 10 mg a cada 20-30 minutos até 3 doses na crise; manutenção 1 vez ao dia. Crise: até 3 doses; manutenção: até o parto e no puerpério. · _(crise hipertensiva quando não há acesso venoso e manutenção da pressão na pré-eclâmpsia (1a linha) manutenção da pressão)_
@@ -5906,6 +6543,9 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 **Corticoide** _(sem preset)_
 - **[1ª linha]** Dexametasona (injetável) — 6 mg. Via IM. 4 doses com 12 horas de intervalo. 2 dias. · _(maturidade pulmonar quando a betametasona não está disponível (alternativa))_
 - Betametasona — 12 mg. Via IM. 2 doses com 24 horas de intervalo. 2 dias. · _(maturidade pulmonar fetal entre 24 e 34 semanas, com extensão até 36 semanas e 6 dias (condicional))_
+
+**Betabloqueador com ação alfa** _(sem preset)_
+- **[1ª linha]** Labetalol — 20 mg no primeiro bolus, depois 20-80 mg. Via VO. A cada 10-20 minutos até o alvo; manutenção 100-200 mg VO a cada 12 horas. Fase aguda; manutenção até o parto. Bolus em 2 minutos; infusão contínua. · _(crise hipertensiva na pré-eclâmpsia, sobretudo com taquicardia, ou quando a hidralazina falha (alternativa))_
 
 **Agonista alfa 2 central** _(sem preset)_
 - **[1ª linha]** Metildopa — 250 mg. Via VO. A cada 8 horas, com aumento gradual até 500 mg a cada 8 horas. Até o parto e no puerpério, com desmame. · _(manutenção da pressão na gestação quando nifedipino e labetalol não são opção (alternativa) hipertensão na gestação)_
@@ -5919,7 +6559,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 ### Hospitalar (EV)
 - **Anticonvulsivante sal de magnésio:** Sulfato de magnésio 50% (1ª linha) (prevenção e tratamento de convulsão na pré-eclâmpsia com critérios de gravidade e na eclâmpsia (1a linha))
 - **Vasodilatador arteriolar:** Cloridrato de hidralazina (1ª linha) (crise hipertensiva na pré-eclâmpsia e na eclâmpsia, com pressão ≥ 160/110 mmHg (1a linha))
-- **Betabloqueador com ação alfa:** Labetalol — 20 mg no primeiro bolus, depois 20-80 mg. Via IV ou VO. A cada 10-20 minutos até o alvo; manutenção 100-200 mg VO a cada 12 horas. Fase aguda; manutenção até o parto. Bolus em 2 minutos; infusão contínua. (crise hipertensiva na pré-eclâmpsia, sobretudo com taquicardia, ou quando a hidralazina falha (alternativa))
+- **Betabloqueador com ação alfa:** Labetalol — 20 mg no primeiro bolus, depois 20-80 mg. Via IV. A cada 10-20 minutos até o alvo; manutenção 100-200 mg VO a cada 12 horas. Fase aguda; manutenção até o parto. Bolus em 2 minutos; infusão contínua. (crise hipertensiva na pré-eclâmpsia, sobretudo com taquicardia, ou quando a hidralazina falha (alternativa))
 - **Diurético de de alça:** Furosemida (1ª linha) (edema agudo de pulmão com hipoxemia na pré-eclâmpsia; nunca para tratar pressão ou edema de membros (condicional))
 - **Antídoto:** Gluconato de cálcio 10% — 1 g (10 mL da solução a 10%). Via IV. Dose única; repetir em 5-10 minutos se persistir. Uma dose, repetida conforme resposta clínica. 10 minutos (5-10 minutos); nunca em bolus rápido. (intoxicação por sulfato de magnésio com arreflexia, depressão respiratória ou bradicardia (resgate))
 
@@ -5942,7 +6582,17 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — voltar imediatamente se as contrações ficarem regulares, se perder líquido ou se houver sangramento · _(cuidados e plano de ação)_
+- Orientação ao paciente — contar e anotar as contrações: intervalo, duração e horário de início · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter repouso relativo e comparecer às consultas de pré-natal de alto risco · _(cuidados e plano de ação)_
+- Orientação ao paciente — cumprir o esquema de corticoide e antibiótico completo quando prescrito · _(cuidados e plano de ação)_
+- Orientação ao paciente — informar em toda consulta o antecedente de parto prematuro ou de rotura prematura de membranas · _(cuidados e plano de ação)_
+- Orientação ao paciente — amamentar na primeira hora e comparecer à consulta de puerpério e ao seguimento do recém-nascido · _(cuidados e plano de ação)_
 - Não fazer — tocólise quando há febre, líquido fétido ou sofrimento fetal · _(evitar erro de manejo)_
+- Não fazer — betamimético (terbutalina ou salbutamol) para inibir o trabalho de parto · _(evitar erro de manejo)_
+- Não fazer — indometacina depois de 32 semanas ou por mais de 48 horas · _(evitar erro de manejo)_
+- Não fazer — relação sexual e duchas vaginais na rotura de membranas · _(evitar erro de manejo)_
+- Não fazer — toque vaginal por conta própria ou em consulta sem indicação na rotura de membranas · _(evitar erro de manejo)_
+- Não fazer — esforço físico intenso e longas viagens durante a ameaça de parto prematuro · _(evitar erro de manejo)_
 
 **Corticoide**
 - **[1ª linha]** Betametasona — 12 mg. Via IM. 2 doses com 24 horas de intervalo. 2 dias. · _(maturidade pulmonar fetal entre 24 e 34 semanas, com extensão até 36 semanas e 6 dias (1a linha))_
@@ -5952,7 +6602,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Nifedipino (liberação prolongada) — 20 mg no ataque, depois 10-20 mg. Via VO. 20 mg, repetir 20 mg após 30 minutos se persistir a contração; manutenção 10-20 mg a cada 6-8 horas. 48 horas. · _(tocólise na ameaça de parto prematuro entre 24 e 34 semanas (1a linha) hipertensão associada na gestação)_
 
 **AINE inibidor de prostaglandina** _(sem preset)_
-- **[1ª linha]** Indometacina — 50-100 mg no ataque, depois 25 mg. Via retal ou VO. Ataque; manutenção de 25 mg a cada 6 horas. Máximo de 48 horas. · _(tocólise entre 24 e 32 semanas, por no máximo 48 horas (condicional))_
+- **[1ª linha]** Indometacina (supositório) — 50-100 mg no ataque, depois 25 mg. Via retal ou VO. Ataque; manutenção de 25 mg a cada 6 horas. Máximo de 48 horas. · _(tocólise entre 24 e 32 semanas, por no máximo 48 horas (condicional))_
 
 **Macrolídeo** _(sem preset)_
 - **[1ª linha]** Azitromicina — 1 g. Via VO. Dose única. Uma dose. · _(associação ao betalactâmico na rotura prematura de membranas para prolongar a latência (condicional))_
@@ -5986,7 +6636,20 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — tomar a profilaxia do HIV todos os dias, no mesmo horário, por 28 dias completos · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer ao retorno em 7 dias e às coletas de 30, 60, 90 e 180 dias · _(cuidados e plano de ação)_
+- Orientação ao paciente — usar preservativo em todas as relações até o fim do seguimento sorológico · _(cuidados e plano de ação)_
+- Orientação ao paciente — tomar a contracepção de emergência o mais cedo possível e repetir o teste de gravidez em 3 semanas se não menstruar · _(cuidados e plano de ação)_
+- Orientação ao paciente — informar qualquer efeito adverso em vez de parar a medicação por conta própria · _(cuidados e plano de ação)_
+- Orientação ao paciente — guardar o telefone do serviço e procurar imediatamente se houver febre, corrimento, dor pélvica ou nova exposição · _(cuidados e plano de ação)_
+- Orientação ao paciente — procurar a delegacia da mulher quando decidir registrar o boletim, com acompanhamento do serviço social · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer às consultas de saúde mental e levar alguém de confiança · _(cuidados e plano de ação)_
 - Não fazer — interromper a profilaxia por náusea leve, por esquecimento ou por medo de julgamento · _(evitar erro de manejo)_
+- Não fazer — tomar antiácido, cálcio, ferro ou zinco junto com o dolutegravir · _(evitar erro de manejo)_
+- Não fazer — beber álcool em excesso durante o uso do metronidazol e nas 24 horas seguintes · _(evitar erro de manejo)_
+- Não fazer — considerar-se protegida antes de completar os 28 dias e o seguimento · _(evitar erro de manejo)_
+- Não fazer — lavar a região genital ou as roupas antes da coleta de vestígios, quando essa coleta for desejada · _(evitar erro de manejo)_
+- Não fazer — usar apenas preservativo como método contraceptivo se houve falha ou ausência de método · _(evitar erro de manejo)_
+- Não fazer — permanecer em local onde o agressor tenha acesso, quando houver risco de repetição · _(evitar erro de manejo)_
 
 **Itrn**
 - **[1ª linha]** Tenofovir + lamivudina — 300 mg de tenofovir com 300 mg de lamivudina (1 comprimido da associação). Via VO. 1x/dia. 28 dias. · _(base da profilaxia pós-exposição ao HIV na violência sexual (1a linha) profilaxia do HIV com filtração acima de 50 mL/min)_
@@ -6043,7 +6706,22 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — comparecer ao retorno em 48 a 72 horas com o resultado do beta-hCG · _(cuidados e plano de ação)_
+- Orientação ao paciente — dosar beta-hCG nos dias 4 e 7 quando usar metotrexato · _(cuidados e plano de ação)_
+- Orientação ao paciente — levar o cartão de Rh e a via do ultrassom em qualquer atendimento · _(cuidados e plano de ação)_
+- Orientação ao paciente — usar preservativo até a alta e discutir contracepção antes de sair · _(cuidados e plano de ação)_
+- Orientação ao paciente — procurar o serviço imediatamente se a dor piorar ou surgir tontura · _(cuidados e plano de ação)_
 - Não fazer — relação sexual e absorvente interno enquanto houver sangramento · _(evitar erro de manejo)_
+- Não fazer — ácido fólico durante o metotrexato · _(evitar erro de manejo)_
+- Não fazer — álcool e AINE durante o metotrexato · _(evitar erro de manejo)_
+- Não fazer — esforço físico intenso e viagem nas primeiras 2 semanas após metotrexato · _(evitar erro de manejo)_
+- Não fazer — engravidar nos 3 meses seguintes ao metotrexato · _(evitar erro de manejo)_
+- Não fazer — assumir que a dor passou porque o beta-hCG caiu · _(evitar erro de manejo)_
+
+**Analgésico**
+- **[1ª linha]** Paracetamol — 750 mg a 1 g. Via VO. 6/6 h. Até 3 a 5 dias. 15 minutos por via intravenosa; não se aplica por via oral. · _(dor pélvica leve a moderada na ectópica e no pós-operatório (1a linha) dor pélvica)_
+
+**Analgésico pirazolona** _(sem preset)_
+- **[1ª linha]** Dipirona — 1 g. Via VO. 6/6 h. Até 3 dias. Bolus lento em 5 minutos; nunca em injeção rápida. · _(dor moderada a intensa quando não há opioide disponível e não há instabilidade (alternativa))_
 
 **Antimetabolito** _(sem preset)_
 - **[1ª linha]** Metotrexato — 50 mg/m². Via IM. Dose única; repetir uma única vez após 7 dias se a queda de beta-hCG for insuficiente. Dose única, com seguimento de beta-hCG por 2 a 4 semanas. · _(gestação ectópica estável, sem ruptura, com critérios laboratoriais e ecográficos completos (condicional))_
@@ -6051,14 +6729,20 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 **Imunoglobulina** _(sem preset)_
 - **[1ª linha]** Imunoglobulina anti-D — 300 mcg (1.500 UI). Via IM. Dose única. 1 dose por evento, em até 72 horas. · _(mulher Rh negativo com ectópica, sangramento ou procedimento pélvico (condicional) Rh negativo com ectópica ou sangramento)_
 
+**Antiemético 5ht3** _(sem preset)_
+- **[1ª linha]** Ondansetrona — 4 mg. Via VO. 8/8 h. Até 48 a 72 horas. 15 minutos por via intravenosa; não se aplica por via oral. · _(náusea e vômito intensos na ectópica, no pós-operatório e durante o metotrexato (condicional) náusea após metotrexato)_
+
+**Antídoto** _(sem preset)_
+- **[1ª linha]** Leucovorina (ácido folínico) — 15 mg/m². Via VO. 6/6 h. Até recuperação do hemograma ou resolução da mucosite. 15 a 30 minutos por via intravenosa; não se aplica por via oral. · _(toxicidade hematológica ou mucosite após metotrexato (resgate))_
+
 ### Hospitalar (EV)
-- **Analgésico:** Paracetamol (1ª linha) (dor pélvica leve a moderada na ectópica e no pós-operatório (1a linha) dor pélvica)
+- **Analgésico:** Paracetamol — 750 mg a 1 g. Via IV. 6/6 h. Até 3 a 5 dias. 15 minutos por via intravenosa; não se aplica por via oral. (dor pélvica leve a moderada na ectópica e no pós-operatório (1a linha) dor pélvica)
 - **Cristaloide:** Ringer lactato (ou SF 0,9%) — 500 a 1.000 mL em bolus. Via IV. Repetir conforme pressão arterial, frequência cardíaca e diurese. Até estabilização hemodinâmica ou início da transfusão. Bolus rápido em 15 a 30 minutos na hipotensão. (reposição volêmica na ectópica com hipotensão, taquicardia ou preparo cirúrgico (1a linha))
 - **Analgésico pirazolona:** Dipirona (1ª linha) (dor moderada a intensa quando não há opioide disponível e não há instabilidade (alternativa))
 - **Opioide:** Sulfato de morfina (1ª linha) (dor intensa na ectópica, titulação analgésica e pré-operatório imediato (condicional))
 - **Antiemético 5ht3:** Cloridrato de ondansetrona (1ª linha) (náusea e vômito intensos na ectópica, no pós-operatório e durante o metotrexato (condicional) náusea após metotrexato)
 - **Cefalosporina:** Cefazolina (1ª linha) (profilaxia antibiótica em salpingectomia ou salpingostomia (condicional))
-- **Antídoto:** Leucovorina (ácido folínico) — 15 mg/m². Via VO ou IV. 6/6 h. Até recuperação do hemograma ou resolução da mucosite. 15 a 30 minutos por via intravenosa; não se aplica por via oral. (toxicidade hematológica ou mucosite após metotrexato (resgate))
+- **Antídoto:** Leucovorina (ácido folínico) — 15 mg/m². Via IV. 6/6 h. Até recuperação do hemograma ou resolução da mucosite. 15 a 30 minutos por via intravenosa; não se aplica por via oral. (toxicidade hematológica ou mucosite após metotrexato (resgate))
 
 ---
 
@@ -6078,10 +6762,29 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — manter antiemético em horário fixo, inclusive antes de levantar da cama · _(cuidados e plano de ação)_
+- Orientação ao paciente — comer pequenas porções secas a cada 2 a 3 horas · _(cuidados e plano de ação)_
+- Orientação ao paciente — beber líquidos aos poucos, entre as refeições e não durante · _(cuidados e plano de ação)_
+- Orientação ao paciente — pesar-se diariamente e anotar o peso · _(cuidados e plano de ação)_
+- Orientação ao paciente — retornar em 48 a 72 horas com o resultado dos exames · _(cuidados e plano de ação)_
+- Orientação ao paciente — procurar atendimento se a urina ficar escura ou o volume diminuir · _(cuidados e plano de ação)_
 - Não fazer — odores fortes de comida, perfume, fumaça e fritura · _(evitar erro de manejo)_
+- Não fazer — refeições grandes e gordurosas · _(evitar erro de manejo)_
+- Não fazer — soro glicosado sem tiamina em atendimento de emergência · _(evitar erro de manejo)_
+- Não fazer — automedicação com antiemético de outra pessoa · _(evitar erro de manejo)_
+- Não fazer — bebida alcoólica e cigarro · _(evitar erro de manejo)_
+- Não fazer — assumir que vômito intenso é normal na gestação · _(evitar erro de manejo)_
 
 **Antiemético associacao**
 - **[1ª linha]** Doxilamina + piridoxina — 10 mg + 10 mg. Via VO. 2 comprimidos à noite e 1 pela manhã; ajustar até 8/8 h. Até controle dos sintomas, com reavaliação em 1 semana. · _(náusea e vômito da gestação, incluindo hiperêmese leve a moderada (1a linha) náusea e vômito da gestação)_
+
+**Antagonista dopaminergico**
+- **[1ª linha]** Metoclopramida — 10 mg. Via VO. 8/8 h. Até 5 dias por via parenteral; reavaliar a cada 24 h. 2 a 3 minutos por via intravenosa; não se aplica por via oral. · _(hiperêmese quando a doxilamina com piridoxina falha ou quando a via oral não é confiável (1a linha) resgate quando a doxilamina não controla)_
+
+**Anti-histamínico** _(sem preset)_
+- **[1ª linha]** Dimenidrinato — 50 mg. Via VO. 6/6 h. Até 1 semana, com reavaliação. 2 a 3 minutos por via intravenosa; não se aplica por via oral. · _(náusea e vômito da gestação quando a doxilamina não está disponível (alternativa) alternativa quando a doxilamina não está disponível)_
+
+**Antagonista 5ht3** _(sem preset)_
+- **[1ª linha]** Ondansetrona — 4 mg. Via VO. 8/8 h. Até 48 a 72 horas, pelo menor tempo possível. 15 minutos por via intravenosa; não se aplica por via oral. · _(hiperêmese refratária a duas classes de antieméticos, com decisão de risco documentada no primeiro trimestre (condicional) resgate após falha de duas classes, com risco discutido)_
 
 **Corticoide** _(sem preset)_
 - **[1ª linha]** Prednisona — 40 mg. Via VO. 1x/dia pela manhã. 3 a 5 dias; se houver resposta, desmame em 2 semanas. · _(hiperêmese refratária a pelo menos duas classes de antieméticos, após 10 semanas de gestação (resgate))_
@@ -6091,7 +6794,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **Vitamina:** Cloridrato de tiamina (1ª linha) (prevenção e tratamento de encefalopatia de Wernicke em hiperêmese com vômitos prolongados e desnutrição (1a linha))
 - **Cristaloide:** Soro fisiológico 0,9% — 1.000 a 2.000 mL em 24 horas. Via IV. Infusão contínua, com bolus de 500 a 1.000 mL na hipotensão. Até tolerância oral e diurese adequada. Infusão contínua; bolus em 30 a 60 minutos na hipotensão. (reidratação na hiperêmese com desidratação, cetose e distúrbio eletrolítico (1a linha))
 - **Fenotiazina:** Cloridrato de prometazina (1ª linha) (hiperêmese refratária quando não há ondansetrona ou metoclopramida disponível (alternativa))
-- **Anti-histamínico:** Dimenidrinato + piridoxina (1ª linha) (náusea e vômito da gestação quando a doxilamina não está disponível (alternativa) alternativa quando a doxilamina não está disponível)
+- **Anti-histamínico:** Dimenidrinato — 50 mg. Via IV. 6/6 h. Até 1 semana, com reavaliação. 2 a 3 minutos por via intravenosa; não se aplica por via oral. (náusea e vômito da gestação quando a doxilamina não está disponível (alternativa) alternativa quando a doxilamina não está disponível)
 - **Antagonista 5ht3:** Cloridrato de ondansetrona (1ª linha) (hiperêmese refratária a duas classes de antieméticos, com decisão de risco documentada no primeiro trimestre (condicional) resgate após falha de duas classes, com risco discutido)
 - **Eletrólito:** Cloreto de potássio — 20 a 40 mEq. Via IV. Adicionado ao soro de 24 horas, conforme potássio sérico. Até normalização do potássio. Infusão contínua; máximo 10 mEq/h em veia periférica. (hipocalemia associada aos vômitos prolongados (condicional))
 - **Carboidrato:** Glicose 50% (1ª linha) (prevenção de cetose e hipoglicemia após a tiamina, em paciente sem tolerância oral (condicional))
@@ -6115,7 +6818,17 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — tomar todo o antibiótico no intervalo prescrito, mesmo sem sintoma · _(cuidados e plano de ação)_
+- Orientação ao paciente — beber 2 a 3 litros de água por dia e urinar a cada 3 horas · _(cuidados e plano de ação)_
+- Orientação ao paciente — colher a urocultura de controle 1 a 2 semanas após o término, antes de qualquer novo antibiótico · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer ao retorno em 48 a 72 horas e às consultas de pré-natal · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter as uroculturas mensais se houver ITU recorrente · _(cuidados e plano de ação)_
+- Orientação ao paciente — informar a idade gestacional em toda consulta e farmácia · _(cuidados e plano de ação)_
 - Não fazer — quinolona e fluoroquinolona em qualquer momento da gestação · _(evitar erro de manejo)_
+- Não fazer — sulfametoxazol-trimetoprima no primeiro trimestre e a partir de 32 semanas · _(evitar erro de manejo)_
+- Não fazer — nitrofurantoína a partir de 37 semanas · _(evitar erro de manejo)_
+- Não fazer — tratar corrimento vaginal como ITU sem exame · _(evitar erro de manejo)_
+- Não fazer — interromper o antibiótico ao melhorar antes do prazo prescrito · _(evitar erro de manejo)_
+- Não fazer — automedicação com antibiótico guardado de outra infecção · _(evitar erro de manejo)_
 
 **Nitrofurano**
 - **[1ª linha]** Nitrofurantoína — 100 mg. Via VO. 12/12 h, com alimento. 5 a 7 dias. · _(bacteriúria assintomática e cistite antes de 37 semanas (1a linha) bacteriúria ou cistite antes de 37 semanas)_
@@ -6127,7 +6840,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Fosfomicina trometamol — 3 g. Via VO. Dose única. 1 dose. · _(cistite e bacteriúria assintomática em dose única, sobretudo com risco de baixa adesão (1a linha) cistite com baixa adesão ao esquema de 7 dias)_
 
 **Penicilina com inibidor de betalactamase** _(sem preset)_
-- **[1ª linha]** Amoxicilina — 875/125 mg. Via VO. 12/12 h. 7 dias na cistite; 10 a 14 dias na pielonefrite após a fase intravenosa. · _(cistite ou pielonefrite por germe resistente a nitrofurantoína e cefalexina, guiada por antibiograma (alternativa))_
+- **[1ª linha]** Amoxicilina + clavulanato de potássio — 875/125 mg. Via VO. 12/12 h. 7 dias na cistite; 10 a 14 dias na pielonefrite após a fase intravenosa. · _(cistite ou pielonefrite por germe resistente a nitrofurantoína e cefalexina, guiada por antibiograma (alternativa))_
 
 **Sulfonamida com trimetoprima** _(sem preset)_
 - **[1ª linha]** Sulfametoxazol + trimetoprima — 800/160 mg. Via VO. 12/12 h. 5 a 7 dias. · _(cistite por germe sensível no segundo trimestre, quando nitrofurantoína, cefalexina e fosfomicina não são opção (condicional))_
@@ -6157,7 +6870,17 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — manter a amamentação e ordenhar a mama afetada a cada 2 a 3 horas, mesmo após a drenagem · _(cuidados e plano de ação)_
+- Orientação ao paciente — tomar o antibiótico até o último dia, mesmo sem dor ou febre · _(cuidados e plano de ação)_
+- Orientação ao paciente — usar analgesia antes da mamada para conseguir esvaziar a mama · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer ao retorno em 48 a 72 horas e ao controle de imagem em 7 a 10 dias · _(cuidados e plano de ação)_
+- Orientação ao paciente — corrigir a pega e tratar a fissura mamilar · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter hidratação, repouso e apoio familiar no cuidado com o bebê · _(cuidados e plano de ação)_
 - Não fazer — suspender a amamentação ou desmamar por causa do abscesso · _(evitar erro de manejo)_
+- Não fazer — massagear a mama com força ou usar calor intenso por tempo prolongado · _(evitar erro de manejo)_
+- Não fazer — quinolona como primeira escolha · _(evitar erro de manejo)_
+- Não fazer — aplicar pomada ou álcool na aréola e usar sabonete na fissura · _(evitar erro de manejo)_
+- Não fazer — espremer ou furar a área flutuante em casa · _(evitar erro de manejo)_
+- Não fazer — interromper o antibiótico ao melhorar · _(evitar erro de manejo)_
 
 **Cefalosporina de primeira geração**
 - **[1ª linha]** Cefalexina — 500 mg. Via VO. 6/6 h. 10 a 14 dias na mastite; 7 a 10 dias após a drenagem do abscesso. · _(mastite e abscesso mamário comunitário por Staphylococcus aureus sensível (1a linha) abscesso mamário por germe sensível)_
@@ -6169,7 +6892,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Dicloxacilina — 500 mg. Via VO. 6/6 h. 10 a 14 dias. · _(mastite e abscesso por S. aureus sensível, quando a cefalexina não está disponível (alternativa))_
 
 **Penicilina com inibidor de betalactamase** _(sem preset)_
-- **[1ª linha]** Amoxicilina — 875/125 mg. Via VO. 12/12 h. 7 a 10 dias após a drenagem. · _(abscesso mamário com infecção mista, anaeróbios ou falha da cefalexina (alternativa))_
+- **[1ª linha]** Amoxicilina + clavulanato de potássio — 875/125 mg. Via VO. 12/12 h. 7 a 10 dias após a drenagem. · _(abscesso mamário com infecção mista, anaeróbios ou falha da cefalexina (alternativa))_
 
 **AINE** _(sem preset)_
 - **[1ª linha]** Ibuprofeno — 400 a 600 mg. Via VO. 6/6 h ou 8/8 h, com alimento. Até 5 dias. · _(dor e edema mamário, quando o paracetamol é insuficiente (alternativa) dor e edema quando o paracetamol é insuficiente)_
@@ -6203,7 +6926,16 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — fazer o teste de gravidez antes de qualquer remédio para menstruar · _(cuidados e plano de ação)_
+- Orientação ao paciente — anotar toda data de sangramento e os sintomas no diário · _(cuidados e plano de ação)_
+- Orientação ao paciente — tomar o hormônio no mesmo horário e não interromper por conta própria · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter peso adequado, alimentação regular e sono de sete a oito horas · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer ao retorno com os exames solicitados em 4 a 8 semanas · _(cuidados e plano de ação)_
+- Orientação ao paciente — procurar emergência se dor pélvica intensa, desmaio ou sangramento volumoso · _(cuidados e plano de ação)_
 - Não fazer — tomar progesterona ou anticoncepcional por conta própria para descer a menstruação · _(evitar erro de manejo)_
+- Não fazer — suspender antipsicótico ou outro fármaco por suspeita de causar prolactina alta · _(evitar erro de manejo)_
+- Não fazer — dietas restritivas e treino extenuante para perder peso rapidamente · _(evitar erro de manejo)_
+- Não fazer — usar hormônio sem proteger o endométrio quando o útero está presente · _(evitar erro de manejo)_
+- Não fazer — esperar anos para investigar amenorreia com fogachos ou infertilidade · _(evitar erro de manejo)_
 
 **Anticoncepcional combinado**
 - **[1ª linha]** Etinilestradiol + drospirenona — 20 mcg de etinilestradiol + 3 mg de drospirenona. Via VO. 1 comprimido por dia, esquema 21/7 ou contínuo. 3 a 6 meses, com reavaliação. · _(síndrome dos ovários policísticos com amenorreia, hiperandrogenismo e necessidade de proteção endometrial (1a linha) síndrome dos ovários policísticos com amenorreia)_
@@ -6234,7 +6966,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Letrozol — 2,5 a 5 mg. Via VO. 1x/dia por 5 dias, do 3º ao 7º dia do sangramento induzido. Até 6 ciclos, com monitorização folicular. · _(indução de ovulação em síndrome dos ovários policísticos com amenorreia e desejo de gestação (condicional))_
 
 **Suplemento** _(sem preset)_
-- **[1ª linha]** Vitamina D — 1.000 a 1.200 mg de cálcio elementar + 800 a 1.000 UI de vitamina D. Via VO. 1x/dia, com a refeição. Contínua enquanto durar o hipoestrogenismo. · _(insuficiência ovariana precoce e amenorreia hipotalâmica com ingestão insuficiente de cálcio (condicional))_
+- **[1ª linha]** Carbonato de cálcio + vitamina D — 1.000 a 1.200 mg de cálcio elementar + 800 a 1.000 UI de vitamina D. Via VO. 1x/dia, com a refeição. Contínua enquanto durar o hipoestrogenismo. · _(insuficiência ovariana precoce e amenorreia hipotalâmica com ingestão insuficiente de cálcio (condicional))_
 
 ---
 
@@ -6255,7 +6987,23 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — tomar todas as doses no mesmo horário, sem interromper por melhora · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer ao tratamento diretamente observado e levar a cartela para conferência · _(cuidados e plano de ação)_
+- Orientação ao paciente — fazer os exames de controle mensais, incluindo escarro e transaminases · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter janela aberta e usar máscara nos primeiros dias em ambiente compartilhado · _(cuidados e plano de ação)_
+- Orientação ao paciente — avisar parceiros e familiares para fazerem a avaliação de contato · _(cuidados e plano de ação)_
+- Orientação ao paciente — usar preservativo e método contraceptivo confiável durante todo o esquema · _(cuidados e plano de ação)_
+- Orientação ao paciente — informar dor ocular, visão turva, formigamento nos pés ou icterícia imediatamente · _(cuidados e plano de ação)_
 - Não fazer — beber álcool durante o tratamento · _(evitar erro de manejo)_
+- Não fazer — interromper o esquema por conta própria ao melhorar · _(evitar erro de manejo)_
+- Não fazer — usar anticoncepcional oral como único método durante a rifampicina · _(evitar erro de manejo)_
+- Não fazer — compartilhar medicação com familiares · _(evitar erro de manejo)_
+- Não fazer — fumar ou usar drogas ilícitas, que pioram a adesão e o desfecho · _(evitar erro de manejo)_
+
+**Rifamicina**
+- **[1ª linha]** Rifampicina — 10 mg/kg, ou 600 mg fixos para peso acima de 50 kg. Via VO. 1x/dia, em jejum. 6 meses no esquema básico (2 meses na fase intensiva e 4 na manutenção); 9 meses na meningite. · _(componente do esquema básico em todas as fases do tratamento da tuberculose sensível (1a linha) tuberculose sensível confirmada, antes do resultado de cultura)_
+
+**Hidrazida**
+- **[1ª linha]** Isoniazida — 5 mg/kg, ou 300 mg fixos para adulto. Via VO. 1x/dia, em jejum. 6 meses no esquema básico; 6 a 9 meses na tuberculose latente. · _(componente do esquema básico e tratamento da tuberculose latente (1a linha) tuberculose sensível confirmada, antes do resultado de cultura)_
 
 **Pirazinamida**
 - **[1ª linha]** Pirazinamida — 25 a 35 mg/kg, ou 1.500 mg para peso entre 51 e 70 kg. Via VO. 1x/dia. 2 meses, apenas na fase intensiva. · _(fase intensiva do esquema básico, com ação sobre bacilos em meio ácido e formas intracelulares (1a linha) tuberculose sensível confirmada, antes do resultado de cultura)_
@@ -6266,18 +7014,27 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 **Rifamicina longa ação** _(sem preset)_
 - **[1ª linha]** Rifapentina — 900 mg (10 a 15 mg/kg, máximo 900 mg) uma vez por semana, com isoniazida 900 mg no mesmo dia. Via VO. 1x/semana, com diretamente observado. 12 semanas (12 doses). · _(tratamento da tuberculose latente em esquema semanal de 12 doses associado à isoniazida (3HP) (alternativa) tuberculose latente em quem não é gestante e aceita esquema semanal observado)_
 
+**Fluoroquinolona** _(sem preset)_
+- **[1ª linha]** Levofloxacino — 750 a 1.000 mg/dia. Via VO. 1x/dia. Conforme o esquema de resistência, habitualmente 6 a 18 meses. 60 a 90 minutos por via intravenosa. · _(esquema de tuberculose resistente e substituição em hepatotoxicidade quando o esquema precisa ser reduzido (alternativa))_
+
 **Vitamina** _(sem preset)_
-- **[1ª linha]** Dimenidrinato + piridoxina — 50 mg/dia; 100 a 150 mg/dia em HIV, diabetes, alcoolismo, desnutrição, gestação, insuficiência renal ou uso de anticonvulsivante. Via VO. 1x/dia. Durante todo o esquema com isoniazida. · _(prevenção e tratamento da neuropatia periférica induzida por isoniazida em paciente com fator de risco (condicional) risco de neuropatia por isoniazida)_
+- **[1ª linha]** Piridoxina (vitamina B6) — 50 mg/dia; 100 a 150 mg/dia em HIV, diabetes, alcoolismo, desnutrição, gestação, insuficiência renal ou uso de anticonvulsivante. Via VO. 1x/dia. Durante todo o esquema com isoniazida. · _(prevenção e tratamento da neuropatia periférica induzida por isoniazida em paciente com fator de risco (condicional) risco de neuropatia por isoniazida)_
+
+**Corticosteroide** _(sem preset)_
+- **[1ª linha]** Prednisona — 1 mg/kg/dia (40 a 60 mg/dia) na meningite; 0,5 a 1 mg/kg/dia na pericardite. Via VO. 1x/dia pela manhã. 4 a 8 semanas, com desmame gradual. · _(tuberculose meníngea e pericardite tuberculosa, associada ao esquema antituberculose (condicional) meningite ou pericardite tuberculosa, com desmame em 4 a 8 semanas)_
+
+**Oxazolidinona** _(sem preset)_
+- **[1ª linha]** Linezolida — 600 mg/dia. Via VO. 1x/dia. 2 a 6 meses, conforme o esquema de resistência. 30 a 120 minutos por via intravenosa. · _(tuberculose multirresistente ou extensivamente resistente em esquema combinado de referência (resgate))_
 
 **Diarilquinolina** _(sem preset)_
 - **[1ª linha]** Bedaquilina — 400 mg/dia por 14 dias e depois 200 mg três vezes por semana. Via VO. 1x/dia nas duas primeiras semanas; depois 3x/semana em dias alternados. 6 meses no esquema curto de resistência. · _(esquema de tuberculose multirresistente, incluindo o esquema curto com bedaquilina, pretomanida, linezolida e moxifloxacino (resgate))_
 
 ### Hospitalar (EV)
-- **Rifamicina:** Rifampicina — 10 mg/kg, ou 600 mg fixos para peso acima de 50 kg. Via VO (IV disponível em formas graves). 1x/dia, em jejum. 6 meses no esquema básico (2 meses na fase intensiva e 4 na manutenção); 9 meses na meningite. (componente do esquema básico em todas as fases do tratamento da tuberculose sensível (1a linha) tuberculose sensível confirmada, antes do resultado de cultura)
-- **Hidrazida:** Isoniazida — 5 mg/kg, ou 300 mg fixos para adulto. Via VO (IM ou IV em formas graves e intolerância digestiva). 1x/dia, em jejum. 6 meses no esquema básico; 6 a 9 meses na tuberculose latente. (componente do esquema básico e tratamento da tuberculose latente (1a linha) tuberculose sensível confirmada, antes do resultado de cultura)
+- **Rifamicina:** Rifampicina — 10 mg/kg, ou 600 mg fixos para peso acima de 50 kg. Via IV. 1x/dia, em jejum. 6 meses no esquema básico (2 meses na fase intensiva e 4 na manutenção); 9 meses na meningite. (componente do esquema básico em todas as fases do tratamento da tuberculose sensível (1a linha) tuberculose sensível confirmada, antes do resultado de cultura)
+- **Hidrazida:** Isoniazida — 5 mg/kg, ou 300 mg fixos para adulto. Via IV. 1x/dia, em jejum. 6 meses no esquema básico; 6 a 9 meses na tuberculose latente. (componente do esquema básico e tratamento da tuberculose latente (1a linha) tuberculose sensível confirmada, antes do resultado de cultura)
 - **Fluoroquinolona:** Levofloxacino (1ª linha) (esquema de tuberculose resistente e substituição em hepatotoxicidade quando o esquema precisa ser reduzido (alternativa))
-- **Corticosteroide:** Prednisona — 1 mg/kg/dia (40 a 60 mg/dia) na meningite; 0,5 a 1 mg/kg/dia na pericardite. Via VO (metilprednisolona IV se vômitos ou rebaixamento). 1x/dia pela manhã. 4 a 8 semanas, com desmame gradual. (tuberculose meníngea e pericardite tuberculosa, associada ao esquema antituberculose (condicional) meningite ou pericardite tuberculosa, com desmame em 4 a 8 semanas)
-- **Oxazolidinona:** Linezolida — 600 mg/dia. Via VO (IV em intolerância digestiva). 1x/dia. 2 a 6 meses, conforme o esquema de resistência. 30 a 120 minutos por via intravenosa. (tuberculose multirresistente ou extensivamente resistente em esquema combinado de referência (resgate))
+- **Corticosteroide:** Prednisona — 1 mg/kg/dia (40 a 60 mg/dia) na meningite; 0,5 a 1 mg/kg/dia na pericardite. Via IV. 1x/dia pela manhã. 4 a 8 semanas, com desmame gradual. (tuberculose meníngea e pericardite tuberculosa, associada ao esquema antituberculose (condicional) meningite ou pericardite tuberculosa, com desmame em 4 a 8 semanas)
+- **Oxazolidinona:** Linezolida — 600 mg/dia. Via IV. 1x/dia. 2 a 6 meses, conforme o esquema de resistência. 30 a 120 minutos por via intravenosa. (tuberculose multirresistente ou extensivamente resistente em esquema combinado de referência (resgate))
 
 ---
 
@@ -6298,7 +7055,18 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — tomar a PEP todos os dias no mesmo horário, sem esquecer nenhuma dose · _(cuidados e plano de ação)_
+- Orientação ao paciente — completar os 28 dias mesmo que apareçam efeitos adversos leves · _(cuidados e plano de ação)_
+- Orientação ao paciente — usar preservativo em todas as relações até o teste de controle de 90 dias · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer às consultas de 7, 15 e 28 dias e às coletas de 30, 60 e 90 dias · _(cuidados e plano de ação)_
+- Orientação ao paciente — fazer teste de gravidez se houver atraso menstrual · _(cuidados e plano de ação)_
+- Orientação ao paciente — informar ao parceiro quando a fonte for conhecida, com apoio da equipe · _(cuidados e plano de ação)_
+- Orientação ao paciente — procurar o serviço imediatamente em caso de nova exposição · _(cuidados e plano de ação)_
 - Não fazer — interromper a PEP por conta própria ao melhorar ou por náusea leve · _(evitar erro de manejo)_
+- Não fazer — beber álcool em excesso durante o esquema · _(evitar erro de manejo)_
+- Não fazer — tomar antiácido, cálcio ou ferro junto com o dolutegravir · _(evitar erro de manejo)_
+- Não fazer — usar apenas preservativo como método contraceptivo se houver falha prévia · _(evitar erro de manejo)_
+- Não fazer — compartilhar agulhas ou material de injeção · _(evitar erro de manejo)_
+- Não fazer — considerar-se protegido antes de completar os 28 dias · _(evitar erro de manejo)_
 
 **Itrn**
 - **[1ª linha]** Tenofovir + lamivudina — 300 mg de tenofovir com 300 mg de lamivudina (um comprimido da associação). Via VO. 1x/dia. 28 dias. · _(base da profilaxia pós-exposição ao HIV em adultos (1a linha) PEP para HIV, com filtração acima de 50 mL/min)_
@@ -6352,7 +7120,16 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — manter isolamento e usar máscara até a orientação da vigilância · _(cuidados e plano de ação)_
+- Orientação ao paciente — medir a saturação com oximetro em repouso e após caminhar, se tiver alta com oxigênio · _(cuidados e plano de ação)_
+- Orientação ao paciente — tomar o oseltamivir até o fim do curso, mesmo se melhorar · _(cuidados e plano de ação)_
+- Orientação ao paciente — fazer fisioterapia respiratória e caminhadas leves conforme tolerância · _(cuidados e plano de ação)_
+- Orientação ao paciente — retornar em 4 a 6 semanas para espirometria se ainda tiver falta de ar · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter a vacinação de influenza e COVID-19 em dia · _(cuidados e plano de ação)_
 - Não fazer — AAS, AINE e corticoide por conta própria · _(evitar erro de manejo)_
+- Não fazer — fumar e ambientes com fumaça · _(evitar erro de manejo)_
+- Não fazer — esforço físico intenso nas primeiras semanas · _(evitar erro de manejo)_
+- Não fazer — automedicação com antibiótico · _(evitar erro de manejo)_
+- Não fazer — voltar ao trabalho com saturação baixa ou dispneia aos pequenos esforços · _(evitar erro de manejo)_
 
 **Antiviral inibidor da neuraminidase**
 - **[1ª linha]** Fosfato de oseltamivir — 75 mg. Via VO ou sonda nasoenteral. 12/12 h. 5 dias. · _(influenza suspeita ou confirmada, sobretudo em grupo de risco e em doente grave (1a linha) influenza confirmada ou suspeita, completando o curso iniciado no hospital)_
@@ -6360,12 +7137,21 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 **Heparina de baixo peso molecular**
 - **[1ª linha]** Enoxaparina — 40 mg em profilaxia; 1 mg/kg em dose terapêutica. Via SC. Profilaxia 1x/dia; terapêutica 12/12 h. Durante a internação e até 14 dias se mobilidade reduzida persistir. · _(profilaxia de tromboembolismo em todo paciente internado com SRAG; tratamento apenas com TEV confirmado ou alta suspeita documentada (1a linha) alta com mobilidade reduzida e sem contraindicação de sangramento)_
 
+**Analgésico antitérmico**
+- **[1ª linha]** Paracetamol — 750 mg. Via VO. 6/6 h se febre ou dor. Até 72 h, enquanto houver febre. Via oral não se aplica; via IV, 15 minutos. · _(febre e desconforto em SRAG (1a linha) febre ou desconforto; máximo 3 g/dia)_
+
 **Oxigenoterapia**
 - **[1ª linha]** Oxigênio medicinal — Titulado para SpO2 entre 92% e 96%; 88% a 92% em DPOC com risco de retenção de CO2. Via inalatória. Contínuo. Até retirada com SpO2 de 92% ou mais em ar ambiente por 24 h. Contínuo, com reavaliação a cada hora na fase aguda. · _(hipoxemia com SpO2 abaixo de 92% em ar ambiente (1a linha))_
 
+**Macrolídeo** _(sem preset)_
+- **[1ª linha]** Azitromicina — 500 mg. Via VO. 1x/dia. 3 dias por via IV, completando 5 dias por via oral. 60 a 180 minutos, nunca menos de 60 minutos. · _(cobertura de patógenos atípicos na coinfecção bacteriana comunitária, associada a betalactâmico (alternativa))_
+
+**Corticosteroide** _(sem preset)_
+- **[1ª linha]** Dexametasona — 6 mg. Via VO. 1x/dia. 7 a 10 dias. 2 a 5 minutos em bolus lento. · _(COVID-19 com hipoxemia que precisa de oxigênio suplementar ou tem SpO2 abaixo de 94% em ar ambiente (condicional))_
+
 ### Hospitalar (EV)
 - **Cefalosporina de terceira geração:** Ceftriaxona (1ª linha) (coinfecção bacteriana comunitária documentada ou fortemente suspeita em SRAG (1a linha))
-- **Analgésico antitérmico:** Paracetamol (1ª linha) (febre e desconforto em SRAG (1a linha) febre ou desconforto; máximo 3 g/dia)
+- **Analgésico antitérmico:** Paracetamol — 750 mg. Via IV. 6/6 h se febre ou dor. Até 72 h, enquanto houver febre. Via oral não se aplica; via IV, 15 minutos. (febre e desconforto em SRAG (1a linha) febre ou desconforto; máximo 3 g/dia)
 - **Macrolídeo:** Azitromicina (1ª linha) (cobertura de patógenos atípicos na coinfecção bacteriana comunitária, associada a betalactâmico (alternativa))
 - **Heparina não fracionada:** Heparina sódica (1ª linha) (profilaxia ou anticoagulação terapêutica quando a enoxaparina é contraindicada, indisponível ou há insuficiência renal grave (alternativa))
 - **Corticosteroide:** Fosfato dissódico de dexametasona (1ª linha) (COVID-19 com hipoxemia que precisa de oxigênio suplementar ou tem SpO2 abaixo de 94% em ar ambiente (condicional))
@@ -6392,17 +7178,30 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — beber 2 a 3 litros de líquidos por dia, em pequenos volumes · _(cuidados e plano de ação)_
+- Orientação ao paciente — usar paracetamol para febre e dor e anti-histamínico para o prurido · _(cuidados e plano de ação)_
+- Orientação ao paciente — banho morno e compressa fria nas áreas que coçam · _(cuidados e plano de ação)_
+- Orientação ao paciente — usar repelente, telas e mosquiteiro e eliminar água parada · _(cuidados e plano de ação)_
+- Orientação ao paciente — usar preservativo em todas as relações · _(cuidados e plano de ação)_
+- Orientação ao paciente — retornar em 48 a 72 h e levar a ficha de notificação · _(cuidados e plano de ação)_
 - Não fazer — AAS, nimesulida, diclofenaco e qualquer anti-inflamatório por conta própria · _(evitar erro de manejo)_
+- Não fazer — coçar as lesões e usar água quente no banho · _(evitar erro de manejo)_
+- Não fazer — automedicação com corticoide · _(evitar erro de manejo)_
+- Não fazer — dirigir após anti-histamínico que dá sono · _(evitar erro de manejo)_
+- Não fazer — adiar a consulta pré-natal em caso de exantema · _(evitar erro de manejo)_
+
+**Analgésico antitérmico**
+- **[1ª linha]** Paracetamol — 750 mg. Via VO. 6/6 h. 3 a 5 dias. · _(febre baixa, artralgia leve e desconforto do exantema (1a linha) primeira escolha, inclusive na gestação)_
+- Dipirona — 1 g. Via VO. 6/6 h. 3 a 5 dias. · _(febre e dor quando o paracetamol é insuficiente ou indisponível (alternativa))_
 
 **Anti-histamínico H1**
 - **[1ª linha]** Loratadina — 10 mg. Via VO. 1x/dia. 5 a 7 dias. · _(prurido do exantema (1a linha) prurido do exantema)_
 - Maleato de dexclorfeniramina — 2 mg. Via VO. 8/8 h ou dose única noturna. 3 a 5 dias. · _(prurido intenso que atrapalha o sono ou não responde à loratadina (alternativa) prurido que atrapalha o sono)_
 
-**Analgésico antitérmico**
-- **[1ª linha]** Paracetamol — 750 mg. Via VO. 6/6 h. 3 a 5 dias. · _(febre baixa, artralgia leve e desconforto do exantema (1a linha) primeira escolha, inclusive na gestação)_
-
 **Reidratante oral**
-- **[1ª linha]** Sais de reidratação oral (SRO) — 2 a 3 litros por dia, em pequenos volumes. Via VO. A cada 15 a 30 min, em volumes de 100 a 200 mL. Enquanto durar o quadro, em geral 3 a 7 dias. · _(hidratação de manutenção no paciente com exantema e febre baixa (1a linha) hidratação domiciliar)_
+- **[1ª linha]** Solução de reidratação oral — 2 a 3 litros por dia, em pequenos volumes. Via VO. A cada 15 a 30 min, em volumes de 100 a 200 mL. Enquanto durar o quadro, em geral 3 a 7 dias. · _(hidratação de manutenção no paciente com exantema e febre baixa (1a linha) hidratação domiciliar)_
+
+**Antiemético** _(sem preset)_
+- **[1ª linha]** Ondansetrona — 4 a 8 mg. Via VO. 8/8 h. 24 a 48 h. 2 a 5 min em bolus lento ou 15 min diluído. · _(vômitos que impedem a hidratação oral (condicional))_
 
 **AINE** _(sem preset)_
 - **[1ª linha]** Ibuprofeno — 400 mg. Via VO. 8/8 h. 3 a 5 dias. · _(artralgia moderada apenas após afastar dengue, situação incomum na zika (condicional))_
@@ -6411,7 +7210,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **Analgésico antitérmico:** Dipirona (1ª linha) (febre e dor quando o paracetamol é insuficiente ou indisponível (alternativa))
 - **Cristaloide:** Solução fisiológica 0,9% — 500 a 1.000 mL. Via IV. Conforme perdas; reavaliar após cada 500 mL. 24 a 48 h, até retomar a via oral. 30 a 60 min por 500 mL, com reavaliação. (desidratação com intolerância à via oral ou vômitos persistentes (condicional))
 - **Antiemético:** Cloridrato de ondansetrona (1ª linha) (vômitos que impedem a hidratação oral (condicional))
-- **Imunoglobulina:** Imunoglobulina humana antitetânica (IGHAT) (1ª linha) (síndrome de Guillain-Barré associada ao zika (resgate))
+- **Imunoglobulina:** Imunoglobulina humana — 0,4 g/kg/dia. Via IV. 1x/dia. 5 dias consecutivos. Iniciar a 0,5 mL/kg/h e aumentar gradualmente até 2 mL/kg/h, conforme tolerância; ciclo de 8 a 12 h por dia. (síndrome de Guillain-Barré associada ao zika (resgate))
 
 ---
 
@@ -6431,7 +7230,15 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — completar as três doses da vacina antitetânica, mesmo após a melhora · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter a ferida limpa, seca e coberta até a cicatrização · _(cuidados e plano de ação)_
+- Orientação ao paciente — retornar para reavaliação da ferida e do cartão vacinal · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter fisioterapia para recuperar força e amplitude de movimento · _(cuidados e plano de ação)_
+- Orientação ao paciente — avisar a equipe se surgir dificuldade para engolir ou abrir a boca novamente · _(cuidados e plano de ação)_
 - Não fazer — suturar ou fechar a ferida por conta própria · _(evitar erro de manejo)_
+- Não fazer — usar sedativo ou relaxante muscular sem orientação · _(evitar erro de manejo)_
+- Não fazer — interromper a vacinação por achar que a doença já imunizou · _(evitar erro de manejo)_
+- Não fazer — expor a ferida a terra, água parada ou curativos caseiros · _(evitar erro de manejo)_
+- Não fazer — voltar a dirigir ou operar máquina durante o uso de benzodiazepínico · _(evitar erro de manejo)_
 
 **Imunoglobulina**
 - **[1ª linha]** Imunoglobulina antitetânica humana — 500 UI. Via IM. Dose única. · _(neutralização da toxina tetânica circulante no tétano declarado (1a linha))_
@@ -6465,16 +7272,24 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — manter o curativo limpo e seco e trocá-lo conforme a orientação · _(cuidados e plano de ação)_
+- Orientação ao paciente — elevar o membro e repousar enquanto houver edema e dor · _(cuidados e plano de ação)_
+- Orientação ao paciente — completar o antibiótico mesmo após a melhora · _(cuidados e plano de ação)_
+- Orientação ao paciente — retornar em 48 a 72 horas para reavaliação da ferida · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter a vacinação antitetânica em dia · _(cuidados e plano de ação)_
 - Não fazer — espremer, furar ou aplicar produtos caseiros na ferida · _(evitar erro de manejo)_
+- Não fazer — suturar ferida contaminada por conta própria · _(evitar erro de manejo)_
+- Não fazer — molhar a ferida em piscina, mar ou banheira até cicatrizar · _(evitar erro de manejo)_
+- Não fazer — interromper o antibiótico por conta própria · _(evitar erro de manejo)_
+- Não fazer — usar antibiótico guardado de tratamento anterior · _(evitar erro de manejo)_
 
 **Cefalosporina primeira geração**
 - **[1ª linha]** Cefalexina — 500 mg. Via VO. 6/6 h. 5 a 7 dias. · _(celulite ao redor de ferida sem coleção e sem toxemia (1a linha) celulite ao redor de ferida sem coleção)_
 
 **Penicilina com inibidor de betalactamase**
-- **[1ª linha]** Amoxicilina — 875/125 mg. Via VO. 12/12 h. 5 a 7 dias no tratamento; 3 a 5 dias na profilaxia de mordedura. · _(mordedura animal ou humana, ferida com terra ou material orgânico e ferida cirúrgica com anaeróbios (1a linha) mordedura ou ferida com terra)_
+- **[1ª linha]** Amoxicilina + clavulanato de potássio — 875/125 mg. Via VO. 12/12 h. 5 a 7 dias no tratamento; 3 a 5 dias na profilaxia de mordedura. · _(mordedura animal ou humana, ferida com terra ou material orgânico e ferida cirúrgica com anaeróbios (1a linha) mordedura ou ferida com terra)_
 
 **Lincosamida** _(sem preset)_
-- **[1ª linha]** Clindamicina (cápsula) — 300 mg. Via VO. 6/6 h. 5 a 7 dias. · _(alergia a beta-lactâmico, suspeita de MRSA comunitário e ferida com produção de toxina (alternativa) alergia a beta-lactâmico)_
+- **[1ª linha]** Clindamicina — 300 mg. Via VO. 6/6 h. 5 a 7 dias. · _(alergia a beta-lactâmico, suspeita de MRSA comunitário e ferida com produção de toxina (alternativa) alergia a beta-lactâmico)_
 
 **Sulfonamida** _(sem preset)_
 - **[1ª linha]** Sulfametoxazol + trimetoprima — 800/160 mg. Via VO. 12/12 h. 5 a 7 dias. · _(suspeita ou confirmação de MRSA comunitário em ferida, com ou sem drenagem (condicional) suspeita de MRSA comunitário)_
@@ -6509,7 +7324,15 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — voltar imediatamente se febre, calafrio ou piora da dor · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter isometria e mobilização suave desde o primeiro dia · _(cuidados e plano de ação)_
+- Orientação ao paciente — usar gelo por 15 a 20 minutos, 3 a 4 vezes ao dia · _(cuidados e plano de ação)_
+- Orientação ao paciente — tomar o AINE com alimento e suspender em 7 dias · _(cuidados e plano de ação)_
+- Orientação ao paciente — retornar na data marcada em 48 a 72 horas após a punção ou a infiltração · _(cuidados e plano de ação)_
 - Não fazer — tratar joelho quente com analgésico e ir para casa · _(evitar erro de manejo)_
+- Não fazer — infiltrar corticoide sem puncionar · _(evitar erro de manejo)_
+- Não fazer — associar dois AINEs · _(evitar erro de manejo)_
+- Não fazer — repouso absoluto e imobilização prolongada · _(evitar erro de manejo)_
+- Não fazer — massagem vigorosa e calor local na fase aguda · _(evitar erro de manejo)_
 
 **AINE**
 - **[1ª linha]** Ibuprofeno — 600 mg. Via VO. 8/8 h, com alimento. 5 a 7 dias. · _(crise de gota, pseudogota e artrite inflamatória sem suspeita de infecção, em paciente sem contraindicação a AINE (1a linha) crise de cristais ou artrite inflamatória sem infecção)_
@@ -6524,6 +7347,12 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 **Corticoide intra articular** _(sem preset)_
 - **[1ª linha]** Triancinolona hexacetonida — 20 mg em joelho; 10 a 20 mg em ombro subacromial; 5 a 10 mg em bursa. Via intra-articular ou periarticular. Dose única. Dose única; no máximo 3 infiltrações por articulação em 12 meses. Bolus intra-articular. · _(gota, pseudogota, bursite ou artrite inflamatória com líquido sinovial já analisado e infecção excluída (condicional))_
 
+**Analgésico** _(sem preset)_
+- **[1ª linha]** Paracetamol — 750 mg a 1 g. Via VO. 6/6 h. 5 a 7 dias. 15 minutos na via intravenosa. · _(analgesia adjuvante e controle da dor quando AINE é contraindicado (condicional) analgesia adjuvante, máximo 3 g/dia)_
+
+**IBP** _(sem preset)_
+- **[1ª linha]** Omeprazol — 20 mg; 40 mg se úlcera prévia ou anticoagulação. Via VO. 1x/dia em jejum. Enquanto durar o AINE ou o corticoide. 20 a 30 minutos na via intravenosa. · _(gastroproteção durante uso de AINE ou corticoide sistêmico em paciente com fator de risco (condicional) gastroproteção com fator de risco)_
+
 **Hipouricemiante** _(sem preset)_
 - **[1ª linha]** Alopurinol — 100 mg. Via VO. 1x/dia após a refeição; titular a cada 2 a 4 semanas. Uso contínuo. · _(gota com indicação de terapia de manutenção, iniciada com cobertura anti-inflamatória e nunca para tratar a crise (condicional) gota com indicação de manutenção, após controle da crise)_
 
@@ -6531,7 +7360,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **Antibiótico cefalosporina:** Ceftriaxona (1ª linha) (artrite séptica empírica após artrocentese e coleta de cultura (1a linha))
 - **Antibiótico penicilinico:** Oxacilina (1ª linha) (MSSA confirmado em cultura e descalonamento de vancomicina (alternativa))
 - **Antibiótico glicopeptideo:** Vancomicina — 15 a 20 mg/kg. Via IV. 8/8 h a 12/12 h, guiado por função renal e nível sérico. 2 a 3 semanas, conforme cultura. 60 minutos por grama (2 g em 120 minutos). (suspeita de MRSA em artrite séptica com prótese, drogas IV, hospitalização recente ou diálise (condicional))
-- **Analgésico:** Paracetamol (1ª linha) (analgesia adjuvante e controle da dor quando AINE é contraindicado (condicional) analgesia adjuvante, máximo 3 g/dia)
+- **Analgésico:** Paracetamol — 750 mg a 1 g. Via IV. 6/6 h. 5 a 7 dias. 15 minutos na via intravenosa. (analgesia adjuvante e controle da dor quando AINE é contraindicado (condicional) analgesia adjuvante, máximo 3 g/dia)
 - **IBP:** Omeprazol sódico (1ª linha) (gastroproteção durante uso de AINE ou corticoide sistêmico em paciente com fator de risco (condicional) gastroproteção com fator de risco)
 
 ---
@@ -6553,7 +7382,15 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — aplicar gelo por 15 a 20 minutos a cada 2 a 3 horas nas primeiras 48 horas, sempre com pano entre a bolsa e a pele · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter o membro elevado e comprimido, sem apertar a ponto de esfriar ou adormecer os dedos · _(cuidados e plano de ação)_
+- Orientação ao paciente — tomar o AINE com alimento por no máximo 5 dias e suspender se dor epigástrica ou fezes escuras · _(cuidados e plano de ação)_
+- Orientação ao paciente — voltar a andar e a mover o membro conforme a dor permitir, sem repouso absoluto · _(cuidados e plano de ação)_
+- Orientação ao paciente — retornar imediatamente se a dor aumentar muito, o membro ficar dormente, pálido ou muito tenso · _(cuidados e plano de ação)_
 - Não fazer — calor, bolsa térmica, massagem vigorosa ou pomada rubefaciente nas primeiras 48 horas · _(evitar erro de manejo)_
+- Não fazer — imobilizar por semanas ou manter repouso no leito · _(evitar erro de manejo)_
+- Não fazer — associar dois AINEs ou somar AINE com dose anti-inflamatória de AAS · _(evitar erro de manejo)_
+- Não fazer — beber álcool nas primeiras 48 horas · _(evitar erro de manejo)_
+- Não fazer — dirigir ou operar máquina sob efeito de tramadol · _(evitar erro de manejo)_
 
 **AINE**
 - **[1ª linha]** Ibuprofeno — 400 mg. Via VO. 8/8 h. 3 a 5 dias. · _(contusão fechada com dor e edema, em paciente sem contraindicação a AINE (1a linha) contusão sem contraindicação a AINE, com alimento)_
@@ -6574,6 +7411,9 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Antibiótico** _(sem preset)_
 - **[1ª linha]** Cefalexina — 500 mg. Via VO. 6/6 h. 5 a 7 dias. · _(abrasão ou ferida contaminada com sinais de infecção de partes moles (condicional))_
+
+**Opioide fraco** _(sem preset)_
+- **[1ª linha]** Tramadol — 50 mg. Via VO. 6/6 h se necessário. Até 3 dias. · _(dor moderada a intensa com fratura excluída e falha de AINE e paracetamol em 24 a 48 horas (resgate) fratura excluída e falha de AINE, sem renovação)_
 
 ### Hospitalar (EV)
 - **Opioide fraco:** Cloridrato de tramadol (1ª linha) (dor moderada a intensa com fratura excluída e falha de AINE e paracetamol em 24 a 48 horas (resgate) fratura excluída e falha de AINE, sem renovação)
@@ -6597,7 +7437,15 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — manter movimento e exercício com dor até 3 a 4/10 · _(cuidados e plano de ação)_
+- Orientação ao paciente — usar gelo por 15 a 20 minutos, 3 a 4 vezes ao dia, nos primeiros dias · _(cuidados e plano de ação)_
+- Orientação ao paciente — tomar o AINE com alimento e suspender em 10 dias · _(cuidados e plano de ação)_
+- Orientação ao paciente — usar o brace ou a tipoia apenas no período orientado · _(cuidados e plano de ação)_
+- Orientação ao paciente — registrar a data e o número de infiltrações feitas no mesmo local · _(cuidados e plano de ação)_
 - Não fazer — infiltrar corticoide em bursa quente sem aspiração · _(evitar erro de manejo)_
+- Não fazer — repetir infiltração a cada poucas semanas · _(evitar erro de manejo)_
+- Não fazer — imobilizar o ombro ou o cotovelo por semanas · _(evitar erro de manejo)_
+- Não fazer — associar dois AINEs ou AINE com corticoide sistêmico sem necessidade · _(evitar erro de manejo)_
+- Não fazer — massagem vigorosa, calor local e alongamento forte na fase aguda · _(evitar erro de manejo)_
 
 **AINE**
 - **[1ª linha]** Ibuprofeno — 600 mg. Via VO. 8/8 h, com alimento. 7 a 10 dias. · _(dor e inflamação de tendinopatia e bursite não infecciosa, como ponte para o exercício (1a linha) tendinopatia ou bursite não infecciosa)_
@@ -6607,7 +7455,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Diclofenaco dietilamônio (gel) — 2 a 4 g no local afetado. Via tópica. 4x/dia. 7 a 14 dias. · _(tendinopatia superficial (epicondilite, tendinopatia patelar, punho) e bursite superficial, com menos efeito sistêmico (1a linha) tendinopatia superficial em idoso ou renal crônico)_
 
 **Antibiótico lincosamida** _(sem preset)_
-- **[1ª linha]** Clindamicina (cápsula) — 300 a 450 mg. Via VO. 6/6 h. 7 a 10 dias. 30 minutos na via venosa. · _(bursite séptica com risco de MRSA (drogas injetáveis, hospitalização recente, diálise, falha de cefalexina) e alergia a betalactâmico (alternativa))_
+- **[1ª linha]** Clindamicina — 300 a 450 mg. Via VO. 6/6 h. 7 a 10 dias. 30 minutos na via venosa. · _(bursite séptica com risco de MRSA (drogas injetáveis, hospitalização recente, diálise, falha de cefalexina) e alergia a betalactâmico (alternativa))_
 
 **Analgésico** _(sem preset)_
 - **[1ª linha]** Paracetamol — 750 mg a 1 g. Via VO. 6/6 h. 5 a 7 dias. · _(analgesia quando o AINE é contraindicado ou como adjuvante para reduzir a dose de AINE (condicional) analgesia quando AINE contraindicado, máximo 3 g/dia)_
@@ -6625,7 +7473,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Cefalexina — 500 mg. Via VO. 6/6 h. 7 a 10 dias. · _(bursite séptica ambulatorial por Staphylococcus aureus sensível, após aspiração com Gram e cultura (condicional) bursite séptica após aspiração)_
 
 **Anestésico local** _(sem preset)_
-- **[1ª linha]** Lidocaína (solução injetável) — 1 a 3 mL. Via infiltração local. Dose única por procedimento. Efeito de 1 a 2 horas. Infiltração local; aguardar 3 a 5 minutos antes da punção. · _(anestesia do trajeto da agulha antes de aspiração de bursa ou infiltração de corticoide (condicional))_
+- **[1ª linha]** Cloridrato de lidocaína (gel) — 1 a 3 mL. Via infiltração local. Dose única por procedimento. Efeito de 1 a 2 horas. Infiltração local; aguardar 3 a 5 minutos antes da punção. · _(anestesia do trajeto da agulha antes de aspiração de bursa ou infiltração de corticoide (condicional))_
 
 ---
 
@@ -6645,7 +7493,15 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — manter movimento: isometria de quadríceps e caminhada curta em terreno plano, mesmo no dia de dor · _(cuidados e plano de ação)_
+- Orientação ao paciente — aplicar gel de diclofenaco 4 vezes ao dia na articulação, com pele seca e as mãos lavadas depois · _(cuidados e plano de ação)_
+- Orientação ao paciente — tomar o AINE com alimento e suspender ao fim do curso prescrito, sem renovar por conta própria · _(cuidados e plano de ação)_
+- Orientação ao paciente — usar bengala na mão oposta ao joelho doloroso e calçado com sola amortecida · _(cuidados e plano de ação)_
+- Orientação ao paciente — voltar ao exercício assim que a dor permitir e registrar peso e minutos de atividade por semana · _(cuidados e plano de ação)_
 - Não fazer — ficar de repouso na cama por mais de 2 a 3 dias · _(evitar erro de manejo)_
+- Não fazer — usar opioide forte de forma contínua para a artrose · _(evitar erro de manejo)_
+- Não fazer — tomar corticoide por conta própria ou repetir ciclos de comprimido a cada crise · _(evitar erro de manejo)_
+- Não fazer — agachar fundo, subir e descer escadas repetidamente e carregar peso durante a crise · _(evitar erro de manejo)_
+- Não fazer — repetir infiltração na mesma articulação antes de 3 meses ou em articulação com febre · _(evitar erro de manejo)_
 
 **AINE oral**
 - **[1ª linha]** Ibuprofeno — 400 a 600 mg. Via VO. 8/8 h, com alimento. 7 a 10 dias. Infusão de 30 minutos por via intravenosa. · _(crise de osteoartrite sem contraindicação renal, digestiva ou cardiovascular (1a linha) sem doença renal, úlcera, insuficiência cardíaca ou anticoagulação)_
@@ -6668,6 +7524,9 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **IBP** _(sem preset)_
 - **[1ª linha]** Omeprazol — 20 mg. Via VO. 1x/dia em jejum. Enquanto durar o AINE. · _(gastroproteção em paciente com úlcera prévia, idade acima de 65 anos ou anticoagulação que usará AINE oral na crise (condicional) úlcera prévia, idade acima de 65 anos ou anticoagulação com AINE)_
+
+**Opioide fraco** _(sem preset)_
+- **[1ª linha]** Tramadol — 50 mg. Via VO. 8/8 h ou 6/6 h se necessário. 5 a 7 dias, sem renovação automática. Infusão lenta de 15 a 30 minutos por via intravenosa; não fazer bolus rápido. · _(crise com dor intensa quando AINE, paracetamol e infiltração estão contraindicados ou são insuficientes, por curto prazo (resgate) resgate quando AINE e infiltração estão contraindicados)_
 
 **Corticoide sistêmico** _(sem preset)_
 - **[1ª linha]** Prednisona — 20 a 30 mg. Via VO. 1x/dia pela manhã. 5 dias, sem desmame e sem repetição. · _(crise intensa e refratária quando AINE e infiltração estão contraindicados ou indisponíveis, em curso único e excepcional (resgate))_
@@ -6693,7 +7552,15 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — alongar o músculo afetado 2 vezes ao dia, todos os dias · _(cuidados e plano de ação)_
+- Orientação ao paciente — aplicar calor local por 10 a 15 minutos antes do alongamento · _(cuidados e plano de ação)_
+- Orientação ao paciente — aplicar o gel de diclofenaco na área dolorida e lavar as mãos depois · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter atividade física leve e caminhada regular · _(cuidados e plano de ação)_
+- Orientação ao paciente — retornar em 2 a 4 semanas para reavaliação da resposta · _(cuidados e plano de ação)_
 - Não fazer — repouso prolongado e imobilização · _(evitar erro de manejo)_
+- Não fazer — aplicar o gel sob filme plástico ou bolsa térmica · _(evitar erro de manejo)_
+- Não fazer — dirigir ou operar máquina sob efeito de relaxante muscular · _(evitar erro de manejo)_
+- Não fazer — usar opioide de forma contínua · _(evitar erro de manejo)_
+- Não fazer — repetir infiltração por conta própria em outra unidade · _(evitar erro de manejo)_
 
 **AINE tópico**
 - **[1ª linha]** Diclofenaco dietilamônio (gel) — 2 a 4 g de gel (4 a 8 cm de bisnaga) por aplicação. Via tópica. 8/8 h ou 12/12 h. 2 a 4 semanas. · _(dor miofascial regional com ponto-gatilho, pele íntegra e sem contraindicação a AINE (1a linha) dor miofascial regional com pele íntegra)_
@@ -6718,7 +7585,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Amitriptilina — 12,5 a 25 mg. Via VO. À noite. 4 a 8 semanas, com reavaliação em 4. · _(dor miofascial crônica com sono não reparador, ou quadro com componente de sensibilização central sem critério de fibromialgia completa (condicional))_
 
 **Opioide fraco** _(sem preset)_
-- **[1ª linha]** Tramadol (comprimido) — 50 mg. Via VO. 8/8 h se necessário. Até 5 dias. · _(crise de dor intensa com falha de AINE e paracetamol, por no máximo 5 dias, sem alternativa (resgate))_
+- **[1ª linha]** Tramadol — 50 mg. Via VO. 8/8 h se necessário. Até 5 dias. · _(crise de dor intensa com falha de AINE e paracetamol, por no máximo 5 dias, sem alternativa (resgate))_
 
 ---
 
@@ -6738,15 +7605,23 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — aplicar gelo por 15 a 20 minutos a cada 2 a 3 horas nas primeiras 48 a 72 horas, com pano entre o gelo e a pele · _(cuidados e plano de ação)_
+- Orientação ao paciente — elevar a perna e usar faixa elástica durante o dia · _(cuidados e plano de ação)_
+- Orientação ao paciente — começar exercício de quadríceps na primeira semana · _(cuidados e plano de ação)_
+- Orientação ao paciente — usar muletas apenas enquanto a marcha estiver claudicante · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter o AINE por no máximo 7 dias e retornar para reavaliação · _(cuidados e plano de ação)_
 - Não fazer — imobilizar o joelho por semanas · _(evitar erro de manejo)_
+- Não fazer — ficar em repouso absoluto · _(evitar erro de manejo)_
+- Não fazer — voltar a esporte com pivô antes de liberação por critério funcional · _(evitar erro de manejo)_
+- Não fazer — apoiar o peso se houver bloqueio ou dor intensa sem avaliação · _(evitar erro de manejo)_
+- Não fazer — associar dois AINEs · _(evitar erro de manejo)_
 
 **AINE**
 - **[1ª linha]** Ibuprofeno — 600 mg. Via VO. 8/8 h. 5 a 7 dias. · _(dor e derrame de lesão meniscal ou ligamentar aguda, em paciente sem contraindicação a AINE (1a linha) lesão aguda de joelho sem contraindicação a AINE)_
 - Naproxeno — 500 mg. Via VO. 12/12 h. 5 a 7 dias. · _(lesão aguda de joelho quando o serviço não dispõe de ibuprofeno ou quando se quer posologia 12/12 h (alternativa))_
 
 **Opioide fraco** _(sem preset)_
-- **[1ª linha]** Codeína + paracetamol — 30 mg. Via VO. 6/6 h se necessário. Até 3 dias. · _(dor intensa quando o tramadol é contraindicado por epilepsia ou uso de ISRS, por curto prazo (alternativa))_
-- Tramadol (comprimido) — 50 mg. Via VO. 8/8 h se necessário. Até 5 dias. · _(dor intensa por lesão de joelho com falha de AINE e paracetamol, por curto prazo, enquanto se organiza a reabilitação (resgate))_
+- **[1ª linha]** Fosfato de codeína — 30 mg. Via VO. 6/6 h se necessário. Até 3 dias. · _(dor intensa quando o tramadol é contraindicado por epilepsia ou uso de ISRS, por curto prazo (alternativa))_
+- Tramadol — 50 mg. Via VO. 8/8 h se necessário. Até 5 dias. · _(dor intensa por lesão de joelho com falha de AINE e paracetamol, por curto prazo, enquanto se organiza a reabilitação (resgate))_
 
 **AINE tópico** _(sem preset)_
 - **[1ª linha]** Diclofenaco dietilamônio (gel) — 2 a 4 g de gel (4 a 8 cm de bisnaga) por aplicação. Via tópica. 8/8 h. 2 a 4 semanas. · _(dor articular localizada, como adjuvante para reduzir a dose oral ou em paciente com risco digestivo (alternativa) dor articular localizada)_
@@ -6779,20 +7654,41 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — retornar imediatamente se febre, calafrio, piora da dor ou incapacidade de mover o membro · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter isometria e mobilização passiva desde o primeiro dia, conforme orientação da fisioterapia · _(cuidados e plano de ação)_
+- Orientação ao paciente — usar gelo por 15 a 20 minutos, 3 a 4 vezes ao dia, com proteção da pele · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer a todas as doses e exames semanais do antibiótico · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter a ferida cirúrgica limpa e seca, com troca de curativo conforme orientação · _(cuidados e plano de ação)_
+- Orientação ao paciente — informar qualquer diarreia, dor muscular, plaquetas baixas ou alteração visual · _(cuidados e plano de ação)_
 - Não fazer — infiltrar corticoide ou receber injeção na articulação antes de excluir infecção · _(evitar erro de manejo)_
+- Não fazer — tratar articulação quente apenas com analgésico e ir para casa · _(evitar erro de manejo)_
+- Não fazer — usar AINE por conta própria durante o tratamento · _(evitar erro de manejo)_
+- Não fazer — interromper o antibiótico por melhora antes do prazo prescrito · _(evitar erro de manejo)_
+- Não fazer — massagem vigorosa, calor intenso e carga completa na fase aguda · _(evitar erro de manejo)_
+
+**Antibiótico lincosamida** _(sem preset)_
+- **[1ª linha]** Clindamicina — 600 mg IV ou 450 mg VO. 8/8 h na via venosa; 6/6 h na via oral. 3 a 4 semanas, conforme o esquema. 30 minutos na via intravenosa. · _(alergia grave a beta-lactâmico, infecção por gram-positivo sensível e complemento oral após fase venosa (alternativa) complemento oral de gram-positivo sensível)_
+
+**Antibiótico oxazolidinona** _(sem preset)_
+- **[1ª linha]** Linezolida — 600 mg. Via VO. 12/12 h. 3 a 4 semanas; na prótese, conforme protocolo cirúrgico. 30 a 120 minutos na via intravenosa. · _(MRSA resistente ou intolerância à vancomicina, com necessidade de via oral e boa penetração articular e óssea (alternativa))_
+
+**Antibiótico rifamicina** _(sem preset)_
+- **[1ª linha]** Rifampicina — 600 mg. Via VO. 1x/dia, 1 hora antes da refeição. 6 semanas na prótese com retenção do implante; até 12 semanas conforme cirurgia. 30 a 60 minutos na via intravenosa. · _(infecção periprotética estafilocócica com implante mantido ou troca em dois tempos, sempre em combinação com outro antimicrobiano ativo (condicional) prótese articular com implante mantido, sempre em combinação)_
 
 **Antibiótico fluoroquinolona** _(sem preset)_
 - **[1ª linha]** Ciprofloxacino — 750 mg. Via VO. 12/12 h. 2 semanas de complemento, dentro das 3 a 4 semanas totais. · _(complemento oral em artrite séptica por gram-negativo sensível, após fase venosa e com antibiograma (condicional) complemento oral de gram-negativo sensível por antibiograma)_
+
+**Analgésico** _(sem preset)_
+- **[1ª linha]** Paracetamol — 750 mg a 1 g. Via VO. 6/6 h. 5 a 7 dias, com reavaliação diária. 15 minutos na via intravenosa. · _(analgesia adjuvante e controle de dor e febre durante o tratamento antibiótico e a drenagem (condicional) analgesia adjuvante, máximo 3 g/dia)_
 
 ### Hospitalar (EV)
 - **Antibiótico cefalosporina:** Ceftriaxona (1ª linha) (artrite séptica empírica após artrocentese e hemoculturas, cobrindo Staphylococcus aureus, Streptococcus e Neisseria gonorrhoeae (1a linha))
 - **Antibiótico glicopeptideo:** Vancomicina — 15 a 20 mg/kg. Via IV. 8/8 h a 12/12 h, guiado por função renal e nível sérico. 3 a 4 semanas, conforme cultura; na prótese, 6 semanas ou mais. 60 minutos por grama (2 g em 120 minutos). (cobertura empírica de MRSA na artrite séptica com prótese, drogas injetáveis, hospitalização recente, diálise ou risco de resistência (1a linha))
 - **Antibiótico lincosamida:** Clindamicina (1ª linha) (alergia grave a beta-lactâmico, infecção por gram-positivo sensível e complemento oral após fase venosa (alternativa) complemento oral de gram-positivo sensível)
-- **Antibiótico oxazolidinona:** Linezolida — 600 mg. Via IV ou VO. 12/12 h. 3 a 4 semanas; na prótese, conforme protocolo cirúrgico. 30 a 120 minutos na via intravenosa. (MRSA resistente ou intolerância à vancomicina, com necessidade de via oral e boa penetração articular e óssea (alternativa))
+- **Antibiótico oxazolidinona:** Linezolida — 600 mg. Via IV. 12/12 h. 3 a 4 semanas; na prótese, conforme protocolo cirúrgico. 30 a 120 minutos na via intravenosa. (MRSA resistente ou intolerância à vancomicina, com necessidade de via oral e boa penetração articular e óssea (alternativa))
 - **Antibiótico monobactamico:** Aztreonam — 2 g. Via IV. 8/8 h. 3 a 4 semanas, conforme cultura. 30 minutos. (alergia grave a beta-lactâmico com necessidade de cobertura de gram-negativos, em associação à vancomicina (alternativa))
 - **Antibiótico penicilinico:** Oxacilina (1ª linha) (MSSA confirmado em cultura, com descalonamento e retirada da vancomicina (condicional))
-- **Antibiótico rifamicina:** Rifampicina — 600 mg. Via VO ou IV. 1x/dia, 1 hora antes da refeição. 6 semanas na prótese com retenção do implante; até 12 semanas conforme cirurgia. 30 a 60 minutos na via intravenosa. (infecção periprotética estafilocócica com implante mantido ou troca em dois tempos, sempre em combinação com outro antimicrobiano ativo (condicional) prótese articular com implante mantido, sempre em combinação)
-- **Analgésico:** Paracetamol (1ª linha) (analgesia adjuvante e controle de dor e febre durante o tratamento antibiótico e a drenagem (condicional) analgesia adjuvante, máximo 3 g/dia)
+- **Antibiótico rifamicina:** Rifampicina — 600 mg. Via IV. 1x/dia, 1 hora antes da refeição. 6 semanas na prótese com retenção do implante; até 12 semanas conforme cirurgia. 30 a 60 minutos na via intravenosa. (infecção periprotética estafilocócica com implante mantido ou troca em dois tempos, sempre em combinação com outro antimicrobiano ativo (condicional) prótese articular com implante mantido, sempre em combinação)
+- **Analgésico:** Paracetamol — 750 mg a 1 g. Via IV. 6/6 h. 5 a 7 dias, com reavaliação diária. 15 minutos na via intravenosa. (analgesia adjuvante e controle de dor e febre durante o tratamento antibiótico e a drenagem (condicional) analgesia adjuvante, máximo 3 g/dia)
 - **Antibiótico lipopeptideo:** Daptomicina — 8 a 10 mg/kg. Via IV. 1x/dia. 3 a 4 semanas; bacteremia prolongada conforme resposta. 2 a 30 minutos, conforme a concentração utilizada. (bacteremia e infecção articular por MRSA com falha, intolerância ou CIM alta à vancomicina (resgate))
 
 ---
@@ -6813,7 +7709,15 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — tomar o remédio no início da dor, não quando a dor já está em 10 · _(cuidados e plano de ação)_
+- Orientação ao paciente — preencher o diário de cefaleia todos os dias e levar na consulta · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter horário fixo de sono e não pular refeições · _(cuidados e plano de ação)_
+- Orientação ao paciente — beber água ao longo do dia e fazer exercício aeróbico regular · _(cuidados e plano de ação)_
+- Orientação ao paciente — levar o plano de crise escrito e o limite de dias de analgésico · _(cuidados e plano de ação)_
 - Não fazer — opioide, codeína e analgésico composto para crise de cefaleia · _(evitar erro de manejo)_
+- Não fazer — tomar analgésico em 10 dias ou mais por mês · _(evitar erro de manejo)_
+- Não fazer — triptano se tem doença coronariana, pressão alta não controlada ou aura hemiplégica · _(evitar erro de manejo)_
+- Não fazer — suspender profilaxia de uma vez por conta própria · _(evitar erro de manejo)_
+- Não fazer — AINE após 30 semanas de gestação · _(evitar erro de manejo)_
 
 **AINE**
 - **[1ª linha]** Diclofenaco — 50 mg VO ou 75 mg IM. 8/8 h. Até 3 dias na crise. · _(crise de migrânea leve a moderada e cefaleia tensional (1a linha))_
@@ -6824,9 +7728,13 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Sumatriptano — 6 mg SC ou 20 mg intranasal. Dose única; repetir em 2 h se a dor retornar (mínimo de 1 h entre doses na via subcutânea). 1 dia de crise. · _(crise de migrânea moderada a grave e crise de cefaleia em salvas (1a linha) crise moderada a grave sem contraindicação cardiovascular)_
 - Rizatriptano — 10 mg. Via VO. Dose única; repetir em 2 h se necessário. 1 dia de crise. · _(crise de migrânea moderada a grave em paciente que tolera via oral e não tem contraindicação a triptano (alternativa))_
 
+**Antiemético**
+- **[1ª linha]** Metoclopramida — 10 mg. Via VO. 8/8 h. Até 3 dias, no máximo 5 dias. 2 a 3 minutos na via intravenosa (infusão mais lenta reduz acatisia). · _(náusea e vômito da crise, com efeito analgésico adjuvante e melhora da absorção do analgésico (1a linha) náusea na crise)_
+- Ondansetrona — 4 mg. Via VO. 8/8 h. Até 3 dias. 15 minutos na via intravenosa. · _(náusea e vômito da crise quando há parkinsonismo, distonia prévia ou contraindicação à metoclopramida (alternativa))_
+
 **Bloqueador de canal de cálcio**
 - **[1ª linha]** Verapamil — 80 mg a cada 8 h, com aumentos de 80 mg a cada 1 a 2 semanas até o controle. Via VO. 8/8 h. Durante o período de agrupamento e por 2 a 4 semanas após o último episódio. · _(profilaxia de cefaleia em salvas durante o período de agrupamento (1a linha) profilaxia de cefaleia em salvas)_
-- Dicloridrato de flunarizina — 5 mg à noite, podendo subir para 10 mg. Via VO. 1x/dia, à noite. Até 6 meses, com reavaliação obrigatória antes de prolongar. · _(profilaxia de migrânea quando betabloqueador, tricíclico e topiramato falharam ou são contraindicados (alternativa))_
+- Flunarizina — 5 mg à noite, podendo subir para 10 mg. Via VO. 1x/dia, à noite. Até 6 meses, com reavaliação obrigatória antes de prolongar. · _(profilaxia de migrânea quando betabloqueador, tricíclico e topiramato falharam ou são contraindicados (alternativa))_
 
 **Betabloqueador**
 - **[1ª linha]** Propranolol — 40 mg 12/12 h, com titulação até 80 a 160 mg/dia. Via VO. 12/12 h. 3 a 6 meses, com reavaliação a cada 8 a 12 semanas. · _(profilaxia de migrânea episódica ou crônica (1a linha) profilaxia de migrânea sem asma nem bradicardia)_
@@ -6837,9 +7745,12 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 **Antiepileptico**
 - **[1ª linha]** Topiramato — 25 mg à noite, com aumento de 25 mg por semana até 50 a 100 mg/dia. Via VO. 1x/dia ou 12/12 h. 3 a 6 meses, com reavaliação em 8 a 12 semanas. · _(profilaxia de migrânea, sobretudo com obesidade ou quando o betabloqueador é contraindicado (1a linha) profilaxia com obesidade ou contraindicação a betabloqueador)_
 
+**Analgésico** _(sem preset)_
+- **[1ª linha]** Paracetamol — 1 g. Via VO. 6/6 h. Até 3 dias na crise. · _(crise leve, gestante, cardiopata, renal crônico e paciente com contraindicação a AINE (alternativa))_
+
 ### Hospitalar (EV)
 - **Antiemético:** Cloridrato de metoclopramida (1ª linha) (náusea e vômito da crise, com efeito analgésico adjuvante e melhora da absorção do analgésico (1a linha) náusea na crise) · Cloridrato de ondansetrona (náusea e vômito da crise quando há parkinsonismo, distonia prévia ou contraindicação à metoclopramida (alternativa))
-- **Analgésico:** Paracetamol (1ª linha) (crise leve, gestante, cardiopata, renal crônico e paciente com contraindicação a AINE (alternativa))
+- **Analgésico:** Paracetamol — 1 g. Via IV. 6/6 h. Até 3 dias na crise. (crise leve, gestante, cardiopata, renal crônico e paciente com contraindicação a AINE (alternativa))
 - **Corticoide:** Fosfato dissódico de dexametasona (1ª linha) (crise refratária em pronto-socorro e prevenção de recorrência em 24 a 48 horas (resgate))
 
 ---
@@ -6861,7 +7772,15 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — voltar imediatamente se a dor piorar, surgir fraqueza, febre ou vômitos · _(cuidados e plano de ação)_
+- Orientação ao paciente — informar todos os medicamentos, sobretudo anticoagulantes · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer à reavaliação e à consulta de resultados · _(cuidados e plano de ação)_
+- Orientação ao paciente — guardar o registro de exames e do horário de início dos sintomas · _(cuidados e plano de ação)_
+- Orientação ao paciente — notificar contactantes no caso de meningite · _(cuidados e plano de ação)_
 - Não fazer — sair do serviço sem diagnóstico definido · _(evitar erro de manejo)_
+- Não fazer — tomar analgésico repetido ou opioide por conta própria · _(evitar erro de manejo)_
+- Não fazer — dirigir após punção lombar ou sedação · _(evitar erro de manejo)_
+- Não fazer — interromper anticoagulação prescrita sem orientação · _(evitar erro de manejo)_
+- Não fazer — esperar em casa o resultado de exame pendente quando há bandeira vermelha · _(evitar erro de manejo)_
 
 **Bloqueador de canal de cálcio**
 - **[1ª linha]** Nimodipino — 60 mg. Via VO ou por sonda nasoenteral. 4/4 h. 21 dias. · _(hemorragia subaracnóidea por aneurisma, para prevenção de déficit isquêmico tardio (1a linha) hemorragia subaracnóidea após alta da unidade)_
@@ -6871,6 +7790,12 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Corticoide**
 - **[1ª linha]** Prednisona — 1 mg/kg. Via VO. 1x/dia pela manhã. Mínimo 4 semanas antes de reduzir, com desmame lento e acompanhamento. · _(suspeita de arterite de células gigantes com cefaleia nova após 50 anos (1a linha) suspeita de arterite de células gigantes em investigação)_
+
+**Inibidor da anidrase carbonica** _(sem preset)_
+- **[1ª linha]** Acetazolamida — 250 mg. Via VO. 8/8 h. Até definição com oftalmologia ou neurocirurgia. 15 a 30 minutos. · _(hipertensão intracraniana idiopática e glaucoma agudo de ângulo fechado (condicional) hipertensão intracraniana idiopática)_
+
+**Analgésico** _(sem preset)_
+- **[1ª linha]** Paracetamol — 1 g. Via VO. Dose única; repetir somente após reavaliação e com diagnóstico definido. 1 dose na fase de investigação. · _(analgesia de dose única durante a investigação, com reavaliação seriada (condicional))_
 
 **Colinergico** _(sem preset)_
 - **[1ª linha]** Pilocarpina — 1 gota de colírio a 2%. Via oftálmica (colírio). A cada 15 minutos por 1 hora, depois 6/6 h. Até a iridotomia ou a resolução da crise. · _(glaucoma agudo de ângulo fechado, para promover miose e abrir o ângulo iridocorneano (condicional))_
@@ -6884,8 +7809,8 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **Corticoide:** Fosfato dissódico de dexametasona (1ª linha) (meningite bacteriana do adulto, antes ou junto com a primeira dose do antibiótico (1a linha))
 - **Penicilina:** Ampicilina (1ª linha) (cobertura de Listeria monocytogenes em maior de 50 anos, etilista, gestante, transplantado ou imunossuprimido com meningite (condicional))
 - **Antiviral:** Aciclovir — 10 mg/kg. Via IV. 8/8 h. 14 a 21 dias. 60 minutos (infusão lenta e com hidratação reduz cristalúria). (suspeita ou confirmação de encefalite por herpes simples (condicional))
-- **Inibidor da anidrase carbonica:** Acetazolamida — 250 mg. Via VO ou IV. 8/8 h. Até definição com oftalmologia ou neurocirurgia. 15 a 30 minutos. (hipertensão intracraniana idiopática e glaucoma agudo de ângulo fechado (condicional) hipertensão intracraniana idiopática)
-- **Analgésico:** Paracetamol (1ª linha) (analgesia de dose única durante a investigação, com reavaliação seriada (condicional))
+- **Inibidor da anidrase carbonica:** Acetazolamida — 250 mg. Via IV. 8/8 h. Até definição com oftalmologia ou neurocirurgia. 15 a 30 minutos. (hipertensão intracraniana idiopática e glaucoma agudo de ângulo fechado (condicional) hipertensão intracraniana idiopática)
+- **Analgésico:** Paracetamol — 1 g. Via IV. Dose única; repetir somente após reavaliação e com diagnóstico definido. 1 dose na fase de investigação. (analgesia de dose única durante a investigação, com reavaliação seriada (condicional))
 - **Antiemético:** Cloridrato de metoclopramida (1ª linha) (vômito e náusea que impedem o exame ou a via oral (condicional))
 - **Osmótico:** Manitol — 0,25 a 1 g/kg. Via IV. Dose única; repetir a cada 4 a 6 horas conforme osmolaridade e resposta. Até controle da hipertensão intracraniana ou descompressão cirúrgica. 15 a 20 minutos em acesso calibroso. (hipertensão intracraniana com rebaixamento ou herniação iminente (resgate))
 
@@ -6908,7 +7833,22 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — Executar a manobra de reposicionamento quando o teste posicional for positivo · _(cuidados e plano de ação)_
+- Orientação ao paciente — Manter hidratação e alimentação regular, sem jejum prolongado · _(cuidados e plano de ação)_
+- Orientação ao paciente — Fazer reabilitação vestibular de forma gradual e diária · _(cuidados e plano de ação)_
+- Orientação ao paciente — Ambiente seguro em casa, com luz noturna e apoio no banheiro · _(cuidados e plano de ação)_
+- Orientação ao paciente — Retornar em 1 semana para reavaliação e repetir a manobra se necessário · _(cuidados e plano de ação)_
 - Não fazer — Dirigir durante a crise e até a compensação · _(evitar erro de manejo)_
+- Não fazer — Usar antivertiginoso por mais de 5 dias seguidos · _(evitar erro de manejo)_
+- Não fazer — Repouso prolongado no leito · _(evitar erro de manejo)_
+- Não fazer — Álcool e excesso de cafeína no Ménière · _(evitar erro de manejo)_
+- Não fazer — Automedicação com "remédio para labirintite" de uso crônico · _(evitar erro de manejo)_
+
+**Anti-histamínico H1**
+- **[1ª linha]** Dimenidrinato — 50 mg. Via VO. 6/6 h enquanto houver crise. Até 72 horas. 2-3 minutos na via IV; não se aplica por via oral. · _(crise de vertigem periférica com náusea, no atendimento agudo (1a linha) crise de vertigem com náusea)_
+- Cloridrato de meclizina — 25 mg. Via VO. 6/6 h. Até 5 dias. · _(vertigem periférica ambulatorial, quando o dimenidrinato não está disponível (alternativa))_
+
+**Antiemético antidopaminergico**
+- **[1ª linha]** Metoclopramida — 10 mg. Via VO. 8/8 h. Até 72 horas. 2-3 minutos na via IV; não se aplica por via oral. · _(náusea e vômito da crise vestibular, quando não há parkinsonismo (1a linha))_
 
 **Analogo da histamina**
 - **[1ª linha]** Betahistina — 24 mg. Via VO. 12/12 h, podendo chegar a 48 mg 8/8 h. 3 a 6 meses, com reavaliação clínica e audiométrica. · _(doença de Ménière, na fase intercrítica e na prevenção de novos episódios (1a linha) doença de Ménière)_
@@ -6916,20 +7856,20 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 **Corticoide**
 - **[1ª linha]** Prednisona — 1 mg/kg/dia. Via VO. 1x/dia pela manhã. 5 a 7 dias, com retirada gradual em 5 dias. · _(neurite vestibular iniciada há menos de 72 horas (1a linha) neurite vestibular há menos de 72 h)_
 
-**Anti-histamínico H1** _(sem preset)_
-- **[1ª linha]** Cloridrato de meclizina — 25 mg. Via VO. 6/6 h. Até 5 dias. · _(vertigem periférica ambulatorial, quando o dimenidrinato não está disponível (alternativa))_
+**Antiemético antagonista 5ht3** _(sem preset)_
+- **[1ª linha]** Ondansetrona — 4 mg. Via VO. 8/8 h. Até 72 horas. 2-5 minutos em bolus; 15 minutos se diluída. · _(náusea e vômito quando a metoclopramida está contraindicada ou falhou (alternativa))_
 
 **Antidepressivo tricíclico** _(sem preset)_
 - **[1ª linha]** Amitriptilina — 10 a 25 mg. Via VO. 1x/dia à noite. 3 a 6 meses. · _(profilaxia de migrânea vestibular com vertigem recorrente (condicional) migrânea vestibular)_
 
 **Bloqueador de canal de cálcio** _(sem preset)_
-- **[1ª linha]** Dicloridrato de flunarizina — 10 mg. Via VO. 1x/dia à noite. 3 a 6 meses. · _(profilaxia de migrânea vestibular e de vertigem recorrente refratária (condicional))_
+- **[1ª linha]** Flunarizina — 10 mg. Via VO. 1x/dia à noite. 3 a 6 meses. · _(profilaxia de migrânea vestibular e de vertigem recorrente refratária (condicional))_
 
 **ISRS** _(sem preset)_
 - **[1ª linha]** Sertralina — 25 a 50 mg. Via VO. 1x/dia. 6 a 12 meses. · _(tontura postural-perceptual persistente (PPPD) e vertigem funcional (condicional))_
 
 ### Hospitalar (EV)
-- **Anti-histamínico H1:** Dimenidrinato + piridoxina (1ª linha) (crise de vertigem periférica com náusea, no atendimento agudo (1a linha) crise de vertigem com náusea)
+- **Anti-histamínico H1:** Dimenidrinato — 50 mg. Via IV. 6/6 h enquanto houver crise. Até 72 horas. 2-3 minutos na via IV; não se aplica por via oral. (crise de vertigem periférica com náusea, no atendimento agudo (1a linha) crise de vertigem com náusea)
 - **Antiemético antidopaminergico:** Cloridrato de metoclopramida (1ª linha) (náusea e vômito da crise vestibular, quando não há parkinsonismo (1a linha))
 - **Antiemético antagonista 5ht3:** Cloridrato de ondansetrona (1ª linha) (náusea e vômito quando a metoclopramida está contraindicada ou falhou (alternativa))
 - **Corticoide:** Succinato de metilprednisolona (1ª linha) (neurite vestibular com vômitos incoercíveis ou via oral indisponível (alternativa))
@@ -6953,10 +7893,19 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — Beber 2 a 3 L de água por dia e aumentar o sal conforme orientação · _(cuidados e plano de ação)_
+- Orientação ao paciente — Usar meia de compressão ao levantar e durante o dia · _(cuidados e plano de ação)_
+- Orientação ao paciente — Treinar as manobras de contrapressão ao primeiro pródromo · _(cuidados e plano de ação)_
+- Orientação ao paciente — Levantar em etapas e deixar luz noturna no caminho do banheiro · _(cuidados e plano de ação)_
+- Orientação ao paciente — Anotar data, hora, pródromo e duração de cada episódio · _(cuidados e plano de ação)_
+- Orientação ao paciente — Retornar em 72 horas ou antes se houver novo episódio · _(cuidados e plano de ação)_
 - Não fazer — Dirigir até a investigação concluída · _(evitar erro de manejo)_
+- Não fazer — Ambientes quentes, banho quente e álcool · _(evitar erro de manejo)_
+- Não fazer — Jejum prolongado e esforço intenso sem hidratação · _(evitar erro de manejo)_
+- Não fazer — Levantar rápido da cama ou da cadeira · _(evitar erro de manejo)_
+- Não fazer — Automodificar ou suspender anti-hipertensivo por conta própria · _(evitar erro de manejo)_
 
 **Eletrólito**
-- **[1ª linha]** Cloreto de sódio (comprimido) — 6 a 10 g/dia de cloreto de sódio (cerca de 2,4 a 4 g de sódio). Via VO. Distribuído nas refeições ou em cápsulas ao longo do dia. Contínuo, com reavaliação em 4 semanas. · _(síncope ortostática e vasovagal recorrente, como parte do tratamento não farmacológico (1a linha) síncope ortostática sem hipertensão ou edema)_
+- **[1ª linha]** Cloreto de sódio (suplemento oral) — 6 a 10 g/dia de cloreto de sódio (cerca de 2,4 a 4 g de sódio). Via VO. Distribuído nas refeições ou em cápsulas ao longo do dia. Contínuo, com reavaliação em 4 semanas. · _(síncope ortostática e vasovagal recorrente, como parte do tratamento não farmacológico (1a linha) síncope ortostática sem hipertensão ou edema)_
 
 **Mineralocorticoide** _(sem preset)_
 - **[1ª linha]** Fludrocortisona — 0,1 mg. Via VO. 1x/dia pela manhã. 4 a 8 semanas, com reavaliação antes de manter. · _(síncope ortostática e vasovagal recorrente refratárias a água, sal e meia de compressão (condicional) síncope vasovagal ou ortostática refratária)_
@@ -6994,7 +7943,17 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — tomar o anticonvulsivante no horário, sem interromper por conta própria · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter registro escrito de cada crise, com data, duração e o que estava fazendo · _(cuidados e plano de ação)_
+- Orientação ao paciente — dormir de forma regular e evitar privação de sono · _(cuidados e plano de ação)_
+- Orientação ao paciente — avisar familiares e colegas sobre o diagnóstico e o que fazer em uma crise · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer à reavaliação neurológica com exames e diário de crises · _(cuidados e plano de ação)_
+- Orientação ao paciente — informar todo médico sobre a epilepsia antes de qualquer prescrição · _(cuidados e plano de ação)_
 - Não fazer — dirigir até liberação formal por neurologista · _(evitar erro de manejo)_
+- Não fazer — beber álcool, sobretudo em excesso e em abstinência brusca · _(evitar erro de manejo)_
+- Não fazer — nadar, tomar banho de imersão ou trabalhar em altura desacompanhado · _(evitar erro de manejo)_
+- Não fazer — acender fogão, operar máquinas ou trabalhar com eletricidade sem supervisão · _(evitar erro de manejo)_
+- Não fazer — interromper o fármaco por conta própria ao se sentir bem · _(evitar erro de manejo)_
+- Não fazer — usar drogas estimulantes e fármacos que baixam o limiar convulsivo sem orientação · _(evitar erro de manejo)_
 
 **Benzodiazepínico** _(sem preset)_
 - **[1ª linha]** Midazolam — 10 mg. Via IM. Dose única; repetir 5 mg após 10 minutos se a crise persistir. Dose única na crise; infusão contínua por 24 a 48 horas no estado de mal refratário. · _(crise em atividade sem acesso venoso, e infusão contínua no estado de mal refratário (alternativa))_
@@ -7029,10 +7988,21 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — comparecer à consulta com neurologia em até 14 dias, levando exames e o diário de crises · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter acompanhante nas primeiras 72 horas e avisar quem convive com você sobre o que fazer em uma crise · _(cuidados e plano de ação)_
+- Orientação ao paciente — dormir oito horas por noite, com horário regular · _(cuidados e plano de ação)_
+- Orientação ao paciente — tomar a medicação no horário, sem interromper por conta própria, quando houver prescrição · _(cuidados e plano de ação)_
+- Orientação ao paciente — registrar cada nova crise com data, duração e o que estava fazendo · _(cuidados e plano de ação)_
+- Orientação ao paciente — informar todo médico e dentista sobre o episódio antes de qualquer prescrição · _(cuidados e plano de ação)_
 - Não fazer — dirigir até liberação formal por neurologista · _(evitar erro de manejo)_
+- Não fazer — beber álcool, sobretudo em excesso e em abstinência brusca · _(evitar erro de manejo)_
+- Não fazer — nadar, tomar banho de imersão ou trabalhar em altura desacompanhado · _(evitar erro de manejo)_
+- Não fazer — acender fogão, operar máquinas ou trabalhar com eletricidade sozinho · _(evitar erro de manejo)_
+- Não fazer — privar-se de sono, virar noite ou trabalhar em turno noturno nas primeiras semanas · _(evitar erro de manejo)_
+- Não fazer — usar cocaína, anfetamina ou estimulantes e tomar fármacos que baixam o limiar convulsivo sem orientação · _(evitar erro de manejo)_
 
-**Anticonvulsivante** _(sem preset)_
-- **[1ª linha]** Ácido valproico / valproato de sódio — 15 a 20 mg/kg/dia. Via VO. 500 mg a cada 12 horas ou liberação prolongada 1x/dia. Uso contínuo, com reavaliação em 4 semanas. · _(epilepsia generalizada com primeiro episódio e eletroencefalograma generalizado, em paciente sem contraindicação (alternativa))_
+**Anticonvulsivante**
+- **[1ª linha]** Levetiracetam — 1.000 mg/dia (ataque de 60 mg/kg se crise em atividade). Via VO. 500 mg a cada 12 horas, com titulação até 1.500 mg/dia se necessário. Uso contínuo, com reavaliação em 4 semanas e depois anual. · _(início de tratamento crônico após primeiro episódio com critério de epilepsia, e segunda linha se houver crise em atividade (1a linha) epilepsia definida após primeiro episódio com alto risco de recidiva)_
+- Ácido valproico — 15 a 20 mg/kg/dia. Via VO. 500 mg a cada 12 horas ou liberação prolongada 1x/dia. Uso contínuo, com reavaliação em 4 semanas. · _(epilepsia generalizada com primeiro episódio e eletroencefalograma generalizado, em paciente sem contraindicação (alternativa))_
 - Lamotrigina — 25 mg/dia. Via VO. 1x/dia por 2 semanas, depois 50 mg/dia por 2 semanas, com titulação lenta. Uso contínuo; titulação mínima de 4 a 6 semanas até a dose de manutenção. · _(epilepsia focal ou generalizada em mulher em idade fértil, e alternativa quando há efeito comportamental com levetiracetam (alternativa) mulher em idade fértil com epilepsia focal ou generalizada)_
 
 **Benzodiazepínico** _(sem preset)_
@@ -7042,7 +8012,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Carbamazepina — 200 mg/dia. Via VO. 100 mg a cada 12 horas na primeira semana, depois 200 mg a cada 12 horas. Uso contínuo, com titulação a cada 1 a 2 semanas. · _(epilepsia focal com primeiro episódio e eletroencefalograma focal, sem lesão hepática (alternativa) epilepsia focal confirmada por eletroencefalograma)_
 
 ### Hospitalar (EV)
-- **Anticonvulsivante:** Levetiracetam — 1.000 mg/dia (ataque de 60 mg/kg se crise em atividade). Via VO ou IV. 500 mg a cada 12 horas, com titulação até 1.500 mg/dia se necessário. Uso contínuo, com reavaliação em 4 semanas e depois anual. (início de tratamento crônico após primeiro episódio com critério de epilepsia, e segunda linha se houver crise em atividade (1a linha) epilepsia definida após primeiro episódio com alto risco de recidiva)
+- **Anticonvulsivante:** Levetiracetam — 1.000 mg/dia (ataque de 60 mg/kg se crise em atividade). Via IV. 500 mg a cada 12 horas, com titulação até 1.500 mg/dia se necessário. Uso contínuo, com reavaliação em 4 semanas e depois anual. (início de tratamento crônico após primeiro episódio com critério de epilepsia, e segunda linha se houver crise em atividade (1a linha) epilepsia definida após primeiro episódio com alto risco de recidiva)
 - **Hidantoina:** Fenitoína (1ª linha) (monoterapia de crise focal quando o levetiracetam não está disponível ou não é tolerado, e segunda linha se houver crise em atividade (alternativa))
 - **Glicose:** Glicose 50% (1ª linha) (hipoglicemia documentada ou suspeita como causa do primeiro episódio (condicional))
 - **Vitamina:** Cloridrato de tiamina (1ª linha) (etilismo, desnutrição, vômitos prolongados e pós-cirurgia bariátrica, antes da glicose (condicional))
@@ -7063,23 +8033,38 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 • piora neurológica súbita após a infusão do trombolítico -> suspender infusão, tomografia imediata, hemograma e coagulação  
 • edema de língua, lábios ou disfonia durante a trombólise -> suspender infusão, avaliar via aérea e tratar com anti-histamínico e corticoide  
 • hipoglicemia ou hiperglicemia grave no momento da avaliação -> corrigir glicemia e reavaliar o déficit antes de concluir o diagnóstico
-**Não usar:** hemorragia intracraniana na tomografia · AVC isquêmico ou trauma craniano nos últimos 3 meses · hemorragia intracraniana prévia em qualquer tempo · neoplasia, malformação vascular ou aneurisma cerebral · cirurgia de grande porte ou trauma maior nas últimas 3 semanas · punção arterial em vaso não compressível nas últimas 7 dias · sangramento gastrointestinal ou geniturinário ativo · plaquetas abaixo de 100.000/mm³ ou INR acima de 1,7 · AAS/antiagregante/anticoagulante antes da TC excluir hemorragia · Trombólise fora da janela de 4,5 h ou quando não se sabe a hora do início (última vez visto bem) · Reduzir PA agressivamente no isquêmico sem trombólise — permitir até 220/120 (derrubar 15–25% apenas se trombólise: alvo < 185/110) · O2 de rotina sem hipoxemia (SpO2 ≥ 94% não precisa)
+**Não usar:** hemorragia intracraniana na tomografia · AVC isquêmico ou trauma craniano nos últimos 3 meses · hemorragia intracraniana prévia em qualquer tempo · neoplasia, malformação vascular ou aneurisma cerebral · cirurgia de grande porte ou trauma maior nas últimas 3 semanas · punção arterial em vaso não compressível nas últimas 7 dias · sangramento gastrointestinal ou geniturinário ativo · plaquetas abaixo de 100.000/mm³ ou INR acima de 1,7
 
 ### Ambulatorial (alta)
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — tomar AAS ou o antiagregante prescrito todos os dias, sem interrupção · _(cuidados e plano de ação)_
+- Orientação ao paciente — controlar a pressão em casa e levar as medidas anotadas na reavaliação · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter estatina, controle de glicemia e cessação do tabagismo · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer à reabilitação motora e fonoaudiológica nas datas agendadas · _(cuidados e plano de ação)_
+- Orientação ao paciente — reconhecer os sinais de novo AVC e chamar o serviço de emergência imediatamente · _(cuidados e plano de ação)_
+- Orientação ao paciente — informar-se sobre a causa do AVC e o tratamento específico, inclusive anticoagulação se houver fibrilação atrial · _(cuidados e plano de ação)_
 - Não fazer — suspender antiagregante por conta própria ou por orientação de terceiros · _(evitar erro de manejo)_
+- Não fazer — usar AINE ou automedicação com anti-inflamatório · _(evitar erro de manejo)_
+- Não fazer — fumar e consumir álcool em excesso · _(evitar erro de manejo)_
+- Não fazer — deitar-se e esperar o sintoma passar diante de um novo déficit · _(evitar erro de manejo)_
+- Não fazer — dirigir antes da liberação médica e da avaliação de reabilitação · _(evitar erro de manejo)_
 
 **Antiagregante plaquetário**
 - **[1ª linha]** Ácido acetilsalicílico — 300 mg no primeiro dia; 100 mg/dia na manutenção. Via VO ou enteral por sonda. 1x/dia. Indefinida. · _(AVC isquêmico sem trombólise, iniciado em 24-48 h; após trombólise, somente depois de 24 h e da tomografia de controle (1a linha) AVC isquêmico não cardioembólico)_
 - Clopidogrel — 300 mg no ataque; 75 mg/dia na manutenção. Via VO ou enteral por sonda. 1x/dia. 21 dias em associação ao AAS; monoterapia indefinida se intolerância ao AAS. · _(AVC menor ou AIT de alto risco em duplo antiagregante por 21 dias, ou intolerância ao AAS (condicional) AVC menor ou AIT de alto risco)_
 
 **Estatina**
-- **[1ª linha]** Atorvastatina cálcica — 40-80 mg. Via VO ou enteral. 1x/dia, à noite. Indefinida. · _(AVC isquêmico ou AIT, iniciada na internação independentemente do LDL basal (1a linha) AVC isquêmico ou AIT)_
+- **[1ª linha]** Atorvastatina — 40-80 mg. Via VO ou enteral. 1x/dia, à noite. Indefinida. · _(AVC isquêmico ou AIT, iniciada na internação independentemente do LDL basal (1a linha) AVC isquêmico ou AIT)_
 
 **Anticoagulante heparina baixo peso** _(sem preset)_
 - **[1ª linha]** Enoxaparina — 40 mg 1x/dia na profilaxia; 1 mg/kg 12/12 h no tratamento de trombose documentada. Via SC. 1x/dia na profilaxia; 12/12 h no tratamento. Até a deambulação ou a alta. · _(profilaxia de tromboembolismo venoso em paciente imobilizado, iniciada após 24 h da trombólise e após excluir hemorragia (condicional) profilaxia após 24 h da trombólise)_
+
+**Antitérmico** _(sem preset)_
+- **[1ª linha]** Paracetamol — 500-750 mg. Via VO. 6/6 h se necessário. Até a resolução do foco febril. 15 minutos (via IV). · _(febre acima de 37,5 °C na fase aguda do AVC (condicional))_
+
+**Anticonvulsivante** _(sem preset)_
+- **[1ª linha]** Levetiracetam — Ataque de 1.000-2.000 mg; manutenção de 500-1.000 mg 12/12 h. Via VO. 12/12 h. Avaliar em 7-14 dias; manter apenas se houver epilepsia estabelecida. 15 minutos. · _(crise convulsiva no contexto do AVC agudo, sem indicação de profilaxia de rotina (condicional))_
 
 ### Hospitalar (EV)
 - **Trombolítico:** Alteplase — 0,9 mg/kg; 10% da dose em bolus em 1 minuto e o restante em 60 minutos. Via IV. Dose única, com bolus seguido de infusão contínua de 60 min. 60 minutos de infusão. Bolus em 1 minuto; restante em 60 minutos. (AVC isquêmico com início até 4,5 h, tomografia sem hemorragia e sem contraindicação (1a linha)) · Tenecteplase — 0,25 mg/kg em bolus único. Via IV. Dose única. Bolus único. Bolus único em 5-10 segundos. (AVC isquêmico elegível até 4,5 h, sobretudo com oclusão de grande vaso e transferência para trombectomia (alternativa))
@@ -7087,8 +8072,8 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **Osmotico:** Solução salina hipertônica 20% — 20-40 mL de solução a 20% em bolus. Via IV em acesso central. A cada 6-8 h ou em bolus único na herniação. 48-96 h conforme resposta. 10-20 minutos (20%); 30-60 minutos (3%). (edema cerebral com hipotensão ou hipovolemia, quando o manitol é inadequado (alternativa)) · Manitol 20% — 0,25-1 g/kg. Via IV. A cada 6-8 h conforme resposta. 48-96 h, enquanto se define a cirurgia. 20-30 minutos. (edema cerebral com rebaixamento progressivo, desvio de linha média ou sinais de herniação (condicional))
 - **Anti-hipertensivo bloqueador canal cálcio:** Nicardipina — 5 mg/h em infusão; aumentar 2,5 mg/h a cada 5-15 min até o alvo. Via IV. Infusão contínua. Até 24-48 h conforme controle. Infusão contínua; titular a cada 5-15 min. (controle pressórico titulável no AVC, sobretudo quando o labetalol é contraindicado por asma ou bradicardia (alternativa))
 - **Insulina:** Insulina regular — Infusão de 0,05-0,1 UI/kg/h, com ajuste por protocolo de glicemia. Via IV em infusão contínua. Infusão contínua com glicemia de 1 em 1 h. Até estabilização glicêmica e retomada da via oral. Infusão contínua. (hiperglicemia acima de 180 mg/dL na fase aguda do AVC (condicional))
-- **Antitérmico:** Paracetamol (1ª linha) (febre acima de 37,5 °C na fase aguda do AVC (condicional))
-- **Anticonvulsivante:** Levetiracetam — Ataque de 1.000-2.000 mg; manutenção de 500-1.000 mg 12/12 h. Via IV ou VO. 12/12 h. Avaliar em 7-14 dias; manter apenas se houver epilepsia estabelecida. 15 minutos. (crise convulsiva no contexto do AVC agudo, sem indicação de profilaxia de rotina (condicional))
+- **Antitérmico:** Paracetamol — 500-750 mg. Via IV. 6/6 h se necessário. Até a resolução do foco febril. 15 minutos (via IV). (febre acima de 37,5 °C na fase aguda do AVC (condicional))
+- **Anticonvulsivante:** Levetiracetam — Ataque de 1.000-2.000 mg; manutenção de 500-1.000 mg 12/12 h. Via IV. 12/12 h. Avaliar em 7-14 dias; manter apenas se houver epilepsia estabelecida. 15 minutos. (crise convulsiva no contexto do AVC agudo, sem indicação de profilaxia de rotina (condicional))
 
 ---
 
@@ -7108,7 +8093,13 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — medir glicemia antes de qualquer sedativo · _(cuidados e plano de ação)_
+- Orientação ao paciente — informar a hora exata do início do rebaixamento · _(cuidados e plano de ação)_
+- Orientação ao paciente — trazer a lista de medicamentos e frascos encontrados · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter acompanhante e ambiente calmo na internação · _(cuidados e plano de ação)_
 - Não fazer — sedar ou conter sem diagnóstico · _(evitar erro de manejo)_
+- Não fazer — assumir intoxicação alcoólica sem glicemia · _(evitar erro de manejo)_
+- Não fazer — receber alta sem causa definida · _(evitar erro de manejo)_
+- Não fazer — benzodiazepínico para agitação sem excluir hipóxia · _(evitar erro de manejo)_
 
 ### Hospitalar (EV)
 - **Glicose:** Glicose 50% (1ª linha) (hipoglicemia confirmada ou rebaixamento com glicemia desconhecida (1a linha))
@@ -7140,7 +8131,19 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — manter atividade dentro do tolerado · _(cuidados e plano de ação)_
+- Orientação ao paciente — tomar AINE com alimento · _(cuidados e plano de ação)_
+- Orientação ao paciente — retornar em 7 a 10 dias · _(cuidados e plano de ação)_
+- Orientação ao paciente — levar por escrito os sinais de alarme · _(cuidados e plano de ação)_
+- Orientação ao paciente — iniciar fisioterapia após a fase aguda · _(cuidados e plano de ação)_
 - Não fazer — repouso prolongado no leito · _(evitar erro de manejo)_
+- Não fazer — tração vertebral · _(evitar erro de manejo)_
+- Não fazer — opioide contínuo · _(evitar erro de manejo)_
+- Não fazer — AINE em doença renal · _(evitar erro de manejo)_
+- Não fazer — automedicação e associação de dois AINE · _(evitar erro de manejo)_
+
+**Analgésico**
+- **[1ª linha]** Paracetamol — 750 mg. Via VO. 6/6 h. 5-7 dias, reavaliar. VO: não se aplica; IV: 15 minutos. · _(analgesia de base em qualquer fase da lombociatalgia (1a linha) analgesia de base)_
+- Dipirona — 1 g. Via VO. 6/6 h. 3-5 dias. 2-3 minutos. · _(dor radicular quando AINE e paracetamol são insuficientes ou contraindicados (alternativa))_
 
 **AINE**
 - **[1ª linha]** Ibuprofeno — 600 mg. Via VO. 8/8 h. 5-7 dias. · _(ciática aguda por hérnia de disco sem red flag (1a linha) ciática aguda sem contraindicação)_
@@ -7162,7 +8165,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Ciclobenzaprina — 5 mg (idoso) ou 10 mg. Via VO. À noite. Máximo 7 dias. · _(espasmo muscular com prejuízo do sono em lombociatalgia aguda (condicional))_
 
 ### Hospitalar (EV)
-- **Analgésico:** Paracetamol (1ª linha) (analgesia de base em qualquer fase da lombociatalgia (1a linha) analgesia de base) · Dipirona (dor radicular quando AINE e paracetamol são insuficientes ou contraindicados (alternativa))
+- **Analgésico:** Paracetamol — 750 mg. Via IV. 6/6 h. 5-7 dias, reavaliar. VO: não se aplica; IV: 15 minutos. (analgesia de base em qualquer fase da lombociatalgia (1a linha) analgesia de base) · Dipirona (dor radicular quando AINE e paracetamol são insuficientes ou contraindicados (alternativa))
 - **AINE:** Trometamol cetorolaco (1ª linha) (dor radicular intensa no pronto atendimento, quando a via oral não é possível ou falhou (alternativa))
 - **Corticoide:** Fosfato dissódico de dexametasona (1ª linha) (compressão medular por neoplasia ou suspeita de tumor, como ponte até cirurgia ou radioterapia (condicional))
 
@@ -7184,7 +8187,15 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — manter nimodipino até completar 21 dias · _(cuidados e plano de ação)_
+- Orientação ao paciente — controlar pressão arterial com medida domiciliar · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer à reabilitação fonoaudiológica e motora · _(cuidados e plano de ação)_
+- Orientação ao paciente — parar de fumar e de usar álcool e cocaína · _(cuidados e plano de ação)_
+- Orientação ao paciente — retorno precoce se cefaleia intensa ou déficit novo · _(cuidados e plano de ação)_
 - Não fazer — antitrombóticos sem prescrição · _(evitar erro de manejo)_
+- Não fazer — esforço físico e Valsalva · _(evitar erro de manejo)_
+- Não fazer — álcool e drogas simpatomiméticas · _(evitar erro de manejo)_
+- Não fazer — dirigir até liberação médica · _(evitar erro de manejo)_
+- Não fazer — automediação para dor de cabeça · _(evitar erro de manejo)_
 
 **Bloqueador canal cálcio**
 - **[1ª linha]** Nimodipino — 60 mg. Via VO ou sonda nasogástrica. 4/4 h. 21 dias. VO: não se aplica; IV: infusão contínua em bomba, cerca de 5 a 10 mL/h. · _(hemorragia subaracnóidea aneurismática, prevenção de déficit isquêmico tardio (1a linha) hemorragia subaracnóidea)_
@@ -7217,7 +8228,16 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — tomar o antiagregante todos os dias e saber a data exata de término do duplo antiagregante · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter estatina e anti-hipertensivo, medindo a pressão em casa e levando as anotações · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer à reavaliação em 7 dias e à consulta com cirurgia vascular quando indicada · _(cuidados e plano de ação)_
+- Orientação ao paciente — parar de fumar, reduzir álcool e caminhar pelo menos 150 minutos por semana · _(cuidados e plano de ação)_
+- Orientação ao paciente — reconhecer novo déficit, mesmo que passe rápido, e chamar emergência imediatamente · _(cuidados e plano de ação)_
+- Orientação ao paciente — informar-se sobre a causa do AIT e o tratamento específico, inclusive anticoagulação se houver fibrilação atrial · _(cuidados e plano de ação)_
 - Não fazer — faltar à investigação por sentir-se bem: o AIT não deixou sequela, mas o risco de AVC é imediato · _(evitar erro de manejo)_
+- Não fazer — suspender antiagregante por conta própria ou trocar por AAS achando que é equivalente · _(evitar erro de manejo)_
+- Não fazer — usar AINE ou automedicação com anti-inflamatório · _(evitar erro de manejo)_
+- Não fazer — fumar e consumir álcool em excesso · _(evitar erro de manejo)_
+- Não fazer — dirigir antes da liberação médica e da avaliação de reabilitação quando houve déficit visual · _(evitar erro de manejo)_
 
 **Antiagregante plaquetário**
 - **[1ª linha]** Ácido acetilsalicílico — 300 mg no primeiro dia; 100 mg/dia na manutenção. Via VO ou enteral por sonda. 1x/dia. Indefinida; 21 dias em associação ao clopidogrel no AIT de alto risco. · _(AIT confirmado sem hemorragia na imagem, iniciado nas primeiras 24 horas (1a linha) AIT não cardioembólico)_
@@ -7226,8 +8246,8 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - Dipiridamol — 200 mg. Via VO. 12/12 h. Indefinida enquanto durar a prevenção secundária. · _(AIT quando o clopidogrel não está disponível, em associação ao AAS (alternativa))_
 
 **Estatina**
-- **[1ª linha]** Atorvastatina cálcica — 40 a 80 mg. Via VO ou enteral. 1x/dia, à noite. Indefinida. · _(AIT, iniciada na internação independentemente do LDL basal (1a linha) AIT)_
-- Rosuvastatina cálcica — 20 a 40 mg. Via VO. 1x/dia. Indefinida. · _(AIT quando há intolerância à atorvastatina ou interação medicamentosa relevante por CYP3A4 (alternativa))_
+- **[1ª linha]** Atorvastatina — 40 a 80 mg. Via VO ou enteral. 1x/dia, à noite. Indefinida. · _(AIT, iniciada na internação independentemente do LDL basal (1a linha) AIT)_
+- Rosuvastatina — 20 a 40 mg. Via VO. 1x/dia. Indefinida. · _(AIT quando há intolerância à atorvastatina ou interação medicamentosa relevante por CYP3A4 (alternativa))_
 
 **Anticoagulante doac**
 - **[1ª linha]** Apixabana — 5 mg 12/12 h; 2,5 mg 12/12 h se dois entre idade 80 anos ou mais, peso até 60 kg e creatinina de 1,5 mg/dL ou mais. Via VO. 12/12 h. Indefinida. · _(AIT com fibrilação atrial não valvar, após excluir hemorragia na imagem (1a linha) fibrilação atrial)_
@@ -7243,6 +8263,9 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Inibidor absorcao colesterol** _(sem preset)_
 - **[1ª linha]** Ezetimiba — 10 mg. Via VO. 1x/dia. Indefinida. · _(LDL acima do alvo apesar de estatina de alta potência, ou intolerância à estatina (condicional))_
+
+**IBP** _(sem preset)_
+- **[1ª linha]** Pantoprazol — 40 mg. Via VO. 1x/dia, em jejum. Enquanto durar a dupla antiagregação. 15 minutos na via intravenosa. · _(gastroproteção durante a dupla antiagregação em paciente com risco de sangramento digestivo (condicional) gastroproteção)_
 
 ### Hospitalar (EV)
 - **IBP:** Pantoprazol sódico (1ª linha) (gastroproteção durante a dupla antiagregação em paciente com risco de sangramento digestivo (condicional) gastroproteção)
@@ -7266,7 +8289,16 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — tomar o anticonvulsivante de manutenção todos os dias, no mesmo horário, sem interrupção · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter sono regular, evitar privação de sono e álcool, que baixam o limiar convulsivo · _(cuidados e plano de ação)_
+- Orientação ao paciente — informar-se sobre a causa da crise e o que fazer se ela voltar a passar de 5 minutos · _(cuidados e plano de ação)_
+- Orientação ao paciente — chamar o serviço de emergência imediatamente se uma crise durar mais de 5 minutos ou se repetir sem recuperação · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer às consultas com neurologia e levar o diário de crises · _(cuidados e plano de ação)_
+- Orientação ao paciente — avisar familiares e colegas sobre o que fazer durante uma crise: proteger a cabeça, não colocar nada na boca e cronometrar · _(cuidados e plano de ação)_
 - Não fazer — suspender ou reduzir o anticonvulsivante por conta própria · _(evitar erro de manejo)_
+- Não fazer — dirigir até a liberação médica, sobretudo após estado de mal · _(evitar erro de manejo)_
+- Não fazer — nadar ou tomar banho sozinho enquanto houver crises não controladas · _(evitar erro de manejo)_
+- Não fazer — consumir álcool em excesso e usar drogas estimulantes · _(evitar erro de manejo)_
+- Não fazer — trabalhar em altura, com máquinas ou perto de fogo até o controle adequado · _(evitar erro de manejo)_
 
 ### Hospitalar (EV)
 - **Benzodiazepínico:** Midazolam (1ª linha) (estado de mal em atividade sem acesso venoso, e manutenção do estado de mal refratário em infusão contínua (1a linha)) · Diazepam (1ª linha) (estado de mal em atividade com acesso venoso disponível (1a linha)) · Clonazepam — 1 mg. Via IV. Dose única; repetir 1 mg uma vez após 5 minutos se necessário. Dose única no episódio. 2 a 3 minutos. (estado de mal quando o diazepam não está disponível, e estado de mal não convulsivo (alternativa))
@@ -7277,7 +8309,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **Solução hipertonica:** Cloreto de sódio 3% — 100 mL. Via IV em acesso central, ou periférico calibroso. Dose única; repetir conforme sódio e persistência da crise. Até cessar a crise e elevar o sódio em 4 a 6 mEq/L. 10 a 20 minutos. (convulsão por hiponatremia grave, com sódio abaixo de 125 mEq/L (condicional) hiponatremia sintomática)
 - **Vitamina:** Cloridrato de tiamina (1ª linha) (etilista, desnutrido ou paciente com suspeita de déficit de tiamina, em paralelo à glicose (condicional) etilista ou desnutrido)
 - **Sal de magnésio:** Sulfato de magnésio 50% (1ª linha) (convulsão na eclâmpsia ou na pré-eclâmpsia grave (condicional) eclâmpsia)
-- **Antídoto:** Dimenidrinato + piridoxina (1ª linha) (estado de mal por intoxicação ou uso de isoniazida, e crise por deficiência de piridoxina (condicional))
+- **Antídoto:** Piridoxina — 5 g. Via IV. Dose única; repetir conforme resposta clínica. Dose única na intoxicação aguda. 15 a 30 minutos. (estado de mal por intoxicação ou uso de isoniazida, e crise por deficiência de piridoxina (condicional))
 - **Barbiturico:** Fenobarbital sódico (1ª linha) (estado de mal refratário a benzodiazepínico e a duas segundas linhas, e crise em serviço sem anestésico ou sem leito de terapia intensiva (resgate) sem anestésico ou sem leito de terapia intensiva)
 
 ---
@@ -7299,7 +8331,16 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — cumprir o antibiótico no horário exato, sem falhar doses, durante todo o tempo prescrito · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter a reavaliação auditiva e neurológica agendada após a alta · _(cuidados e plano de ação)_
+- Orientação ao paciente — informar à equipe de vigilância todos os contatos próximos, para que recebam quimioprofilaxia · _(cuidados e plano de ação)_
+- Orientação ao paciente — completar a vacinação para meningococo e pneumococo conforme o calendário · _(cuidados e plano de ação)_
+- Orientação ao paciente — retornar imediatamente se houver febre nova, rigidez de nuca, convulsão ou piora da consciência · _(cuidados e plano de ação)_
+- Orientação ao paciente — relatar zumbido, perda auditiva ou confusão durante o tratamento · _(cuidados e plano de ação)_
 - Não fazer — interromper o antibiótico por melhora clínica antes do prazo previsto · _(evitar erro de manejo)_
+- Não fazer — compartilhar utensílios e dormir no mesmo quarto nos primeiros dias, em caso de meningococo · _(evitar erro de manejo)_
+- Não fazer — usar corticoide por conta própria ou além dos 4 dias prescritos · _(evitar erro de manejo)_
+- Não fazer — automedicação com anti-inflamatório ou antibiótico de sobra · _(evitar erro de manejo)_
+- Não fazer — retornar ao trabalho ou à escola sem liberação médica · _(evitar erro de manejo)_
 
 **Antibiótico fluoroquinolona** _(sem preset)_
 - **[1ª linha]** Ciprofloxacino — 500 mg. Via VO. Dose única. 1 dose. · _(quimioprofilaxia de contactante de meningococo em dose única (alternativa) quimioprofilaxia de contactante adulto não gestante)_
@@ -7337,7 +8378,16 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — completar o aciclovir endovenoso por todo o período prescrito, sem interrupção por melhora · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer à reabilitação motora, fonoaudiológica e neuropsicológica nas datas agendadas · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter o seguimento neurológico e repetir a ressonância quando solicitado · _(cuidados e plano de ação)_
+- Orientação ao paciente — informar a equipe sobre novos sintomas psiquiátricos, movimentos anormais ou convulsão · _(cuidados e plano de ação)_
+- Orientação ao paciente — realizar exames de controle de creatinina durante o tratamento endovenoso · _(cuidados e plano de ação)_
+- Orientação ao paciente — notificar e orientar a família sobre sinais de recidiva após a alta · _(cuidados e plano de ação)_
 - Não fazer — interromper o antiviral antes do prazo por conta própria · _(evitar erro de manejo)_
+- Não fazer — dirigir ou operar máquinas até a liberação médica, pela possibilidade de crise · _(evitar erro de manejo)_
+- Não fazer — praticar atividade física intensa ou usar álcool durante a recuperação · _(evitar erro de manejo)_
+- Não fazer — usar anti-inflamatório ou AAS sem orientação, sobretudo em área de dengue · _(evitar erro de manejo)_
+- Não fazer — retornar ao trabalho ou à escola sem avaliação neuropsicológica · _(evitar erro de manejo)_
 
 **Corticoide** _(sem preset)_
 - **[1ª linha]** Prednisona — 1 mg/kg/dia. Via VO. 1x/dia pela manhã. 4 a 6 semanas com desmame. · _(manutenção após a pulsoterapia da encefalite autoimune, com desmame gradual (condicional) manutenção da encefalite autoimune)_
@@ -7349,7 +8399,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **Osmotico:** Solução salina hipertônica 20% — 20-40 mL de solução a 20% em bolus. Via IV em acesso central. 6/6 h ou 8/8 h, ou bolus único na herniação. 48-96 h conforme resposta. 10-20 minutos (20%); 30-60 minutos (3%). (hipertensão intracraniana em paciente hipotenso ou hipovolêmico (alternativa)) · Manitol 20% — 0,25-1 g/kg. Via IV. 6/6 h ou 8/8 h. Até o controle da pressão intracraniana ou a descompressão cirúrgica. 20-30 minutos. (hipertensão intracraniana com edema cerebral e risco de herniação (condicional) hipertensão intracraniana)
 - **Antibiótico cefalosporina terceira:** Ceftriaxona (1ª linha) (cobertura de meningite bacteriana com apresentação encefalítica até a exclusão (condicional) até excluir causa bacteriana)
 - **Antibiótico aminopenicilina:** Ampicilina (1ª linha) (cobertura de Listeria em romboencefalite de maior de 50 anos, alcoolista ou imunossuprimido (condicional) fator de risco para Listeria)
-- **Imunoglobulina:** Imunoglobulina humana antitetânica (IGHAT) (1ª linha) (encefalite autoimune grave ou refratária ao corticoide, associada ou não à plasmaférese (condicional) encefalite autoimune grave, 5 dias)
+- **Imunoglobulina:** Imunoglobulina humana IV — 0,4 g/kg/dia. Via IV. 1x/dia. 5 dias. Iniciar a 0,5-1 mL/kg/h e aumentar até 3-4 mL/kg/h conforme tolerância. (encefalite autoimune grave ou refratária ao corticoide, associada ou não à plasmaférese (condicional) encefalite autoimune grave, 5 dias)
 - **Benzodiazepínico:** Midazolam (1ª linha) (estado de mal epiléptico e crises repetidas na encefalite (resgate) estado de mal epiléptico)
 
 ---
@@ -7371,10 +8421,23 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — comparecer à reabilitação motora e respiratória pelo menos três vezes por semana após a alta · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter a analgesia neuropática no horário e não dobrar a dose por conta própria · _(cuidados e plano de ação)_
+- Orientação ao paciente — pesar-se e manter ingestão proteica adequada durante a recuperação · _(cuidados e plano de ação)_
+- Orientação ao paciente — fazer inspeção diária dos pés e das áreas de pressão enquanto houver dormência · _(cuidados e plano de ação)_
+- Orientação ao paciente — avisar imediatamente se voltar a engasgar, se a voz mudar ou se a falta de ar aparecer · _(cuidados e plano de ação)_
+- Orientação ao paciente — informar em qualquer atendimento que teve neuropatia aguda, para não receber bloqueador neuromuscular despolarizante · _(cuidados e plano de ação)_
 - Não fazer — suspender a medicação de dor de forma abrupta · _(evitar erro de manejo)_
+- Não fazer — consumir álcool durante a recuperação · _(evitar erro de manejo)_
+- Não fazer — permanecer longos períodos na mesma posição sem mudança de decúbito · _(evitar erro de manejo)_
+- Não fazer — usar anti-inflamatório ou dipirona como tratamento da dor neuropática · _(evitar erro de manejo)_
+- Não fazer — retomar esforço intenso sem liberação da fisioterapia · _(evitar erro de manejo)_
+- Não fazer — expor a pele insensível a calor intenso, bolsa térmica ou atrito · _(evitar erro de manejo)_
 
 **Anticonvulsivante gabapentinoide**
 - **[1ª linha]** Gabapentina — 300 mg no primeiro dia, 300 mg 12/12 h no segundo, 300 mg 8/8 h no terceiro e titular até 900 a 1.800 mg/dia. Via VO. 8/8 h. Durante a fase aguda e manutenção conforme resposta. · _(dor neuropática da fase aguda e dor residual pós-alta (1a linha) dor neuropática residual)_
+
+**Antibiótico macrolídeo**
+- **[1ª linha]** Azitromicina — 500 mg. Via VO. 1x/dia. 7 dias (14 dias na forma cutânea). · _(difteria confirmada ou suspeita, para erradicar o Corynebacterium diphtheriae e reduzir transmissão (1a linha))_
 
 **Antidepressivo tricíclico** _(sem preset)_
 - **[1ª linha]** Amitriptilina — 10 a 25 mg à noite, com aumento de 10 a 25 mg a cada 5 a 7 dias. Via VO. 1x/dia à noite. Uso contínuo com reavaliação em 4 semanas. · _(dor neuropática refratária ou associada a insônia na fase aguda (alternativa) dor neuropática com insônia)_
@@ -7382,8 +8445,14 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 **Anticoagulante heparina baixo peso** _(sem preset)_
 - **[1ª linha]** Enoxaparina — 40 mg. Via SC. 1x/dia. Enquanto durar a imobilidade ou a internação. · _(profilaxia de trombose venosa profunda no paciente imobilizado ou em ventilação mecânica (condicional) profilaxia de trombose em paciente com mobilidade reduzida)_
 
+**Inibidor bomba proton** _(sem preset)_
+- **[1ª linha]** Omeprazol — 40 mg. Via VO. 1x/dia. Enquanto persistirem os fatores de risco. 20 a 30 minutos na via intravenosa. · _(profilaxia de úlcera de estresse em ventilação mecânica, choque ou coagulopatia (condicional) ventilação mecânica ou choque)_
+
 **Vitamina b6** _(sem preset)_
-- **[1ª linha]** Dimenidrinato + piridoxina — 100 a 200 mg. Via VO ou IM. 1x/dia. Até resolução do déficit, em geral 4 a 12 semanas. · _(neuropatia por isoniazida ou por deficiência de piridoxina (condicional) neuropatia por isoniazida ou carencial)_
+- **[1ª linha]** Piridoxina — 100 a 200 mg. Via VO ou IM. 1x/dia. Até resolução do déficit, em geral 4 a 12 semanas. · _(neuropatia por isoniazida ou por deficiência de piridoxina (condicional) neuropatia por isoniazida ou carencial)_
+
+**Opioide fraco** _(sem preset)_
+- **[1ª linha]** Tramadol — 50 mg. Via VO. 8/8 h a 12/12 h. Máximo 4 semanas, com plano de retirada. · _(dor neuropática intensa refratária a gabapentinoide, por curto período, enquanto se titula o tratamento de base (resgate))_
 
 ### Hospitalar (EV)
 - **Imunoglobulina humana:** Imunoglobulina humana polivalente — 0,4 g/kg/dia. Via IV. 1x/dia por 5 dias consecutivos. 5 dias (dose total de 2 g/kg). Iniciar 30 mL/h nos primeiros 30 minutos e titular até 100 a 200 mL/h conforme tolerância; cada dia leva 6 a 8 horas. (síndrome de Guillain-Barré com incapacidade de deambular ou progressão rápida (1a linha))
@@ -7413,12 +8482,21 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — lavar o olho com água corrente por 20 a 30 minutos em caso de produto químico, antes de vir ao serviço · _(cuidados e plano de ação)_
+- Orientação ao paciente — usar o colírio lubrificante com frequência nas primeiras 48 h · _(cuidados e plano de ação)_
+- Orientação ao paciente — dormir com a cabeceira elevada no hifema · _(cuidados e plano de ação)_
+- Orientação ao paciente — usar óculos de proteção após a alta e no trabalho · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer à reavaliação oftalmológica mesmo sem dor · _(cuidados e plano de ação)_
 - Não fazer — esfregar ou coçar o olho · _(evitar erro de manejo)_
+- Não fazer — usar lente de contato até liberação · _(evitar erro de manejo)_
+- Não fazer — tomar AAS, AINE ou anticoagulante por conta própria após hifema · _(evitar erro de manejo)_
+- Não fazer — usar colírio anestésico em casa · _(evitar erro de manejo)_
+- Não fazer — retirar corpo estranho ou objeto encravado por conta própria · _(evitar erro de manejo)_
+- Não fazer — praticar esporte de contato durante a recuperação · _(evitar erro de manejo)_
 
 **Antibiótico tópico**
 - **[1ª linha]** Tobramicina (colírio) — 1 gota. Via ocular. 4/4 h enquanto acordado. 5 a 7 dias. · _Ped: avaliar coerência entre a história e o mecanismo e considerar trauma não acidental_ · _(abrasão corneal e profilaxia de infecção após trauma fechado (1a linha) abrasão e profilaxia)_
 - Ciprofloxacino (colírio) — 1 gota. Via ocular. 4/4 h nos primeiros 2 dias, depois 4x/dia. 5 a 7 dias. · _Ped: avaliar coerência entre a história e o mecanismo e considerar trauma não acidental_ · _(abrasão em usuário de lente de contato, trauma com material orgânico ou falha da tobramicina (alternativa))_
-- Acetato de retinol + aminoácidos + metionina + cloranfenicol — 1 gota. Via ocular. 4/4 h enquanto acordado. 5 a 7 dias. · _Ped: avaliar coerência entre a história e o mecanismo e considerar trauma não acidental_ · _(profilaxia de abrasão quando não há aminoglicosídeo nem quinolona disponíveis (alternativa))_
+- Cloranfenicol 0,5% colírio — 1 gota. Via ocular. 4/4 h enquanto acordado. 5 a 7 dias. · _Ped: avaliar coerência entre a história e o mecanismo e considerar trauma não acidental_ · _(profilaxia de abrasão quando não há aminoglicosídeo nem quinolona disponíveis (alternativa))_
 
 **Solução irrigacao**
 - **[1ª linha]** Soro fisiológico 0,9% para irrigação ocular — 1.000 a 2.000 mL por olho. Via irrigação ocular. Contínua até pH entre 7,0 e 7,4; repetir o ciclo se o pH voltar a subir. 20 a 30 minutos na primeira irrigação, com repetição conforme o pH. 20 a 30 minutos de irrigação contínua, no mínimo, mantendo até o pH conjuntival ficar entre 7,0 e 7,4. · _Ped: avaliar coerência entre a história e o mecanismo e considerar trauma não acidental_ · _(queimadura química ocular e lavagem inicial de corpo estranho (1a linha) queimadura química)_
@@ -7448,7 +8526,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Timolol 0,5% colírio — 1 gota. Via ocular. 12/12 h. Até a reabsorção do hifema. · _Ped: avaliar coerência entre a história e o mecanismo e considerar trauma não acidental_ · _(hipertensão ocular no hifema e no trauma contuso (condicional) hifema com hipertensão ocular)_
 
 **Opioide** _(sem preset)_
-- **[1ª linha]** Tramadol (comprimido) — 50 mg. Via VO. 6/6 h. 24 a 48 h. · _Ped: avaliar coerência entre a história e o mecanismo e considerar trauma não acidental_ · _(dor intensa refratária a paracetamol no trauma ocular fechado (resgate))_
+- **[1ª linha]** Tramadol — 50 mg. Via VO. 6/6 h. 24 a 48 h. · _Ped: avaliar coerência entre a história e o mecanismo e considerar trauma não acidental_ · _(dor intensa refratária a paracetamol no trauma ocular fechado (resgate))_
 
 ---
 
@@ -7468,16 +8546,30 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — tomar o antibiótico até o último dia, mesmo sem dor e sem febre · _(cuidados e plano de ação)_
+- Orientação ao paciente — usar analgésico nos horários prescritos, sem esperar a dor ficar insuportável · _(cuidados e plano de ação)_
+- Orientação ao paciente — beber líquidos ao longo do dia e preferir alimento frio, líquido e pastoso · _(cuidados e plano de ação)_
+- Orientação ao paciente — dormir com a cabeceira elevada e não se deitar de barriga para cima nas primeiras noites · _(cuidados e plano de ação)_
+- Orientação ao paciente — fazer bochecho com clorexidina 0,12% duas vezes ao dia, sem engolir · _(cuidados e plano de ação)_
+- Orientação ao paciente — voltar em 24 a 48 h para reavaliação da garganta e da ferida · _(cuidados e plano de ação)_
+- Orientação ao paciente — procurar atendimento imediato se tiver dificuldade para respirar · _(cuidados e plano de ação)_
 - Não fazer — interromper o antibiótico quando a dor passar · _(evitar erro de manejo)_
+- Não fazer — tomar AINE nas primeiras 6 h após a drenagem · _(evitar erro de manejo)_
+- Não fazer — tentar abrir a boca à força ou colocar objeto na garganta · _(evitar erro de manejo)_
+- Não fazer — alimento duro, quente, ácido ou condimentado por 72 h · _(evitar erro de manejo)_
+- Não fazer — fumar e beber álcool durante o tratamento · _(evitar erro de manejo)_
+- Não fazer — deitar-se completamente nos primeiros dias, pelo risco de edema e aspiração · _(evitar erro de manejo)_
 
 **Penicilina com inibidor de betalactamase**
-- **[1ª linha]** Amoxicilina — 875/125 mg. Via VO. 12/12 h. 10 dias. · _(abscesso periamigdaliano após drenagem, em paciente que tolera via oral e não tem alergia a betalactâmico (1a linha) após drenagem, tolerando via oral e sem alergia a betalactâmico)_
+- **[1ª linha]** Amoxicilina + clavulanato de potássio — 875/125 mg. Via VO. 12/12 h. 10 dias. · _(abscesso periamigdaliano após drenagem, em paciente que tolera via oral e não tem alergia a betalactâmico (1a linha) após drenagem, tolerando via oral e sem alergia a betalactâmico)_
 
 **AINE** _(sem preset)_
 - **[1ª linha]** Ibuprofeno — 400 mg. Via VO. 8/8 h. Até 3 dias. · _(dor intensa e febre no abscesso, depois de 6 h da drenagem e sem sangramento ativo (alternativa) dor intensa após 6 h da drenagem e sem sangramento)_
 
+**Analgésico antitérmico** _(sem preset)_
+- **[1ª linha]** Paracetamol — 1 g. Via VO. 6/6 h. 3 a 5 dias, enquanto houver dor ou febre. 15 minutos (via intravenosa). · _(dor e febre no abscesso, inclusive nas primeiras horas após a drenagem, quando o AINE deve ser evitado (condicional) analgesia e antitermia)_
+
 **Anestésico local** _(sem preset)_
-- **[1ª linha]** Cloridrato de lidocaína (gel) — 2 a 4 jatos de 10 mg. Via orofaríngea. Dose única antes do procedimento. 1 aplicação. · _(anestesia tópica da orofaringe antes da punção aspirativa ou da incisão, para reduzir o reflexo de gag e a dor (condicional))_
+- **[1ª linha]** Cloridrato de lidocaína (geleia) — 2 a 4 jatos de 10 mg. Via orofaríngea. Dose única antes do procedimento. 1 aplicação. · _(anestesia tópica da orofaringe antes da punção aspirativa ou da incisão, para reduzir o reflexo de gag e a dor (condicional))_
 
 ### Hospitalar (EV)
 - **Penicilina com inibidor de betalactamase:** Amoxicilina-clavulanato — 1 g/200 mg. Via IV. 8/8 h. Até 72 h de via intravenosa, com transição para via oral para completar 10 dias. 30 minutos. (abscesso periamigdaliano com necessidade de via intravenosa, incapacidade de deglutição, toxemia ou internação (1a linha) após drenagem, tolerando via oral e sem alergia a betalactâmico) · Ampicilina + sulbactam (abscesso com necessidade de via intravenosa quando amoxicilina-clavulanato não está disponível (alternativa))
@@ -7485,7 +8577,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **Cefalosporina de terceira geração:** Ceftriaxona (1ª linha) (abscesso com extensão para espaço profundo, falha de amoxicilina-clavulanato ou necessidade de cobertura de gram-negativos, sempre associada a metronidazol (condicional))
 - **Nitroimidazol:** Metronidazol (1ª linha) (cobertura de anaeróbios associada a ceftriaxona em abscesso com extensão ou falha terapêutica (condicional))
 - **Corticoide:** Fosfato dissódico de dexametasona (1ª linha) (edema importante de via aérea, trismo intenso ou dor refratária, como adjuvante da drenagem e do antibiótico (condicional))
-- **Analgésico antitérmico:** Paracetamol (1ª linha) (dor e febre no abscesso, inclusive nas primeiras horas após a drenagem, quando o AINE deve ser evitado (condicional) analgesia e antitermia)
+- **Analgésico antitérmico:** Paracetamol — 1 g. Via IV. 6/6 h. 3 a 5 dias, enquanto houver dor ou febre. 15 minutos (via intravenosa). (dor e febre no abscesso, inclusive nas primeiras horas após a drenagem, quando o AINE deve ser evitado (condicional) analgesia e antitermia)
 
 ---
 
@@ -7506,7 +8598,18 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — manter a cabeceira elevada e dormir sentado ou com mais de um travesseiro por 48 h · _(cuidados e plano de ação)_
+- Orientação ao paciente — usar soro fisiológico nasal e pomada de vaselina na mucosa anterior 3 a 4 vezes ao dia · _(cuidados e plano de ação)_
+- Orientação ao paciente — tomar o analgésico em horário fixo enquanto o tampão estiver no lugar · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter o tampão até a remoção programada, sem puxar nem mexer · _(cuidados e plano de ação)_
+- Orientação ao paciente — beber líquidos e evitar esforço físico, calor intenso e banho muito quente por 7 dias · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer à reavaliação com otorrinolaringologia na data marcada · _(cuidados e plano de ação)_
+- Orientação ao paciente — avisar o serviço se tiver dificuldade para respirar ou sangue voltar pela garganta · _(cuidados e plano de ação)_
 - Não fazer — assoar o nariz com força, cutucar ou introduzir cotonete · _(evitar erro de manejo)_
+- Não fazer — deitar-se de barriga para cima nas primeiras 48 h · _(evitar erro de manejo)_
+- Não fazer — usar ácido acetilsalicílico, AINE ou descongestionante nasal por conta própria · _(evitar erro de manejo)_
+- Não fazer — tomar bebida alcoólica, que vasodilata e aumenta o sangramento · _(evitar erro de manejo)_
+- Não fazer — retirar o tampão em casa · _(evitar erro de manejo)_
+- Não fazer — levantar peso e praticar exercício intenso por 7 dias · _(evitar erro de manejo)_
 
 **Vasoconstritor nasal**
 - **[1ª linha]** Cloridrato de oximetazolina — 2 a 3 jatos em cada narina. Via nasal. Dose única, com repetição após 10 min se necessário. 1 aplicação no atendimento; no máximo 3 dias. · _(vasoconstrição da mucosa nasal para reduzir o sangramento e permitir visualizar o ponto de sangramento (1a linha) ressecamento e sangramento anterior recorrente, sem hipertensão grave)_
@@ -7514,15 +8617,21 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 **Anestésico local**
 - **[1ª linha]** Lidocaína 2% com adrenalina 1:100.000 — 2 a 4 mL. Via tópica ou infiltrativa nasal. Dose única antes do procedimento. 1 aplicação. · _(anestesia tópica ou infiltrativa da mucosa nasal antes de cauterização, tamponamento ou remoção de coágulo (1a linha))_
 
+**Antifibrinolítico**
+- **[1ª linha]** Ácido tranexâmico — 1 g. Via VO. 8/8 h. 3 a 5 dias. 20 minutos (via intravenosa). · _(epistaxe posterior com sangramento persistente, uso de anticoagulante ou coagulopatia, e como adjuvante após tamponamento (1a linha) sangramento recorrente ou anticoagulado, sem história de trombose)_
+
 **Cauterizante**
 - **[1ª linha]** Nitrato de prata 75% — 1 aplicação de 5 a 10 s em um único ponto. Via tópica nasal. Dose única; repetir no máximo uma vez na mesma consulta. 1 sessão. · _(cauterização de ponto de sangramento visível e localizado na mucosa nasal anterior (1a linha))_
 
+**Analgésico antitérmico** _(sem preset)_
+- **[1ª linha]** Paracetamol — 1 g. Via VO. 6/6 h. 3 a 5 dias, enquanto houver dor. 15 minutos (via intravenosa). · _(dor e desconforto do tamponamento nasal e da cauterização, em preferência aos anti-inflamatórios (condicional) dor do tamponamento ou da cauterização)_
+
 **Antibiótico** _(sem preset)_
-- **[1ª linha]** Amoxicilina — 875/125 mg. Via VO. 12/12 h. 5 a 7 dias, enquanto o tampão permanecer. · _(profilaxia de sinusite e de síndrome do choque tóxico em tamponamento posterior mantido por mais de 48 a 72 h, ou em imunossuprimido (condicional) tamponamento posterior mantido por mais de 48 h ou imunossupressão)_
+- **[1ª linha]** Amoxicilina + clavulanato de potássio — 875/125 mg. Via VO. 12/12 h. 5 a 7 dias, enquanto o tampão permanecer. · _(profilaxia de sinusite e de síndrome do choque tóxico em tamponamento posterior mantido por mais de 48 a 72 h, ou em imunossuprimido (condicional) tamponamento posterior mantido por mais de 48 h ou imunossupressão)_
 
 ### Hospitalar (EV)
 - **Antifibrinolítico:** Ácido tranexâmico (1ª linha) (epistaxe posterior com sangramento persistente, uso de anticoagulante ou coagulopatia, e como adjuvante após tamponamento (1a linha) sangramento recorrente ou anticoagulado, sem história de trombose)
-- **Analgésico antitérmico:** Paracetamol (1ª linha) (dor e desconforto do tamponamento nasal e da cauterização, em preferência aos anti-inflamatórios (condicional) dor do tamponamento ou da cauterização)
+- **Analgésico antitérmico:** Paracetamol — 1 g. Via IV. 6/6 h. 3 a 5 dias, enquanto houver dor. 15 minutos (via intravenosa). (dor e desconforto do tamponamento nasal e da cauterização, em preferência aos anti-inflamatórios (condicional) dor do tamponamento ou da cauterização)
 - **Betabloqueador:** Metoprolol — 5 mg. Via IV. 5/5 min, até 3 doses. Até 15 mg no atendimento, com transição para via oral. 2 a 5 minutos por dose (bolus lento). (hipertensão arterial sustentada acima de 180/120 mmHg durante sangramento nasal ativo, após analgesia e medidas não farmacológicas (condicional))
 - **Vitamina k:** Fitomenadiona (vitamina K1) — 5 a 10 mg. Via IV. Dose única. 1 dose. 20 a 30 minutos. (reversão de anticoagulação por varfarina em paciente com epistaxe que não controla (condicional))
 - **Anestésico dissociativo:** Cetamina — 0,5 mg/kg para analgesia; 1 a 1,5 mg/kg para sedação. Via IV. Dose única, com repetição de metade da dose se necessário. 1 dose por procedimento. 1 a 2 minutos. (analgesia e sedação dissociativa para tamponamento posterior doloroso ou remoção de tampão em paciente agitado, após avaliação de via aérea (condicional))
@@ -7547,7 +8656,17 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — chamar ajuda imediatamente e manter a calma, sem oferecer água ou alimento · _(cuidados e plano de ação)_
+- Orientação ao paciente — deixar o paciente tossir enquanto a tosse for eficaz · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer ao retorno em 48 a 72 horas com radiografia de controle · _(cuidados e plano de ação)_
+- Orientação ao paciente — observar tosse, chiado, febre e recusa alimentar nas próximas 48 horas · _(cuidados e plano de ação)_
+- Orientação ao paciente — informar qualquer profissional de saúde sobre o episódio de engasgo antes de anestesia · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter objetos pequenos, moedas, pilhas e amendoim fora do alcance de crianças · _(cuidados e plano de ação)_
 - Não fazer — colocar o dedo na garganta às cegas ou tentar puxar o objeto sem visão · _(evitar erro de manejo)_
+- Não fazer — dar água, pão ou óleo para empurrar o objeto · _(evitar erro de manejo)_
+- Não fazer — bater nas costas de quem está tossindo eficazmente · _(evitar erro de manejo)_
+- Não fazer — sedar ou deitar o paciente com estridor antes da avaliação da via aérea · _(evitar erro de manejo)_
+- Não fazer — esperar a melhora espontânea quando há chiado de um lado só ou tosse que não passa · _(evitar erro de manejo)_
+- Não fazer — atrasar a broncoscopia porque a radiografia não mostrou o objeto · _(evitar erro de manejo)_
 
 **Gas medicinal**
 - **[1ª linha]** Oxigênio — 10-15 L/min em máscara com reservatório, titulando para saturação entre 94% e 98%. Via inalatória. Contínuo. Até desobstrução, recuperação e alta. · _Ped: manobra adaptada ao tamanho, sedação com cetamina para broncoscopia rígida e doses por kg de todos os fármacos_ · _(hipoxemia, cianose e oxigenação durante a manobra de desobstrução e a broncoscopia (1a linha))_
@@ -7559,7 +8678,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Adrenalina (epinefrina) nebulizada — 5 mg (5 mL de solução 1:1.000) diluídos em 5 mL de SF 0,9%; em criança, 0,5 mL/kg de solução 1:1.000, máximo de 5 mL. Via nebulização. Dose única, repetível a cada 20-30 minutos se o estridor persistir. Até 24-48 h conforme resposta. Nebulização contínua por 10-15 minutos com máscara facial e oxigênio a 6-8 L/min. · _Ped: manobra adaptada ao tamanho, sedação com cetamina para broncoscopia rígida e doses por kg de todos os fármacos_ · _(edema de via aérea, estridor e laringoespasmo após remoção do corpo estranho, após extubação ou por manipulação de laringe (condicional))_
 
 **Broncodilatador beta-2** _(sem preset)_
-- **[1ª linha]** Salbutamol spray — 2,5-5 mg no adulto; 0,15 mg/kg na criança, mínimo de 2,5 mg. Via nebulização. A cada 20 minutos na primeira hora, se necessário. Até 3 doses ou estabilização. Nebulização por 10-15 minutos. · _Ped: manobra adaptada ao tamanho, sedação com cetamina para broncoscopia rígida e doses por kg de todos os fármacos_ · _(broncoespasmo associado à manipulação de via aérea e prova terapêutica no diferencial com crise de asma (condicional) broncoespasmo residual com diagnóstico de asma associada confirmado)_
+- **[1ª linha]** Salbutamol Gotas — 2,5-5 mg no adulto; 0,15 mg/kg na criança, mínimo de 2,5 mg. Via nebulização. A cada 20 minutos na primeira hora, se necessário. Até 3 doses ou estabilização. Nebulização por 10-15 minutos. · _Ped: manobra adaptada ao tamanho, sedação com cetamina para broncoscopia rígida e doses por kg de todos os fármacos_ · _(broncoespasmo associado à manipulação de via aérea e prova terapêutica no diferencial com crise de asma (condicional) broncoespasmo residual com diagnóstico de asma associada confirmado)_
 
 **Anestésico local** _(sem preset)_
 - **[1ª linha]** Cloridrato de lidocaína (gel) — Adulto até 200 mg (10 mL de solução a 2%); criança 4 mg/kg. Via tópica. Dose única fracionada durante o procedimento. Procedimento. · _Ped: manobra adaptada ao tamanho, sedação com cetamina para broncoscopia rígida e doses por kg de todos os fármacos_ · _(anestesia tópica de orofaringe, laringe e traqueia para broncoscopia flexível e laringoscopia (condicional))_
@@ -7590,14 +8709,24 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — iniciar o corticoide hoje, sem esperar outros exames · _(cuidados e plano de ação)_
+- Orientação ao paciente — fazer a audiometria no mesmo dia e levar o resultado ao otorrinolaringologista · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer ao retorno em 7 a 14 dias com nova audiometria · _(cuidados e plano de ação)_
+- Orientação ao paciente — medir a glicemia diariamente se for diabético e avisar se passar de 250 mg/dL · _(cuidados e plano de ação)_
+- Orientação ao paciente — anotar a audição, o zumbido e a vertigem a cada dia · _(cuidados e plano de ação)_
+- Orientação ao paciente — proteger o ouvido de ruído intenso e de fones em volume alto · _(cuidados e plano de ação)_
 - Não fazer — aguardar melhora espontânea antes de procurar atendimento · _(evitar erro de manejo)_
+- Não fazer — aceitar tratamento apenas com vasodilatador, ginkgo ou vitaminas · _(evitar erro de manejo)_
+- Não fazer — atrasar a audiometria ou a consulta com o especialista · _(evitar erro de manejo)_
+- Não fazer — lavar o ouvido por conta própria ou usar cotonete · _(evitar erro de manejo)_
+- Não fazer — suspender o corticoide abruptamente após mais de 10 dias de uso · _(evitar erro de manejo)_
+- Não fazer — usar fones de ouvido em volume alto e frequentar ambientes muito ruidosos · _(evitar erro de manejo)_
 
 **Corticoide**
 - **[1ª linha]** Prednisona — 1 mg/kg/dia. Via VO. 1x/dia pela manhã. 7 a 14 dias, com retirada gradual apenas se ultrapassar 10 dias. · _(surdez súbita sensorioneural unilateral, iniciada nas primeiras 72 horas (1a linha) surdez súbita; iniciar hoje e retirar gradualmente se passar de 10 dias)_
-- Dexametasona — 0,3 a 0,5 mL de solução 24 mg/mL por aplicação. Via intratimpânica. 1 aplicação a cada 3 a 7 dias, até 3 ou 4 aplicações. 2 a 4 semanas. · _(surdez súbita refratária ao corticoide sistêmico, contraindicação ao sistêmico ou perda profunda (alternativa))_
+- Dexametasona intratimpânica — 0,3 a 0,5 mL de solução 24 mg/mL por aplicação. Via intratimpânica. 1 aplicação a cada 3 a 7 dias, até 3 ou 4 aplicações. 2 a 4 semanas. · _(surdez súbita refratária ao corticoide sistêmico, contraindicação ao sistêmico ou perda profunda (alternativa))_
 
 **Vasodilatador histaminergico** _(sem preset)_
-- **[1ª linha]** Dicloridrato de betaistina — 16 mg. Via VO. 8/8 h. 7 a 14 dias. · _(adjuvante sintomático da vertigem e do zumbido associados à surdez súbita (alternativa))_
+- **[1ª linha]** Betaistina — 16 mg. Via VO. 8/8 h. 7 a 14 dias. · _(adjuvante sintomático da vertigem e do zumbido associados à surdez súbita (alternativa))_
 
 **Vasoativo hemorreologico** _(sem preset)_
 - **[1ª linha]** Pentoxifilina — 400 mg. Via VO. 8/8 h. 7 a 14 dias. · _(adjuvante vasoativo de eficácia duvidosa em protocolos históricos de surdez súbita (alternativa))_
@@ -7634,7 +8763,16 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — instilar o colírio nos intervalos prescritos, inclusive de hora em hora no primeiro dia · _(cuidados e plano de ação)_
+- Orientação ao paciente — lavar as mãos antes e depois de cada instilação · _(cuidados e plano de ação)_
+- Orientação ao paciente — usar óculos escuros para a fotofobia · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer à oftalmologia no mesmo dia, com o papel do encaminhamento · _(cuidados e plano de ação)_
+- Orientação ao paciente — retornar imediatamente se a dor ou a visão piorarem · _(cuidados e plano de ação)_
 - Não fazer — usar lente de contato até liberação oftalmológica · _(evitar erro de manejo)_
+- Não fazer — coçar o olho ou pressionar o globo · _(evitar erro de manejo)_
+- Não fazer — usar colírio de corticoide, inclusive de outra pessoa · _(evitar erro de manejo)_
+- Não fazer — usar anestésico tópico para dor · _(evitar erro de manejo)_
+- Não fazer — nadar, usar piscina ou lavar o olho com água da torneira · _(evitar erro de manejo)_
+- Não fazer — compartilhar toalha, fronha ou maquiagem · _(evitar erro de manejo)_
 
 **Antibiótico tópico**
 - **[1ª linha]** Ciprofloxacino (colírio) — 1 gota. Via ocular. De hora em hora enquanto acordado nas primeiras 24 a 48 h; depois 4/4 h. Até 48 a 72 h após a melhora, com mínimo de 7 a 10 dias e seguimento oftalmológico. · _(ceratite bacteriana presumida, sobretudo em usuário de lente de contato, como ponte até a oftalmologia (1a linha) ceratite bacteriana presumida)_
@@ -7645,7 +8783,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Cefazolina fortificada 50 mg/mL colírio — 1 gota. Via ocular. De hora em hora, alternada com a tobramicina fortificada. Até melhora clínica, com desmame conforme a oftalmologia. · _(ceratite bacteriana grave, cobertura de Gram-positivo, associada à tobramicina fortificada (1a linha) ceratite bacteriana grave)_
 
 **Antiviral tópico**
-- **[1ª linha]** Aciclovir (pomada oftálmica) — Aproximadamente 1 cm de pomada. Via ocular. 5x/dia. 7 a 10 dias, ou até a reepitelização completa. · _(ceratite herpética epitelial, com úlcera dendrítica ou geográfica (1a linha) ceratite herpética confirmada)_
+- **[1ª linha]** Aciclovir pomada oftálmica 3% — Aproximadamente 1 cm de pomada. Via ocular. 5x/dia. 7 a 10 dias, ou até a reepitelização completa. · _(ceratite herpética epitelial, com úlcera dendrítica ou geográfica (1a linha) ceratite herpética confirmada)_
 - Ganciclovir gel 0,15% — 1 gota. Via ocular. 5x/dia enquanto acordado. 7 a 14 dias, até a reepitelização. · _(ceratite herpética epitelial quando a pomada de aciclovir não está disponível ou há intolerância (alternativa))_
 
 **Antifúngico**
@@ -7662,7 +8800,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Paracetamol — 750 mg. Via VO. 6/6 h. 3 a 5 dias. · _(dor ocular da ceratite (condicional) dor)_
 
 **Corticoide tópico** _(sem preset)_
-- **[1ª linha]** Dexametasona (colírio) — 1 gota. Via ocular. 4/4 h. Conforme a oftalmologia, com desmame progressivo. · _(adjuvante em ceratite bacteriana em tratamento, com infiltrado estromal e resposta inflamatória desproporcional, exclusivamente por oftalmologista (condicional))_
+- **[1ª linha]** Fosfato Dissódico de Dexametasona — 1 gota. Via ocular. 4/4 h. Conforme a oftalmologia, com desmame progressivo. · _(adjuvante em ceratite bacteriana em tratamento, com infiltrado estromal e resposta inflamatória desproporcional, exclusivamente por oftalmologista (condicional))_
 
 ---
 
@@ -7682,7 +8820,16 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — ir imediatamente ao oftalmologista ou ao serviço de emergência indicado, acompanhado · _(cuidados e plano de ação)_
+- Orientação ao paciente — levar a lista de colírios e comprimidos em uso · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter o ambiente claro e a cabeceira elevada · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer à iridotomia a laser na data agendada · _(cuidados e plano de ação)_
+- Orientação ao paciente — agendar a iridotomia profilática do outro olho · _(cuidados e plano de ação)_
 - Não fazer — usar colírio de dilatação, inclusive por conta própria · _(evitar erro de manejo)_
+- Não fazer — usar atropina, escopolamina ou antiespasmódico sem avisar o médico · _(evitar erro de manejo)_
+- Não fazer — ficar em ambiente escuro, cinema ou leitura em luz baixa · _(evitar erro de manejo)_
+- Não fazer — coçar ou comprimir o olho · _(evitar erro de manejo)_
+- Não fazer — esperar a dor passar para procurar atendimento · _(evitar erro de manejo)_
+- Não fazer — usar colírio de outra pessoa · _(evitar erro de manejo)_
 
 **Betabloqueador tópico**
 - **[1ª linha]** Timolol 0,5% colírio — 1 gota. Via ocular. 1 gota no olho afetado, repetida uma vez após 30 minutos se a pressão não cair; manutenção 12/12 h. Até a iridotomia a laser ou a avaliação especializada. · _(crise aguda de ângulo fechado e hipertensão ocular, para reduzir a produção de humor aquoso (1a linha) manutenção após o controle da crise)_
@@ -7724,11 +8871,21 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — usar o colírio na frequência exata da receita, inclusive acordando à noite quando indicado · _(cuidados e plano de ação)_
+- Orientação ao paciente — seguir o desmame por escrito, sem parar quando a dor melhorar · _(cuidados e plano de ação)_
+- Orientação ao paciente — usar óculos escuros para a fotofobia · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer às reavaliações para medir a pressão intraocular · _(cuidados e plano de ação)_
+- Orientação ao paciente — lavar as mãos antes e depois de pingar o colírio · _(cuidados e plano de ação)_
+- Orientação ao paciente — avisar imediatamente se a visão piorar ou a pupila ficar diferente · _(cuidados e plano de ação)_
 - Não fazer — usar colírio de corticoide por conta própria ou de outra pessoa · _(evitar erro de manejo)_
+- Não fazer — coçar ou comprimir o olho · _(evitar erro de manejo)_
+- Não fazer — lente de contato durante o tratamento · _(evitar erro de manejo)_
+- Não fazer — suspender o corticoide de forma abrupta · _(evitar erro de manejo)_
+- Não fazer — automédica com antibiótico tópico · _(evitar erro de manejo)_
+- Não fazer — exposição solar intensa sem óculos durante a cicloplegia · _(evitar erro de manejo)_
 
 **Corticoide tópico**
-- **[1ª linha]** Acetato de prednisolona (colírio) — 1 gota. Via ocular. 1/1 h enquanto acordado na fase aguda; reduzir para 4/4 h conforme melhora. 4 a 8 semanas com desmame progressivo; casos crônicos por meses. · _(uveíte anterior não infecciosa, com células e flare na câmara anterior (1a linha) uveíte anterior confirmada por biomicroscopia)_
-- Dexametasona (colírio) — 1 gota. Via ocular. 4/4 h na fase aguda, com redução progressiva. 2 a 8 semanas com desmame. · _(uveíte anterior quando a prednisolona 1% não está disponível ou há intolerância ao conservante (alternativa))_
+- **[1ª linha]** Prednisolona 1% colírio — 1 gota. Via ocular. 1/1 h enquanto acordado na fase aguda; reduzir para 4/4 h conforme melhora. 4 a 8 semanas com desmame progressivo; casos crônicos por meses. · _(uveíte anterior não infecciosa, com células e flare na câmara anterior (1a linha) uveíte anterior confirmada por biomicroscopia)_
+- Fosfato Dissódico de Dexametasona — 1 gota. Via ocular. 4/4 h na fase aguda, com redução progressiva. 2 a 8 semanas com desmame. · _(uveíte anterior quando a prednisolona 1% não está disponível ou há intolerância ao conservante (alternativa))_
 
 **Cicloplegico**
 - **[1ª linha]** Atropina 1% colírio — 1 gota. Via ocular. 12/12 h. 1 a 2 semanas, até o controle da inflamação. · _(cicloplegia e midríase para aliviar a dor e prevenir ou romper sinequia posterior (1a linha) uveíte grave ou sinequia incipiente)_
@@ -7739,7 +8896,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - Metotrexato 2,5 mg comprimido — 15 a 25 mg. Via VO ou SC. 1x/semana (nunca diária). 6 a 12 meses, com reavaliação a cada 3 meses. · _(uveíte recidivante associada a HLA-B27 ou espondiloartrite, uveíte crônica corticodependente ou refratária (condicional) uveíte recidivante corticodependente)_
 
 **AINE tópico** _(sem preset)_
-- **[1ª linha]** Cetorolaco trometamol (colírio) — 1 gota. Via ocular. 6/6 h. 2 a 4 semanas. · _(adjuvante no controle da dor e da inflamação, para poupar corticoide em olho com risco de hipertensão ocular (condicional) adjuvante analgésico)_
+- **[1ª linha]** Trometamol Cetorolaco — 1 gota. Via ocular. 6/6 h. 2 a 4 semanas. · _(adjuvante no controle da dor e da inflamação, para poupar corticoide em olho com risco de hipertensão ocular (condicional) adjuvante analgésico)_
 
 **Corticoide sistêmico** _(sem preset)_
 - **[1ª linha]** Prednisona — 1 mg/kg. Via VO. 1x/dia pela manhã. 2 a 4 semanas na dose plena, com desmame em 8 a 12 semanas. · _(uveíte anterior grave com risco visual, uveíte bilateral, intermediária ou posterior, ou refratária ao tratamento tópico (condicional) uveíte bilateral, posterior ou refratária, com oftalmologia)_
@@ -7771,28 +8928,38 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — compressa quente 3 a 4 vezes ao dia, por 10 a 15 minutos · _(cuidados e plano de ação)_
+- Orientação ao paciente — higiene da margem palpebral uma vez ao dia · _(cuidados e plano de ação)_
+- Orientação ao paciente — aplicar o colírio ou a pomada na frequência prescrita · _(cuidados e plano de ação)_
+- Orientação ao paciente — lavar as mãos antes de tocar a pálpebra · _(cuidados e plano de ação)_
+- Orientação ao paciente — retornar em 48 h se a dor ou o edema piorarem · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter a higiene palpebral diária após a cura, para prevenir recidiva · _(cuidados e plano de ação)_
 - Não fazer — espremer, furar ou cutucar a lesão · _(evitar erro de manejo)_
+- Não fazer — usar colírio de outra pessoa ou corticoide por conta própria · _(evitar erro de manejo)_
+- Não fazer — maquiagem e lente de contato durante o quadro · _(evitar erro de manejo)_
+- Não fazer — compressa quente em lesão com pus abundante e pele muito inflamada sem avaliação · _(evitar erro de manejo)_
+- Não fazer — interromper o antibiótico antes do prazo · _(evitar erro de manejo)_
+- Não fazer — exposição solar intensa durante o uso de doxiciclina · _(evitar erro de manejo)_
 
 **Antibiótico tópico**
-- **[1ª linha]** Tobramicina (colírio) — 1 cm de pomada. Via ocular. 3 a 4x/dia; obrigatória ao deitar. 7 a 10 dias. · _Ped: compressa e higiene como base; evitar tetraciclina antes dos 8 anos e preferir antibiótico tópico_ · _(hordéolo com pus ou secreção, e higiene da borda palpebral (1a linha) hordéolo com pus ou secreção)_
+- **[1ª linha]** Tobramicina 0,3% pomada oftálmica — 1 cm de pomada. Via ocular. 3 a 4x/dia; obrigatória ao deitar. 7 a 10 dias. · _Ped: compressa e higiene como base; evitar tetraciclina antes dos 8 anos e preferir antibiótico tópico_ · _(hordéolo com pus ou secreção, e higiene da borda palpebral (1a linha) hordéolo com pus ou secreção)_
 - Ciprofloxacino (colírio) — 1 gota. Via ocular. 4/4 h enquanto acordado. 7 dias. · _Ped: compressa e higiene como base; evitar tetraciclina antes dos 8 anos e preferir antibiótico tópico_ · _(hordéolo quando a pomada não está disponível ou há intolerância à tobramicina (alternativa))_
-- Acetato de retinol + aminoácidos + metionina + cloranfenicol — 1 gota. Via ocular. 4/4 h enquanto acordado. 5 a 7 dias. · _Ped: compressa e higiene como base; evitar tetraciclina antes dos 8 anos e preferir antibiótico tópico_ · _(hordéolo em serviço com disponibilidade restrita de antibiótico tópico (alternativa))_
+- Cloranfenicol 0,5% colírio — 1 gota. Via ocular. 4/4 h enquanto acordado. 5 a 7 dias. · _Ped: compressa e higiene como base; evitar tetraciclina antes dos 8 anos e preferir antibiótico tópico_ · _(hordéolo em serviço com disponibilidade restrita de antibiótico tópico (alternativa))_
 
 **Corticoide tópico** _(sem preset)_
-- **[1ª linha]** Acetato de prednisolona (colírio) — 1 gota. Via ocular. 4/4 h. 2 a 4 semanas, com desmame. · _Ped: compressa e higiene como base; evitar tetraciclina antes dos 8 anos e preferir antibiótico tópico_ · _(calázio persistente com inflamação local, quando a dexametasona não está disponível (alternativa))_
-- Dexametasona (colírio) — 1 gota. Via ocular. 4/4 h. 2 a 4 semanas, com desmame. · _Ped: compressa e higiene como base; evitar tetraciclina antes dos 8 anos e preferir antibiótico tópico_ · _(calázio persistente com inflamação local, após excluir infecção ativa (condicional) calázio persistente com inflamação)_
+- **[1ª linha]** Prednisolona 1% colírio — 1 gota. Via ocular. 4/4 h. 2 a 4 semanas, com desmame. · _Ped: compressa e higiene como base; evitar tetraciclina antes dos 8 anos e preferir antibiótico tópico_ · _(calázio persistente com inflamação local, quando a dexametasona não está disponível (alternativa))_
+- Fosfato Dissódico de Dexametasona — 1 gota. Via ocular. 4/4 h. 2 a 4 semanas, com desmame. · _Ped: compressa e higiene como base; evitar tetraciclina antes dos 8 anos e preferir antibiótico tópico_ · _(calázio persistente com inflamação local, após excluir infecção ativa (condicional) calázio persistente com inflamação)_
 
 **Cefalosporina** _(sem preset)_
 - **[1ª linha]** Cefalexina — 500 mg. Via VO. 6/6 h. 7 dias. · _Ped: compressa e higiene como base; evitar tetraciclina antes dos 8 anos e preferir antibiótico tópico_ · _(hordéolo com celulite pré-septal em paciente alérgico a penicilina sem anafilaxia (alternativa) celulite pré-septal em alérgico a penicilina)_
 
 **Corticoide intralesional** _(sem preset)_
-- **[1ª linha]** Triancinolona acetonida (pasta oral) — 0,1 a 0,2 mL. Via intralesional. Dose única; pode repetir após 4 semanas. Dose única por sessão. · _Ped: compressa e higiene como base; evitar tetraciclina antes dos 8 anos e preferir antibiótico tópico_ · _(calázio persistente que não regride com compressa e corticoide tópico (condicional))_
+- **[1ª linha]** Triancinolona acetonida 4 mg/mL — 0,1 a 0,2 mL. Via intralesional. Dose única; pode repetir após 4 semanas. Dose única por sessão. · _Ped: compressa e higiene como base; evitar tetraciclina antes dos 8 anos e preferir antibiótico tópico_ · _(calázio persistente que não regride com compressa e corticoide tópico (condicional))_
 
 **Tetraciclina** _(sem preset)_
 - **[1ª linha]** Doxiciclina — 100 mg. Via VO. 12/12 h nas primeiras 2 semanas, depois 1x/dia. 4 a 6 semanas. · _Ped: compressa e higiene como base; evitar tetraciclina antes dos 8 anos e preferir antibiótico tópico_ · _(blefarite, rosácea ocular e calázio recorrente por disfunção de glândula de Meibomius (condicional) blefarite ou rosácea com recidiva)_
 
 **Penicilina** _(sem preset)_
-- **[1ª linha]** Amoxicilina — 875/125 mg. Via VO. 12/12 h. 7 dias. · _Ped: compressa e higiene como base; evitar tetraciclina antes dos 8 anos e preferir antibiótico tópico_ · _(hordéolo com celulite pré-septal, sem sinais orbitários (condicional) celulite pré-septal)_
+- **[1ª linha]** Amoxicilina + clavulanato de potássio — 875/125 mg. Via VO. 12/12 h. 7 dias. · _Ped: compressa e higiene como base; evitar tetraciclina antes dos 8 anos e preferir antibiótico tópico_ · _(hordéolo com celulite pré-septal, sem sinais orbitários (condicional) celulite pré-septal)_
 
 **Analgésico** _(sem preset)_
 - **[1ª linha]** Paracetamol — 750 mg. Via VO. 6/6 h. 3 a 5 dias. · _Ped: compressa e higiene como base; evitar tetraciclina antes dos 8 anos e preferir antibiótico tópico_ · _(dor do hordéolo agudo (condicional) dor)_
@@ -7816,7 +8983,17 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — procurar atendimento imediatamente em nova perda visual, mesmo que a visão tenha voltado · _(cuidados e plano de ação)_
+- Orientação ao paciente — informar a hora exata do início da perda visual em todo atendimento · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter controle de pressão, glicemia e colesterol após a alta · _(cuidados e plano de ação)_
+- Orientação ao paciente — usar antiagregante ou anticoagulação conforme a causa definida, sem interrupção por conta própria · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer à reavaliação oftalmológica e à investigação de carótida e coração · _(cuidados e plano de ação)_
+- Orientação ao paciente — retornar imediatamente se surgirem flashes, moscas volantes ou sombra no campo visual · _(cuidados e plano de ação)_
 - Não fazer — esperar a visão voltar sozinha em casa · _(evitar erro de manejo)_
+- Não fazer — usar colírio por conta própria ou de outra pessoa · _(evitar erro de manejo)_
+- Não fazer — atrasar a ida ao serviço por achar que é cansaço, estresse ou vista cansada · _(evitar erro de manejo)_
+- Não fazer — dormir com lente de contato ou usar colírio com corticoide sem prescrição · _(evitar erro de manejo)_
+- Não fazer — interromper antiagregante ou anticoagulante sem orientação · _(evitar erro de manejo)_
+- Não fazer — esforço físico e levantamento de peso no pós-operatório de retina · _(evitar erro de manejo)_
 
 **Betabloqueador tópico**
 - **[1ª linha]** Timolol 0,5% colírio — 1 gota. Via ocular. Dose única na oclusão arterial; 12/12 h no glaucoma agudo. Até a avaliação especializada. · _(redução rápida da pressão intraocular na oclusão arterial retiniana e no glaucoma agudo (1a linha) redução de pressão intraocular)_
@@ -7858,13 +9035,24 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — medir a temperatura com o mesmo termômetro e anotar horário e valor · _(cuidados e plano de ação)_
+- Orientação ao paciente — dar o antitérmico na dose em mL calculada pelo peso, com seringa · _(cuidados e plano de ação)_
+- Orientação ao paciente — oferecer líquidos em pequenos volumes ao longo do dia · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter aleitamento materno em livre demanda · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter a criança com roupa leve e em ambiente ventilado · _(cuidados e plano de ação)_
+- Orientação ao paciente — levar o diário de febre e a receita no retorno · _(cuidados e plano de ação)_
 - Não fazer — AAS e antigripais combinados que contenham AAS · _(evitar erro de manejo)_
+- Não fazer — banho gelado, álcool ou gelo · _(evitar erro de manejo)_
+- Não fazer — alternar antipiréticos por conta própria · _(evitar erro de manejo)_
+- Não fazer — antibiótico por conta própria ou guardado de outra ocasião · _(evitar erro de manejo)_
+- Não fazer — cobertor e agasalho durante o pico febril · _(evitar erro de manejo)_
+- Não fazer — ibuprofeno em suspeita de dengue, desidratação ou varicela · _(evitar erro de manejo)_
 
 **Antitérmico analgésico**
 - **[1ª linha]** Paracetamol — 10-15 mg/kg/dose. Via VO. 4/4 a 6/6 h, se necessário. Até 48-72 h ou enquanto houver febre. · _(febre com desconforto e dor leve a moderada em qualquer idade (1a linha) febre com desconforto; não associar outro antitérmico de horário)_
+- **[1ª linha]** Dipirona — 10-20 mg/kg/dose. Via VO. 6/6 h, se necessário. Até 48-72 h. · _(febre com desconforto, alternativa ao paracetamol e útil quando a via oral está preservada e há dor associada (1a linha) alternativa ao paracetamol, não associada de rotina)_
 
 **Solução reidratante oral**
-- **[1ª linha]** Sais de reidratação oral (SRO) — 50 mL/kg em 4 h para desidratação leve; 10 mL/kg por evacuação ou episódio de vômito. Via VO ou sonda nasogástrica. Pequenos volumes a cada 10-15 min, ou infusão contínua por sonda. 4 h para reidratação; depois manutenção até a ingestão normalizar. · _(desidratação leve, perdas por febre e taquipneia e manutenção da ingestão em criança que recusa parcialmente a dieta (1a linha) desidratação leve, recusa parcial da dieta ou perdas por febre)_
+- **[1ª linha]** Solução de reidratação oral — 50 mL/kg em 4 h para desidratação leve; 10 mL/kg por evacuação ou episódio de vômito. Via VO ou sonda nasogástrica. Pequenos volumes a cada 10-15 min, ou infusão contínua por sonda. 4 h para reidratação; depois manutenção até a ingestão normalizar. · _(desidratação leve, perdas por febre e taquipneia e manutenção da ingestão em criança que recusa parcialmente a dieta (1a linha) desidratação leve, recusa parcial da dieta ou perdas por febre)_
 
 **AINE antitérmico** _(sem preset)_
 - **[1ª linha]** Ibuprofeno — 5-10 mg/kg/dose. Via VO. 6/6 a 8/8 h, se necessário. Até 48-72 h. · _(febre e dor em criança acima de 6 meses, bem hidratada, quando o paracetamol e a dipirona não são adequados (alternativa) somente acima de 6 meses, bem hidratado e sem suspeita de dengue)_
@@ -7895,10 +9083,20 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — oferecer solução de reidratação oral em colheradas pequenas e frequentes, com seringa ou colher · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter o leite materno e a alimentação habitual, sem jejum · _(cuidados e plano de ação)_
+- Orientação ao paciente — dar zinco todos os dias por 10 a 14 dias, mesmo depois que a diarreia passar · _(cuidados e plano de ação)_
+- Orientação ao paciente — lavar as mãos antes e depois de trocar fraldas e higienizar o trocador · _(cuidados e plano de ação)_
+- Orientação ao paciente — pesar a criança e anotar as evacuações, os vômitos e as micções · _(cuidados e plano de ação)_
+- Orientação ao paciente — voltar ao serviço se não urinar por 6 h, se o vômito for esverdeado ou se aparecer sangue nas fezes · _(cuidados e plano de ação)_
 - Não fazer — loperamida, antidiarreico, antiespasmódico e remédio para enjoo por conta própria · _(evitar erro de manejo)_
+- Não fazer — soro caseiro com medida caseira em desidratação moderada · _(evitar erro de manejo)_
+- Não fazer — refrigerante, suco industrializado, isotônico esportivo e chá açucarado em grande volume · _(evitar erro de manejo)_
+- Não fazer — suspender a alimentação ou substituir refeição por líquido · _(evitar erro de manejo)_
+- Não fazer — antibiótico guardado de outra ocasião ou comprado sem prescrição · _(evitar erro de manejo)_
+- Não fazer — água pura em grande quantidade para matar a sede de uma criança desidratada · _(evitar erro de manejo)_
 
 **Solução reidratante oral**
-- **[1ª linha]** Sais de reidratação oral (SRO) — Plano B: 50-100 mL/kg em 4 h; plano A: 50-100 mL após cada evacuação (10 mL/kg por evacuação abaixo de 2 anos). Via VO ou sonda nasogástrica. Colheradas de 5-10 mL a cada 5-10 min; por sonda, infusão contínua de 20 mL/kg/h. 4 h para reidratar; reposição de perdas mantida até 24 h após a última evacuação líquida. · _(plano A (perdas em casa) e plano B (desidratação leve a moderada), com ou sem sonda nasogástrica (1a linha) preparar 1 sachê em 1 L de água potável, sem acrescentar açúcar ou sal; desprezar sobra após 24 h)_
+- **[1ª linha]** Solução de reidratação oral (SRO) — Plano B: 50-100 mL/kg em 4 h; plano A: 50-100 mL após cada evacuação (10 mL/kg por evacuação abaixo de 2 anos). Via VO ou sonda nasogástrica. Colheradas de 5-10 mL a cada 5-10 min; por sonda, infusão contínua de 20 mL/kg/h. 4 h para reidratar; reposição de perdas mantida até 24 h após a última evacuação líquida. · _(plano A (perdas em casa) e plano B (desidratação leve a moderada), com ou sem sonda nasogástrica (1a linha) preparar 1 sachê em 1 L de água potável, sem acrescentar açúcar ou sal; desprezar sobra após 24 h)_
 
 **Suplemento mineral**
 - **[1ª linha]** Sulfato de zinco — 10 mg/dia abaixo de 6 meses; 20 mg/dia a partir de 6 meses (1,25-2,5 mg/kg/dia). Via VO. 1x/dia. 10-14 dias, mesmo após a diarreia cessar. · _(toda diarreia aguda em criança menor de 5 anos, como adjuvante obrigatório da reidratação (1a linha) toda diarreia aguda em menor de 5 anos; oferecer junto da refeição)_
@@ -7908,6 +9106,12 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Probotico** _(sem preset)_
 - **[1ª linha]** Saccharomyces boulardii — 250-500 mg/dia (5-10 bilhões de UFC/dia). Via VO. 1x/dia ou dividido em 2 tomadas. 5-7 dias. · _(diarreia aguda por rotavírus ou diarreia associada a antibiótico, como adjuvante da reidratação (alternativa))_
+
+**Antiemético antagonista 5ht3** _(sem preset)_
+- **[1ª linha]** Ondansetrona — 0,15 mg/kg/dose em dose única. Via VO. Dose única; repetir no máximo uma vez se o vômito retornar após 30 min. 1 a 2 doses no episódio agudo; não manter de horário. · _Ped: criança acima de 15 kg_ · _(vômito que impede a reidratação oral em criança de 6 meses a 12 anos, sem sinais de desidratação grave (condicional) somente se o vômito impedir a reidratação oral; não usar de horário)_
+
+**Antibiótico macrolídeo** _(sem preset)_
+- **[1ª linha]** Azitromicina — 10 mg/kg no primeiro dia e 5 mg/kg/dia do segundo ao quinto dia; cólera: 20 mg/kg dose única. Via VO. 1x/dia. 3 a 5 dias na disenteria; dose única na cólera. · _(disenteria com sangue, febre alta e toxemia, ou diarreia grave por cólera com desidratação importante (condicional))_
 
 **Antitérmico analgésico** _(sem preset)_
 - **[1ª linha]** Paracetamol — 10-15 mg/kg/dose. Via VO. 4/4 a 6/6 h, se necessário. Até 48-72 h ou enquanto houver febre. · _(febre com desconforto que impede a ingestão da solução de reidratação (condicional) febre que impede a ingestão; não associar outro antitérmico de horário)_
@@ -7937,13 +9141,24 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — usar o espaçador com máscara ou bocal, um jato por vez, com 5 a 6 respirações por jato · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter o corticoide inalatório todos os dias, mesmo sem sintomas, e enxaguar a boca depois · _(cuidados e plano de ação)_
+- Orientação ao paciente — usar o salbutamol de resgate apenas quando houver sintomas e anotar quantas vezes por semana · _(cuidados e plano de ação)_
+- Orientação ao paciente — tomar o corticoide oral por 3 a 5 dias, sem interromper quando melhorar · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter a casa livre de fumaça, mofo e bicho de pelúcia no quarto · _(cuidados e plano de ação)_
+- Orientação ao paciente — levar o plano de ação escrito e o espaçador em toda consulta e viagem · _(cuidados e plano de ação)_
 - Não fazer — jato direto na boca sem espaçador em criança pequena · _(evitar erro de manejo)_
+- Não fazer — antibiótico e xarope para tosse por conta própria durante a crise · _(evitar erro de manejo)_
+- Não fazer — sedativo, antialérgico sedante e antitussígeno em crise · _(evitar erro de manejo)_
+- Não fazer — suspender o corticoide inalatório porque a criança melhorou · _(evitar erro de manejo)_
+- Não fazer — fumaça de cigarro, vape, incenso e spray dentro de casa ou do carro · _(evitar erro de manejo)_
+- Não fazer — nebulização em casa como substituto do espaçador e do controlador · _(evitar erro de manejo)_
+
+**Agonista beta-2 curta ação**
+- **[1ª linha]** Salbutamol aerossol 100 mcg com espaçador — 4-8 jatos por dose (200-400 mcg), um jato por vez, com 5 a 6 incursões por jato. Via inalatória com espaçador valvulado e máscara facial ou bocal. A cada 20 min na primeira hora; depois 1-2 jatos a cada 4-6 h conforme necessidade. Primeira hora em série; resgate por 3 a 5 dias após a crise. · _(crise leve e moderada, e toda crise em criança que coopera com o espaçador (1a linha) um jato por vez, 5 a 6 respirações por jato; nunca jato direto na boca)_
+- Salbutamol Gotas — 0,15 mg/kg/dose, com mínimo de 2,5 mg e máximo de 5 mg. Via inalatória por nebulização. A cada 20 min por 3 doses na primeira hora; depois 1/1 a 4/4 h conforme resposta. 3 doses na primeira hora; manutenção por 24-48 h na crise internada. Nebulização em 10-15 min. · _(crise grave, criança que não colabora com o espaçador, vômito ou serviço sem espaçador disponível (alternativa))_
 
 **Oxigênio**
 - **[1ª linha]** Oxigênio umidificado — 1-2 L/min por cânula nasal em lactente e pré-escolar; 2-4 L/min em escolar; máscara com reservatório 5-10 L/min em crise grave, titulado para saturação de 94-98%. Via inalatória. Contínuo, com reavaliação do fluxo e do alvo a cada 30-60 min. Até saturação de 94% ou mais mantida em ar por 30-60 min. Contínuo, com reavaliação a cada 30-60 min. · _Ped: lactente e pré-escolar_ · _(hipoxemia com saturação abaixo de 94% em ar ambiente, cianose ou esforço respiratório importante (1a linha))_
-
-**Agonista beta-2 curta ação**
-- **[1ª linha]** Salbutamol spray — 4-8 jatos por dose (200-400 mcg), um jato por vez, com 5 a 6 incursões por jato. Via inalatória com espaçador valvulado e máscara facial ou bocal. A cada 20 min na primeira hora; depois 1-2 jatos a cada 4-6 h conforme necessidade. Primeira hora em série; resgate por 3 a 5 dias após a crise. · _(crise leve e moderada, e toda crise em criança que coopera com o espaçador (1a linha) um jato por vez, 5 a 6 respirações por jato; nunca jato direto na boca)_
 
 **Corticoide sistêmico**
 - **[1ª linha]** Prednisolona — 1-2 mg/kg/dia em dose única pela manhã. Via VO. 1x/dia pela manhã. 3 a 5 dias, sem desmame. · _(crise moderada a grave, com início na primeira hora; e todo paciente que precisa de internação ou de alta após crise (1a linha) iniciar na primeira hora da crise; oferecer com alimento)_
@@ -7952,7 +9167,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Brometo de Ipratrópio Gotas — 0,25 mg por nebulização abaixo de 20 kg e 0,5 mg acima de 20 kg; ou 4-8 jatos (20 mcg/jato) com espaçador. Via inalatória por nebulização ou espaçador. A cada 20 min por 3 doses na primeira hora; depois de 6/6 h se necessário. Primeira hora, no máximo 3 doses; não manter de rotina. Nebulização em 10-15 min. · _(crise moderada a grave, associado ao salbutamol nas primeiras 3 séries; nunca como monoterapia (condicional))_
 
 **Corticoide inalatório** _(sem preset)_
-- **[1ª linha]** Budesonida (spray nasal) — 200 mcg/dia abaixo de 5 anos e 200-400 mcg/dia a partir de 5 anos, divididos em 2 tomadas (100-200 mcg 12/12 h). Via inalatória com espaçador e máscara facial ou bocal. 12/12 h, com enxágue da boca após cada uso. Mínimo de 3 meses, com reavaliação em 4-6 semanas e depois a cada 3 meses. · _Ped: criança_ · _(controle de manutenção e prescrição obrigatória na alta após crise; início após primeira crise com fatores de risco para asma (condicional))_
+- **[1ª linha]** Budesonida inalatório — 200 mcg/dia abaixo de 5 anos e 200-400 mcg/dia a partir de 5 anos, divididos em 2 tomadas (100-200 mcg 12/12 h). Via inalatória com espaçador e máscara facial ou bocal. 12/12 h, com enxágue da boca após cada uso. Mínimo de 3 meses, com reavaliação em 4-6 semanas e depois a cada 3 meses. · _Ped: criança_ · _(controle de manutenção e prescrição obrigatória na alta após crise; início após primeira crise com fatores de risco para asma (condicional))_
 
 **Adrenalina** _(sem preset)_
 - **[1ª linha]** Adrenalina (epinefrina) 1:1000 — 0,01 mg/kg/dose (0,01 mL/kg da solução 1:1000). Via IM, na face anterolateral da coxa. Dose única; repetir após 5-15 min se não houver resposta. 1 a 2 doses no episódio agudo. Aplicação IM direta, sem infusão. · _Ped: criança abaixo de 30 kg)_ · _(crise com estridor, urticária, angioedema ou hipotensão após alérgeno - anafilaxia com broncoespasmo, não asma isolada (resgate))_
@@ -7973,31 +9188,41 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 • febre alta, toxemia, tosse produtiva e estridor que não melhora com adrenalina -> internação, antibioticoterapia venosa, avaliação otorrinolaringológica e UTI  
 • estridor que retorna em 2 a 4 horas após a nebulização com adrenalina -> repetir a adrenalina, manter observação e indicar internação  
 • idade abaixo de 6 meses com estridor -> baixar o limiar de internação e observar em unidade com monitorização  
-• esquema de vacinação com Hib incompleto ou desconhecido -> tratar como epiglotite: não examinar a garganta e manter limiar baixo para via aérea  
-• Estridor em repouso (não só ao chorar) — crupe grave: adrenalina nebulizada + corticoide  
-• Estridor que piora, salivação, posição tripé — epiglotite/obstrução: não estressar, via aérea preparada
+• esquema de vacinação com Hib incompleto ou desconhecido -> tratar como epiglotite: não examinar a garganta e manter limiar baixo para via aérea
 **Não usar:** hipersensibilidade à dexametasona · varicela ou herpes zoster ativo com exposição recente (risco de disseminação) · infecção bacteriana não tratada (exige cobertura do foco, não contraindica a dose única) · não há contraindicação absoluta na hipoxemia · cautela em displasia broncopulmonar e prematuro, com alvo de 90 a 95% · hipersensibilidade · varicela ou herpes em imunossuprimido · infecção fúngica sistêmica não tratada
 
 ### Ambulatorial (alta)
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — manter a criança calma, sentada ou no colo, e evitar choro e manipulação desnecessária · _(cuidados e plano de ação)_
+- Orientação ao paciente — dar a dexametasona em dose única ainda no atendimento, mesmo que o quadro pareça leve · _(cuidados e plano de ação)_
+- Orientação ao paciente — voltar imediatamente se o estridor aparecer em repouso, se houver dificuldade para engolir ou se escorrer saliva · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter a criança hidratada com pequenos volumes de líquido ao longo do dia · _(cuidados e plano de ação)_
+- Orientação ao paciente — colocar a criança para dormir no mesmo quarto dos pais nas noites seguintes, porque a piora é noturna · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter a vacinação contra Hib em dia e o cartão em mãos · _(cuidados e plano de ação)_
+- Orientação ao paciente — cumprir a reavaliação em 24 horas no crupe moderado · _(cuidados e plano de ação)_
 - Não fazer — tentar olhar a garganta à força quando há salivação ou a criança está muito doente · _(evitar erro de manejo)_
+- Não fazer — sedativos, anti-histamínicos sedantes e xaropes antitussígenos · _(evitar erro de manejo)_
+- Não fazer — antibiótico por conta própria ou por pressão familiar no crupe viral · _(evitar erro de manejo)_
+- Não fazer — umidificação, vapor de chuveiro ou ar-condicionado como tratamento principal no lugar do corticoide · _(evitar erro de manejo)_
+- Não fazer — fumaça de cigarro, vape, incenso e produtos de limpeza em spray no ambiente · _(evitar erro de manejo)_
+- Não fazer — voltar para casa logo após a adrenalina, antes de 3 horas de observação · _(evitar erro de manejo)_
+
+**Corticoide sistêmico**
+- **[1ª linha]** Dexametasona — 0,15 mg/kg nas formas leves e 0,6 mg/kg nas moderadas e graves, em dose única (0,15-0,6 mg/kg). Via VO. Dose única; repetir apenas se o estridor persistir após 24 horas ou em recidiva. 1 dose. IV em 1-2 minutos (bolus lento); IM aplicação direta; VO não se aplica. · _Ped: oxigênio com alvo mais baixo em displasia broncopulmonar, corticoide mantido e observação prolongada_ · _(crupe viral e espasmo laríngeo em qualquer gravidade, inclusive nas formas leves, e como base do tratamento nas formas moderadas e graves (1a linha) crupe viral e espasmo laríngeo; repetir apenas se o estridor persistir após 24 h)_
+- Prednisolona — 1-2 mg/kg/dia, em dose única diária ou dividida em 2 tomadas. Via VO. 1x/dia pela manhã, ou 12/12 h. 3 dias. · _Ped: oxigênio com alvo mais baixo em displasia broncopulmonar, corticoide mantido e observação prolongada_ · _(crupe viral quando a dexametasona não está disponível no serviço ou na farmácia do paciente (alternativa) alternativa à dexametasona, sem desmame)_
 
 **Oxigênio**
 - **[1ª linha]** Oxigênio umidificado — 1-2 L/min por cânula nasal em lactente; 2-4 L/min em pré-escolar; máscara com reservatório 5-10 L/min na obstrução grave, titulado para saturação de 92-98%. Via inalatória. Contínuo, com reavaliação do fluxo e do alvo a cada 30 a 60 minutos. Até manter saturação de 92% ou mais em ar por 15 a 30 minutos. Contínuo, com reavaliação a cada 30 a 60 minutos. · _Ped: oxigênio com alvo mais baixo em displasia broncopulmonar, corticoide mantido e observação prolongada_ · _(hipoxemia com saturação abaixo de 92% em ar, cianose, esforço respiratório importante e suporte durante a nebulização (1a linha))_
 
-**Corticoide sistêmico** _(sem preset)_
-- **[1ª linha]** Prednisolona — 1-2 mg/kg/dia, em dose única diária ou dividida em 2 tomadas. Via VO. 1x/dia pela manhã, ou 12/12 h. 3 dias. · _Ped: oxigênio com alvo mais baixo em displasia broncopulmonar, corticoide mantido e observação prolongada_ · _(crupe viral quando a dexametasona não está disponível no serviço ou na farmácia do paciente (alternativa) alternativa à dexametasona, sem desmame)_
-
 **Corticoide inalatório** _(sem preset)_
-- **[1ª linha]** Budesonida (spray nasal) — 2 mg em dose única na nebulização (dose fixa, não calculada por kg; equivale a 0,1 a 0,25 mg/kg na faixa de 8 a 20 kg); 4 mg nas formas graves quando a via inalatória é a única disponível. Via inalatória por nebulização. Dose única; repetir em 12 a 24 horas se o estridor persistir. 1 a 2 doses. Nebulização em 10 a 15 minutos com fluxo de oxigênio de 6 a 8 L/min. · _Ped: oxigênio com alvo mais baixo em displasia broncopulmonar, corticoide mantido e observação prolongada_ · _(crupe leve a moderado com vômito, recusa da via oral, acesso venoso difícil ou necessidade de início de ação mais rápido, como alternativa à dexametasona (alternativa))_
+- **[1ª linha]** Budesonida suspensão para nebulização — 2 mg em dose única na nebulização (dose fixa, não calculada por kg; equivale a 0,1 a 0,25 mg/kg na faixa de 8 a 20 kg); 4 mg nas formas graves quando a via inalatória é a única disponível. Via inalatória por nebulização. Dose única; repetir em 12 a 24 horas se o estridor persistir. 1 a 2 doses. Nebulização em 10 a 15 minutos com fluxo de oxigênio de 6 a 8 L/min. · _Ped: oxigênio com alvo mais baixo em displasia broncopulmonar, corticoide mantido e observação prolongada_ · _(crupe leve a moderado com vômito, recusa da via oral, acesso venoso difícil ou necessidade de início de ação mais rápido, como alternativa à dexametasona (alternativa))_
 
 **AINE** _(sem preset)_
 - **[1ª linha]** Ibuprofeno — 5-10 mg/kg/dose. Via VO. De 6 em 6 ou de 8 em 8 horas. 2 a 3 dias. · _Ped: oxigênio com alvo mais baixo em displasia broncopulmonar, corticoide mantido e observação prolongada_ · _(febre e dor quando o paracetamol é insuficiente, está indisponível ou a criança tem mais de 6 meses e está bem hidratada (alternativa))_
 
 **Analgésico antitérmico** _(sem preset)_
-- **[1ª linha]** Paracetamol — 10-15 mg/kg/dose. Via VO (ou retal). De 4 em 4 ou de 6 em 6 horas, se necessário. 2 a 3 dias. · _Ped: oxigênio com alvo mais baixo em displasia broncopulmonar, corticoide mantido e observação prolongada_ · _(febre e desconforto associados ao crupe; febre baixa é a regra e não precisa de tratamento se a criança está confortável (condicional) febre e desconforto; não trata o estridor)_
+- **[1ª linha]** Paracetamol (supositório) — 10-15 mg/kg/dose. Via VO (ou retal). De 4 em 4 ou de 6 em 6 horas, se necessário. 2 a 3 dias. · _Ped: oxigênio com alvo mais baixo em displasia broncopulmonar, corticoide mantido e observação prolongada_ · _(febre e desconforto associados ao crupe; febre baixa é a regra e não precisa de tratamento se a criança está confortável (condicional) febre e desconforto; não trata o estridor)_
 
 **Simpatomimético** _(sem preset)_
 - **[1ª linha]** Adrenalina (epinefrina) 1:1000 nebulizada — 0,5 mL/kg da solução 1:1000 (equivalente a 0,5 mg/kg), diluída em 3 a 5 mL de soro fisiológico. Via inalatória por nebulização. Dose única; repetir a cada 20 a 30 minutos se não houver resposta, sempre com reavaliação médica entre as doses. Até 3 doses na primeira hora; efeito de cada dose dura 1 a 2 horas. Nebulização em 10 a 15 minutos com oxigênio a 6 a 8 L/min e máscara bem adaptada. · _Ped: oxigênio com alvo mais baixo em displasia broncopulmonar, corticoide mantido e observação prolongada_ · _(crupe moderado a grave com estridor em repouso, retração, agitação ou hipoxemia; ponte até a via aérea controlada na suspeita de epiglotite (resgate))_
@@ -8006,7 +9231,6 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **Corticoide sistêmico:** Fosfato dissódico de dexametasona (1ª linha) (crupe viral e espasmo laríngeo em qualquer gravidade, inclusive nas formas leves, e como base do tratamento nas formas moderadas e graves (1a linha) crupe viral e espasmo laríngeo; repetir apenas se o estridor persistir após 24 h)
 - **Penicilina com inibidor:** Ampicilina + sulbactam (1ª linha) (epiglotite e abscesso retrofaríngeo quando a ceftriaxona não está disponível ou quando se quer cobertura ampliada para anaeróbios (alternativa))
 - **Antibiótico:** Ceftriaxona (1ª linha) (suspeita de epiglotite (supraglotite) e traqueíte bacteriana, administrada após a via aérea assegurada ou imediatamente na traqueíte (condicional))
-- **Estridor em repouso — adrenalina nebulizada:** Epinefrina (adrenalina) (1ª linha) (Estridor em repouso = crupe grave) · Fosfato dissódico de dexametasona (1ª linha)
 
 ---
 
@@ -8027,14 +9251,25 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — Em nova crise: deitar a criança de lado, proteger a cabeça, afrouxar a roupa, cronometrar e esperar a crise passar, sem segurar os braços e as pernas · _(cuidados e plano de ação)_
+- Orientação ao paciente — Aplicar o diazepam retal 0,5 mg/kg se a crise passar de 5 minutos, uma única vez, e chamar o serviço de emergência se a crise passar de 10 minutos ou não ceder · _(cuidados e plano de ação)_
+- Orientação ao paciente — Oferecer antitérmico na dose certa por peso para o desconforto da febre, sabendo que ele não impede nova convulsão · _(cuidados e plano de ação)_
+- Orientação ao paciente — Manter hidratação, alimentação leve e repouso, e retomar a rotina escolar assim que a criança estiver bem · _(cuidados e plano de ação)_
+- Orientação ao paciente — Guardar a receita, o plano escrito e o telefone de retorno na bolsa ou na geladeira, em local visível · _(cuidados e plano de ação)_
+- Orientação ao paciente — Comparecer à reavaliação em 24 a 48 horas e informar a escola sobre o episódio e o que fazer · _(cuidados e plano de ação)_
 - Não fazer — Conter a criança à força durante a crise, o que causa fratura, luxação e mordedura · _(evitar erro de manejo)_
+- Não fazer — Colocar objeto, dedo, colher ou pano na boca, o que não abre a via aérea e causa broncoaspiração e dente quebrado · _(evitar erro de manejo)_
+- Não fazer — Dar banho frio, compressa de álcool ou imersão em água gelada para baixar a febre · _(evitar erro de manejo)_
+- Não fazer — Oferecer água, alimento ou remédio por boca durante a crise ou enquanto a criança estiver sonolenta · _(evitar erro de manejo)_
+- Não fazer — Usar antitérmico em dose acima da prescrita ou alternar remédios sem orientação para tentar impedir a convulsão · _(evitar erro de manejo)_
+- Não fazer — Interromper ou iniciar anticonvulsivante de uso contínuo por conta própria: profilaxia contínua não está indicada na convulsão febril simples · _(evitar erro de manejo)_
+- Não fazer — Deixar a criança sozinha no banho, na piscina ou em local alto nos dias seguintes à crise · _(evitar erro de manejo)_
 
 **Benzodiazepínico**
-- **[1ª linha]** Diazepam (solução retal) — 0,5 mg/kg. Via retal. Dose única; repetir uma vez após 5 minutos se a crise persistir. Dose única no episódio. · _Ped: não tratar como convulsão febril: punção lombar, hemocultura, antibiótico empírico e internação, com investigação de causa metabólica e estrutural_ · _(crise febril em atividade por mais de 5 minutos, sem acesso venoso, no hospital ou em casa com cuidador treinado (1a linha))_
+- **[1ª linha]** Diazepam retal — 0,5 mg/kg. Via retal. Dose única; repetir uma vez após 5 minutos se a crise persistir. Dose única no episódio. · _Ped: não tratar como convulsão febril: punção lombar, hemocultura, antibiótico empírico e internação, com investigação de causa metabólica e estrutural_ · _(crise febril em atividade por mais de 5 minutos, sem acesso venoso, no hospital ou em casa com cuidador treinado (1a linha))_
 - Midazolam — 0,2 mg/kg. Via IM ou bucal. Dose única; repetir uma vez após 5 a 10 minutos se a crise persistir. Dose única no episódio. · _Ped: não tratar como convulsão febril: punção lombar, hemocultura, antibiótico empírico e internação, com investigação de causa metabólica e estrutural_ · _(crise febril em atividade por mais de 5 minutos, por via intramuscular ou bucal, quando o diazepam retal não está disponível ou a via retal é inviável (alternativa))_
 
 **Antitérmico**
-- **[1ª linha]** Paracetamol — 15 mg/kg. Via VO ou retal. 6/6 horas, no máximo 5 doses em 24 horas. Até 72 horas ou até cessar a febre. · _Ped: não tratar como convulsão febril: punção lombar, hemocultura, antibiótico empírico e internação, com investigação de causa metabólica e estrutural_ · _(febre e desconforto na convulsão febril, como conforto, sem finalidade de prevenir nova crise (1a linha) febre, sem finalidade de prevenir convulsão)_
+- **[1ª linha]** Paracetamol (supositório) — 15 mg/kg. Via VO ou retal. 6/6 horas, no máximo 5 doses em 24 horas. Até 72 horas ou até cessar a febre. · _Ped: não tratar como convulsão febril: punção lombar, hemocultura, antibiótico empírico e internação, com investigação de causa metabólica e estrutural_ · _(febre e desconforto na convulsão febril, como conforto, sem finalidade de prevenir nova crise (1a linha) febre, sem finalidade de prevenir convulsão)_
 
 **AINE** _(sem preset)_
 - **[1ª linha]** Ibuprofeno — 10 mg/kg. Via VO. 8/8 horas. Até 72 horas. · _Ped: não tratar como convulsão febril: punção lombar, hemocultura, antibiótico empírico e internação, com investigação de causa metabólica e estrutural_ · _(febre e desconforto em criança acima de 6 meses, quando o paracetamol é insuficiente ou indisponível (alternativa) acima de 6 meses, sem desidratação e sem suspeita de dengue)_
@@ -8066,10 +9301,21 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — dar o analgésico em horário fixo, mesmo que a criança pareça bem, e antes das refeições · _(cuidados e plano de ação)_
+- Orientação ao paciente — oferecer líquido frio em colheradas pequenas e frequentes, e anotar quantas vezes a criança urinou · _(cuidados e plano de ação)_
+- Orientação ao paciente — oferecer alimentos frios e pastosos e manter o aleitamento materno · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter as mãos lavadas, os utensílios separados e os brinquedos limpos · _(cuidados e plano de ação)_
+- Orientação ao paciente — avisar a creche ou a escola e manter a criança em casa até as lesões sararem · _(cuidados e plano de ação)_
+- Orientação ao paciente — voltar em 24 h se a criança tiver menos de 6 meses ou se tiver recusado líquidos na consulta · _(cuidados e plano de ação)_
 - Não fazer — oferecer um copo cheio de líquido de uma vez, que provoca vômito · _(evitar erro de manejo)_
+- Não fazer — sucos ácidos, refrigerante, salgadinho, alimento quente ou duro · _(evitar erro de manejo)_
+- Não fazer — furar as bolhas, espremer lesões ou aplicar pasta de dente, álcool e produto caseiro · _(evitar erro de manejo)_
+- Não fazer — compartilhar copo, talher, toalha e brinquedo de colocar na boca · _(evitar erro de manejo)_
+- Não fazer — levar a criança à piscina, à praia ou a festas enquanto houver lesões · _(evitar erro de manejo)_
+- Não fazer — antibiótico ou antiviral por conta própria para uma doença viral · _(evitar erro de manejo)_
 
 **Analgésico antitérmico**
 - **[1ª linha]** Paracetamol — 10 a 15 mg/kg/dose, a cada 4 a 6 h. Via VO. 4/4 a 6/6 h. 5 a 7 dias, enquanto houver dor ou febre. 15 minutos por via venosa; não se aplica por via oral. · _Ped: reconhecer o eczema coxsackium, manter emoliente e hidratação da pele, tratar a dor e diferenciar de varicela antes de liberar AINE_ · _(dor das lesões orais e febre na mão-pé-boca, em horário fixo e antes das refeições (1a linha) analgésico de escolha; dar antes das refeições)_
+- Dipirona — 10 a 15 mg/kg/dose, a cada 6 h. Via VO. 6/6 h. 3 a 5 dias. 5 minutos por via venosa, em infusão lenta; não se aplica por via oral. · _Ped: reconhecer o eczema coxsackium, manter emoliente e hidratação da pele, tratar a dor e diferenciar de varicela antes de liberar AINE_ · _(dor e febre na mão-pé-boca quando o paracetamol é insuficiente ou não está disponível (alternativa) alternativa ou resgate quando a dor não cede com paracetamol)_
 
 **Reidratante oral**
 - **[1ª linha]** Sais de reidratação oral (SRO) — 50 mL/kg em 4 h para desidratação leve; 10 mL/kg após cada evacuação líquida ou episódio de vômito. Via VO ou SNG. Em colheradas de 5 a 10 mL a cada 5 a 15 minutos. 4 h de reidratação e manutenção enquanto durar a fase aguda. · _Ped: reconhecer o eczema coxsackium, manter emoliente e hidratação da pele, tratar a dor e diferenciar de varicela antes de liberar AINE_ · _(reidratação e manutenção em criança com mão-pé-boca que aceita via oral, com desidratação leve ou risco de desidratar (1a linha) recusa hídrica ou desidratação leve; diluir em 1 L de água)_
@@ -8082,6 +9328,9 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Anestésico local** _(sem preset)_
 - **[1ª linha]** Cloridrato de lidocaína (gel) — 0,1 a 0,3 mL de gel a 2% por aplicação, na lesão oral. Via tópica oral. Até 4 vezes ao dia, 15 a 20 minutos antes das refeições. 3 a 5 dias. · _Ped: reconhecer o eczema coxsackium, manter emoliente e hidratação da pele, tratar a dor e diferenciar de varicela antes de liberar AINE_ · _(anestesia tópica das úlceras orais antes das refeições, para permitir a ingestão em criança com odinofagia importante (condicional) odinofagia importante; não usar abaixo de 2 anos)_
+
+**Antiemético** _(sem preset)_
+- **[1ª linha]** Ondansetrona — 0,15 mg/kg/dose, máximo de 8 mg. Via VO. Dose única; repetir uma vez após 15 a 30 minutos se o vômito persistir. 1 a 2 doses. Via venosa em bolus lento de 2 a 5 minutos; não se aplica por via oral. · _Ped: reconhecer o eczema coxsackium, manter emoliente e hidratação da pele, tratar a dor e diferenciar de varicela antes de liberar AINE_ · _(vômito que impede a reidratação oral na mão-pé-boca, com dor já controlada (resgate) vômito que impede a reidratação oral)_
 
 ### Hospitalar (EV)
 - **Analgésico antitérmico:** Dipirona (1ª linha) (dor e febre na mão-pé-boca quando o paracetamol é insuficiente ou não está disponível (alternativa) alternativa ou resgate quando a dor não cede com paracetamol)
@@ -8107,7 +9356,18 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — dar o analgésico em horário fixo nas primeiras 48 h, mesmo que a dor esteja fraca · _(cuidados e plano de ação)_
+- Orientação ao paciente — oferecer líquidos em pequenas quantidades e com frequência, medindo a diurese · _(cuidados e plano de ação)_
+- Orientação ao paciente — completar os 10 dias de amoxicilina ou comparecer à dose única de penicilina benzatina · _(cuidados e plano de ação)_
+- Orientação ao paciente — voltar em 48 a 72 h se a febre e a dor não melhorarem, no mesmo serviço · _(cuidados e plano de ação)_
+- Orientação ao paciente — observar a cor da urina e o inchaço nos olhos e aféri-la pressão na reavaliação de 2 a 3 semanas · _(cuidados e plano de ação)_
+- Orientação ao paciente — lavar as mãos e não compartilhar copos, talheres e garrafas · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter a criança em casa por 24 h após o início do antibiótico e enquanto tiver febre · _(cuidados e plano de ação)_
 - Não fazer — antibiótico por conta própria ou sobra da farmácia para dor de garganta · _(evitar erro de manejo)_
+- Não fazer — interromper o antibiótico quando a febre passar, antes dos 10 dias · _(evitar erro de manejo)_
+- Não fazer — amoxicilina em adolescente com adenopatia generalizada e muito cansaço · _(evitar erro de manejo)_
+- Não fazer — esfregar ou coçar a pele durante a descamação · _(evitar erro de manejo)_
+- Não fazer — corticoide por conta própria para desinflamar a garganta · _(evitar erro de manejo)_
+- Não fazer — retorno ao esporte de contato antes de 4 semanas se houver suspeita de mononucleose ou de cardite · _(evitar erro de manejo)_
 
 **Penicilina**
 - **[1ª linha]** Benzilpenicilina benzatina — 600.000 UI em criança abaixo de 27 kg; 1.200.000 UI a partir de 27 kg, em dose única. Via IM profunda, glúteo ou vasto lateral da coxa. Dose única. 1 dia. Aplicação intramuscular lenta, em 1 a 2 minutos; não se aplica infusão venosa. · _Ped: criança abaixo de 27 kg_ · _(escarlatina confirmada por teste rápido ou cultura, e profilaxia primária de febre reumática (1a linha) escarlatina confirmada por teste rápido ou cultura)_
@@ -8126,6 +9386,9 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Analgésico antitérmico** _(sem preset)_
 - **[1ª linha]** Paracetamol — 10 a 15 mg/kg/dose, a cada 4 a 6 h. Via VO. 4/4 a 6/6 h. 3 a 5 dias. · _(febre e odinofagia quando o AINE é contraindicado ou não tolerado (alternativa))_
+
+**Lincosamida** _(sem preset)_
+- **[1ª linha]** Clindamicina (oral) — 20 mg/kg/dia divididos de 8/8 h por via oral. 10 dias por via oral. max. 1,8 g/dia por via oral. · _(escarlatina com alergia imediata a beta-lactâmico, falha de erradicação ou suspeita de síndrome de choque tóxico e fasciíte (condicional))_
 
 **Anti-histamínico** _(sem preset)_
 - **[1ª linha]** Hidroxizina — 1 mg/kg/dia dividida de 8/8 h, máximo de 50 mg/dia. Via VO. 8/8 h. 3 a 5 dias. · _Ped: criança abaixo de 6 anos_ · _(prurido intenso do exantema escarlatiniforme que interfere no sono e na aceitação hídrica (condicional))_
@@ -8153,7 +9416,18 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — dar o antibiótico nos horários e pelo número de dias prescritos, mesmo com a febre já controlada · _(cuidados e plano de ação)_
+- Orientação ao paciente — oferecer líquidos em pequenas quantidades e com frequência, observando a cor e o volume da urina · _(cuidados e plano de ação)_
+- Orientação ao paciente — fazer a criança urinar a cada 2 a 3 h durante o dia e não segurar a urina · _(cuidados e plano de ação)_
+- Orientação ao paciente — tratar a constipação com água, fibra e o esquema prescrito · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer à consulta de seguimento e aos exames de imagem agendados · _(cuidados e plano de ação)_
+- Orientação ao paciente — levar a urocultura e o antibiograma em toda reavaliação · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter a higiene de frente para trás e trocar a fralda com frequência · _(cuidados e plano de ação)_
 - Não fazer — tratar ITU por conta própria ou com sobra de antibiótico de outro episódio · _(evitar erro de manejo)_
+- Não fazer — interromper o antibiótico quando a febre passar · _(evitar erro de manejo)_
+- Não fazer — usar sabonete antisséptico, ducha vaginal ou banho de espuma na região · _(evitar erro de manejo)_
+- Não fazer — segurar a urina por longos períodos na escola · _(evitar erro de manejo)_
+- Não fazer — repetir urocultura de controle em criança assintomática · _(evitar erro de manejo)_
+- Não fazer — postergar a investigação de imagem na recorrência · _(evitar erro de manejo)_
 
 **Cefalosporina 1a geração**
 - **[1ª linha]** Cefalexina — 50 mg/kg/dia divididos de 6/6 h, máximo de 2 g/dia. Via VO. 6/6 h. 5 dias na cistite; 7 a 10 dias na pielonefrite. · _Ped: jato médio, curso curto na cistite, investigar disfunção miccional e constipação antes de rotular como recorrência_ · _(cistite e pielonefrite não complicada em criança que tolera via oral, guiada por antibiograma (1a linha) urocultura colhida antes; ajustar ao antibiograma)_
@@ -8162,7 +9436,10 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Paracetamol — 10 a 15 mg/kg/dose, a cada 4 a 6 h. Via VO. 4/4 a 6/6 h. 3 a 5 dias. · _Ped: jato médio, curso curto na cistite, investigar disfunção miccional e constipação antes de rotular como recorrência_ · _(febre e desconforto da ITU, analgesia de escolha (1a linha) febre e desconforto)_
 
 **Cefalosporina 2a geração** _(sem preset)_
-- **[1ª linha]** Cefuroxima (axetil) — 30 mg/kg/dia divididos de 12/12 h, máximo de 1 g/dia. Via VO. 12/12 h. 7 a 10 dias. · _Ped: jato médio, curso curto na cistite, investigar disfunção miccional e constipação antes de rotular como recorrência_ · _(pielonefrite não complicada em criança acima de 3 meses com boa aceitação oral (alternativa) alternativa oral na pielonefrite não complicada)_
+- **[1ª linha]** Cefuroxima axetil — 30 mg/kg/dia divididos de 12/12 h, máximo de 1 g/dia. Via VO. 12/12 h. 7 a 10 dias. · _Ped: jato médio, curso curto na cistite, investigar disfunção miccional e constipação antes de rotular como recorrência_ · _(pielonefrite não complicada em criança acima de 3 meses com boa aceitação oral (alternativa) alternativa oral na pielonefrite não complicada)_
+
+**Aminopenicilina com inibidor** _(sem preset)_
+- **[1ª linha]** Amoxicilina + clavulanato de potássio — 30 a 45 mg/kg/dia do componente amoxicilina, divididos de 12/12 h, máximo de 875 mg de amoxicilina por dose. Via VO. 12/12 h. 7 a 10 dias. 30 minutos por via venosa; não se aplica por via oral. · _Ped: jato médio, curso curto na cistite, investigar disfunção miccional e constipação antes de rotular como recorrência_ · _(pielonefrite ou cistite por germe produtor de beta-lactamase, e falha de cefalexina com sensibilidade documentada (alternativa))_
 
 **Nitrofurano** _(sem preset)_
 - **[1ª linha]** Nitrofurantoína — 5 a 7 mg/kg/dia divididos de 6/6 h para tratamento; 1 a 2 mg/kg/dia em dose única noturna para profilaxia. Via VO. 6/6 h para tratamento; 1x/dia à noite para profilaxia. 5 dias na cistite; profilaxia por 6 a 12 meses conforme o refluxo. · _Ped: jato médio, curso curto na cistite, investigar disfunção miccional e constipação antes de rotular como recorrência_ · _(cistite baixa e quimioprofilaxia de refluxo, nunca em pielonefrite (condicional) apenas cistite baixa, nunca pielonefrite)_
@@ -8173,7 +9450,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 ### Hospitalar (EV)
 - **Cefalosporina 3a geração:** Ceftriaxona (1ª linha) (pielonefrite em criança acima de 3 meses, febre sem foco com necessidade de via venosa e suspeita de bacteremia (1a linha)) · Cefotaxima — 100 a 150 mg/kg/dia divididos de 6/6 a 8/8 h. Via IV. 6/6 a 8/8 h. 7 a 10 dias; 10 a 14 dias no neonato. 20 a 30 minutos. (pielonefrite em neonato com hiperbilirrubinemia e alternativa à ceftriaxona (alternativa))
 - **Aminoglicosídeo:** Sulfato de gentamicina (1ª linha) (pielonefrite e febre sem foco no lactente, sobretudo quando há alergia a beta-lactâmico ou necessidade de cobertura sinérgica (1a linha))
-- **Aminopenicilina com inibidor:** Amoxicilina-clavulanato — 30 a 45 mg/kg/dia do componente amoxicilina, divididos de 12/12 h, máximo de 875 mg de amoxicilina por dose. Via VO ou IV. 12/12 h. 7 a 10 dias. 30 minutos por via venosa; não se aplica por via oral. (pielonefrite ou cistite por germe produtor de beta-lactamase, e falha de cefalexina com sensibilidade documentada (alternativa))
+- **Aminopenicilina com inibidor:** Amoxicilina-clavulanato — 30 a 45 mg/kg/dia do componente amoxicilina, divididos de 12/12 h, máximo de 875 mg de amoxicilina por dose. Via IV. 12/12 h. 7 a 10 dias. 30 minutos por via venosa; não se aplica por via oral. (pielonefrite ou cistite por germe produtor de beta-lactamase, e falha de cefalexina com sensibilidade documentada (alternativa))
 - **Aminopenicilina:** Amoxicilina — 50 a 75 mg/kg/dia divididos de 8/8 a 12/12 h conforme a idade pós-natal. Via IV. 8/8 a 12/12 h. 7 a 14 dias, conforme evolução e hemocultura. 15 a 30 minutos. (neonato com suspeita de ITU, em associação com gentamicina para cobertura de Enterococcus e Listeria (condicional))
 
 ---
@@ -8195,7 +9472,20 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — dar o antibiótico na dose e no horário prescritos, medindo o volume com seringa e agitando a suspensão · _(cuidados e plano de ação)_
+- Orientação ao paciente — oferecer líquidos em pequenas quantidades com frequência e observar as micções · _(cuidados e plano de ação)_
+- Orientação ao paciente — limpar o nariz com soro fisiológico antes das mamadas e antes de dormir · _(cuidados e plano de ação)_
+- Orientação ao paciente — usar antitérmico apenas quando houver febre com desconforto, respeitando o intervalo e a dose por peso · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter a criança em ambiente ventilado, sem fumaça, e com roupas leves · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer à reavaliação em 48 a 72 horas, mesmo que a criança esteja melhor · _(cuidados e plano de ação)_
 - Não fazer — interromper o antibiótico quando a febre ceder · _(evitar erro de manejo)_
+- Não fazer — usar antitussígeno, expectorante, descongestionante ou xarope caseiro · _(evitar erro de manejo)_
+- Não fazer — fumar dentro de casa ou do carro e usar vape perto da criança · _(evitar erro de manejo)_
+- Não fazer — repetir receita antiga de outro episódio ou de outro irmão · _(evitar erro de manejo)_
+- Não fazer — dar antibiótico por conta própria em quadro de chiado e coriza · _(evitar erro de manejo)_
+
+**Analgésico antitérmico**
+- **[1ª linha]** Paracetamol (supositório) — 10-15 mg/kg/dose. Via VO ou retal. 6/6 h se necessário. Até 48 a 72 h de febre. · _(febre e desconforto associados à pneumonia (1a linha) somar outros produtos com paracetamol e não usar em esquema fixo)_
+- Dipirona — 10-15 mg/kg/dose. Via VO. 6/6 h se necessário. Até 48 a 72 h. 5 a 10 minutos, nunca em bolus rápido. · _(febre alta com desconforto, quando o paracetamol isolado não controla, em criança acima de 3 meses (alternativa))_
 
 **Penicilina**
 - **[1ª linha]** Amoxicilina — 50 mg/kg/dia na dose padrão; 80-90 mg/kg/dia nos quadros com maior gravidade, falha terapêutica, uso recente de betalactâmico ou alta prevalência de pneumococo resistente. Via VO. 8/8 h na dose padrão; 12/12 h na dose alta. 7 dias na pneumonia não complicada; 10 dias na complicada ou com evolução lenta. · _(pneumonia adquirida na comunidade típica em criança acima de 3 meses, sem toxemia e sem hipoxemia, em tratamento ambulatorial (1a linha) medir com seringa, agitar a suspensão e manter refrigerada; completar o curso)_
@@ -8203,11 +9493,8 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 **Oxigênio**
 - **[1ª linha]** Oxigênio umidificado — 1-2 L/min por cânula nasal no lactente; 2-4 L/min no escolar; máscara com reservatório 5-10 L/min na insuficiência grave, titulada para saturação de 92-98%. Via inalatória. Contínuo, com reavaliação do fluxo e do alvo a cada 30 a 60 min. Até manter saturação de 92% ou mais em ar por 30 a 60 min. Contínuo, com reavaliação a cada 30 a 60 min. · _Ped: lactente_ · _(saturação abaixo de 92% em ar ambiente, cianose, tiragem importante, apneia ou dificuldade de alimentação (1a linha))_
 
-**Analgésico antitérmico**
-- **[1ª linha]** Paracetamol — 10-15 mg/kg/dose. Via VO ou retal. 6/6 h se necessário. Até 48 a 72 h de febre. · _(febre e desconforto associados à pneumonia (1a linha) somar outros produtos com paracetamol e não usar em esquema fixo)_
-
 **Penicilina com inibidor de betalactamase** _(sem preset)_
-- **[1ª linha]** Amoxicilina — 50-90 mg/kg/dia do componente amoxicilina, conforme a relação amoxicilina/clavulanato da apresentação disponível. Via VO. 12/12 h. 7 a 10 dias. · _(falha de amoxicilina em 48 a 72 h, uso de amoxicilina nos últimos 30 dias, otite média associada ou suspeita de Haemophilus influenzae produtor de betalactamase (alternativa) usar apenas na falha de amoxicilina, uso recente de betalactâmico ou otite associada)_
+- **[1ª linha]** Amoxicilina + clavulanato de potássio — 50-90 mg/kg/dia do componente amoxicilina, conforme a relação amoxicilina/clavulanato da apresentação disponível. Via VO. 12/12 h. 7 a 10 dias. · _(falha de amoxicilina em 48 a 72 h, uso de amoxicilina nos últimos 30 dias, otite média associada ou suspeita de Haemophilus influenzae produtor de betalactamase (alternativa) usar apenas na falha de amoxicilina, uso recente de betalactâmico ou otite associada)_
 
 **Macrolídeo** _(sem preset)_
 - **[1ª linha]** Azitromicina — 10 mg/kg no primeiro dia e 5 mg/kg/dia do segundo ao quinto dia; ou 10 mg/kg/dia por 3 a 5 dias. Via VO. 1x/dia. 3 a 5 dias. · _(pneumonia atípica por Mycoplasma pneumoniae ou Chlamydophila em escolar, ou pneumonia com alergia a betalactâmico (condicional) somente para suspeita de atípico ou alergia a penicilina)_
@@ -8238,7 +9525,17 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — dar o laxante todos os dias, na dose prescrita, mesmo quando as fezes estiverem normais · _(cuidados e plano de ação)_
+- Orientação ao paciente — sentar a criança no vaso após as refeições, por 5 a 10 minutos, com os pés apoiados e sem pressa · _(cuidados e plano de ação)_
+- Orientação ao paciente — anotar as evacuações no diário e levar na consulta · _(cuidados e plano de ação)_
+- Orientação ao paciente — oferecer frutas, verduras, leguminosas e água ao longo do dia · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter atividade física e acesso livre ao banheiro na escola · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer às reavaliações e não suspender o laxante por conta própria · _(cuidados e plano de ação)_
 - Não fazer — suspender o laxante assim que as fezes melhorarem · _(evitar erro de manejo)_
+- Não fazer — usar supositório ou enema de rotina como tratamento · _(evitar erro de manejo)_
+- Não fazer — castigar, chantagear ou forçar a criança a ficar no vaso · _(evitar erro de manejo)_
+- Não fazer — usar óleo mineral em lactente ou em criança com risco de aspiração · _(evitar erro de manejo)_
+- Não fazer — usar enema de fosfato em menor de 2 anos · _(evitar erro de manejo)_
+- Não fazer — reduzir líquidos ou iniciar fibra em pó sem água suficiente · _(evitar erro de manejo)_
 
 **Laxante osmoticos**
 - **[1ª linha]** Polietilenoglicol 3350 — Manutenção 0,4-0,8 g/kg/dia; desimpactação 1-1,5 g/kg/dia. Via VO. 1x/dia na manutenção; dividido em 2 tomadas na desimpactação. Desimpactação por 3 a 6 dias; manutenção por no mínimo 2 a 3 meses após a regularização, com desmame lento. · _Ped: manter o laxante durante todo o treino, sentar após as refeições com apoio para os pés e reforço positivo_ · _(desimpactação fecal e manutenção da constipação funcional em criança acima de 6 meses (1a linha) dissolver em 100 a 240 mL de água ou suco e oferecer na hora)_
@@ -8259,7 +9556,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Psyllium (Plantago ovata) — 1,25 g/dia de 2 a 6 anos; 2,5 g/dia acima de 6 anos. Via VO. 1 a 2 tomadas, sempre com bastante líquido. Contínuo enquanto a dieta for pobre em fibras. · _Ped: manter o laxante durante todo o treino, sentar após as refeições com apoio para os pés e reforço positivo_ · _(complemento da manutenção quando a ingestão de fibras é baixa e a criança aceita líquidos, sempre após a desimpactação (condicional) nunca iniciar antes de esvaziar o fecaloma e nunca dar o pó seco)_
 
 **Laxante estimulante** _(sem preset)_
-- **[1ª linha]** Bisacodil — 0,1-0,2 mg/kg/dose; supositório de 5 mg abaixo de 3 anos e de 10 mg acima de 3 anos. Via VO ou retal. Dose única ao deitar ou no dia do resgate. Uso pontual, no máximo 1 a 2 semanas. · _Ped: manter o laxante durante todo o treino, sentar após as refeições com apoio para os pés e reforço positivo_ · _(resgate na constipação refratária e na desimpactação difícil, uso pontual (resgate))_
+- **[1ª linha]** Bisacodil (supositório) — 0,1-0,2 mg/kg/dose; supositório de 5 mg abaixo de 3 anos e de 10 mg acima de 3 anos. Via VO ou retal. Dose única ao deitar ou no dia do resgate. Uso pontual, no máximo 1 a 2 semanas. · _Ped: manter o laxante durante todo o treino, sentar após as refeições com apoio para os pés e reforço positivo_ · _(resgate na constipação refratária e na desimpactação difícil, uso pontual (resgate))_
 
 **Laxante retal** _(sem preset)_
 - **[1ª linha]** Enema glicerinado — 1-3 mL/kg, máximo de 20 mL. Via retal. Dose única; repetir após 24 h se necessário. 1 a 2 aplicações. Aplicação retal em 1 a 2 min. · _Ped: manter o laxante durante todo o treino, sentar após as refeições com apoio para os pés e reforço positivo_ · _(desimpactação fecal baixa no lactente e no pré-escolar, e resgate quando o fecaloma é pequeno (resgate))_
@@ -8282,7 +9579,15 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — manter o plano de segurança escrito à mão e revisá-lo com a família · _(cuidados e plano de ação)_
+- Orientação ao paciente — guardar medicamentos e armas com outra pessoa · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer à consulta em até 7 dias e responder ao contato em 48 h · _(cuidados e plano de ação)_
+- Orientação ao paciente — ligar para o CVV 188 ou para o serviço de emergência se a vontade de morrer aumentar · _(cuidados e plano de ação)_
+- Orientação ao paciente — avisar a família se o sono, o apetite ou o isolamento piorarem · _(cuidados e plano de ação)_
 - Não fazer — ficar sozinho nas primeiras 72 h · _(evitar erro de manejo)_
+- Não fazer — álcool e drogas · _(evitar erro de manejo)_
+- Não fazer — guardar grande quantidade de medicamentos em casa · _(evitar erro de manejo)_
+- Não fazer — interromper o tratamento por conta própria quando começar a melhorar · _(evitar erro de manejo)_
+- Não fazer — prometer sigilo absoluto ou minimizar o que o paciente relata · _(evitar erro de manejo)_
 
 **ISRS**
 - **[1ª linha]** Sertralina — 50 mg. Via VO. 1x/dia. Mínimo de 6 a 12 meses após a remissão, com revisão em 2-4 semanas. · _(depressão moderada a grave com ideação suicida, após garantia de seguimento (1a linha) depressão com ideação, somente com consulta de retorno agendada e plano de segurança entregue)_
@@ -8326,7 +9631,21 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — aplicar o CIWA-Ar de hora em hora e anotar o valor antes de cada dose · _(cuidados e plano de ação)_
+- Orientação ao paciente — receber tiamina antes de qualquer glicose ou soro com açúcar · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter hidratação, alimentação e reposição de vitaminas · _(cuidados e plano de ação)_
+- Orientação ao paciente — avisar a equipe ao primeiro tremor, suor intenso ou confusão · _(cuidados e plano de ação)_
+- Orientação ao paciente — sair com receita, consulta marcada e contato do CAPS · _(cuidados e plano de ação)_
+- Orientação ao paciente — ter um acompanhante nas primeiras 72 h em casa · _(cuidados e plano de ação)_
 - Não fazer — parar o álcool abruptamente sem acompanhamento · _(evitar erro de manejo)_
+- Não fazer — usar antipsicótico isolado para tratar abstinência · _(evitar erro de manejo)_
+- Não fazer — receber fenitoína para convulsão de abstinência · _(evitar erro de manejo)_
+- Não fazer — beber álcool durante o tratamento com acamprosato ou naltrexona · _(evitar erro de manejo)_
+- Não fazer — dirigir ou operar máquinas em uso de benzodiazepínico · _(evitar erro de manejo)_
+- Não fazer — alta sem plano, sem receita e sem consulta agendada · _(evitar erro de manejo)_
+
+**Benzodiazepínico**
+- **[1ª linha]** Diazepam — 10 mg (5 mg em idoso ou hepatopatia leve); no delirium tremens, 10 mg IV a cada 5 a 10 min até RASS entre 0 e -1. Via VO. 6/6 h a 8/8 h com CIWA-Ar antes de cada dose; no delirium tremens, a cada 5 a 10 min até controle. 3 a 5 dias com retirada gradual de 20 a 25% ao dia. IV lento em 2 a 3 minutos, no máximo 5 mg/min; a via IM tem absorção errática e não deve ser usada. · _(abstinência alcoólica leve a moderada com via oral preservada e delirium tremens titulado em unidade monitorizada (1a linha))_
+- **[1ª linha]** Lorazepam — 2 mg (1 mg em idoso ou debilitado); no delirium tremens, 2 mg IV a cada 10 a 15 min. Via VO. 6/6 h a 8/8 h com CIWA-Ar antes de cada dose. 3 a 5 dias com retirada gradual. IV lento em 2 minutos; IM em 2 a 3 minutos. · _(abstinência alcoólica em cirrótico, hepatopata grave, idoso, com vômitos ou impossibilidade de via oral (1a linha))_
 
 **Vitamina** _(sem preset)_
 - **[1ª linha]** Ácido fólico — 5 mg. Via VO. 1x/dia. 30 dias, ou enquanto durar a internação. · _(etilista desnutrido, anemia macrocítica ou ingestão alcoólica crônica (condicional) desnutrição alcoólica)_
@@ -8335,7 +9654,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Acamprosato — 666 mg. Via VO. 8/8 h, com as refeições. Até 12 meses. · _(manutenção da abstinência após a estabilização, iniciado antes da alta (condicional) manutenção da abstinência, com função renal e hepática preservadas)_
 
 ### Hospitalar (EV)
-- **Benzodiazepínico:** Diazepam (1ª linha) (abstinência alcoólica leve a moderada com via oral preservada e delirium tremens titulado em unidade monitorizada (1a linha)) · Lorazepam — 2 mg (1 mg em idoso ou debilitado); no delirium tremens, 2 mg IV a cada 10 a 15 min. Via VO, IV ou IM. 6/6 h a 8/8 h com CIWA-Ar antes de cada dose. 3 a 5 dias com retirada gradual. IV lento em 2 minutos; IM em 2 a 3 minutos. (abstinência alcoólica em cirrótico, hepatopata grave, idoso, com vômitos ou impossibilidade de via oral (1a linha)) · Midazolam (delirium tremens refratário com necessidade de infusão contínua em unidade monitorizada, ou convulsão em salva sem acesso venoso (resgate))
+- **Benzodiazepínico:** Diazepam (1ª linha) (abstinência alcoólica leve a moderada com via oral preservada e delirium tremens titulado em unidade monitorizada (1a linha)) · Lorazepam — 2 mg (1 mg em idoso ou debilitado); no delirium tremens, 2 mg IV a cada 10 a 15 min. 6/6 h a 8/8 h com CIWA-Ar antes de cada dose. 3 a 5 dias com retirada gradual. IV lento em 2 minutos; IM em 2 a 3 minutos. (abstinência alcoólica em cirrótico, hepatopata grave, idoso, com vômitos ou impossibilidade de via oral (1a linha)) · Midazolam (delirium tremens refratário com necessidade de infusão contínua em unidade monitorizada, ou convulsão em salva sem acesso venoso (resgate))
 - **Vitamina:** Cloridrato de tiamina (1ª linha) (todo etilista internado e tratamento da síndrome de Wernicke (1a linha) reposição em etilista crônico após a fase aguda)
 - **Agonista alfa2 adrenérgico:** Dexmedetomidina — 0,2 a 1 mcg/kg/h. Via IV. Infusão contínua titulada por RASS. 24 a 72 h, com desmame progressivo. Infusão contínua; não fazer bolus. (delirium tremens refratário a benzodiazepínico em unidade de terapia intensiva (alternativa))
 - **Carboidrato:** Glicose 50% (1ª linha) (hipoglicemia documentada ou risco de hipoglicemia em etilista desnutrido, sempre após a tiamina (condicional))
@@ -8360,7 +9679,18 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — tomar o comprimido no mesmo horário todos os dias e não dobrar a dose esquecida · _(cuidados e plano de ação)_
+- Orientação ao paciente — avisar imediatamente se piorar a ansiedade, aparecer insônia, agitação ou pensamentos de morte nas primeiras semanas · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter a consulta de retorno agendada e responder ao contato da equipe · _(cuidados e plano de ação)_
+- Orientação ao paciente — dormir e acordar em horário fixo, sair de casa diariamente e praticar atividade física · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter álcool e drogas fora do tratamento · _(cuidados e plano de ação)_
+- Orientação ao paciente — deixar os medicamentos guardados com um familiar de confiança · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer à psicoterapia e ao CAPS quando encaminhado · _(cuidados e plano de ação)_
 - Não fazer — interromper o antidepressivo por conta própria quando começar a melhorar · _(evitar erro de manejo)_
+- Não fazer — beber álcool durante o tratamento · _(evitar erro de manejo)_
+- Não fazer — usar benzodiazepínico por conta própria ou por tempo prolongado · _(evitar erro de manejo)_
+- Não fazer — combinar dois antidepressivos por iniciativa própria ou por prescrição de serviços diferentes · _(evitar erro de manejo)_
+- Não fazer — guardar grande quantidade de comprimidos em casa quando há histórico de tentativa · _(evitar erro de manejo)_
+- Não fazer — tomar IMAO, tramadol, triptano ou ervas como erva-de-são-joão sem informar o médico · _(evitar erro de manejo)_
 
 **ISRS**
 - **[1ª linha]** Sertralina — 50 mg. Via VO. 1x/dia pela manhã. Mínimo de 6 a 12 meses após a remissão; 2 anos ou mais se recorrente. · _(episódio depressivo moderado a grave, com ou sem sintomas ansiosos (1a linha) episódio depressivo moderado a grave, somente com risco suicida avaliado e retorno agendado)_
@@ -8402,7 +9732,18 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — manter o tratamento e comparecer ao retorno em 7 dias · _(cuidados e plano de ação)_
+- Orientação ao paciente — avisar imediatamente se surgir febre, rigidez muscular, confusão ou diminuição da urina · _(cuidados e plano de ação)_
+- Orientação ao paciente — avisar se aparecer torcicolo, dificuldade para abrir a boca ou para engolir · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter o ambiente calmo e evitar confrontar as crenças durante a recuperação · _(cuidados e plano de ação)_
+- Orientação ao paciente — dormir e acordar em horário regular e evitar álcool e drogas · _(cuidados e plano de ação)_
+- Orientação ao paciente — deixar o medicamento com um familiar nos primeiros meses · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer ao CAPS e às consultas de seguimento · _(cuidados e plano de ação)_
 - Não fazer — suspender o antipsicótico por conta própria ou por achar que já está bem · _(evitar erro de manejo)_
+- Não fazer — usar álcool, cocaína, maconha ou anfetamina · _(evitar erro de manejo)_
+- Não fazer — dirigir ou operar máquina até saber como o medicamento o afeta · _(evitar erro de manejo)_
+- Não fazer — usar outros sedativos, opioides ou benzodiazepínicos sem informar o médico · _(evitar erro de manejo)_
+- Não fazer — ficar sozinho com o bebê no puerpério durante a fase aguda · _(evitar erro de manejo)_
+- Não fazer — tomar remédio para enjoo, alergia ou gripe sem avisar a equipe · _(evitar erro de manejo)_
 
 **Antipsicótico tipico**
 - **[1ª linha]** Haloperidol — 5 mg. Via IM. Dose única; repetir após 30 a 60 minutos se necessário, até 3 doses em 24 h. Até o controle do quadro; reavaliar a via e a necessidade em 24 a 72 h. IM em aplicação única; IV lento em 1 a 2 minutos; nunca em bolus rápido. · _(agitação psicomotora grave, psicose com necessidade de via parenteral e primeiro episódio sem contraindicação (1a linha))_
@@ -8412,14 +9753,17 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - Olanzapina — 10 mg. Via VO ou IM. 1x/dia por via oral; dose única por via IM, sem repetir em 24 h. Manutenção por via oral após o controle; IM apenas como dose de resgate. IM profunda em aplicação única; não se aplica infusão. · _(psicose com agitação moderada, em que a sedação é desejável, com via oral ou IM (alternativa) psicose com insônia e agitação, após avaliação metabólica basal)_
 - Quetiapina — 25 mg. Via VO. À noite; 12/12 h se necessário. Pelo menor tempo possível, com reavaliação diária em delirium e trimestral em manutenção. · _(delirium em idoso, psicose em Parkinson ou corpos de Lewy e insônia associada à psicose (condicional))_
 
+**Benzodiazepínico** _(sem preset)_
+- **[1ª linha]** Lorazepam — 1 a 2 mg. Via VO. A cada 4 a 6 h se necessário. No máximo 7 dias, com retirada gradual. IV lento em 2 a 5 minutos; IM em aplicação única; VO não se aplica. · _(adjuvante da agitação e da catatonia, enquanto o antipsicótico não faz efeito (condicional))_
+
 **Anti-histaminico** _(sem preset)_
-- **[1ª linha]** Prometazina (injetável) — 25 a 50 mg. Via IM. Dose única; repetir após 30 minutos se a distonia persistir. 1 a 2 doses. IM profunda em aplicação única; não se aplica infusão. · _(distonia aguda e potencialização da sedação na agitação grave, em associação com haloperidol (condicional))_
+- **[1ª linha]** Cloridrato de prometazina (injetável) — 25 a 50 mg. Via IM. Dose única; repetir após 30 minutos se a distonia persistir. 1 a 2 doses. IM profunda em aplicação única; não se aplica infusão. · _(distonia aguda e potencialização da sedação na agitação grave, em associação com haloperidol (condicional))_
 
 **Agonista dopaminergico** _(sem preset)_
 - **[1ª linha]** Bromocriptina — 2,5 mg. Via VO ou sonda nasoenteral. 8/8 h ou 12/12 h. Até 48 h após a resolução da rigidez e da febre, com retirada gradual. · _(síndrome neuroléptica maligna confirmada ou altamente suspeita, em ambiente de UTI (resgate))_
 
 ### Hospitalar (EV)
-- **Benzodiazepínico:** Lorazepam — 1 a 2 mg. Via VO, IM ou IV. A cada 4 a 6 h se necessário. No máximo 7 dias, com retirada gradual. IV lento em 2 a 5 minutos; IM em aplicação única; VO não se aplica. (adjuvante da agitação e da catatonia, enquanto o antipsicótico não faz efeito (condicional)) · Diazepam (abstinência alcoólica com alucinose, catatonia e controle de convulsão associada à psicose (condicional))
+- **Benzodiazepínico:** Lorazepam — 1 a 2 mg. Via IV. A cada 4 a 6 h se necessário. No máximo 7 dias, com retirada gradual. IV lento em 2 a 5 minutos; IM em aplicação única; VO não se aplica. (adjuvante da agitação e da catatonia, enquanto o antipsicótico não faz efeito (condicional)) · Diazepam (abstinência alcoólica com alucinose, catatonia e controle de convulsão associada à psicose (condicional))
 - **Anti-histaminico:** Cloridrato de difenidramina (1ª linha) (distonia aguda e reação extrapiramidal quando o biperideno não está disponível (alternativa))
 - **Anticolinergico:** Biperideno — 5 mg. Via IM ou IV. Dose única; repetir após 30 minutos se a distonia persistir. 1 a 3 doses; manutenção oral apenas se houver necessidade recorrente. IV lento em 2 a 3 minutos; IM em aplicação única. (distonia aguda, parkinsonismo e acatisia induzidos por antipsicótico (alternativa) extrapiramidalismo sintomático, pelo menor tempo possível)
 
@@ -8442,7 +9786,17 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — permanecer em observação pelo tempo mínimo definido, mesmo assintomático · _(cuidados e plano de ação)_
+- Orientação ao paciente — informar à equipe qualquer piora da respiração, sonolência ou palpitação · _(cuidados e plano de ação)_
+- Orientação ao paciente — levar todos os frascos e cartelas ao serviço · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer à avaliação psiquiátrica e à consulta agendada · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter acompanhante nas primeiras 24 h após a alta · _(cuidados e plano de ação)_
+- Orientação ao paciente — guardar medicamentos fora do alcance e com controle de quantidade em casa · _(cuidados e plano de ação)_
 - Não fazer — induzir vômito em casa ou no serviço · _(evitar erro de manejo)_
+- Não fazer — beber álcool durante e após a intoxicação · _(evitar erro de manejo)_
+- Não fazer — associar sedativos, opioides e álcool · _(evitar erro de manejo)_
+- Não fazer — tomar carvão por conta própria · _(evitar erro de manejo)_
+- Não fazer — sair sozinho antes da avaliação psiquiátrica · _(evitar erro de manejo)_
+- Não fazer — manter em casa medicamentos de tentativa prévia sem supervisão · _(evitar erro de manejo)_
 
 **Adsorvente intestinal**
 - **[1ª linha]** Carvão ativado — 50 g (1 g/kg em adulto de baixo peso). Via VO ou sonda gástrica. Dose única; em carbamazepina, teofilina ou dapsona, 0,5 g/kg a cada 4 h. Dose única na maioria dos casos. · _(descontaminação gastrointestinal de substância adsorvível, até 1 h da ingestão, com via aérea protegida (1a linha))_
@@ -8483,7 +9837,20 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — tomar o estabilizador todos os dias, no mesmo horário, mesmo quando estiver bem · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter água e sal na dieta e avisar o médico se tiver vômitos, febre ou diarreia · _(cuidados e plano de ação)_
+- Orientação ao paciente — dormir em horário regular e evitar cafeína à noite · _(cuidados e plano de ação)_
+- Orientação ao paciente — informar imediatamente se o humor acelerar, se dormir menos ou se surgirem pensamentos de morte · _(cuidados e plano de ação)_
+- Orientação ao paciente — levar o plano escrito e a lista de medicamentos em toda consulta e emergência · _(cuidados e plano de ação)_
 - Não fazer — suspender o estabilizador por conta própria, mesmo sem sintomas · _(evitar erro de manejo)_
+- Não fazer — usar antidepressivo sem estabilizador · _(evitar erro de manejo)_
+- Não fazer — usar álcool, cocaína ou anfetamina · _(evitar erro de manejo)_
+- Não fazer — tomar AINE ou diurético sem avisar o médico quando usa lítio · _(evitar erro de manejo)_
+- Não fazer — receber alta sem retorno marcado e sem plano de recaída · _(evitar erro de manejo)_
+
+**Estabilizador humor anticonvulsivante**
+- **[1ª linha]** Ácido valproico (divalproato de sódio) — 20-30 mg/kg/dia; ataque de 20-30 mg/kg no primeiro dia se crise grave. Via VO. 2 a 3 vezes ao dia por via oral; IV em infusão dividida. Fase aguda 2-3 semanas, depois manutenção. IV em 20-30 min; ataque em 1 h sob monitorização. · _(mania aguda, episódio misto e mania com resposta rápida necessária (1a linha) manutenção após episódio misto ou mania)_
+- Carbamazepina — 200 mg 2x/dia, aumentando 200 mg/dia até 800-1.200 mg/dia. Via VO. 2 a 3 vezes ao dia, com alimento. Manutenção prolongada. · _(mania aguda e manutenção quando lítio e valproato não são adequados (alternativa))_
+- Lamotrigina — 25 mg/dia por 2 semanas, depois 50 mg/dia, titular até 100-200 mg/dia. Via VO. 1x/dia (2 tomadas acima de 100 mg). Manutenção prolongada. · _(depressão bipolar e prevenção de recaída depressiva, nunca na mania aguda (condicional) prevenção de recaída depressiva)_
 
 **Antipsicótico atípico**
 - **[1ª linha]** Olanzapina — 10 mg/dia (5 mg em idoso ou debilitado), com aumento para 15-20 mg/dia se necessário. Via VO ou IM. 1x/dia à noite por via oral; IM dose única com intervalo mínimo de 2 h. Fase aguda 2-4 semanas, depois manutenção. · _(mania aguda com ou sem psicose, episódio misto e agitação maníaca (1a linha))_
@@ -8493,17 +9860,19 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 **Estabilizador humor sal de litio**
 - **[1ª linha]** Carbonato de lítio — 300 mg 3x/dia (900 mg/dia) para início; titular até 1.200-1.800 mg/dia conforme litemia. Via VO. 2 a 3 vezes ao dia, com alimento. Manutenção por tempo indeterminado; efeito antimaníaco em 5-10 dias. · _(mania aguda, episódio misto e manutenção do transtorno bipolar (1a linha) manutenção com litemia alvo de 0,6-0,8 mEq/L)_
 
-**Estabilizador humor anticonvulsivante** _(sem preset)_
-- **[1ª linha]** Carbamazepina — 200 mg 2x/dia, aumentando 200 mg/dia até 800-1.200 mg/dia. Via VO. 2 a 3 vezes ao dia, com alimento. Manutenção prolongada. · _(mania aguda e manutenção quando lítio e valproato não são adequados (alternativa))_
-- Lamotrigina — 25 mg/dia por 2 semanas, depois 50 mg/dia, titular até 100-200 mg/dia. Via VO. 1x/dia (2 tomadas acima de 100 mg). Manutenção prolongada. · _(depressão bipolar e prevenção de recaída depressiva, nunca na mania aguda (condicional) prevenção de recaída depressiva)_
+**Antipsicótico tipico butirofenona**
+- **[1ª linha]** Haloperidol — 5 mg (2,5 mg em idoso); via oral 2-5 mg por dose. Via VO. IM dose única, repetir após 30-60 min se necessário; VO 2 a 3 vezes ao dia. Até controle da agitação; manutenção com antipsicótico atípico ou estabilizador. Bolus IM; IV lento em 1-2 min. · _(mania com psicose ou agitação grave, e contenção farmacológica de agitação maníaca (1a linha))_
+
+**Benzodiazepínico** _(sem preset)_
+- **[1ª linha]** Lorazepam — 1-2 mg (1 mg em idoso). Via VO. A cada 4-6 h se necessário; na agitação, repetir após 30 min. Curto prazo, no máximo 2-4 semanas. VO não se aplica; IV em 2 min; IM bolus. · _(adjuvante da mania e da agitação, controle do ciclo sono-vigília e contenção farmacológica associada (condicional))_
 
 **Antidepressivo ISRS** _(sem preset)_
 - **[1ª linha]** Fluoxetina — 20 mg/dia (10 mg em idoso). Via VO. 1x/dia pela manhã. Até 8 semanas, com reavaliação frequente. · _(depressão bipolar refratária, exclusivamente associada a olanzapina ou a estabilizador em dose plena (condicional))_
 
 ### Hospitalar (EV)
-- **Estabilizador humor anticonvulsivante:** Ácido valproico (divalproato de sódio) — 20-30 mg/kg/dia; ataque de 20-30 mg/kg no primeiro dia se crise grave. Via VO ou IV. 2 a 3 vezes ao dia por via oral; IV em infusão dividida. Fase aguda 2-3 semanas, depois manutenção. IV em 20-30 min; ataque em 1 h sob monitorização. (mania aguda, episódio misto e mania com resposta rápida necessária (1a linha) manutenção após episódio misto ou mania)
-- **Antipsicótico tipico butirofenona:** Haloperidol (1ª linha) (mania com psicose ou agitação grave, e contenção farmacológica de agitação maníaca (1a linha))
-- **Benzodiazepínico:** Lorazepam — 1-2 mg (1 mg em idoso). Via VO, IM ou IV. A cada 4-6 h se necessário; na agitação, repetir após 30 min. Curto prazo, no máximo 2-4 semanas. VO não se aplica; IV em 2 min; IM bolus. (adjuvante da mania e da agitação, controle do ciclo sono-vigília e contenção farmacológica associada (condicional))
+- **Estabilizador humor anticonvulsivante:** Ácido valproico (divalproato de sódio) — 20-30 mg/kg/dia; ataque de 20-30 mg/kg no primeiro dia se crise grave. Via IV. 2 a 3 vezes ao dia por via oral; IV em infusão dividida. Fase aguda 2-3 semanas, depois manutenção. IV em 20-30 min; ataque em 1 h sob monitorização. (mania aguda, episódio misto e mania com resposta rápida necessária (1a linha) manutenção após episódio misto ou mania)
+- **Antipsicótico tipico butirofenona:** Haloperidol — 5 mg (2,5 mg em idoso); via oral 2-5 mg por dose. Via IV. IM dose única, repetir após 30-60 min se necessário; VO 2 a 3 vezes ao dia. Até controle da agitação; manutenção com antipsicótico atípico ou estabilizador. Bolus IM; IV lento em 1-2 min. (mania com psicose ou agitação grave, e contenção farmacológica de agitação maníaca (1a linha))
+- **Benzodiazepínico:** Lorazepam — 1-2 mg (1 mg em idoso). Via IV. A cada 4-6 h se necessário; na agitação, repetir após 30 min. Curto prazo, no máximo 2-4 semanas. VO não se aplica; IV em 2 min; IM bolus. (adjuvante da mania e da agitação, controle do ciclo sono-vigília e contenção farmacológica associada (condicional))
 - **Anti-histamínico anticolinergico:** Cloridrato de difenidramina (1ª linha) (distonia aguda por antipsicótico (torcicolo, crise oculógira, trismo, opistótono) (resgate))
 
 ---
@@ -8525,7 +9894,17 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — permanecer em observação por no mínimo 4 a 6 h, mesmo que se sinta bem · _(cuidados e plano de ação)_
+- Orientação ao paciente — alimentar-se e hidratar-se antes de sair, com o acompanhante presente · _(cuidados e plano de ação)_
+- Orientação ao paciente — sair acompanhado e não dirigir, não operar máquinas e não subir escadas sozinho · _(cuidados e plano de ação)_
+- Orientação ao paciente — retornar imediatamente se houver sonolência excessiva, vômito repetido, confusão ou convulsão · _(cuidados e plano de ação)_
+- Orientação ao paciente — procurar o CAPS ou o ambulatório quando houver dependência de álcool · _(cuidados e plano de ação)_
+- Orientação ao paciente — avisar o acompanhante sobre o risco de abstinência nas próximas 24 a 48 h · _(cuidados e plano de ação)_
 - Não fazer — beber mais álcool para passar a embriaguez · _(evitar erro de manejo)_
+- Não fazer — café forte, banho frio ou estimulante como despertador · _(evitar erro de manejo)_
+- Não fazer — tomar benzodiazepínico, antipsicótico ou opioide por conta própria · _(evitar erro de manejo)_
+- Não fazer — dirigir, motociclar ou trabalhar em altura nas próximas 24 h · _(evitar erro de manejo)_
+- Não fazer — dormir sozinho ou sem supervisão após a alta · _(evitar erro de manejo)_
+- Não fazer — alta sem acompanhante quando houver qualquer rebaixamento · _(evitar erro de manejo)_
 
 **Vitamina** _(sem preset)_
 - **[1ª linha]** Ácido fólico — 5 mg. Via VO. 1x/dia. 30 dias. · _(etilista desnutrido com anemia macrocítica ou ingestão alcoólica crônica (condicional) desnutrição alcoólica)_
@@ -8561,13 +9940,23 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — manter a criança calma e imóvel durante o exame, com contenção adequada se necessário · _(cuidados e plano de ação)_
+- Orientação ao paciente — voltar para reavaliação em 24 a 48 horas quando houve sangramento, granulação ou lesão de mucosa · _(cuidados e plano de ação)_
+- Orientação ao paciente — usar o analgésico prescrito e observar febre, dor crescente ou secreção · _(cuidados e plano de ação)_
+- Orientação ao paciente — guardar pilhas, ímãs, contas e brinquedos com peças pequenas fora do alcance da criança · _(cuidados e plano de ação)_
+- Orientação ao paciente — examinar o ouvido e o nariz da criança se houver secreção fétida, dor persistente ou mau hálito · _(cuidados e plano de ação)_
+- Orientação ao paciente — informar ao médico se a criança tem perfuração prévia, tubo de ventilação ou prótese auditiva · _(cuidados e plano de ação)_
 - Não fazer — mandar a criança soprar o nariz para tirar o objeto · _(evitar erro de manejo)_
+- Não fazer — tentar remover com cotonete, pinça, arame, agulha ou qualquer objeto caseiro · _(evitar erro de manejo)_
+- Não fazer — lavar o nariz ou o ouvido antes de saber que objeto é e se há perfuração · _(evitar erro de manejo)_
+- Não fazer — usar inseticida, álcool, éter ou óleo caseiro no ouvido · _(evitar erro de manejo)_
+- Não fazer — colocar cola ou adesivo no nariz ou no ouvido sem orientação médica · _(evitar erro de manejo)_
+- Não fazer — esperar dias para procurar atendimento com secreção fétida ou sangramento · _(evitar erro de manejo)_
 
 **Solução irrigante**
 - **[1ª linha]** Solução fisiológica 0,9% para irrigação — 20 a 50 mL por irrigação no adulto; 10 a 20 mL na criança. Via otológica, por irrigação. Até 3 a 5 tentativas na mesma sessão. Sessão única. · _Ped: preparar o ambiente, reduzir estímulos, usar contenção adequada e considerar remoção sob anestesia mais cedo, após no máximo duas tentativas_ · _(irrigação do conduto auditivo para corpo estranho liso e arredondado, não vegetal, não bateria e com membrana timpânica íntegra (1a linha))_
 
 **Corticoide tópico** _(sem preset)_
-- **[1ª linha]** Dexametasona (solução otológica) — 3 a 4 gotas. Via otológica. 12/12 h. 3 a 5 dias, até reduzir o edema. · _Ped: preparar o ambiente, reduzir estímulos, usar contenção adequada e considerar remoção sob anestesia mais cedo, após no máximo duas tentativas_ · _(edema do canal auditivo que impede a visualização e a remoção do corpo estranho (alternativa))_
+- **[1ª linha]** Dexametasona 0,1% gotas otológicas — 3 a 4 gotas. Via otológica. 12/12 h. 3 a 5 dias, até reduzir o edema. · _Ped: preparar o ambiente, reduzir estímulos, usar contenção adequada e considerar remoção sob anestesia mais cedo, após no máximo duas tentativas_ · _(edema do canal auditivo que impede a visualização e a remoção do corpo estranho (alternativa))_
 
 **Anestésico local** _(sem preset)_
 - **[1ª linha]** Cloridrato de lidocaína (gel) — 1 a 2 mL no ouvido; 1 a 2 jatos ou 1 mL no nariz. Via tópica otológica ou nasal. Dose única. Uma aplicação, com espera de 2 a 5 minutos. · _Ped: preparar o ambiente, reduzir estímulos, usar contenção adequada e considerar remoção sob anestesia mais cedo, após no máximo duas tentativas_ · _(imobilizar e anestesiar inseto vivo em conduto auditivo ou fossa nasal antes da extração, e anestesiar a mucosa nasal para instrumentação (condicional))_
@@ -8582,11 +9971,17 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Amoxicilina — 50 mg/kg/dia na criança; 500 mg por dose no adulto. Via VO. 8/8 h. 7 dias. · _Ped: preparar o ambiente, reduzir estímulos, usar contenção adequada e considerar remoção sob anestesia mais cedo, após no máximo duas tentativas_ · _(infecção secundária após corpo estranho antigo, com rinossinusite ou otite externa difusa (condicional) infecção secundária com rinossinusite ou otite externa difusa)_
 
 **Fluoroquinolona topica** _(sem preset)_
-- **[1ª linha]** Ciprofloxacino (solução otológica) — 4 gotas no adulto; 3 gotas na criança. Via otológica. 12/12 h. 7 dias. · _Ped: preparar o ambiente, reduzir estímulos, usar contenção adequada e considerar remoção sob anestesia mais cedo, após no máximo duas tentativas_ · _(otite externa difusa após trauma do canal por tentativa de remoção, ou otorreia com perfuração timpânica (condicional))_
+- **[1ª linha]** Ciprofloxacino 0,3% gotas otológicas — 4 gotas no adulto; 3 gotas na criança. Via otológica. 12/12 h. 7 dias. · _Ped: preparar o ambiente, reduzir estímulos, usar contenção adequada e considerar remoção sob anestesia mais cedo, após no máximo duas tentativas_ · _(otite externa difusa após trauma do canal por tentativa de remoção, ou otorreia com perfuração timpânica (condicional))_
+
+**Analgésico antitérmico** _(sem preset)_
+- **[1ª linha]** Paracetamol — 500 a 1.000 mg no adulto; 15 mg/kg/dose na criança. Via VO. 6/6 h. 3 dias. · _Ped: preparar o ambiente, reduzir estímulos, usar contenção adequada e considerar remoção sob anestesia mais cedo, após no máximo duas tentativas_ · _(dor e febre após trauma de mucosa ou manipulação do conduto (condicional) dor após trauma de mucosa ou manipulação)_
+
+**Benzodiazepínico** _(sem preset)_
+- **[1ª linha]** Midazolam — 0,3 a 0,5 mg/kg por via oral na criança, máximo de 20 mg; adulto 0,05 a 0,1 mg/kg por via intravenosa. Via VO. Dose única. Procedimento. Via oral não se aplica; via intravenosa em 2 a 3 minutos. · _Ped: preparar o ambiente, reduzir estímulos, usar contenção adequada e considerar remoção sob anestesia mais cedo, após no máximo duas tentativas_ · _(sedação para remoção de corpo estranho em criança ou adulto não cooperativo, quando a contenção falhou e há equipe para monitorar a via aérea (condicional))_
 
 ### Hospitalar (EV)
-- **Analgésico antitérmico:** Paracetamol (1ª linha) (dor e febre após trauma de mucosa ou manipulação do conduto (condicional) dor após trauma de mucosa ou manipulação)
-- **Benzodiazepínico:** Midazolam (1ª linha) (sedação para remoção de corpo estranho em criança ou adulto não cooperativo, quando a contenção falhou e há equipe para monitorar a via aérea (condicional))
+- **Analgésico antitérmico:** Paracetamol — 500 a 1.000 mg no adulto; 15 mg/kg/dose na criança. Via IV. 6/6 h. 3 dias. (dor e febre após trauma de mucosa ou manipulação do conduto (condicional) dor após trauma de mucosa ou manipulação)
+- **Benzodiazepínico:** Midazolam — 0,3 a 0,5 mg/kg por via oral na criança, máximo de 20 mg; adulto 0,05 a 0,1 mg/kg por via intravenosa. Via IV. Dose única. Procedimento. Via oral não se aplica; via intravenosa em 2 a 3 minutos. (sedação para remoção de corpo estranho em criança ou adulto não cooperativo, quando a contenção falhou e há equipe para monitorar a via aérea (condicional))
 
 ---
 
@@ -8607,14 +10002,26 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — limpar a secreção com soro fisiológico e gaze, de dentro para fora, uma gaze para cada olho, antes de pingar o colírio · _(cuidados e plano de ação)_
+- Orientação ao paciente — aplicar compressa fria por 5 a 10 minutos, 3 a 4 vezes ao dia, para reduzir o inchaço e a coceira · _(cuidados e plano de ação)_
+- Orientação ao paciente — lavar as mãos antes e depois de tocar o olho e de aplicar o colírio · _(cuidados e plano de ação)_
+- Orientação ao paciente — usar o colírio até o fim do período prescrito, mesmo que o olho melhore antes, principalmente na bacteriana · _(cuidados e plano de ação)_
+- Orientação ao paciente — guardar o frasco fechado, em local limpo, e não encostar a ponta no olho · _(cuidados e plano de ação)_
+- Orientação ao paciente — retirar a lente de contato no mesmo dia e só recolocar 48 horas após a melhora completa · _(cuidados e plano de ação)_
+- Orientação ao paciente — voltar ao serviço se a visão piorar, se aparecer dor forte ou se não houver melhora em 72 horas · _(cuidados e plano de ação)_
 - Não fazer — usar colírio com vasoconstrictor por mais de 5 dias, porque causa rebote e piora a vermelhidão · _(evitar erro de manejo)_
+- Não fazer — usar colírio de corticoide por conta própria ou por orientação sem exame com lâmpada de fenda · _(evitar erro de manejo)_
+- Não fazer — ocluir o olho com gaze ou tampão quando há secreção, porque retém bactéria e favorece infecção profunda · _(evitar erro de manejo)_
+- Não fazer — coçar os olhos, compartilhar toalha, fronha, maquiagem ou colírio · _(evitar erro de manejo)_
+- Não fazer — usar soro caseiro, água de torneira, chá ou leite materno no olho · _(evitar erro de manejo)_
+- Não fazer — voltar a usar lente de contato antes de 48 horas após a resolução dos sintomas · _(evitar erro de manejo)_
+- Não fazer — tomar antibiótico por via oral para conjuntivite sem complicação, porque a via tópica é suficiente · _(evitar erro de manejo)_
 
 **Lubrificante ocular**
 - **[1ª linha]** Carmelose sódica (lágrima artificial) — 1 gota em cada olho. Via ocular. 4x/dia; até 6 a 8x/dia se desconforto importante. 7 a 14 dias, enquanto durar o desconforto. · _(conforto ocular, sensação de areia, ardência e ressecamento em conjuntivite viral ou alérgica (1a linha) conjuntivite viral ou alérgica com desconforto e ressecamento)_
 - Hialuronato de sódio 0,2% colírio — 1 gota em cada olho. Via ocular. 3 a 4x/dia. 7 a 14 dias. · _(conjuntivite com ressecamento importante, ceratoconjuntivite seca associada ou intolerância à carmelose (alternativa))_
 
 **Solução salina**
-- **[1ª linha]** Soro fisiológico 0,9% (irrigação ocular) — 5 a 10 mL por olho, em jato suave. Via ocular (irrigação conjuntival). 3 a 4x/dia e sempre que houver secreção acumulada. Enquanto houver secreção, em geral 5 a 7 dias. · _(higiene ocular e remoção de secreção em qualquer tipo de conjuntivite, antes de instilar colírio (1a linha) todos os casos, para higiene da secreção antes do colírio)_
+- **[1ª linha]** Soro fisiológico 0,9% — 5 a 10 mL por olho, em jato suave. Via ocular (irrigação conjuntival). 3 a 4x/dia e sempre que houver secreção acumulada. Enquanto houver secreção, em geral 5 a 7 dias. · _(higiene ocular e remoção de secreção em qualquer tipo de conjuntivite, antes de instilar colírio (1a linha) todos os casos, para higiene da secreção antes do colírio)_
 
 **Antibiótico tópico aminoglicosídeo**
 - **[1ª linha]** Tobramicina (colírio) — 1 gota no olho afetado. Via ocular. 4/4 h enquanto acordado; nos primeiros 2 dias, até 6x/dia. 5 a 7 dias. · _(conjuntivite bacteriana provável, com secreção purulenta e sem sinais de gravidade (1a linha) conjuntivite bacteriana provável, com secreção purulenta e sem sinais de gravidade)_
@@ -8629,7 +10036,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Loratadina — 10 mg. Via VO. 1x/dia. 2 a 4 semanas, com reavaliação. · _(conjuntivite alérgica com rinite, urticária ou sintoma nasal associado, ou prurido refratário ao colírio (alternativa) rinite ou urticária associada à conjuntivite alérgica)_
 
 **Corticoide tópico** _(sem preset)_
-- **[1ª linha]** Acetato de prednisolona (colírio) — 1 gota no olho afetado. Via ocular. 4x/dia. No máximo 2 semanas, com reavaliação oftalmológica obrigatória. · _(conjuntivite alérgica grave com quemose e refratária ao anti-histamínico tópico, somente após lâmpada de fenda e com acompanhamento oftalmológico (condicional))_
+- **[1ª linha]** Prednisolona 1% colírio — 1 gota no olho afetado. Via ocular. 4x/dia. No máximo 2 semanas, com reavaliação oftalmológica obrigatória. · _(conjuntivite alérgica grave com quemose e refratária ao anti-histamínico tópico, somente após lâmpada de fenda e com acompanhamento oftalmológico (condicional))_
 
 ### Hospitalar (EV)
 - **Antibiótico sistêmico cefalosporina:** Ceftriaxona (1ª linha) (conjuntivite neonatal por gonococo suspeita ou confirmada, com internação e coleta de cultura (condicional))
@@ -8653,10 +10060,23 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — tomar o analgésico em horário fixo, antes que a dor volte, e não só quando estiver insuportável · _(cuidados e plano de ação)_
+- Orientação ao paciente — beber líquido em pequenos volumes ao longo do dia, mesmo sem sede, para não desidratar · _(cuidados e plano de ação)_
+- Orientação ao paciente — gargarejar com água salgada morna 3 a 4 vezes ao dia, se souber gargarejar sem engolir · _(cuidados e plano de ação)_
+- Orientação ao paciente — preferir alimento frio, mole e não ácido nas primeiras 48 horas · _(cuidados e plano de ação)_
+- Orientação ao paciente — falar pouco e evitar sussurrar, que força mais a garganta do que a voz normal · _(cuidados e plano de ação)_
+- Orientação ao paciente — lavar as mãos com frequência e usar lenço descartável · _(cuidados e plano de ação)_
+- Orientação ao paciente — voltar ao serviço se não melhorar em 72 horas ou se aparecer qualquer sinal de alarme · _(cuidados e plano de ação)_
 - Não fazer — tomar antibiótico por conta própria ou guardado de outra ocasião · _(evitar erro de manejo)_
+- Não fazer — insistir em antibiótico quando o escore de McIsaac é baixo: não encurta a dor e causa diarreia e resistência · _(evitar erro de manejo)_
+- Não fazer — fumar, beber álcool e tomar bebida muito quente · _(evitar erro de manejo)_
+- Não fazer — comer fritura, pimenta, suco de limão ou laranja e alimento duro · _(evitar erro de manejo)_
+- Não fazer — usar spray ou pastilha anestésica em criança pequena ou antes de comer, pelo risco de engasgo · _(evitar erro de manejo)_
+- Não fazer — associar dois AINEs ou AINE com corticoide em dose plena · _(evitar erro de manejo)_
+- Não fazer — ignorar dificuldade para engolir saliva, voz abafada ou febre que não cede · _(evitar erro de manejo)_
 
 **Analgésico antipiretico**
 - **[1ª linha]** Paracetamol — 500 a 1.000 mg. Via VO. 4/4 h a 6/6 h, em horário fixo. Até 5 dias. · _(dor de garganta e febre, primeira escolha por segurança gástrica e renal (1a linha) dor e febre; primeiro analgésico em todos os casos)_
+- Dipirona — 1.000 mg. Via VO. 6/6 h. Até 5 dias. 5 minutos na via intravenosa; a infusão rápida causa hipotensão. · _(dor de garganta de intensidade média a intensa e febre, quando o paracetamol é insuficiente ou indisponível (alternativa) dor intensa não controlada pelo paracetamol isolado)_
 
 **AINE**
 - **[1ª linha]** Ibuprofeno — 400 mg. Via VO. 6/6 h a 8/8 h, com alimento. 3 a 5 dias. · _(odinofagia com componente inflamatório importante, em paciente sem contraindicação a AINE (1a linha) dor inflamatória, sem contraindicação a AINE; não usar em dengue)_
@@ -8694,7 +10114,18 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — beber líquidos ao longo do dia, salvo restrição cardíaca ou renal · _(cuidados e plano de ação)_
+- Orientação ao paciente — usar mel à noite e umidificar o quarto · _(cuidados e plano de ação)_
+- Orientação ao paciente — lavar o nariz com soro fisiológico quando houver coriza ou gotejamento · _(cuidados e plano de ação)_
+- Orientação ao paciente — usar o inalatório com espaçador e bochechar a boca depois · _(cuidados e plano de ação)_
+- Orientação ao paciente — voltar em 3 semanas se a tosse persistir e antes se piorar · _(cuidados e plano de ação)_
+- Orientação ao paciente — vacinar-se contra influenza, COVID-19 e coqueluche conforme indicação · _(cuidados e plano de ação)_
+- Orientação ao paciente — parar de fumar e aceitar ajuda para cessação · _(cuidados e plano de ação)_
 - Não fazer — antibiótico por conta própria ou guardado de outra infecção · _(evitar erro de manejo)_
+- Não fazer — xarope com antitussígeno em criança pequena · _(evitar erro de manejo)_
+- Não fazer — fumaça de cigarro, inclusive de segunda mão, e cigarro eletrônico · _(evitar erro de manejo)_
+- Não fazer — descongestionante nasal por mais de 5 dias · _(evitar erro de manejo)_
+- Não fazer — corticoide sistêmico por conta própria para tosse · _(evitar erro de manejo)_
+- Não fazer — deitar logo após a refeição quando há azia · _(evitar erro de manejo)_
 
 **Demulcente natural**
 - **[1ª linha]** Mel — 5 mL (1 colher de chá). Via VO. Até 3 vezes ao dia, com dose obrigatória ao deitar. 3 a 7 dias. · _(tosse aguda ou subaguda em adulto e em criança acima de 1 ano, como sintomático de primeira escolha (1a linha) tosse aguda ou subaguda sem alarme, acima de 1 ano)_
@@ -8704,6 +10135,9 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Corticoide inalatório**
 - **[1ª linha]** Beclometasona — 250 mcg. Via inalatória. 12/12 h. 8 a 12 semanas, com reavaliação em 4 e 8 semanas. · _(tosse variante de asma e tosse persistente com hiperreatividade brônquica (1a linha) tosse variante de asma confirmada ou suspeita)_
+
+**Macrolídeo**
+- **[1ª linha]** Azitromicina — 500 mg no primeiro dia e 250 mg do segundo ao quinto dia. Via VO. 1 vez ao dia. 5 dias. · _(coqueluche suspeita ou confirmada por Bordetella pertussis e quimioprofilaxia de contactantes domiciliares (1a linha) coqueluche suspeita ou confirmada)_
 
 **Penicilina**
 - **[1ª linha]** Amoxicilina — 1 g. Via VO. 8/8 h. 5 a 7 dias, guiado por estabilidade clínica. · _(pneumonia bacteriana adquirida na comunidade confirmada ou provável, em tratamento ambulatorial (1a linha) pneumonia confirmada ou provável, sem comorbidade)_
@@ -8715,7 +10149,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Loratadina — 10 mg. Via VO. 1 vez ao dia. 2 a 4 semanas. · _(tosse por síndrome de gotejamento pós-nasal em rinite alérgica ou rinite não alérgica (1a linha) gotejamento pós-nasal com rinite)_
 
 **Penicilina com inibidor de betalactamase** _(sem preset)_
-- **[1ª linha]** Amoxicilina — 875 mg/125 mg. Via VO. 12/12 h. 5 a 7 dias. · _(pneumonia em paciente com comorbidade (DPOC, diabetes, insuficiência cardíaca), tabagismo, antibiótico nos últimos 90 dias ou falha da amoxicilina (alternativa) pneumonia confirmada ou provável, sem comorbidade)_
+- **[1ª linha]** Amoxicilina + clavulanato de potássio — 875 mg/125 mg. Via VO. 12/12 h. 5 a 7 dias. · _(pneumonia em paciente com comorbidade (DPOC, diabetes, insuficiência cardíaca), tabagismo, antibiótico nos últimos 90 dias ou falha da amoxicilina (alternativa) pneumonia confirmada ou provável, sem comorbidade)_
 
 **Antitussigeno central** _(sem preset)_
 - **[1ª linha]** Dextrometorfano — 15 mg. Via VO. 6/6 h ou 8/8 h. 3 a 5 dias. · _(tosse seca incapacitante que impede o sono, em adulto, sem expectoração, sem sibilância e sem sinal de alarme (condicional) tosse seca incapacitante em adulto, sem expectoração)_
@@ -8748,18 +10182,29 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — usar sempre o espaçador com o spray · _(cuidados e plano de ação)_
+- Orientação ao paciente — tomar o corticoide oral até o fim, mesmo se melhorar · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter o corticoide inalatório todos os dias, mesmo sem sintomas · _(cuidados e plano de ação)_
+- Orientação ao paciente — levar o plano de ação escrito e a lista de medicações · _(cuidados e plano de ação)_
+- Orientação ao paciente — identificar e evitar o gatilho · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer ao retorno em 7 dias com a técnica inalatória para revisão · _(cuidados e plano de ação)_
 - Não fazer — AAS, AINE e betabloqueador não seletivo · _(evitar erro de manejo)_
+- Não fazer — cigarro e ambientes com fumaça · _(evitar erro de manejo)_
+- Não fazer — suspender o corticoide inalatório por conta própria · _(evitar erro de manejo)_
+- Não fazer — usar apenas salbutamol como tratamento de manutenção · _(evitar erro de manejo)_
+- Não fazer — sedativos e opioides para a falta de ar · _(evitar erro de manejo)_
+- Não fazer — automedicação com antibiótico · _(evitar erro de manejo)_
+
+**Agonista beta-2 curta ação**
+- **[1ª linha]** Salbutamol spray — 4-8 jatos (100 mcg por jato). Via inalatória com espaçador valvulado. A cada 20 min na primeira hora, até 3 ciclos; depois 1-2 jatos sob demanda, 4/4-6 h. Primeira hora de forma seriada; resgate até o controle. · _(crise leve e moderada, e resgate em qualquer gravidade quando há coordenação para usar espaçador (1a linha) resgate; reavaliar se usar mais de 2 dias por semana)_
+- **[1ª linha]** Salbutamol Gotas — 2,5-5 mg (0,5-1 mL da solução 5 mg/mL). Via inalatória por nebulização com oxigênio. A cada 20 min por 3 doses na primeira hora; na crise grave, nebulização contínua de 5-10 mg/h. Até melhora clínica, com reavaliação a cada 20-30 min. Nebulização em 10-15 min com fluxo de oxigênio de 6-8 L/min. · _(crise grave, hipoxemia, incapacidade de usar o espaçador ou falha do spray (1a linha) resgate; reavaliar se usar mais de 2 dias por semana)_
 
 **Corticoide sistêmico**
 - **[1ª linha]** Prednisona — 40-50 mg; criança 1-2 mg/kg. Via VO. 1x/dia pela manhã. 5-7 dias, sem desmame. · _Ped: criança 1-2 mg/kg_ · _(toda crise asmática, da leve à grave, iniciada na primeira hora (1a linha) toda crise, sem desmame)_
 - Prednisolona — 1-2 mg/kg na criança (máximo 40 mg); 40-50 mg no adulto. Via VO. 1x/dia pela manhã. 3-5 dias. · _Ped: criança (máximo 40 mg)_ · _(criança e adulto com disfagia ou impossibilidade de deglutir comprimido (alternativa))_
 
-**Agonista beta-2 curta ação**
-- **[1ª linha]** Salbutamol spray — 4-8 jatos (100 mcg por jato). Via inalatória com espaçador valvulado. A cada 20 min na primeira hora, até 3 ciclos; depois 1-2 jatos sob demanda, 4/4-6 h. Primeira hora de forma seriada; resgate até o controle. · _(crise leve e moderada, e resgate em qualquer gravidade quando há coordenação para usar espaçador (1a linha) resgate; reavaliar se usar mais de 2 dias por semana)_
-
 **Antagonista muscarínico curta ação** _(sem preset)_
-- **[1ª linha]** Brometo de Ipratrópio Gotas — 4-8 jatos (20 mcg por jato). Via inalatória com espaçador. A cada 20 min por 3 ciclos; depois 4/4 h se necessário. Primeira hora em série; no máximo 24-48 h. · _(crise moderada a grave quando não há nebulizador disponível (alternativa))_
-- Ipratrópio solução para nebulização 0,25 mg/mL — 0,5 mg (2 mL da solução 0,25 mg/mL). Via inalatória por nebulização. A cada 20 min por 3 doses, junto do salbutamol; depois 4/4 h por até 24-48 h. Primeira hora em série; no máximo 24-48 h. Nebulização em 10-15 min. · _(crise moderada e grave, associado ao salbutamol nas três primeiras horas (condicional))_
+- **[1ª linha]** Ipratrópio spray 20 mcg — 4-8 jatos (20 mcg por jato). Via inalatória com espaçador. A cada 20 min por 3 ciclos; depois 4/4 h se necessário. Primeira hora em série; no máximo 24-48 h. · _(crise moderada a grave quando não há nebulizador disponível (alternativa))_
+- Brometo de Ipratrópio Gotas — 0,5 mg (2 mL da solução 0,25 mg/mL). Via inalatória por nebulização. A cada 20 min por 3 doses, junto do salbutamol; depois 4/4 h por até 24-48 h. Primeira hora em série; no máximo 24-48 h. Nebulização em 10-15 min. · _(crise moderada e grave, associado ao salbutamol nas três primeiras horas (condicional))_
 
 **Corticoide inalatório com laba** _(sem preset)_
 - **[1ª linha]** Budesonida + formoterol — 1-2 inalações de 160/4,5 mcg. Via inalatória. 12/12 h de manutenção; 1 inalação sob demanda como resgate, respeitando o total diário. Indefinida. · _(início ou otimização do tratamento de manutenção antes da alta, com estratégia de alívio e manutenção no mesmo inalador (condicional) manutenção; resgate conforme plano de ação)_
@@ -8790,20 +10235,37 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — usar o inalador de longa ação todos os dias, mesmo sem sintomas · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter o oxigênio domiciliar no fluxo prescrito, com alvo de 88-92% · _(cuidados e plano de ação)_
+- Orientação ao paciente — completar os 5 dias de corticoide oral · _(cuidados e plano de ação)_
+- Orientação ao paciente — levar o plano de ação escrito com sinais de alerta · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer à reavaliação em 7-14 dias com a técnica inalatória · _(cuidados e plano de ação)_
+- Orientação ao paciente — tomar as vacinas de influenza e pneumococo · _(cuidados e plano de ação)_
 - Não fazer — oxigênio em excesso ou sem titulação · _(evitar erro de manejo)_
+- Não fazer — sedativos, opioides e hipnóticos · _(evitar erro de manejo)_
+- Não fazer — cigarro e ambientes com fumaça · _(evitar erro de manejo)_
+- Não fazer — suspender o inalatório por conta própria · _(evitar erro de manejo)_
+- Não fazer — usar apenas o broncodilatador de resgate como tratamento · _(evitar erro de manejo)_
+- Não fazer — antibiótico sem orientação médica · _(evitar erro de manejo)_
 
 **Agonista beta-2 curta ação**
 - **[1ª linha]** Salbutamol spray — 2-4 jatos (100 mcg por jato); na exacerbação grave, 4-8 jatos por ciclo. Via inalatória com espaçador valvulado. A cada 4-6 h; na primeira hora da exacerbação grave, a cada 20 min por até 3 ciclos. 5-7 dias, com reavaliação da necessidade ao final. · _(exacerbação leve e moderada, e resgate em qualquer gravidade com coordenação preservada (1a linha) resgate)_
+- **[1ª linha]** Salbutamol Gotas — 2,5-5 mg (0,5-1 mL da solução 5 mg/mL). Via inalatória por nebulização com oxigênio. A cada 20 min por 3 doses na primeira hora; depois 4/4-6 h. 24-72 h, conforme a resposta. Nebulização em 10-15 min. · _(exacerbação grave, hipoxemia, incapacidade de usar o espaçador ou falha do spray (1a linha) resgate)_
 
 **Corticoide sistêmico**
 - **[1ª linha]** Prednisona — 40 mg. Via VO. 1x/dia pela manhã. 5 dias, sem desmame. · _(toda exacerbação moderada a grave, iniciada na primeira hora (1a linha) exacerbação, sem desmame)_
 
 **Penicilina com inibidor de betalactamase**
-- **[1ª linha]** Amoxicilina — 875/125 mg. Via VO. 12/12 h. 5-7 dias. · _(exacerbação com escarro purulento e aumento de volume ou de dispneia, sem risco de Pseudomonas (1a linha) escarro purulento com piora de volume ou dispneia)_
+- **[1ª linha]** Amoxicilina + clavulanato de potássio — 875/125 mg. Via VO. 12/12 h. 5-7 dias. · _(exacerbação com escarro purulento e aumento de volume ou de dispneia, sem risco de Pseudomonas (1a linha) escarro purulento com piora de volume ou dispneia)_
 
 **Antagonista muscarínico curta ação** _(sem preset)_
-- **[1ª linha]** Brometo de Ipratrópio Gotas — 2-4 jatos (20 mcg por jato). Via inalatória com espaçador. 6/6 h; na primeira hora, a cada 20 min por 3 ciclos. 3-5 dias. · _(exacerbação moderada a grave quando não há nebulizador disponível ou o paciente está em domicílio (alternativa))_
-- Ipratrópio solução para nebulização 0,25 mg/mL — 0,5 mg (2 mL da solução 0,25 mg/mL). Via inalatória por nebulização. A cada 20 min por 3 doses na primeira hora; depois 6/6 h. 3-5 dias, com suspensão quando o paciente estabilizar. Nebulização em 10-15 min. · _(exacerbação moderada a grave, associado ao salbutamol nas primeiras horas (condicional))_
+- **[1ª linha]** Ipratrópio spray 20 mcg — 2-4 jatos (20 mcg por jato). Via inalatória com espaçador. 6/6 h; na primeira hora, a cada 20 min por 3 ciclos. 3-5 dias. · _(exacerbação moderada a grave quando não há nebulizador disponível ou o paciente está em domicílio (alternativa))_
+- Brometo de Ipratrópio Gotas — 0,5 mg (2 mL da solução 0,25 mg/mL). Via inalatória por nebulização. A cada 20 min por 3 doses na primeira hora; depois 6/6 h. 3-5 dias, com suspensão quando o paciente estabilizar. Nebulização em 10-15 min. · _(exacerbação moderada a grave, associado ao salbutamol nas primeiras horas (condicional))_
+
+**Macrolídeo** _(sem preset)_
+- **[1ª linha]** Azitromicina — 500 mg. Via VO. 1x/dia. 3 dias na via oral; 3-5 dias na via IV. 60 min pela via IV. · _(alergia a penicilina, intolerância ao beta-lactâmico ou risco de arritmia com quinolona (alternativa))_
+
+**Fluoroquinolona respiratoria** _(sem preset)_
+- **[1ª linha]** Levofloxacino — 750 mg; 500 mg em exacerbação leve e em disfunção renal. Via VO. 1x/dia. 5-7 dias. 60-90 min pela via IV. · _(risco de Pseudomonas, falha do beta-lactâmico, alergia a penicilina ou exacerbação grave com necessidade de cobertura ampliada (condicional))_
 
 **Corticoide inalatório com laba** _(sem preset)_
 - **[1ª linha]** Budesonida + formoterol — 2 inalações de 160/4,5 mcg. Via inalatória. 12/12 h. Indefinida, com revisão em 4-8 semanas. · _(manutenção iniciada ou otimizada antes da alta em paciente com exacerbações frequentes e eosinofilia (condicional) exacerbações frequentes com eosinofilia)_
@@ -8835,7 +10297,16 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — tomar o antibiótico nos horários certos e completar todos os dias prescritos · _(cuidados e plano de ação)_
+- Orientação ao paciente — beber líquidos ao longo do dia, salvo restrição médica · _(cuidados e plano de ação)_
+- Orientação ao paciente — dormir com a cabeceira elevada e levantar-se e caminhar durante o dia · _(cuidados e plano de ação)_
+- Orientação ao paciente — voltar em 48 a 72 horas ou antes se piorar · _(cuidados e plano de ação)_
+- Orientação ao paciente — vacinar-se contra pneumococo e influenza · _(cuidados e plano de ação)_
+- Orientação ao paciente — parar de fumar e aceitar ajuda para cessação · _(cuidados e plano de ação)_
 - Não fazer — fumar e frequentar ambientes com fumaça · _(evitar erro de manejo)_
+- Não fazer — AINE por conta própria · _(evitar erro de manejo)_
+- Não fazer — álcool durante o tratamento · _(evitar erro de manejo)_
+- Não fazer — interromper o antibiótico ao melhorar a febre · _(evitar erro de manejo)_
+- Não fazer — compartilhar sobras de antibiótico com familiares · _(evitar erro de manejo)_
 
 **Penicilina**
 - **[1ª linha]** Amoxicilina — 1 g. Via VO. 8/8 h. 5 dias quando estável em 48-72 h; até 7 dias. · _(PAC leve, sem comorbidade e sem antibiótico nos últimos 90 dias, em tratamento ambulatorial (1a linha) PAC leve sem comorbidade, CURB-65 de 0 a 1)_
@@ -8843,20 +10314,27 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 **Oxigenoterapia**
 - **[1ª linha]** Oxigênio — 1 a 6 L/min por cateter nasal; máscara de Venturi de 24% a 50%; máscara com reservatório de 10 a 15 L/min. Via inalatória. Contínuo, titulado pela saturação. Até manter saturação acima de 92% por 15 min em ar ambiente. Infusão contínua. · _(hipoxemia com saturação abaixo de 92% em ar ambiente, ou desconforto respiratório com saturação limítrofe (1a linha))_
 
-**Penicilina com inibidor de betalactamase** _(sem preset)_
-- **[1ª linha]** Amoxicilina — 875 mg/125 mg. Via VO. 12/12 h. 5 a 7 dias. · _(PAC ambulatorial com comorbidade, tabagismo, DPOC, diabetes ou uso de antibiótico nos últimos 90 dias (alternativa) PAC leve sem comorbidade, CURB-65 de 0 a 1)_
-
 **Macrolídeo** _(sem preset)_
-- **[1ª linha]** Claritromicina — 500 mg. Via VO. 12/12 h. 5 a 7 dias. · _(cobertura de atípicos quando a azitromicina não está disponível ou na suspeita de Legionella (alternativa))_
+- **[1ª linha]** Azitromicina — 500 mg. Via VO. 1x/dia. 3 dias com 500 mg/dia, ou 5 dias com 500 mg no primeiro dia e 250 mg nos dias 2 a 5. · _(cobertura de atípicos em PAC internado ou em paciente com comorbidade, associada a betalactâmico (alternativa) suspeita de atípico associada ao betalactâmico)_
+- Claritromicina — 500 mg. Via VO. 12/12 h. 5 a 7 dias. · _(cobertura de atípicos quando a azitromicina não está disponível ou na suspeita de Legionella (alternativa))_
+
+**Penicilina com inibidor de betalactamase** _(sem preset)_
+- **[1ª linha]** Amoxicilina + clavulanato de potássio — 875 mg/125 mg. Via VO. 12/12 h. 5 a 7 dias. · _(PAC ambulatorial com comorbidade, tabagismo, DPOC, diabetes ou uso de antibiótico nos últimos 90 dias (alternativa) PAC leve sem comorbidade, CURB-65 de 0 a 1)_
+
+**Fluoroquinolona respiratoria** _(sem preset)_
+- **[1ª linha]** Levofloxacino — 750 mg. Via VO. 1x/dia. 5 dias com 750 mg; 7 a 10 dias com 500 mg. · _(PAC com alergia grave a betalactâmico, comorbidade que contraindica macrolídeo, ou internado sem disponibilidade de macrolídeo (alternativa) alergia grave a betalactâmico)_
 
 **Tetraciclina** _(sem preset)_
 - **[1ª linha]** Doxiciclina — 100 mg. Via VO. 12/12 h. 5 a 7 dias. · _(cobertura de atípicos quando não há macrolídeo nem quinolona disponíveis, ou alergia a betalactâmico e macrolídeo (alternativa))_
+
+**Analgésico antitérmico** _(sem preset)_
+- **[1ª linha]** Paracetamol — 500 a 1.000 mg. Via VO. 6/6 h ou 4/4 h. Até 72 h, enquanto houver febre ou dor. · _(febre acima de 38,5 °C ou dor pleurítica que impede a tosse e a expansão torácica (condicional) febre ou dor pleurítica)_
 
 ### Hospitalar (EV)
 - **Cefalosporina de terceira geração:** Ceftriaxona (1ª linha) (PAC com indicação de internação, em enfermaria ou UTI, associada a macrolídeo (1a linha))
 - **Macrolídeo:** Azitromicina (1ª linha) (cobertura de atípicos em PAC internado ou em paciente com comorbidade, associada a betalactâmico (alternativa) suspeita de atípico associada ao betalactâmico)
 - **Fluoroquinolona respiratoria:** Levofloxacino (1ª linha) (PAC com alergia grave a betalactâmico, comorbidade que contraindica macrolídeo, ou internado sem disponibilidade de macrolídeo (alternativa) alergia grave a betalactâmico)
-- **Analgésico antitérmico:** Paracetamol (1ª linha) (febre acima de 38,5 °C ou dor pleurítica que impede a tosse e a expansão torácica (condicional) febre ou dor pleurítica)
+- **Analgésico antitérmico:** Paracetamol — 500 a 1.000 mg. Via IV. 6/6 h ou 4/4 h. Até 72 h, enquanto houver febre ou dor. (febre acima de 38,5 °C ou dor pleurítica que impede a tosse e a expansão torácica (condicional) febre ou dor pleurítica)
 - **Cristaloide:** Solução fisiológica 0,9% — 500 a 1.000 mL. Via IV. Conforme resposta clínica e balanço hídrico. Até tolerar via oral. 500 mL em 30 a 60 min; 1.000 mL em 1 a 2 h. (desidratação, hipotensão inicial ou impossibilidade de ingestão oral (condicional))
 
 ---
@@ -8878,13 +10356,23 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — usar o oxigênio conforme a prescrição e não aumentar o fluxo por conta própria · _(cuidados e plano de ação)_
+- Orientação ao paciente — usar a bombinha com espaçador na técnica ensinada e trazer o inalador na consulta · _(cuidados e plano de ação)_
+- Orientação ao paciente — pesar-se e observar edema quando houver história cardíaca · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer ao retorno e repetir os exames solicitados · _(cuidados e plano de ação)_
+- Orientação ao paciente — parar de fumar e aceitar ajuda para cessação · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter as pernas em movimento em viagens longas e após cirurgia · _(cuidados e plano de ação)_
 - Não fazer — sedativos, ansiolíticos e opioides sem orientação médica · _(evitar erro de manejo)_
+- Não fazer — esforço intenso antes da reavaliação · _(evitar erro de manejo)_
+- Não fazer — fumar e ambientes com fumaça · _(evitar erro de manejo)_
+- Não fazer — interromper broncodilatador ou diurético por conta própria · _(evitar erro de manejo)_
+- Não fazer — deitar-se completamente quando a falta de ar piora ao deitar · _(evitar erro de manejo)_
 
 **Oxigenoterapia**
 - **[1ª linha]** Oxigênio — 1 a 6 L/min por cateter nasal; máscara de Venturi de 24% a 50%; máscara com reservatório de 10 a 15 L/min; alto fluxo de 30 a 60 L/min. Via inalatória. Contínuo, titulado pela saturação. Até manter saturação estável em ar ambiente por 15 min. Infusão contínua. · _(hipoxemia com saturação abaixo de 92% em ar ambiente, ou desconforto respiratório com saturação limítrofe (1a linha))_
 
 **Beta-2 agonista inalatório** _(sem preset)_
-- **[1ª linha]** Salbutamol spray — 2,5 a 5 mg. Via inalatória (nebulização). A cada 20 min por até 3 doses, depois 4/4-6 h. Durante a crise. Nebulização em 10 a 15 min com fluxo de 6 a 8 L/min. · _(crise grave, paciente incapaz de coordenar o spray ou falha da via inalatória com espaçador (alternativa))_
+- **[1ª linha]** Salbutamol Gotas — 2,5 a 5 mg. Via inalatória (nebulização). A cada 20 min por até 3 doses, depois 4/4-6 h. Durante a crise. Nebulização em 10 a 15 min com fluxo de 6 a 8 L/min. · _(crise grave, paciente incapaz de coordenar o spray ou falha da via inalatória com espaçador (alternativa))_
+- Salbutamol spray — 4 a 8 jatos de 100 mcg por série. Via inalatória. A cada 20 min por até 3 séries na fase aguda; depois 2 a 4 jatos 4/4-6 h. Durante a crise e até 5 dias de manutenção. · _(broncoespasmo com sibilância e expiração prolongada, em asma e em exacerbação de DPOC (condicional) broncoespasmo com sibilância)_
 
 **Antimuscarinico inalatório** _(sem preset)_
 - **[1ª linha]** Brometo de Ipratrópio Gotas — 0,5 mg nebulizado, ou 2 jatos de 20 mcg com espaçador. Via inalatória. Nebulizado a cada 20 min por 3 doses, depois 4/4-6 h; spray 4/4-6 h. 24 a 48 h na fase aguda. Nebulização em 10 a 15 min; spray não se aplica. · _(crise moderada a grave de asma ou DPOC, associado ao salbutamol (condicional) broncoespasmo persistente associado ao salbutamol)_
@@ -8919,7 +10407,17 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — tomar o anti-inflamatório sempre com alimento e no horário prescrito · _(cuidados e plano de ação)_
+- Orientação ao paciente — respirar fundo e caminhar apesar do desconforto para evitar pneumonia · _(cuidados e plano de ação)_
+- Orientação ao paciente — voltar em 48 a 72 horas para reavaliação mesmo se estiver melhor · _(cuidados e plano de ação)_
+- Orientação ao paciente — informar ao médico toda vez que a dor mudar de padrão ou aparecer falta de ar · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter o tratamento da causa pelo tempo completo, especialmente o antibiótico · _(cuidados e plano de ação)_
+- Orientação ao paciente — levar os exames e a lista de medicamentos em qualquer pronto-socorro · _(cuidados e plano de ação)_
 - Não fazer — fumar e frequentar ambientes com fumaça · _(evitar erro de manejo)_
+- Não fazer — usar AINE por conta própria se toma anticoagulante ou tem problema renal · _(evitar erro de manejo)_
+- Não fazer — tomar dois produtos com paracetamol ao mesmo tempo · _(evitar erro de manejo)_
+- Não fazer — praticar esforço físico intenso enquanto a dor não ceder · _(evitar erro de manejo)_
+- Não fazer — ignorar febre persistente ou escarro com sangue · _(evitar erro de manejo)_
+- Não fazer — interromper o antibiótico ao melhorar da febre · _(evitar erro de manejo)_
 
 **AINE**
 - **[1ª linha]** Ibuprofeno — 400-600 mg. Via VO. 8/8 h. 5-7 dias na pleurite; 1-2 semanas na pericardite, com desmame em 2-4 semanas. · _(pleurite viral e dor pleurítica inflamatória sem causa grave; pericardite aguda (1a linha) pleurite viral sem contraindicação a AINE)_
@@ -8927,6 +10425,13 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Antibiótico betalactamico**
 - **[1ª linha]** Amoxicilina — 1 g. Via VO. 8/8 h. 5-7 dias. · _(pneumonia adquirida na comunidade em paciente ambulatorial sem comorbidade (1a linha) pneumonia comunitária sem comorbidade)_
+
+**Analgésico antitérmico** _(sem preset)_
+- **[1ª linha]** Paracetamol — 750 mg. Via VO. 6/6 h. Até 5 dias. · _(analgesia adjuvante e controle de febre; dor pleurítica quando o AINE é contraindicado (alternativa) analgesia adjuvante; máximo 3 g/dia)_
+- Dipirona — 1 g. Via VO. 6/6 h. Até 3 dias. 5-10 minutos (via intravenosa lenta). · _(dor pleurítica e febre quando o AINE é contraindicado ou insuficiente (alternativa))_
+
+**Antibiótico macrolídeo** _(sem preset)_
+- **[1ª linha]** Azitromicina — 500 mg. Via VO. 1x/dia. 3 dias (ou 500 mg no primeiro dia e 250 mg do segundo ao quinto). · _(pneumonia com alergia a penicilina, suspeita de atípicos ou associação a betalactâmico na pneumonia grave (alternativa) alergia a penicilina ou suspeita de atípicos)_
 
 **Anti-inflamatorio imunomodulador** _(sem preset)_
 - **[1ª linha]** Colchicina — 0,5 mg. Via VO. 12/12 h (1x/dia se peso < 70 kg ou ClCr 30-60 mL/min). 3 meses. · _(pericardite aguda e pericardite recorrente, sempre associada ao AINE (condicional) pericardite aguda, associada a AINE)_
@@ -8941,7 +10446,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Oxigênio — Titular para saturação entre 94% e 96%. Via inalatória. Contínuo. Até resolução da hipoxemia e do desconforto. · _(hipoxemia com saturação abaixo de 92% ou desconforto respiratório (condicional))_
 
 ### Hospitalar (EV)
-- **Analgésico antitérmico:** Paracetamol (1ª linha) (analgesia adjuvante e controle de febre; dor pleurítica quando o AINE é contraindicado (alternativa) analgesia adjuvante; máximo 3 g/dia) · Dipirona (dor pleurítica e febre quando o AINE é contraindicado ou insuficiente (alternativa))
+- **Analgésico antitérmico:** Paracetamol — 750 mg. Via IV. 6/6 h. Até 5 dias. (analgesia adjuvante e controle de febre; dor pleurítica quando o AINE é contraindicado (alternativa) analgesia adjuvante; máximo 3 g/dia) · Dipirona (dor pleurítica e febre quando o AINE é contraindicado ou insuficiente (alternativa))
 - **Antibiótico macrolídeo:** Azitromicina (1ª linha) (pneumonia com alergia a penicilina, suspeita de atípicos ou associação a betalactâmico na pneumonia grave (alternativa) alergia a penicilina ou suspeita de atípicos)
 - **Antibiótico betalactamico:** Ceftriaxona (1ª linha) (pneumonia com critério de internação, comorbidade, hipoxemia ou falha do tratamento oral (condicional))
 - **Opioide:** Sulfato de morfina (1ª linha) (dor pleurítica intensa refratária, depois de excluídos TEP, pneumotórax, dissecção de aorta e síndrome coronariana aguda (resgate))
@@ -8964,22 +10469,39 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — manter repouso relativo e retornar imediatamente se a falta de ar voltar · _(cuidados e plano de ação)_
+- Orientação ao paciente — respirar fundo e caminhar todos os dias para o pulmão expandir · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer ao retorno em 7 a 14 dias com radiografia de controle · _(cuidados e plano de ação)_
+- Orientação ao paciente — procurar o grupo de cessação do tabagismo e iniciar o medicamento prescrito · _(cuidados e plano de ação)_
+- Orientação ao paciente — avisar qualquer profissional de saúde que já teve pneumotórax antes de anestesia ou procedimento no tórax · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter o curativo limpo e seco e observar sinais de infecção no sítio do dreno · _(cuidados e plano de ação)_
 - Não fazer — fumar ou usar cigarro eletrônico · _(evitar erro de manejo)_
+- Não fazer — voar por 2 semanas e mergulhar por 4 semanas após a resolução · _(evitar erro de manejo)_
+- Não fazer — esforço físico intenso, instrumentos de sopro e levantamento de peso até a liberação · _(evitar erro de manejo)_
+- Não fazer — praticar mergulho autônomo sem avaliação pneumológica · _(evitar erro de manejo)_
+- Não fazer — ignorar dor súbita no peito ou piora da falta de ar · _(evitar erro de manejo)_
+- Não fazer — retirar o curativo ou manipular o dreno em casa · _(evitar erro de manejo)_
+
+**Analgésico antitérmico**
+- **[1ª linha]** Dipirona — 1 g. Via VO. 6/6 h. Até 3 dias. 5-10 minutos (via intravenosa lenta). · _(dor pleurítica do pneumotórax e dor pós-drenagem (1a linha) dor pleurítica residual; máximo 4 g/dia)_
+- Paracetamol — 750 mg. Via VO. 6/6 h. Até 3 dias. · _(analgesia adjuvante quando a dipirona é insuficiente ou contraindicada (alternativa) analgesia adjuvante; máximo 3 g/dia)_
 
 **Gas medicinal**
 - **[1ª linha]** Oxigênio — 10-15 L/min em máscara com reservatório, titulando para saturação entre 94% e 98%. Via inalatória. Contínuo. Até resolução radiológica ou alta. · _(todo pneumotórax com hipoxemia; alto fluxo para acelerar a reabsorção do ar pleural (1a linha))_
 
 **Anestésico local** _(sem preset)_
-- **[1ª linha]** Lidocaína (solução injetável) — 15-20 mL de solução a 1%. Via infiltração local. Dose única por procedimento. Procedimento. · _(infiltração da parede torácica antes da drenagem, da aspiração simples ou da agulha de alívio (condicional))_
+- **[1ª linha]** Cloridrato de lidocaína (gel) — 15-20 mL de solução a 1%. Via infiltração local. Dose única por procedimento. Procedimento. · _(infiltração da parede torácica antes da drenagem, da aspiração simples ou da agulha de alívio (condicional))_
+
+**Antibiótico betalactamico inibidor** _(sem preset)_
+- **[1ª linha]** Amoxicilina + clavulanato de potássio — 875/125 mg. Via VO. 12/12 h (VO) ou 8/8 h (IV). 5-7 dias. · _(pneumotórax aberto, ferida torácica contaminada ou trauma penetrante com drenagem (condicional) pneumotórax aberto ou ferida torácica contaminada)_
 
 **Agonista nicotinico parcial** _(sem preset)_
 - **[1ª linha]** Vareniclina — 0,5 mg 1x/dia nos dias 1 a 3, 0,5 mg 12/12 h nos dias 4 a 7 e 1 mg 12/12 h a partir do dia 8. Via VO. 1x/dia e depois 12/12 h. 12 semanas. · _(cessação do tabagismo no paciente com pneumotórax, iniciada antes da alta (condicional) cessação do tabagismo)_
 
 ### Hospitalar (EV)
-- **Analgésico antitérmico:** Dipirona (1ª linha) (dor pleurítica do pneumotórax e dor pós-drenagem (1a linha) dor pleurítica residual; máximo 4 g/dia) · Paracetamol (analgesia adjuvante quando a dipirona é insuficiente ou contraindicada (alternativa) analgesia adjuvante; máximo 3 g/dia)
+- **Analgésico antitérmico:** Dipirona (1ª linha) (dor pleurítica do pneumotórax e dor pós-drenagem (1a linha) dor pleurítica residual; máximo 4 g/dia) · Paracetamol — 750 mg. Via IV. 6/6 h. Até 3 dias. (analgesia adjuvante quando a dipirona é insuficiente ou contraindicada (alternativa) analgesia adjuvante; máximo 3 g/dia)
 - **Opioide:** Fentanil — 25-50 mcg em bolus, com reforços de 12,5-25 mcg. Via IV. A cada 5 minutos até o nível desejado. Procedimento e recuperação. Bolus lento em 1-2 minutos (bolus rápido causa rigidez torácica). (sedação e analgesia procedural para drenagem torácica, agulha de alívio ou aspiração simples (condicional)) · Sulfato de morfina (dor intensa do pneumotórax ou do pós-drenagem que não responde a dipirona e paracetamol (resgate))
 - **Benzodiazepínico:** Midazolam (1ª linha) (sedação ansiolítica associada ao opioide durante a drenagem torácica (condicional))
-- **Antibiótico betalactamico inibidor:** Amoxicilina com clavulanato — 875/125 mg. Via VO ou IV. 12/12 h (VO) ou 8/8 h (IV). 5-7 dias. (pneumotórax aberto, ferida torácica contaminada ou trauma penetrante com drenagem (condicional) pneumotórax aberto ou ferida torácica contaminada)
+- **Antibiótico betalactamico inibidor:** Amoxicilina com clavulanato — 875/125 mg. Via IV. 12/12 h (VO) ou 8/8 h (IV). 5-7 dias. (pneumotórax aberto, ferida torácica contaminada ou trauma penetrante com drenagem (condicional) pneumotórax aberto ou ferida torácica contaminada)
 
 ---
 
@@ -9000,7 +10522,26 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — comparecer ao retorno em 7 a 14 dias com radiografia ou ultrassom de controle · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter o curativo do dreno limpo e seco e avisar se houver secreção ou vermelhidão · _(cuidados e plano de ação)_
+- Orientação ao paciente — respirar fundo e caminhar todos os dias para o pulmão expandir · _(cuidados e plano de ação)_
+- Orientação ao paciente — tomar o antibiótico até o último dia, mesmo que a febre desapareça · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter o diurético no horário e pesar-se diariamente quando a causa for cardíaca ou hepática · _(cuidados e plano de ação)_
+- Orientação ao paciente — levar o resultado da análise do líquido e o relatório da drenagem em qualquer retorno · _(cuidados e plano de ação)_
 - Não fazer — interromper o antibiótico antes do prazo · _(evitar erro de manejo)_
+- Não fazer — praticar esforço físico intenso ou levantar peso enquanto o dreno estiver no lugar · _(evitar erro de manejo)_
+- Não fazer — molhar o sítio do dreno ou submergir em banheira e piscina · _(evitar erro de manejo)_
+- Não fazer — fumar durante o tratamento · _(evitar erro de manejo)_
+- Não fazer — ignorar falta de ar, febre ou dor torácica após a alta · _(evitar erro de manejo)_
+- Não fazer — usar anti-inflamatório sem orientação durante o tratamento antibiótico · _(evitar erro de manejo)_
+
+**Analgésico antitérmico**
+- **[1ª linha]** Dipirona — 1 g. Via VO. 6/6 h. Até 3 a 5 dias. 5 a 10 minutos. · _(dor pleurítica e dor do pós-toracocentese ou da drenagem (1a linha) dor pleurítica residual)_
+
+**Betalactamico inibidor de betalactamase** _(sem preset)_
+- **[1ª linha]** Amoxicilina + clavulanato de potássio — 875/125 mg. Via VO. 12/12 h por via oral; 8/8 h por via intravenosa. 7 a 14 dias. · _(derrame parapneumônico comunitário em paciente estável, com via oral disponível, e empiema de origem odontogênica ou por aspiração (alternativa) derrame parapneumônico simples em alta hospitalar)_
+
+**Diurético de alsa** _(sem preset)_
+- **[1ª linha]** Furosemida — 40 mg. Via VO. 1x/dia, com ajuste pela diurese e pelo peso. Até compensação, com manutenção oral. Bolus em 2 minutos; infusão em 30 minutos quando se quer efeito mais controlado. · _(derrame transudativo por insuficiência cardíaca ou sobrecarga volêmica (condicional) transudato por insuficiência cardíaca)_
 
 **Diurético poupador de potássio** _(sem preset)_
 - **[1ª linha]** Espironolactona — 25 a 50 mg. Via VO. 1x/dia. Até compensação do edema e do derrame. · _(derrame transudativo por cirrose com ascite ou por insuficiência cardíaca refratária (condicional) transudato por cirrose com ascite)_
@@ -9011,7 +10552,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 ### Hospitalar (EV)
 - **Antibiótico cefalosporina terceira geração:** Ceftriaxona (1ª linha) (derrame parapneumônico comunitário e empiema de origem comunitária (1a linha))
 - **Analgésico antitérmico:** Dipirona (1ª linha) (dor pleurítica e dor do pós-toracocentese ou da drenagem (1a linha) dor pleurítica residual)
-- **Betalactamico inibidor de betalactamase:** Amoxicilina com clavulanato — 875/125 mg. Via VO ou IV. 12/12 h por via oral; 8/8 h por via intravenosa. 7 a 14 dias. (derrame parapneumônico comunitário em paciente estável, com via oral disponível, e empiema de origem odontogênica ou por aspiração (alternativa) derrame parapneumônico simples em alta hospitalar)
+- **Betalactamico inibidor de betalactamase:** Amoxicilina com clavulanato — 875/125 mg. Via IV. 12/12 h por via oral; 8/8 h por via intravenosa. 7 a 14 dias. (derrame parapneumônico comunitário em paciente estável, com via oral disponível, e empiema de origem odontogênica ou por aspiração (alternativa) derrame parapneumônico simples em alta hospitalar)
 - **Betalactamico antipseudomonas:** Piperacilina com tazobactam — 4,5 g. Via IV. 6/6 h. 7 a 14 dias, prolongando conforme drenagem e cultura. 30 minutos; 4 horas em infusão estendida quando a estabilidade clínica permitir. (empiema hospitalar, pós-operatório, pós-aspiração ou em paciente com risco de germe multirresistente (condicional) empiema hospitalar)
 - **Lincosamida:** Clindamicina (1ª linha) (empiema por anaeróbios, aspiração, abscesso pulmonar associado ou alergia a betalactâmico (condicional) anaeróbios ou alergia a betalactâmico)
 - **Diurético de alsa:** Furosemida (1ª linha) (derrame transudativo por insuficiência cardíaca ou sobrecarga volêmica (condicional) transudato por insuficiência cardíaca)
@@ -9035,13 +10576,29 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — permanecer em repouso relativo, com a cabeceira elevada, e não fazer esforço físico por 7 dias · _(cuidados e plano de ação)_
+- Orientação ao paciente — tomar a medicação nos horários prescritos e comparecer ao retorno com pneumologia em 7 a 14 dias · _(cuidados e plano de ação)_
+- Orientação ao paciente — levar o relatório da internação com o resultado da broncoscopia e da tomografia · _(cuidados e plano de ação)_
+- Orientação ao paciente — informar qualquer profissional de saúde sobre o episódio antes de cirurgia ou procedimento no tórax · _(cuidados e plano de ação)_
+- Orientação ao paciente — parar de fumar e procurar o grupo de cessação ainda durante a internação · _(cuidados e plano de ação)_
+- Orientação ao paciente — medir a temperatura duas vezes ao dia e procurar atendimento se houver febre · _(cuidados e plano de ação)_
 - Não fazer — fumar ou usar cigarro eletrônico · _(evitar erro de manejo)_
+- Não fazer — cocaína aspirada e qualquer droga inalada · _(evitar erro de manejo)_
+- Não fazer — tosse vigorosa e carregar peso por 7 dias · _(evitar erro de manejo)_
+- Não fazer — voar por 2 semanas após um episódio de hemoptise maciça · _(evitar erro de manejo)_
+- Não fazer — usar AAS ou anti-inflamatório sem liberação · _(evitar erro de manejo)_
+- Não fazer — retomar anticoagulante por conta própria após a reversão · _(evitar erro de manejo)_
 
 **Gas medicinal**
 - **[1ª linha]** Oxigênio — Titulado para saturação entre 94% e 98%; máscara com reservatório a 10-15 L/min se hipoxemia grave. Via inalatória. Contínuo. Até controle do sangramento e estabilização. · _(toda hemoptise com hipoxemia ou dispneia; oxigênio em alto fluxo durante o sangramento ativo (1a linha))_
 
 **Antitussigeno opioide** _(sem preset)_
-- **[1ª linha]** Codeína + paracetamol — 30 mg. Via VO. 8/8 h. Até 5 dias. · _(tosse seca persistente que desencadeia hemoptise leve recorrente, em paciente estável e com via aérea preservada (alternativa) tosse seca que desencadeia sangramento)_
+- **[1ª linha]** Fosfato de codeína — 30 mg. Via VO. 8/8 h. Até 5 dias. · _(tosse seca persistente que desencadeia hemoptise leve recorrente, em paciente estável e com via aérea preservada (alternativa) tosse seca que desencadeia sangramento)_
+
+**Antibiótico fluoroquinolona** _(sem preset)_
+- **[1ª linha]** Levofloxacino — 750 mg. Via VO. 1x/dia. 7 a 10 dias. · _(bronquiectasia com suspeita de Pseudomonas, alergia a betalactâmico ou tratamento de tuberculose com esquema alternativo (alternativa) alergia a betalactâmico ou suspeita de Pseudomonas)_
+
+**Antibiótico betalactamico inibidor** _(sem preset)_
+- **[1ª linha]** Amoxicilina + clavulanato de potássio — 875/125 mg. Via VO. 12/12 h (VO) ou 8/8 h (IV). 7 a 10 dias. · _(hemoptise em bronquiectasia infectada ou em infecção respiratória ativa que mantém a inflamação da mucosa (condicional) bronquiectasia infectada)_
 
 **Vasoconstritor hemostatico** _(sem preset)_
 - **[1ª linha]** Adrenalina (epinefrina) tópica — 2 a 5 mL de solução 1:20.000 instilados no brônquio sangrante. Via instilação endobrônquica ou nebulização. Dose única, repetível uma vez. Procedimento. Instilação lenta sob visão direta, em alíquotas de 1 mL. · _(instilação endobrônquica no brônquio sangrante durante broncoscopia, ou nebulização em hemoptise difusa sem lesão focal (resgate))_
@@ -9053,7 +10610,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **Benzodiazepínico:** Midazolam (1ª linha) (sedação para broncoscopia terapêutica ou manutenção de ventilação mecânica, somente depois de via aérea definitiva estabelecida (condicional))
 - **Hipnotico:** Etomidato — 0,3 mg/kg. Via IV. Dose única na indução. Indução e intubação. Bolus em 30 a 60 segundos. (indução anestésica na sequência rápida de intubação do paciente com hemoptise e instabilidade hemodinâmica (condicional))
 - **Bloqueador neuromuscular:** Succinilcolina — 1 a 1,5 mg/kg. Via IV. Dose única. 5 a 10 minutos. Bolus intravenoso rápido, seguido de flush de 10 mL de SF. (bloqueio neuromuscular para sequência rápida de intubação na hemoptise maciça (condicional))
-- **Antibiótico betalactamico inibidor:** Amoxicilina com clavulanato — 875/125 mg. Via VO ou IV. 12/12 h (VO) ou 8/8 h (IV). 7 a 10 dias. (hemoptise em bronquiectasia infectada ou em infecção respiratória ativa que mantém a inflamação da mucosa (condicional) bronquiectasia infectada)
+- **Antibiótico betalactamico inibidor:** Amoxicilina com clavulanato — 875/125 mg. Via IV. 12/12 h (VO) ou 8/8 h (IV). 7 a 10 dias. (hemoptise em bronquiectasia infectada ou em infecção respiratória ativa que mantém a inflamação da mucosa (condicional) bronquiectasia infectada)
 - **Vitamina:** Fitomenadiona (vitamina K) — 5 a 10 mg. Via IV. Dose única. 1 dose. 20 a 30 minutos. (reversão de varfarina em paciente com hemoptise e INR elevado (condicional))
 - **Reversor anticoagulante:** Complexo protrombínico — 25 a 50 UI/kg. Via IV. Dose única. 1 dose. 10 a 15 minutos. (reversão imediata de varfarina ou de inibidor do fator Xa em hemoptise com sangramento ativo (condicional))
 - **Reversor anticoagulante especifico:** Idarucizumabe — 5 g. Via IV. Dose única, dividida em dois frascos de 2,5 g. 1 administração. Cada 2,5 g em 5 a 10 minutos. (reversão de dabigatrana em hemoptise com risco de vida, com base em história de uso nas últimas 48 horas (resgate))
@@ -9077,14 +10634,23 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — manter o curativo seco e trocar diariamente · _(cuidados e plano de ação)_
+- Orientação ao paciente — elevar o membro ferido nas primeiras 24 horas · _(cuidados e plano de ação)_
+- Orientação ao paciente — tomar a analgesia prescrita se houver dor · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer à retirada dos pontos na data marcada · _(cuidados e plano de ação)_
+- Orientação ao paciente — retornar em 48 horas para reavaliação · _(cuidados e plano de ação)_
+- Orientação ao paciente — completar o esquema antitetânico se foi iniciado · _(cuidados e plano de ação)_
 - Não fazer — molhar a ferida nas primeiras 24 horas · _(evitar erro de manejo)_
+- Não fazer — esforço e tração sobre a sutura · _(evitar erro de manejo)_
+- Não fazer — expor ao sol a cicatriz por 6 meses · _(evitar erro de manejo)_
+- Não fazer — aplicar produto caseiro na ferida · _(evitar erro de manejo)_
+- Não fazer — usar AINE por conta própria se estiver anticoagulado · _(evitar erro de manejo)_
 
 **Anestésico local**
 - **[1ª linha]** Lidocaína 2% com adrenalina 1:100.000 — 3 a 5 mL. Via infiltração subcutânea. Dose única por procedimento. 60 a 120 minutos de bloqueio. · _Ped: preferir adesivo tecidual ou fio absorvível, com contenção adequada e lidocaína em mg/kg_ · _(anestesia por infiltração para sutura de tronco, membros, couro cabeludo e face (1a linha))_
 - Lidocaína 1% sem vasoconstritor — 3 a 5 mL. Via infiltração subcutânea. Dose única por procedimento. 30 a 60 minutos de bloqueio. · _Ped: preferir adesivo tecidual ou fio absorvível, com contenção adequada e lidocaína em mg/kg_ · _(anestesia de dígitos, nariz, orelha, extremidade com perfusão limítrofe e paciente com doença vascular periférica (alternativa))_
 
 **Antisseptico**
-- **[1ª linha]** Digluconato de clorexidina (colutório) — Aplicação em toda a pele peri-ferida, em raio de 10 cm. Via tópica. Dose única antes do procedimento. Não se aplica. · _Ped: preferir adesivo tecidual ou fio absorvível, com contenção adequada e lidocaína em mg/kg_ · _(antissepsia da pele ao redor da ferida antes da sutura (1a linha))_
+- **[1ª linha]** Clorexidina aquosa 2% — Aplicação em toda a pele peri-ferida, em raio de 10 cm. Via tópica. Dose única antes do procedimento. Não se aplica. · _Ped: preferir adesivo tecidual ou fio absorvível, com contenção adequada e lidocaína em mg/kg_ · _(antissepsia da pele ao redor da ferida antes da sutura (1a linha))_
 - Polivinilpirrolidona-iodo 10% — Aplicação única na pele peri-ferida. Via tópica. Dose única antes do procedimento. Não se aplica. · _Ped: preferir adesivo tecidual ou fio absorvível, com contenção adequada e lidocaína em mg/kg_ · _(antissepsia da pele peri-ferida quando a clorexidina não está disponível ou é alérgica (alternativa))_
 
 **Cefalosporina primeira geração** _(sem preset)_
@@ -9109,7 +10675,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Imunoglobulina humana antitetânica — 250 UI. Via IM. Dose única. · _Ped: preferir adesivo tecidual ou fio absorvível, com contenção adequada e lidocaína em mg/kg_ · _(ferida tetanogênica com esquema vacinal incompleto, desconhecido ou última dose há mais de 10 anos (condicional))_
 
 **Penicilina com inibidor de betalactamase** _(sem preset)_
-- **[1ª linha]** Amoxicilina — 875/125 mg. Via VO. 12/12 h. 3 a 5 dias para profilaxia; 7 dias para infecção instalada. · _Ped: preferir adesivo tecidual ou fio absorvível, com contenção adequada e lidocaína em mg/kg_ · _(profilaxia ou tratamento de ferida contaminada de alto risco, mordedura e ferida com componente anaeróbio (condicional) ferida contaminada por terra, fezes ou saliva)_
+- **[1ª linha]** Amoxicilina + clavulanato de potássio — 875/125 mg. Via VO. 12/12 h. 3 a 5 dias para profilaxia; 7 dias para infecção instalada. · _Ped: preferir adesivo tecidual ou fio absorvível, com contenção adequada e lidocaína em mg/kg_ · _(profilaxia ou tratamento de ferida contaminada de alto risco, mordedura e ferida com componente anaeróbio (condicional) ferida contaminada por terra, fezes ou saliva)_
 
 **Analgésico** _(sem preset)_
 - **[1ª linha]** Paracetamol — 750 mg. Via VO. 6/6 h, se dor. 3 a 5 dias. · _Ped: preferir adesivo tecidual ou fio absorvível, com contenção adequada e lidocaína em mg/kg_ · _(dor após sutura ou desbridamento (condicional) dor após sutura)_
@@ -9133,14 +10699,23 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — lavar a ferida com água e sabão por 15 minutos logo após a mordedura · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter o curativo limpo e trocar diariamente · _(cuidados e plano de ação)_
+- Orientação ao paciente — elevar o membro e evitar esforço por 48 horas · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer à reavaliação em 24 a 48 horas · _(cuidados e plano de ação)_
+- Orientação ao paciente — completar todas as doses da vacina antirrábica nas datas marcadas · _(cuidados e plano de ação)_
+- Orientação ao paciente — informar qualquer mudança de comportamento do animal · _(cuidados e plano de ação)_
 - Não fazer — suturar ou fechar a ferida por conta própria · _(evitar erro de manejo)_
+- Não fazer — aplicar produto caseiro, pó de café ou pasta na ferida · _(evitar erro de manejo)_
+- Não fazer — interromper a vacina antirrábica por reação local · _(evitar erro de manejo)_
+- Não fazer — consumir álcool durante o uso de metronidazol · _(evitar erro de manejo)_
+- Não fazer — deixar de observar o animal por 10 dias · _(evitar erro de manejo)_
 
 **Imunobiológico**
 - **[1ª linha]** Vacina antirrábica (cultivo celular) — 0,5 mL. Via IM. Dias 0, 3, 7 e 14; imunossuprimido: dias 0, 3, 7, 14 e 28. Esquema de 4 doses. · _Ped: mesma indicação de profilaxia, com dose por peso e sedação ou contenção para o procedimento_ · _(profilaxia pós-exposição em mordedura de risco, animal silvestre, morcego ou animal não observável (1a linha))_
 - Toxoide tetânico e diftérico (dT) — 0,5 mL. Via IM. Dose única neste atendimento; completar o esquema de 3 doses quando incompleto. Reforço a cada 10 anos. · _Ped: mesma indicação de profilaxia, com dose por peso e sedação ou contenção para o procedimento_ · _(reforço ou complementação do esquema antitetânico em mordedura (condicional))_
 
 **Penicilina com inibidor de betalactamase**
-- **[1ª linha]** Amoxicilina — 875/125 mg. Via VO. 12/12 h. 3 a 5 dias para profilaxia; 5 a 7 dias para infecção instalada. · _Ped: mesma indicação de profilaxia, com dose por peso e sedação ou contenção para o procedimento_ · _(profilaxia e tratamento de mordedura animal e humana (1a linha) mordedura com indicação de profilaxia)_
+- **[1ª linha]** Amoxicilina + clavulanato de potássio — 875/125 mg. Via VO. 12/12 h. 3 a 5 dias para profilaxia; 5 a 7 dias para infecção instalada. · _Ped: mesma indicação de profilaxia, com dose por peso e sedação ou contenção para o procedimento_ · _(profilaxia e tratamento de mordedura animal e humana (1a linha) mordedura com indicação de profilaxia)_
 
 **Imunoglobulina** _(sem preset)_
 - **[1ª linha]** Imunoglobulina antirrábica (soro heterólogo ou humana) — 40 UI/kg (soro heterólogo) ou 20 UI/kg (imunoglobulina humana). Via infiltração na ferida e o restante IM. Dose única. Dose única, até o 7º dia após a primeira dose da vacina. Infiltração local; aplicação intramuscular em 2 a 3 minutos. · _Ped: mesma indicação de profilaxia, com dose por peso e sedação ou contenção para o procedimento_ · _(exposição grave: ferida profunda, mordedura em cabeça, pescoço ou mão, animal silvestre, morcego ou animal raivoso ou não observável (condicional))_
@@ -9157,6 +10732,9 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Sulfonamida** _(sem preset)_
 - **[1ª linha]** Sulfametoxazol + trimetoprima — 800/160 mg. Via VO. 12/12 h. 5 a 7 dias. · _Ped: mesma indicação de profilaxia, com dose por peso e sedação ou contenção para o procedimento_ · _(associado à clindamicina na mordedura em alérgico a penicilina, quando ciprofloxacino é contraindicado (alternativa))_
+
+**Nitroimidazol** _(sem preset)_
+- **[1ª linha]** Metronidazol — 500 mg. Via VO. 8/8 h. 5 a 7 dias. Via oral não se aplica; via intravenosa 30 a 60 minutos. · _Ped: mesma indicação de profilaxia, com dose por peso e sedação ou contenção para o procedimento_ · _(cobertura adicional de anaeróbios em ferida profunda, por punção ou contaminada por terra (condicional))_
 
 **Anestésico local** _(sem preset)_
 - **[1ª linha]** Lidocaína 1% com adrenalina 1:100.000 — 3 a 5 mL. Via infiltração subcutânea. Dose única por procedimento. 60 a 120 minutos de bloqueio. · _Ped: mesma indicação de profilaxia, com dose por peso e sedação ou contenção para o procedimento_ · _(anestesia para exploração, desbridamento e sutura de mordedura selecionada (condicional))_
@@ -9187,13 +10765,26 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — manter o curativo limpo e seco, com troca em 24 a 48 horas · _(cuidados e plano de ação)_
+- Orientação ao paciente — tomar a analgesia antes da troca do curativo · _(cuidados e plano de ação)_
+- Orientação ao paciente — retornar em 24 horas para reavaliação da profundidade · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter repouso do membro afetado e elevação quando for membro · _(cuidados e plano de ação)_
+- Orientação ao paciente — completar o esquema antitetânico se foi iniciado · _(cuidados e plano de ação)_
+- Orientação ao paciente — usar protetor solar na área cicatrizada por 6 meses · _(cuidados e plano de ação)_
+- Orientação ao paciente — levar a ficha de segurança do produto quando a exposição for ocupacional · _(cuidados e plano de ação)_
 - Não fazer — aplicar neutralizante, gelo, manteiga, pasta de dente ou pomada caseira · _(evitar erro de manejo)_
+- Não fazer — romper bolhas ou retirar o teto íntegro por conta própria · _(evitar erro de manejo)_
+- Não fazer — expor a área ao sol durante a cicatrização · _(evitar erro de manejo)_
+- Não fazer — ingerir qualquer coisa após ingestão de cáustico, inclusive leite ou água · _(evitar erro de manejo)_
+- Não fazer — retomar atividade de esforço com ferida aberta · _(evitar erro de manejo)_
+
+**Analgésico**
+- **[1ª linha]** Paracetamol — 750 mg a 1 g. Via VO. 6/6 h, se dor. 3 a 5 dias. · _Ped: irrigar com água morna, contenção adequada e analgesia precoce; suspeitar de ingestão de produto de limpeza_ · _(dor de queimadura química, antes do curativo e nas primeiras 72 horas (1a linha) dor residual de queimadura de pequena extensão)_
 
 **Antídoto tópico cálcio**
 - **[1ª linha]** Gluconato de cálcio gel 2,5% — Massagem de 15 minutos em toda a área atingida, repetida a cada 4 horas. Via tópica. A cada 4 h, ou a cada 15 a 20 minutos até a dor ceder. Até 24 a 48 horas, conforme a dor. · _Ped: irrigar com água morna, contenção adequada e analgesia precoce; suspeitar de ingestão de produto de limpeza_ · _(queimadura por ácido fluorídrico (1a linha))_
 
 **Solução irrigacao**
-- **[1ª linha]** Soro fisiológico 0,9% (irrigação ocular) — 500 a 2.000 mL por olho, em fluxo contínuo. Via irrigação tópica / lavagem conjuntival. Contínua por 20 a 30 minutos, ou 60 minutos no álcali. Até o pH conjuntival normalizar. Irrigação contínua por 20 a 30 minutos, sem interrupção para transporte. · _Ped: irrigar com água morna, contenção adequada e analgesia precoce; suspeitar de ingestão de produto de limpeza_ · _(lavagem ocular contínua e irrigação complementar quando não há água corrente disponível (1a linha))_
+- **[1ª linha]** Soro fisiológico 0,9% — 500 a 2.000 mL por olho, em fluxo contínuo. Via irrigação tópica / lavagem conjuntival. Contínua por 20 a 30 minutos, ou 60 minutos no álcali. Até o pH conjuntival normalizar. Irrigação contínua por 20 a 30 minutos, sem interrupção para transporte. · _Ped: irrigar com água morna, contenção adequada e analgesia precoce; suspeitar de ingestão de produto de limpeza_ · _(lavagem ocular contínua e irrigação complementar quando não há água corrente disponível (1a linha))_
 
 **Anestésico local** _(sem preset)_
 - **[1ª linha]** Cloridrato de lidocaína (gel) — Camada fina sobre a área lesada, em extensão máxima de 10% da superfície corporal. Via tópica. Até 4 vezes ao dia, antes dos procedimentos. Alívio por 30 a 60 minutos. · _Ped: irrigar com água morna, contenção adequada e analgesia precoce; suspeitar de ingestão de produto de limpeza_ · _(analgesia tópica para curativo e desbridamento de área pequena (alternativa))_
@@ -9204,6 +10795,9 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 **Antisseptico** _(sem preset)_
 - **[1ª linha]** Clorexidina degermante 2% — Aplicação em raio de 10 cm ao redor da lesão. Via tópica. A cada troca de curativo. Enquanto houver ferida. · _Ped: irrigar com água morna, contenção adequada e analgesia precoce; suspeitar de ingestão de produto de limpeza_ · _(antissepsia da pele íntegra ao redor da lesão antes do curativo (condicional))_
 
+**IBP** _(sem preset)_
+- **[1ª linha]** Omeprazol — 40 mg. Via VO. 12/12 h na fase aguda, depois 1x/dia. 7 a 14 dias, conforme endoscopia. 20 a 30 minutos. · _Ped: irrigar com água morna, contenção adequada e analgesia precoce; suspeitar de ingestão de produto de limpeza_ · _(lesão esofágica ou gástrica por ingestão de cáustico (condicional))_
+
 **Imunobiológico** _(sem preset)_
 - **[1ª linha]** Toxoide tetânico e diftérico (dT) — 0,5 mL. Via IM. Dose única neste atendimento; completar o esquema de 3 doses quando incompleto. Reforço a cada 10 anos. · _Ped: irrigar com água morna, contenção adequada e analgesia precoce; suspeitar de ingestão de produto de limpeza_ · _(reforço ou complementação do esquema antitetânico em queimadura química (condicional) esquema vacinal incompleto ou última dose há mais de 10 anos)_
 
@@ -9211,7 +10805,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Imunoglobulina humana antitetânica — 250 UI. Via IM. Dose única. · _Ped: irrigar com água morna, contenção adequada e analgesia precoce; suspeitar de ingestão de produto de limpeza_ · _(queimadura química com esquema vacinal incompleto, desconhecido ou última dose há mais de 10 anos (condicional))_
 
 ### Hospitalar (EV)
-- **Analgésico:** Paracetamol (1ª linha) (dor de queimadura química, antes do curativo e nas primeiras 72 horas (1a linha) dor residual de queimadura de pequena extensão)
+- **Analgésico:** Paracetamol — 750 mg a 1 g. Via IV. 6/6 h, se dor. 3 a 5 dias. (dor de queimadura química, antes do curativo e nas primeiras 72 horas (1a linha) dor residual de queimadura de pequena extensão)
 - **Opioide:** Sulfato de morfina (1ª linha) (dor intensa de queimadura química ou durante irrigação, desbridamento e troca de curativo (1a linha))
 - **Antiemético:** Cloridrato de ondansetrona (1ª linha) (vômitos na lesão esofágica por cáustico, para evitar reexposição da mucosa (alternativa))
 - **Antídoto injetavel cálcio:** Gluconato de cálcio 10% — Infiltração perilesional de 0,5 mL por cm² de pele atingida, até 10 mL por sessão; via intravenosa 1 a 2 g se hipocalcemia sintomática ou arritmia. Via infiltração perilesional ou IV. Dose única por sessão de infiltração; repetir conforme dor e cálcio. 1 a 3 sessões. Via intravenosa em 10 a 20 minutos; infiltração local imediata. (queimadura por ácido fluorídrico com dor persistente, e hipocalcemia sintomática (condicional))
@@ -9236,7 +10830,24 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — ficar com acompanhante responsável nas próximas 24 horas · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter repouso relativo por 24 a 48 horas e retomar as atividades de forma gradual · _(cuidados e plano de ação)_
+- Orientação ao paciente — tomar paracetamol se houver dor de cabeça · _(cuidados e plano de ação)_
+- Orientação ao paciente — beber água e manter alimentação regular · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer ao retorno em 24 a 48 horas · _(cuidados e plano de ação)_
+- Orientação ao paciente — retomar a atividade física em etapas, com liberação médica antes de esporte de contato · _(cuidados e plano de ação)_
+- Orientação ao paciente — dormir em ambiente escuro e silencioso e reduzir telas nas primeiras 48 horas · _(cuidados e plano de ação)_
 - Não fazer — dirigir por 24 horas e enquanto estiver com tontura ou sonolência · _(evitar erro de manejo)_
+- Não fazer — beber álcool nas primeiras 72 horas · _(evitar erro de manejo)_
+- Não fazer — usar anti-inflamatório, aspirina ou relaxante muscular sem orientação · _(evitar erro de manejo)_
+- Não fazer — praticar esporte de contato ou atividade de risco no mesmo dia · _(evitar erro de manejo)_
+- Não fazer — voltar ao trabalho com operação de máquina ou altura sem liberação · _(evitar erro de manejo)_
+- Não fazer — ficar sozinho ou dormir sem alguém por perto nas primeiras 24 horas · _(evitar erro de manejo)_
+
+**Analgésico**
+- **[1ª linha]** Paracetamol — 750 mg a 1 g. Via VO. 6/6 h, se dor. 3 a 5 dias. · _(cefaleia e dor após trauma craniano leve (1a linha) cefaleia pós-trauma)_
+
+**Opioide fraco** _(sem preset)_
+- **[1ª linha]** Tramadol — 50 a 100 mg. Via VO. 6/6 h, se dor. 2 a 3 dias. 30 minutos na via intravenosa. · _(dor de intensidade intermediária após trauma craniano leve, quando não há morfina disponível e a tomografia já foi realizada (alternativa))_
 
 **Anestésico local** _(sem preset)_
 - **[1ª linha]** Lidocaína 2% com adrenalina 1:100.000 — 3 a 5 mL. Via infiltração subcutânea. Dose única por procedimento. 60 a 120 minutos de bloqueio. · _(sutura de ferimento de couro cabeludo associado ao trauma (condicional))_
@@ -9246,7 +10857,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 ### Hospitalar (EV)
 - **Antiemético:** Cloridrato de ondansetrona (1ª linha) (vômitos após trauma craniano leve (1a linha)) · Cloridrato de metoclopramida (vômitos após trauma craniano leve quando a ondansetrona não está disponível (alternativa))
-- **Analgésico:** Paracetamol (1ª linha) (cefaleia e dor após trauma craniano leve (1a linha) cefaleia pós-trauma)
+- **Analgésico:** Paracetamol — 750 mg a 1 g. Via IV. 6/6 h, se dor. 3 a 5 dias. (cefaleia e dor após trauma craniano leve (1a linha) cefaleia pós-trauma)
 - **Opioide fraco:** Cloridrato de tramadol (1ª linha) (dor de intensidade intermediária após trauma craniano leve, quando não há morfina disponível e a tomografia já foi realizada (alternativa))
 - **Antifibrinolítico:** Ácido tranexâmico (1ª linha) (trauma craniano com Glasgow 13 a 15 e hemorragia intracraniana, dentro de 3 horas do trauma (condicional))
 - **Vitamina:** Fitomenadiona (vitamina K) — 10 mg. Via IV. Dose única, com repetição conforme INR. 1 dose. 20 a 30 minutos. (reversão de varfarina em paciente com trauma craniano e sangramento, ou com INR alargado (condicional))
@@ -9273,10 +10884,26 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — manter o membro elevado e o gesso seco nas primeiras 48 horas · _(cuidados e plano de ação)_
+- Orientação ao paciente — aplicar gelo por 20 minutos a cada 2 horas nas primeiras 48 horas, sempre com pano entre o gelo e a pele · _(cuidados e plano de ação)_
+- Orientação ao paciente — tomar a analgesia prescrita e não esperar a dor ficar intensa para usar · _(cuidados e plano de ação)_
+- Orientação ao paciente — mexer os dedos e o punho livres várias vezes ao dia para evitar rigidez e trombose · _(cuidados e plano de ação)_
+- Orientação ao paciente — retornar em 24 a 48 horas para reavaliar o edema e o gesso · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer à consulta de ortopedia na data marcada e levar as radiografias · _(cuidados e plano de ação)_
 - Não fazer — apoiar o peso ou usar o membro fraturado antes da liberação · _(evitar erro de manejo)_
+- Não fazer — molhar ou amassar o gesso · _(evitar erro de manejo)_
+- Não fazer — colocar objeto ou talco dentro do gesso para coçar · _(evitar erro de manejo)_
+- Não fazer — massagear o foco da fratura ou tentar alinhar o osso em casa · _(evitar erro de manejo)_
+- Não fazer — usar AINE por conta própria se estiver anticoagulado · _(evitar erro de manejo)_
+- Não fazer — dirigir ou operar máquina sob efeito de opioide · _(evitar erro de manejo)_
+
+**Analgésico não opioide** _(sem preset)_
+- **[1ª linha]** Paracetamol — 1 g. Via VO. 6/6 h. Até 3 dias na fase aguda. Via intravenosa em 15 minutos; via oral não se aplica. · _Ped: doses de morfina e cetamina por peso; preferir fio absorvível e tala de fibra leve; radiografar sempre o membro contralateral quando houver dúvida de cartilagem de crescimento_ · _(analgesia multimodal adjuvante para reduzir o consumo de opioide (alternativa) dor após imobilização)_
 
 **Anestésico local** _(sem preset)_
 - **[1ª linha]** Lidocaína 1% sem vasoconstritor — 10 a 20 mL de lidocaína a 1%, equivalente a 100 a 200 mg, conforme o volume do hematoma. Via intra-hematoma, punção percutânea. Dose única por redução. 60 a 90 minutos de bloqueio. · _Ped: doses de morfina e cetamina por peso; preferir fio absorvível e tala de fibra leve; radiografar sempre o membro contralateral quando houver dúvida de cartilagem de crescimento_ · _(bloqueio de hematoma em fratura fechada distal de rádio, tornozelo ou falanges (condicional))_
+
+**Penicilina com inibidor de betalactamase** _(sem preset)_
+- **[1ª linha]** Amoxicilina + clavulanato de potássio — 875/125 mg por via oral ou 1 g/200 mg por via intravenosa. Via VO. 12/12 h por via oral; 8/8 h por via intravenosa. 7 dias. Via intravenosa em 30 minutos; via oral não se aplica. · _Ped: doses de morfina e cetamina por peso; preferir fio absorvível e tala de fibra leve; radiografar sempre o membro contralateral quando houver dúvida de cartilagem de crescimento_ · _(fratura exposta com ferida rural, terra, fezes ou material vegetal, pela cobertura de anaeróbios (condicional) fratura exposta com ferida rural ou contaminada, após alta)_
 
 **Imunobiológico** _(sem preset)_
 - **[1ª linha]** Toxoide tetânico e diftérico (dT) — 0,5 mL. Via IM. Dose única neste atendimento; completar o esquema de 3 doses quando incompleto. Reforço a cada 10 anos. · _Ped: doses de morfina e cetamina por peso; preferir fio absorvível e tala de fibra leve; radiografar sempre o membro contralateral quando houver dúvida de cartilagem de crescimento_ · _(complementação ou reforço do esquema antitetânico em fratura exposta ou ferida tetanogênica (condicional) esquema incompleto ou última dose há mais de 10 anos)_
@@ -9291,9 +10918,9 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **Opioide:** Sulfato de morfina (1ª linha) (dor intensa de fratura, antes e durante a redução e a imobilização (1a linha))
 - **Cefalosporina primeira geração:** Cefazolina (1ª linha) (profilaxia e tratamento de fratura exposta, com cobertura de Gram-positivos (1a linha))
 - **Anestésico dissociativo:** Cetamina — 0,3 mg/kg para analgesia subdissociativa; 1 a 2 mg/kg para sedação dissociativa na redução. Via IV. Dose única; repetir 0,15 mg/kg para analgesia se necessário. Analgesia de 20 a 30 minutos; sedação de 10 a 15 minutos. Bolus lento em 1 a 2 minutos por via IV; por via IM o efeito inicia em 3 a 5 minutos. (analgesia e sedação para redução de fratura quando o opioide causa hipotensão ou não controla a dor (alternativa))
-- **Analgésico não opioide:** Paracetamol (1ª linha) (analgesia multimodal adjuvante para reduzir o consumo de opioide (alternativa) dor após imobilização)
+- **Analgésico não opioide:** Paracetamol — 1 g. Via IV. 6/6 h. Até 3 dias na fase aguda. Via intravenosa em 15 minutos; via oral não se aplica. (analgesia multimodal adjuvante para reduzir o consumo de opioide (alternativa) dor após imobilização)
 - **Aminoglicosídeo:** Sulfato de gentamicina (1ª linha) (fratura exposta grave, esmagamento ou contaminação por Gram-negativos, associada à cefazolina (condicional))
-- **Penicilina com inibidor de betalactamase:** Amoxicilina-clavulanato — 875/125 mg por via oral ou 1 g/200 mg por via intravenosa. Via VO ou IV. 12/12 h por via oral; 8/8 h por via intravenosa. 7 dias. Via intravenosa em 30 minutos; via oral não se aplica. (fratura exposta com ferida rural, terra, fezes ou material vegetal, pela cobertura de anaeróbios (condicional) fratura exposta com ferida rural ou contaminada, após alta)
+- **Penicilina com inibidor de betalactamase:** Amoxicilina-clavulanato — 875/125 mg por via oral ou 1 g/200 mg por via intravenosa. Via IV. 12/12 h por via oral; 8/8 h por via intravenosa. 7 dias. Via intravenosa em 30 minutos; via oral não se aplica. (fratura exposta com ferida rural, terra, fezes ou material vegetal, pela cobertura de anaeróbios (condicional) fratura exposta com ferida rural ou contaminada, após alta)
 
 ---
 
@@ -9314,7 +10941,23 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — manter o curativo do coto limpo e seco e trocá-lo conforme orientação da equipe · _(cuidados e plano de ação)_
+- Orientação ao paciente — elevar o coto nas primeiras 48 horas para reduzir edema · _(cuidados e plano de ação)_
+- Orientação ao paciente — tomar a analgesia prescrita de forma regular, sem esperar a dor ficar intensa · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer à revisão cirúrgica e à consulta de acompanhamento nas datas marcadas · _(cuidados e plano de ação)_
+- Orientação ao paciente — iniciar fisioterapia e dessensibilização do coto assim que liberado · _(cuidados e plano de ação)_
+- Orientação ao paciente — procurar apoio de reabilitação e acompanhamento psicológico · _(cuidados e plano de ação)_
 - Não fazer — soltar o torniquete por conta própria ou por curiosidade para ver se parou de sangrar · _(evitar erro de manejo)_
+- Não fazer — colocar o segmento amputado em contato direto com gelo, água ou soro · _(evitar erro de manejo)_
+- Não fazer — molhar o curativo do coto antes da liberação da equipe · _(evitar erro de manejo)_
+- Não fazer — apoiar peso no coto antes da liberação e do uso de prótese · _(evitar erro de manejo)_
+- Não fazer — fumar, porque a nicotina reduz a perfusão e compromete a cicatrização · _(evitar erro de manejo)_
+- Não fazer — dirigir ou operar máquina sob efeito de opioide · _(evitar erro de manejo)_
+
+**Penicilina com inibidor de betalactamase** _(sem preset)_
+- **[1ª linha]** Amoxicilina + clavulanato de potássio — 875/125 mg por via oral ou 1 g/200 mg por via intravenosa. Via VO. 12/12 h por via oral; 8/8 h por via intravenosa. 7 dias. Via intravenosa em 30 minutos; via oral não se aplica. · _Ped: priorizar reimplante mesmo em amputação aparentemente desfavorável, porque a capacidade de recuperação funcional é maior; doses de morfina e cetamina por peso e torniquete infantil_ · _(coto com ferida rural, terra, fezes ou material vegetal, e descalonamento oral após o controle cirúrgico (alternativa) coto contaminado ou ferida rural, após alta)_
+
+**Analgésico não opioide** _(sem preset)_
+- **[1ª linha]** Paracetamol — 1 g. Via VO. 6/6 h. Até 5 dias. Via intravenosa em 15 minutos; via oral não se aplica. · _Ped: priorizar reimplante mesmo em amputação aparentemente desfavorável, porque a capacidade de recuperação funcional é maior; doses de morfina e cetamina por peso e torniquete infantil_ · _(analgesia multimodal adjuvante e controle da dor após a alta (alternativa) dor após regularização do coto)_
 
 **Imunobiológico** _(sem preset)_
 - **[1ª linha]** Toxoide tetânico e diftérico (dT) — 0,5 mL. Via IM. Dose única neste atendimento; completar o esquema de 3 doses quando incompleto. Reforço a cada 10 anos. · _Ped: priorizar reimplante mesmo em amputação aparentemente desfavorável, porque a capacidade de recuperação funcional é maior; doses de morfina e cetamina por peso e torniquete infantil_ · _(complementação ou reforço do esquema antitetânico na amputação traumática (condicional) esquema incompleto ou última dose há mais de 10 anos)_
@@ -9327,8 +10970,8 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **Opioide:** Sulfato de morfina (1ª linha) (dor intensa do coto e do membro amputado (1a linha))
 - **Cefalosporina primeira geração:** Cefazolina (1ª linha) (profilaxia e tratamento de infecção do coto na amputação traumática (1a linha))
 - **Anestésico dissociativo:** Cetamina — 0,3 mg/kg para analgesia subdissociativa; 1 a 2 mg/kg para sedação dissociativa no procedimento. Via IV. Dose única; repetir 0,15 mg/kg para analgesia. Analgesia de 20 a 30 minutos; sedação de 10 a 15 minutos. Bolus lento em 1 a 2 minutos. (analgesia e sedação para desbridamento do coto em paciente hipotensivo ou com dor refratária ao opioide (alternativa))
-- **Penicilina com inibidor de betalactamase:** Amoxicilina-clavulanato — 875/125 mg por via oral ou 1 g/200 mg por via intravenosa. Via VO ou IV. 12/12 h por via oral; 8/8 h por via intravenosa. 7 dias. Via intravenosa em 30 minutos; via oral não se aplica. (coto com ferida rural, terra, fezes ou material vegetal, e descalonamento oral após o controle cirúrgico (alternativa) coto contaminado ou ferida rural, após alta)
-- **Analgésico não opioide:** Paracetamol (1ª linha) (analgesia multimodal adjuvante e controle da dor após a alta (alternativa) dor após regularização do coto)
+- **Penicilina com inibidor de betalactamase:** Amoxicilina-clavulanato — 875/125 mg por via oral ou 1 g/200 mg por via intravenosa. Via IV. 12/12 h por via oral; 8/8 h por via intravenosa. 7 dias. Via intravenosa em 30 minutos; via oral não se aplica. (coto com ferida rural, terra, fezes ou material vegetal, e descalonamento oral após o controle cirúrgico (alternativa) coto contaminado ou ferida rural, após alta)
+- **Analgésico não opioide:** Paracetamol — 1 g. Via IV. 6/6 h. Até 5 dias. Via intravenosa em 15 minutos; via oral não se aplica. (analgesia multimodal adjuvante e controle da dor após a alta (alternativa) dor após regularização do coto)
 - **Aminoglicosídeo:** Sulfato de gentamicina (1ª linha) (coto com contaminação grosseira, esmagamento ou exposição a Gram-negativos, associada à cefazolina (condicional))
 - **Eletrólito:** Gluconato de cálcio 10% — 1 g (10 mL da solução a 10%). Via IV. Repetir conforme cálcio iônico; a cada 4 unidades de concentrado de hemácias em transfusão maciça. Infusão lenta; repetir enquanto durar a transfusão maciça. 10 a 20 minutos; em parada por hipercalemia, em 5 a 10 minutos. (hipocalcemia por transfusão maciça e prevenção de arritmia e coagulopatia no choque hemorrágico (condicional))
 - **Vasopressor:** Noradrenalina — 0,05 a 0,5 mcg/kg/min. Via IV em infusão contínua, em acesso calibroso ou cateter central. Infusão contínua com titulação pela pressão arterial média. Até controle hemodinâmico e hemostasia cirúrgica. Infusão contínua, titulada a cada 5 a 10 minutos. (choque hemorrágico com hipotensão persistente após reposição volêmica e transfusão (resgate))
@@ -9352,17 +10995,30 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — manter a imobilização pelo tempo prescrito e retirá-la apenas na consulta de reavaliação · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter o membro elevado nas primeiras 48 horas e aplicar gelo por 20 minutos a cada 2 a 3 horas, sempre com pano entre o gelo e a pele · _(cuidados e plano de ação)_
+- Orientação ao paciente — mexer os dedos, o punho e o tornozelo livres várias vezes ao dia para evitar rigidez e trombose · _(cuidados e plano de ação)_
+- Orientação ao paciente — tomar a analgesia prescrita antes de a dor ficar intensa e não associar dois produtos com paracetamol · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer à reavaliação em 7 dias com as radiografias e iniciar a fisioterapia na data indicada · _(cuidados e plano de ação)_
+- Orientação ao paciente — dormir com o braço apoiado em travesseiro nas primeiras noites após redução de ombro · _(cuidados e plano de ação)_
 - Não fazer — apoiar peso ou usar o membro reduzido antes da liberação · _(evitar erro de manejo)_
+- Não fazer — tentar reduzir a articulação em casa ou pedir para alguém puxar o membro · _(evitar erro de manejo)_
+- Não fazer — molhar, amassar ou apertar a tala e colocar objeto dentro dela para coçar · _(evitar erro de manejo)_
+- Não fazer — dirigir ou operar máquina sob efeito de opioide ou benzodiazepínico · _(evitar erro de manejo)_
+- Não fazer — praticar esporte de contato antes da liberação ortopédica, pelo risco de nova luxação · _(evitar erro de manejo)_
+- Não fazer — usar AINE por conta própria em anticoagulado ou em doença renal · _(evitar erro de manejo)_
 
 **Anestésico local** _(sem preset)_
 - **[1ª linha]** Bupivacaína 0,5% — 2 a 3 mL por dedo; até 20 mL a 0,25% em infiltração periarticular. Via infiltração local e bloqueio digital. Dose única por redução. 4 a 8 horas de bloqueio. · _(bloqueio digital e infiltração periarticular quando se precisa de bloqueio mais prolongado (alternativa))_
 - Lidocaína 2% sem vasoconstritor — 2 a 3 mL por dedo, na face lateral da base; até 10 mL em infiltração periarticular. Via infiltração local e bloqueio digital. Dose única por redução. 60 a 90 minutos de bloqueio. · _(bloqueio digital para redução de dedo e infiltração local em redução de patela ou de mandíbula (condicional))_
 
+**Analgésico não opioide** _(sem preset)_
+- **[1ª linha]** Paracetamol — 1 g. Via VO. 6/6 h. 3 a 5 dias. Via intravenosa em 15 minutos; via oral não se aplica. · _(analgesia multimodal após a redução e na alta (alternativa) dor após redução de luxação)_
+
 ### Hospitalar (EV)
 - **Opioide:** Fentanil — 1 a 2 mcg/kg. Via IV. Dose inicial; repetir 0,5 a 1 mcg/kg a cada 3 a 5 minutos até sedação adequada. Procedimento; efeito de 30 a 60 minutos. Bolus lento em 1 a 2 minutos, para evitar rigidez torácica. (analgesia e sedação durante a redução de luxação (1a linha))
 - **Benzodiazepínico:** Midazolam (1ª linha) (sedação ansiolítica associada ao fentanil na redução de luxação (1a linha))
 - **Anestésico dissociativo:** Cetamina — 0,5 a 1 mg/kg para sedação dissociativa; 0,3 mg/kg para analgesia subdissociativa. Via IV. Dose única; repetir 0,25 a 0,5 mg/kg se a redução não terminou. Sedação de 10 a 15 minutos; analgesia de 20 a 30 minutos. Bolus lento em 1 a 2 minutos. (sedação para redução de luxação em paciente hipotensivo, asmático ou com dor refratária ao fentanil (alternativa))
-- **Analgésico não opioide:** Paracetamol (1ª linha) (analgesia multimodal após a redução e na alta (alternativa) dor após redução de luxação)
+- **Analgésico não opioide:** Paracetamol — 1 g. Via IV. 6/6 h. 3 a 5 dias. Via intravenosa em 15 minutos; via oral não se aplica. (analgesia multimodal após a redução e na alta (alternativa) dor após redução de luxação)
 - **AINE:** Cetoprofeno (1ª linha) (dor e inflamação após redução de luxação, em paciente sem contraindicação (alternativa) dor e edema articular sem contraindicação a AINE)
 - **Antiemético 5ht3:** Cloridrato de ondansetrona (1ª linha) (náusea e vômito induzidos por opioide durante ou após a sedação (condicional))
 - **Antagonista opioide:** Cloridrato de naloxona (1ª linha) (depressão respiratória por opioide durante a sedação para redução (resgate))
@@ -9387,7 +11043,17 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — manter o curativo limpo e seco e trocá-lo uma vez ao dia, lavando a ferida com soro fisiológico · _(cuidados e plano de ação)_
+- Orientação ao paciente — deixar a ferida aberta quando ela é punctória, sem cobrir com esparadrapo ocluído · _(cuidados e plano de ação)_
+- Orientação ao paciente — tomar a analgesia prescrita e manter o pé em descarga de peso por 5 a 7 dias quando a retirada foi na planta · _(cuidados e plano de ação)_
+- Orientação ao paciente — evitar preensão de força com a mão acometida até a ferida fechar · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer à reavaliação em 48 horas para inspecionar a ferida · _(cuidados e plano de ação)_
+- Orientação ao paciente — levar o objeto retirado ou sua descrição e o cartão vacinal no retorno · _(cuidados e plano de ação)_
 - Não fazer — caminhar descalço em terreno com entulho, vidro ou espinho · _(evitar erro de manejo)_
+- Não fazer — espremer, furar ou cortar a pele em casa para tentar tirar o fragmento · _(evitar erro de manejo)_
+- Não fazer — usar pó, pomada caseira, café ou folha sobre a ferida · _(evitar erro de manejo)_
+- Não fazer — molhar a ferida em piscina, mar ou banheira nos primeiros 5 dias · _(evitar erro de manejo)_
+- Não fazer — suturar ou colar a punctura por conta própria · _(evitar erro de manejo)_
+- Não fazer — retomar corrida, futebol ou trabalho de força antes da liberação · _(evitar erro de manejo)_
 
 **Anestésico local**
 - **[1ª linha]** Lidocaína 2% sem vasoconstritor — 1 a 5 mL, conforme a extensão do trajeto e da incisão. Via infiltração local intradérmica e subcutânea. Dose única por procedimento; repetir apenas dentro da dose máxima. 60 a 90 minutos. · _(anestesia local para exploração e retirada de corpo estranho cutâneo (1a linha))_
@@ -9406,7 +11072,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Imunoglobulina humana antitetânica — 250 UI; 500 UI em ferida muito contaminada ou com corpo estranho vegetal extenso. Via IM. Dose única. · _(ferida punctória tetanogênica com esquema vacinal incompleto, desconhecido ou última dose há mais de 10 anos (condicional))_
 
 **Penicilina com inibidor de betalactamase** _(sem preset)_
-- **[1ª linha]** Amoxicilina — 875/125 mg. Via VO. 12/12 h. 5 a 7 dias. Via intravenosa em 30 minutos; via oral não se aplica. · _(ferida contaminada, corpo estranho vegetal ou punctura profunda em pé ou palma com risco de infeção (condicional) ferida contaminada ou corpo estranho vegetal, após retirada completa)_
+- **[1ª linha]** Amoxicilina + clavulanato de potássio — 875/125 mg. Via VO. 12/12 h. 5 a 7 dias. Via intravenosa em 30 minutos; via oral não se aplica. · _(ferida contaminada, corpo estranho vegetal ou punctura profunda em pé ou palma com risco de infeção (condicional) ferida contaminada ou corpo estranho vegetal, após retirada completa)_
 
 ### Hospitalar (EV)
 - **Opioide:** Fentanil — 1 a 2 mcg/kg. Via IV. Dose inicial; repetir 0,5 a 1 mcg/kg a cada 3 a 5 minutos. Procedimento; efeito de 30 a 60 minutos. Bolus lento em 1 a 2 minutos. (analgesia durante exploração dolorosa e sedação associada em retirada extensa (1a linha))
@@ -9432,10 +11098,26 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — lavar o local com água e sabão e manter o membro elevado · _(cuidados e plano de ação)_
+- Orientação ao paciente — aplicar compressa fria por 10 a 15 minutos nas primeiras horas · _(cuidados e plano de ação)_
+- Orientação ao paciente — retirar anéis, relógio e calçado antes do edema · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer à reavaliação e completar a observação hospitalar · _(cuidados e plano de ação)_
+- Orientação ao paciente — informar qualquer piora respiratória, sangramento ou urina escura · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter o cartão vacinal atualizado · _(cuidados e plano de ação)_
 - Não fazer — torniquete, garrote ou faixa apertada · _(evitar erro de manejo)_
+- Não fazer — sugar, cortar, queimar ou espremer o local da picada · _(evitar erro de manejo)_
+- Não fazer — aplicar álcool, querosene, fumo ou produto caseiro · _(evitar erro de manejo)_
+- Não fazer — usar corticoide por conta própria · _(evitar erro de manejo)_
+- Não fazer — tomar bebida alcoólica · _(evitar erro de manejo)_
+- Não fazer — capturar ou matar o animal · _(evitar erro de manejo)_
+
+**Analgésico antitérmico**
+- **[1ª linha]** Dipirona — 1 g. Via VO. 6/6 h. Até 48 a 72 horas, enquanto houver dor. 5 minutos (intravenosa lenta); via oral não se aplica. · _(dor e febre na picada, em escorpionismo leve e após ferroada de abelha (1a linha) dor residual após picada)_
 
 **Simpaticomimetico**
 - **[1ª linha]** Adrenalina — 0,5 mg. Via IM. Repetir a cada 5 a 15 minutos se persistir hipotensão ou broncoespasmo. Até estabilização; infusão contínua se refratário. Aplicação intramuscular em 5 a 10 segundos; na via intravenosa, bolus de 0,05 a 0,1 mg ou infusão contínua. · _(anafilaxia por picada de abelha, marimbondo ou reação ao soro (1a linha))_
+
+**Anti-histamínico** _(sem preset)_
+- **[1ª linha]** Maleato de dexclorfeniramina — 5 mg. Via VO. 6/6 h. 24 a 72 horas. 2 a 3 minutos (intravenosa); via oral não se aplica. · _(prurido e urticária da reação local, como adjuvante da adrenalina na anafilaxia (alternativa) prurido e urticária residual)_
 
 **Anestésico local** _(sem preset)_
 - **[1ª linha]** Lidocaína 2% sem vasoconstritor — 3 a 5 mL. Via infiltração perilesional ou bloqueio troncular. Dose única por episódio. 60 a 120 minutos de alívio. · _(dor intensa refratária por picada de aranha-armadeira (Phoneutria) (condicional))_
@@ -9446,7 +11128,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 ### Hospitalar (EV)
 - **Soro antiveneno:** Soro antiescorpiônico (SAEsc) — 3 ampolas no moderado e 5 ampolas no grave. Via IV. Dose única; repetir 1 a 2 ampolas se as manifestações persistirem após 1 a 2 horas. Dose única por episódio. 15 a 30 minutos, com profissional à beira-leito nos primeiros 10 minutos. (escorpionismo moderado e grave (1a linha)) · Soro antibotrópico (SAB) — 2 ampolas no leve, 4 no moderado e 6 no grave. Via IV. Dose única; 1 a 2 ampolas adicionais se a coagulopatia persistir após 6 a 12 horas. Dose única por episódio. 30 minutos, com vigilância contínua nos primeiros 10 minutos. (acidente por Bothrops (jararaca, urutu, caiçara, jararacuçu) (1a linha)) · Soro anticrotálico (SAC) — 5 ampolas no leve e no moderado, 10 ampolas no grave. Via IV. Dose única. Dose única por episódio. 30 minutos. (acidente por Crotalus (cascavel), com mialgia, urina escura ou lesão renal (1a linha)) · Soro antielapídico (SAE) — 5 ampolas. Via IV. Dose única; repetir conforme progressão da paralisia. Dose única por episódio. 30 minutos. (acidente por Micrurus (coral verdadeira) com ptose, paralisia ou insuficiência respiratória (1a linha))
 - **Analgésico antitérmico:** Dipirona (1ª linha) (dor e febre na picada, em escorpionismo leve e após ferroada de abelha (1a linha) dor residual após picada)
-- **Anti-histamínico:** Dexclorfeniramina — 5 mg. Via IV ou VO. 6/6 h. 24 a 72 horas. 2 a 3 minutos (intravenosa); via oral não se aplica. (prurido e urticária da reação local, como adjuvante da adrenalina na anafilaxia (alternativa) prurido e urticária residual)
+- **Anti-histamínico:** Dexclorfeniramina — 5 mg. Via IV. 6/6 h. 24 a 72 horas. 2 a 3 minutos (intravenosa); via oral não se aplica. (prurido e urticária da reação local, como adjuvante da adrenalina na anafilaxia (alternativa) prurido e urticária residual)
 - **Antibiótico:** Amoxicilina-clavulanato — 1 g/200 mg. Via IV. 8/8 h. 5 a 7 dias, com conversão para via oral. 30 minutos. (necrose extensa infectada, abscesso ou ferida manipulada após acidente botrópico (condicional) necrose infectada após alta)
 - **Opioide:** Sulfato de morfina (1ª linha) (dor intensa refratária a dipirona, sobretudo em picada por aranha-armadeira antes ou após o bloqueio (resgate))
 
@@ -9469,7 +11151,21 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — levar o dente ou o fragmento em leite ou soro fisiológico ao atendimento · _(cuidados e plano de ação)_
+- Orientação ao paciente — segurar o dente pela coroa e não esfregar a raiz · _(cuidados e plano de ação)_
+- Orientação ao paciente — aplicar compressa fria na face por 15 a 20 minutos · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter dieta líquida ou pastosa e fria por 7 a 10 dias · _(cuidados e plano de ação)_
+- Orientação ao paciente — escovar com escova macia sem tocar a área reimplantada · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer ao controle odontológico em 1 semana, 4 semanas, 3, 6 e 12 meses · _(cuidados e plano de ação)_
 - Não fazer — guardar o dente em água, álcool ou seco · _(evitar erro de manejo)_
+- Não fazer — esfregar, escovar ou secar a raiz · _(evitar erro de manejo)_
+- Não fazer — mastigar do lado do dente reimplantado ou usar canudo · _(evitar erro de manejo)_
+- Não fazer — fumar e consumir bebida alcoólica durante a recuperação · _(evitar erro de manejo)_
+- Não fazer — praticar esporte de contato sem protetor bucal · _(evitar erro de manejo)_
+- Não fazer — atrasar a ida ao dentista para esperar o inchaço melhorar · _(evitar erro de manejo)_
+
+**Analgésico antitérmico**
+- **[1ª linha]** Dipirona — 1 g. Via VO. 6/6 h. 3 a 5 dias. 5 minutos (intravenosa lenta); via oral não se aplica. · _Ped: priorizar a avaliação do dente decíduo e do germe permanente, com contenção e encaminhamento ao odontopediatra, e dose de antibiótico por peso_ · _(dor após trauma dentário (1a linha) dor após trauma dentário)_
+- Paracetamol — 750 mg. Via VO. 6/6 h. 3 a 5 dias. · _Ped: priorizar a avaliação do dente decíduo e do germe permanente, com contenção e encaminhamento ao odontopediatra, e dose de antibiótico por peso_ · _(dor leve a moderada, quando AINE e dipirona são contraindicados (alternativa))_
 
 **Penicilina**
 - **[1ª linha]** Amoxicilina — 500 mg. Via VO. 8/8 h. 5 a 7 dias. · _Ped: priorizar a avaliação do dente decíduo e do germe permanente, com contenção e encaminhamento ao odontopediatra, e dose de antibiótico por peso_ · _(profilaxia e tratamento de infecção em avulsão com reimplante, fratura exposta e laceração extensa (1a linha) avulsão com reimplante ou fratura exposta)_
@@ -9477,11 +11173,8 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 **AINE** _(sem preset)_
 - **[1ª linha]** Ibuprofeno — 600 mg. Via VO. 8/8 h. 3 a 5 dias. · _Ped: priorizar a avaliação do dente decíduo e do germe permanente, com contenção e encaminhamento ao odontopediatra, e dose de antibiótico por peso_ · _(dor inflamatória após luxação ou fratura dentária, sem contraindicação (alternativa))_
 
-**Analgésico antitérmico** _(sem preset)_
-- **[1ª linha]** Paracetamol — 750 mg. Via VO. 6/6 h. 3 a 5 dias. · _Ped: priorizar a avaliação do dente decíduo e do germe permanente, com contenção e encaminhamento ao odontopediatra, e dose de antibiótico por peso_ · _(dor leve a moderada, quando AINE e dipirona são contraindicados (alternativa))_
-
 **Penicilina com inibidor de betalactamase** _(sem preset)_
-- **[1ª linha]** Amoxicilina — 875/125 mg. Via VO. 12/12 h. 5 a 7 dias. · _Ped: priorizar a avaliação do dente decíduo e do germe permanente, com contenção e encaminhamento ao odontopediatra, e dose de antibiótico por peso_ · _(fratura exposta contaminada por terra, ferida com esmagamento ou mordida associada (alternativa) avulsão com reimplante ou fratura exposta)_
+- **[1ª linha]** Amoxicilina + clavulanato de potássio — 875/125 mg. Via VO. 12/12 h. 5 a 7 dias. · _Ped: priorizar a avaliação do dente decíduo e do germe permanente, com contenção e encaminhamento ao odontopediatra, e dose de antibiótico por peso_ · _(fratura exposta contaminada por terra, ferida com esmagamento ou mordida associada (alternativa) avulsão com reimplante ou fratura exposta)_
 
 **Lincosamida** _(sem preset)_
 - **[1ª linha]** Clindamicina — 300 mg. Via VO. 6/6 h. 5 a 7 dias. Via oral não se aplica; via intravenosa 30 minutos. · _Ped: priorizar a avaliação do dente decíduo e do germe permanente, com contenção e encaminhamento ao odontopediatra, e dose de antibiótico por peso_ · _(alergia a penicilina em trauma dentário com indicação de antibiótico (alternativa) alergia a penicilina)_
@@ -9490,7 +11183,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Doxiciclina — 100 mg. Via VO. 12/12 h. 5 a 7 dias. · _Ped: priorizar a avaliação do dente decíduo e do germe permanente, com contenção e encaminhamento ao odontopediatra, e dose de antibiótico por peso_ · _(alergia a penicilina em adulto não gestante, como alternativa à clindamicina (condicional))_
 
 **Antisseptico** _(sem preset)_
-- **[1ª linha]** Digluconato de clorexidina (colutório) — 15 mL. Via bochecho. 12/12 h. 7 a 14 dias. · _Ped: priorizar a avaliação do dente decíduo e do germe permanente, com contenção e encaminhamento ao odontopediatra, e dose de antibiótico por peso_ · _(higiene oral após trauma, reimplante, contenção ou sutura gengival (condicional) higiene após reimplante ou sutura)_
+- **[1ª linha]** Clorexidina 0,12% — 15 mL. Via bochecho. 12/12 h. 7 a 14 dias. · _Ped: priorizar a avaliação do dente decíduo e do germe permanente, com contenção e encaminhamento ao odontopediatra, e dose de antibiótico por peso_ · _(higiene oral após trauma, reimplante, contenção ou sutura gengival (condicional) higiene após reimplante ou sutura)_
 
 **Anestésico local** _(sem preset)_
 - **[1ª linha]** Lidocaína 2% com adrenalina 1:100.000 — 3 a 5 mL. Via infiltração local. Dose única por procedimento. 60 a 120 minutos. · _Ped: priorizar a avaliação do dente decíduo e do germe permanente, com contenção e encaminhamento ao odontopediatra, e dose de antibiótico por peso_ · _(sutura de laceração de lábio, gengiva ou mucosa associada ao trauma dentário (condicional))_
@@ -9523,14 +11216,24 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — manter a mão elevada acima do coração por 48 a 72 horas · _(cuidados e plano de ação)_
+- Orientação ao paciente — mobilizar os dedos não imobilizados desde o primeiro dia · _(cuidados e plano de ação)_
+- Orientação ao paciente — tomar a analgesia prescrita e o antibiótico até o fim do curso · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter o curativo seco e trocá-lo conforme orientação · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer à reavaliação em 48 a 72 horas e à retirada dos pontos em 12 a 14 dias · _(cuidados e plano de ação)_
+- Orientação ao paciente — completar o esquema antitetânico se foi iniciado · _(cuidados e plano de ação)_
 - Não fazer — imobilizar a mão em extensão ou usar tala improvisada sem posição funcional · _(evitar erro de manejo)_
+- Não fazer — molhar a ferida nas primeiras 48 horas · _(evitar erro de manejo)_
+- Não fazer — apoiar peso ou fazer esforço com a mão acometida · _(evitar erro de manejo)_
+- Não fazer — abrir o curativo para olhar a ferida · _(evitar erro de manejo)_
+- Não fazer — aplicar produto caseiro ou pomada sem prescrição · _(evitar erro de manejo)_
+- Não fazer — fumar durante a cicatrização · _(evitar erro de manejo)_
 
 **Anestésico local**
 - **[1ª linha]** Lidocaína 1% sem vasoconstritor — 3 a 5 mL por dedo. Via infiltração local (bloqueio digital). Dose única por procedimento. 45 a 90 minutos de bloqueio. · _Ped: preferir fio absorvível, contenção adequada e lidocaína em mg/kg; amputação de ponta de dedo regenera melhor e favorece tratamento conservador_ · _(bloqueio digital e infiltração para sutura, desbridamento ou drenagem em dedo e mão (1a linha))_
 - Bupivacaína 0,25% sem vasoconstritor — 2 a 4 mL por dedo. Via infiltração local (bloqueio digital). Dose única por procedimento. 4 a 8 horas de bloqueio. · _Ped: preferir fio absorvível, contenção adequada e lidocaína em mg/kg; amputação de ponta de dedo regenera melhor e favorece tratamento conservador_ · _(bloqueio digital prolongado em reparo demorado, desbridamento extenso ou dor prevista por mais de 6 horas (alternativa))_
 
 **Penicilina com inibidor de betalactamase**
-- **[1ª linha]** Amoxicilina — 875/125 mg. Via VO. 12/12 h. 3 a 5 dias para profilaxia; 7 dias para infecção instalada. · _Ped: preferir fio absorvível, contenção adequada e lidocaína em mg/kg; amputação de ponta de dedo regenera melhor e favorece tratamento conservador_ · _(ferida de mão contaminada, mordedura humana ou animal, fratura exposta e ferida com exposição de tendão (1a linha) ferida de mão contaminada ou mordedura)_
+- **[1ª linha]** Amoxicilina + clavulanato de potássio — 875/125 mg. Via VO. 12/12 h. 3 a 5 dias para profilaxia; 7 dias para infecção instalada. · _Ped: preferir fio absorvível, contenção adequada e lidocaína em mg/kg; amputação de ponta de dedo regenera melhor e favorece tratamento conservador_ · _(ferida de mão contaminada, mordedura humana ou animal, fratura exposta e ferida com exposição de tendão (1a linha) ferida de mão contaminada ou mordedura)_
 
 **Analgésico**
 - **[1ª linha]** Paracetamol — 750 mg. Via VO. 6/6 h, se dor. 3 a 5 dias. Via oral não se aplica; via intravenosa 15 minutos. · _Ped: preferir fio absorvível, contenção adequada e lidocaína em mg/kg; amputação de ponta de dedo regenera melhor e favorece tratamento conservador_ · _(dor após trauma, sutura, desbridamento ou imobilização de mão e dedo (1a linha) dor após trauma de mão)_
@@ -9571,14 +11274,24 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — manter o dedo elevado nas primeiras 48 horas · _(cuidados e plano de ação)_
+- Orientação ao paciente — aplicar gelo por 15 a 20 minutos, de 3 a 4 vezes ao dia · _(cuidados e plano de ação)_
+- Orientação ao paciente — tomar a analgesia prescrita e manter o curativo seco · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer à reavaliação em 48 a 72 horas · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter a unha curta e aparada durante o crescimento · _(cuidados e plano de ação)_
+- Orientação ao paciente — proteger o dedo no trabalho e no esporte por 2 a 3 semanas · _(cuidados e plano de ação)_
 - Não fazer — furar a unha em casa com agulha, alfinete ou arame aquecido · _(evitar erro de manejo)_
+- Não fazer — usar sapato apertado em hematoma de pododáctilo · _(evitar erro de manejo)_
+- Não fazer — molhar o orifício nas primeiras 24 horas · _(evitar erro de manejo)_
+- Não fazer — arrancar a lâmina que está solta · _(evitar erro de manejo)_
+- Não fazer — aplicar produto caseiro ou pomada sem prescrição · _(evitar erro de manejo)_
+- Não fazer — ignorar dor que aumenta após a drenagem · _(evitar erro de manejo)_
 
 **Anestésico local**
 - **[1ª linha]** Lidocaína 1% sem vasoconstritor — 3 a 5 mL por dedo. Via infiltração local (bloqueio digital). Dose única por procedimento. 45 a 90 minutos de bloqueio. · _Ped: sempre anestesiar antes de puncionar, com contenção e acompanhante; em hematoma acima de 50% radiografar pela possibilidade de fratura fisária_ · _(bloqueio digital antes da trepanação da unha, da remoção da lâmina ou do reparo do leito (1a linha))_
 - Bupivacaína 0,25% sem vasoconstritor — 2 a 4 mL por dedo. Via infiltração local (bloqueio digital). Dose única por procedimento. 4 a 8 horas de bloqueio. · _Ped: sempre anestesiar antes de puncionar, com contenção e acompanhante; em hematoma acima de 50% radiografar pela possibilidade de fratura fisária_ · _(bloqueio digital prolongado para remoção de lâmina ungueal, reparo de leito ou dor prevista por mais de 6 horas (alternativa))_
 
 **Antisseptico**
-- **[1ª linha]** Digluconato de clorexidina (colutório) — Aplicação em toda a superfície ungueal e pele periungueal. Via tópica. Dose única antes do procedimento, repetida se o campo contaminar. Não se aplica. · _Ped: sempre anestesiar antes de puncionar, com contenção e acompanhante; em hematoma acima de 50% radiografar pela possibilidade de fratura fisária_ · _(antissepsia da lâmina ungueal e da pele do dedo antes da trepanação ou da remoção da unha (1a linha))_
+- **[1ª linha]** Clorexidina aquosa 2% — Aplicação em toda a superfície ungueal e pele periungueal. Via tópica. Dose única antes do procedimento, repetida se o campo contaminar. Não se aplica. · _Ped: sempre anestesiar antes de puncionar, com contenção e acompanhante; em hematoma acima de 50% radiografar pela possibilidade de fratura fisária_ · _(antissepsia da lâmina ungueal e da pele do dedo antes da trepanação ou da remoção da unha (1a linha))_
 
 **Analgésico**
 - **[1ª linha]** Paracetamol — 750 mg. Via VO. 6/6 h, se dor. 3 a 5 dias. Via oral não se aplica; via intravenosa 15 minutos. · _Ped: sempre anestesiar antes de puncionar, com contenção e acompanhante; em hematoma acima de 50% radiografar pela possibilidade de fratura fisária_ · _(dor do hematoma subungueal antes e depois da drenagem (1a linha) dor do hematoma subungueal)_
@@ -9590,7 +11303,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 - **[1ª linha]** Cefalexina — 500 mg. Via VO. 6/6 h. 5 a 7 dias. · _Ped: sempre anestesiar antes de puncionar, com contenção e acompanhante; em hematoma acima de 50% radiografar pela possibilidade de fratura fisária_ · _(fratura exposta de falange distal ou avulsão ungueal com leito exposto (condicional) fratura exposta ou avulsão ungueal com leito exposto)_
 
 **Penicilina com inibidor de betalactamase** _(sem preset)_
-- **[1ª linha]** Amoxicilina — 875/125 mg. Via VO. 12/12 h. 5 a 7 dias. · _Ped: sempre anestesiar antes de puncionar, com contenção e acompanhante; em hematoma acima de 50% radiografar pela possibilidade de fratura fisária_ · _(lesão ungueal por mordedura, contaminação por terra ou saliva, ou infecção instalada do leito (condicional))_
+- **[1ª linha]** Amoxicilina + clavulanato de potássio — 875/125 mg. Via VO. 12/12 h. 5 a 7 dias. · _Ped: sempre anestesiar antes de puncionar, com contenção e acompanhante; em hematoma acima de 50% radiografar pela possibilidade de fratura fisária_ · _(lesão ungueal por mordedura, contaminação por terra ou saliva, ou infecção instalada do leito (condicional))_
 
 **Imunobiológico** _(sem preset)_
 - **[1ª linha]** Toxoide tetânico e diftérico (dT) — 0,5 mL. Via IM. Dose única neste atendimento; completar o esquema de 3 doses quando incompleto. Reforço a cada 10 anos. · _Ped: sempre anestesiar antes de puncionar, com contenção e acompanhante; em hematoma acima de 50% radiografar pela possibilidade de fratura fisária_ · _(reforço ou complementação do esquema antitetânico em trauma ungueal com esmagamento ou ferida aberta (condicional) esquema vacinal incompleto ou última dose há mais de 10 anos)_
@@ -9620,10 +11333,23 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — beber água ao longo do dia para manter a urina clara · _(cuidados e plano de ação)_
+- Orientação ao paciente — anotar a cor da urina e o volume de cada micção · _(cuidados e plano de ação)_
+- Orientação ao paciente — tomar o antibiótico até o último dia, se prescrito · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer à cistoscopia e à tomografia agendadas, mesmo sem sangue na urina · _(cuidados e plano de ação)_
+- Orientação ao paciente — levar a lista de anticoagulantes e antiagregantes em uso · _(cuidados e plano de ação)_
+- Orientação ao paciente — retornar em 4 a 6 semanas para reavaliar a urina · _(cuidados e plano de ação)_
 - Não fazer — AINE e automedicação com anti-inflamatório · _(evitar erro de manejo)_
+- Não fazer — esforço físico intenso, carregar peso e constipação · _(evitar erro de manejo)_
+- Não fazer — suspender anticoagulante por conta própria · _(evitar erro de manejo)_
+- Não fazer — segurar a urina · _(evitar erro de manejo)_
+- Não fazer — fumar · _(evitar erro de manejo)_
+- Não fazer — considerar o caso resolvido só porque a urina clareou · _(evitar erro de manejo)_
 
 **Fluoroquinolona** _(sem preset)_
 - **[1ª linha]** Ciprofloxacino — 500 mg. Via VO. 12/12 h. 3 a 7 dias. · _(cistite com hematúria, sem febre e sem dor lombar, com resistência local baixa e tolerância oral (alternativa) cistite com hematúria, sem febre e com resistência local baixa)_
+
+**Analgésico antitérmico** _(sem preset)_
+- **[1ª linha]** Dipirona — 1 g. Via VO. 6/6 h. Até 3 dias. 5 a 10 minutos. · _(dor associada à hematúria, cólica por coágulo ou dor da ITU (condicional) dor)_
 
 ### Hospitalar (EV)
 - **Cefalosporina:** Ceftriaxona (1ª linha) (ITU complicada com hematúria, febre, dor lombar ou necessidade de internação (1a linha) ITU complicada com hematúria)
@@ -9654,7 +11380,16 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — urinar assim que sentir vontade, sem segurar por horas · _(cuidados e plano de ação)_
+- Orientação ao paciente — tomar o alfa-bloqueador todas as noites no mesmo horário, mesmo que já esteja urinando bem · _(cuidados e plano de ação)_
+- Orientação ao paciente — beber 1.500 a 2.000 mL de líquido por dia, concentrando a ingestão até o início da noite · _(cuidados e plano de ação)_
+- Orientação ao paciente — medir a temperatura 2 vezes ao dia e observar cor, cheiro e volume da urina · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer ao retorno urológico com a data da retirada da sonda ou com o diário de cateterismos · _(cuidados e plano de ação)_
+- Orientação ao paciente — lavar o meato com água e sabão neutro e secar bem após cada cateterismo · _(cuidados e plano de ação)_
 - Não fazer — segurar a urina por longos períodos · _(evitar erro de manejo)_
+- Não fazer — tomar remédio para gripe, antialérgico ou remédio para dormir sem avisar o médico que trata da próstata · _(evitar erro de manejo)_
+- Não fazer — automedicação com anti-inflamatório · _(evitar erro de manejo)_
+- Não fazer — relação sexual sem preservativo durante o uso de sonda, pelo risco de infecção · _(evitar erro de manejo)_
+- Não fazer — esperar a consulta marcada se parar de urinar novamente · _(evitar erro de manejo)_
 
 **Alfabloqueador**
 - **[1ª linha]** Cloridrato de tansulosina — 0,4 mg. Via VO. 1x/dia, à noite, sempre após a mesma refeição. 30 dias, mantendo durante a tentativa de retirada e o seguimento urológico. · _(retenção urinária aguda por hiperplasia prostática benigna, para permitir a retirada do cateter (1a linha) retenção por hiperplasia prostática benigna e teste de retirada)_
@@ -9674,6 +11409,9 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Laxante retal** _(sem preset)_
 - **[1ª linha]** Enema de fosfato de sódio — 133 mL. Via retal. Dose única, repetível uma vez em 6 h se não houver evacuação. 1 a 2 aplicações. · _(fecaloma impactado com retenção urinária, quando o toque retal confirma impactação (condicional) fecaloma impactado)_
+
+**Analgésico antitérmico** _(sem preset)_
+- **[1ª linha]** Dipirona — 1 g. Via VO. 6/6 h. Até 3 dias, com retirada após o alívio. 5 a 10 minutos. · _(dor suprapúbica intensa da distensão vesical e febre associada, enquanto se realiza a descompressão (resgate) dor intensa)_
 
 ### Hospitalar (EV)
 - **Aminoglicosídeo:** Amicacina — 15 mg/kg. Via IV. 1x/dia, com intervalo estendido. 5 a 7 dias; suspender assim que houver alternativa sensível. 30 minutos. (retenção com febre e alergia grave a beta-lactâmico (alternativa))
@@ -9699,7 +11437,24 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — tomar doxiciclina e metronidazol até o último dia, mesmo sem dor · _(cuidados e plano de ação)_
+- Orientação ao paciente — voltar em 48 a 72 h para reavaliação, mesmo que esteja melhor · _(cuidados e plano de ação)_
+- Orientação ao paciente — avisar e tratar o parceiro, com o mesmo esquema, mesmo sem sintoma · _(cuidados e plano de ação)_
+- Orientação ao paciente — usar preservativo em todas as relações após o tratamento e até a cura do parceiro · _(cuidados e plano de ação)_
+- Orientação ao paciente — tomar a doxiciclina em pé, com água, e não se deitar por 30 min · _(cuidados e plano de ação)_
+- Orientação ao paciente — evitar sol e usar protetor solar durante o tratamento · _(cuidados e plano de ação)_
+- Orientação ao paciente — fazer teste de HIV e sífilis e repetir em 3 meses se houve risco recente · _(cuidados e plano de ação)_
 - Não fazer — álcool durante o metronidazol e por 72 h após · _(evitar erro de manejo)_
+- Não fazer — relação sexual durante o tratamento e até a cura do parceiro · _(evitar erro de manejo)_
+- Não fazer — automedicação com antibiótico de sobra em casa · _(evitar erro de manejo)_
+- Não fazer — interromper o tratamento quando a dor passar · _(evitar erro de manejo)_
+- Não fazer — retirar o DIU por conta própria · _(evitar erro de manejo)_
+- Não fazer — engravidar durante o tratamento sem orientação · _(evitar erro de manejo)_
+
+**Tetraciclina**
+- **[1ª linha]** Doxiciclina — 100 mg. Via VO. 12/12 h. 14 dias. · _(cobertura de clamídia na DIP, pilar do esquema de 14 dias (1a linha) DIP - cobertura de clamídia)_
+
+**Nitroimidazol**
+- **[1ª linha]** Metronidazol — 500 mg. Via VO. 12/12 h por via oral; 8/8 h por via intravenosa. 14 dias. · _(cobertura de anaeróbios na DIP, incluindo os associados à vaginose bacteriana (1a linha) DIP - cobertura de anaeróbios)_
 
 **Fluoroquinolona** _(sem preset)_
 - **[1ª linha]** Levofloxacino — 500 mg. Via VO. 1x/dia. 14 dias, sempre associado ao metronidazol. · _(DIP ambulatorial quando a ceftriaxona intramuscular não está disponível (alternativa))_
@@ -9707,9 +11462,12 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 **Macrolídeo** _(sem preset)_
 - **[1ª linha]** Azitromicina — 1 g. Via VO. 1x/semana. 2 semanas. · _(DIP na gestação, substituindo a doxiciclina, sempre com internação (condicional))_
 
+**Analgésico antitérmico** _(sem preset)_
+- **[1ª linha]** Dipirona — 1 g. Via VO. 6/6 h se dor ou febre. Até 72 h, enquanto se investiga a causa. 5 a 10 minutos (nunca em bolus). · _(analgesia e antitermia na dor pélvica aguda já avaliada, sem abdome cirúrgico (condicional) analgesia e antitermia, após avaliação cirúrgica)_
+
 ### Hospitalar (EV)
 - **Cefalosporina:** Ceftriaxona (1ª linha) (cobertura de gonococo na DIP, no esquema ambulatorial e no hospitalar (1a linha) DIP - cobertura de gonococo)
-- **Tetraciclina:** Doxiciclina — 100 mg. Via VO (IV quando a via oral é impossível). 12/12 h. 14 dias. (cobertura de clamídia na DIP, pilar do esquema de 14 dias (1a linha) DIP - cobertura de clamídia)
+- **Tetraciclina:** Doxiciclina — 100 mg. Via IV. 12/12 h. 14 dias. (cobertura de clamídia na DIP, pilar do esquema de 14 dias (1a linha) DIP - cobertura de clamídia)
 - **Nitroimidazol:** Metronidazol (1ª linha) (cobertura de anaeróbios na DIP, incluindo os associados à vaginose bacteriana (1a linha) DIP - cobertura de anaeróbios)
 - **Lincosamida:** Clindamicina (1ª linha) (DIP hospitalar em alergia a beta-lactâmico ou como esquema de cobertura anaeróbia com gentamicina (alternativa) alergia a beta-lactâmico)
 - **Aminoglicosídeo:** Sulfato de gentamicina (1ª linha) (DIP hospitalar em associação com clindamicina, sobretudo na alergia a beta-lactâmico (alternativa) associada à clindamicina)
@@ -9736,10 +11494,20 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — medir e anotar a urina de 24 h e o peso todos os dias · _(cuidados e plano de ação)_
+- Orientação ao paciente — tomar apenas os medicamentos da lista revisada, com as doses ajustadas ao rim · _(cuidados e plano de ação)_
+- Orientação ao paciente — beber a quantidade de líquido orientada, sem excesso · _(cuidados e plano de ação)_
+- Orientação ao paciente — evitar alimentos ricos em potássio enquanto o potássio estiver alto · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer à consulta de reavaliação com os exames de creatinina e potássio · _(cuidados e plano de ação)_
+- Orientação ao paciente — avisar imediatamente se a urina diminuir ou se aparecer falta de ar · _(cuidados e plano de ação)_
 - Não fazer — AINE, incluindo diclofenaco, ibuprofeno, nimesulida e cetoprofeno · _(evitar erro de manejo)_
+- Não fazer — IECA ou BRA por conta própria durante a recuperação · _(evitar erro de manejo)_
+- Não fazer — sal de cozinha, embutidos, refrigerante e sucos industrializados ricos em potássio · _(evitar erro de manejo)_
+- Não fazer — contraste iodado sem indicação · _(evitar erro de manejo)_
+- Não fazer — chás, suplementos e produtos de ervanaria sem aval médico · _(evitar erro de manejo)_
+- Não fazer — automediação com diurético para 'urinar mais' · _(evitar erro de manejo)_
 
 **Beta-2 agonista** _(sem preset)_
-- **[1ª linha]** Salbutamol spray — 10 a 20 mg. Via inalatória (nebulização). Dose única; repetir em 2 h se necessário. Efeito por 2 a 4 h. Nebulização em 10 minutos. · _(hipercalemia como adjuvante quando cálcio e insulina já foram usados ou não estão disponíveis (alternativa))_
+- **[1ª linha]** Salbutamol Gotas — 10 a 20 mg. Via inalatória (nebulização). Dose única; repetir em 2 h se necessário. Efeito por 2 a 4 h. Nebulização em 10 minutos. · _(hipercalemia como adjuvante quando cálcio e insulina já foram usados ou não estão disponíveis (alternativa))_
 
 **Resina troca ionica** _(sem preset)_
 - **[1ª linha]** Poliestirenossulfato de cálcio — 15 a 30 g. Via VO ou retal. Via oral 6/6 h ou 8/8 h; via retal 6/6 h. Até potássio abaixo de 5,5 mEq/L. · _(hipercalemia leve, sem alteração de ECG, para remoção lenta do potássio após as medidas de ação rápida (condicional))_
@@ -9747,7 +11515,7 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 ### Hospitalar (EV)
 - **Estabilizador de membrana:** Gluconato de cálcio 10% — 10 a 30 mL (1 a 3 ampolas). Via IV. Dose única; repetir em 5 a 10 min se o ECG não normalizar. 1 dose, repetida conforme o ECG. 5 a 10 minutos, com ECG contínuo. (hipercalemia com alteração no ECG (onda T apiculada, QRS alargado, bradicardia) ou potássio acima de 6,5 mEq/L (1a linha) hipercalemia com alteração de ECG) · Cloreto de cálcio 10% — 5 a 10 mL. Via IV. Dose única; repetir conforme o ECG. 1 dose. 5 a 10 minutos, com ECG contínuo. (hipercalemia com alteração de ECG quando o gluconato de cálcio não está disponível (alternativa))
 - **Cristaloide balanceado:** Ringer lactato — 500 a 1.000 mL. Via IV. Em 30 a 60 min, repetido conforme resposta clínica. Até restabelecer perfusão e diurese, com reavaliação após cada carga. 500 mL em 15 a 30 min na hipoperfusão; 1.000 mL em 30 a 60 min. (LRA pré-renal por hipovolemia, sepse ou hipoperfusão, sem hipercalemia grave nem sobrecarga instalada (1a linha) LRA pré-renal por hipovolemia ou sepse)
-- **Insulina glicose:** Glicose 50% (1ª linha) (hipercalemia com potássio acima de 6,0 mEq/L ou com alteração de ECG, após a estabilização com cálcio (1a linha) hipercalemia com potássio acima de 6,0 mEq/L)
+- **Insulina glicose:** Insulina regular + glicose 50% — 10 U de insulina regular + 50 mL de glicose 50% (25 g). Via IV. Dose única; repetir em 4 a 6 h se o potássio voltar a subir. Efeito hipocalemiante por 4 a 6 h. 15 a 30 minutos em bomba de infusão; bolus lento aceitável em acesso calibroso. (hipercalemia com potássio acima de 6,0 mEq/L ou com alteração de ECG, após a estabilização com cálcio (1a linha) hipercalemia com potássio acima de 6,0 mEq/L)
 - **Cristaloide:** Solução fisiológica 0,9% — 500 a 1.000 mL. Via IV. Em 30 a 60 min, repetido conforme resposta. Até restabelecer perfusão, com reavaliação após cada carga. 500 mL em 15 a 30 min; 1.000 mL em 30 a 60 min. (LRA pré-renal quando o cristaloide balanceado não está disponível, em hipercalemia grave ou em alcalose metabólica hipoclorêmica (alternativa))
 - **Diurético de alcadilante:** Furosemida (1ª linha) (sobrecarga volêmica com diurese preservada, na LRA oligúrica com edema ou congestão pulmonar (condicional) sobrecarga residual com edema ou dispneia; suspender se hipotensão ou hipovolemia)
 - **Alcalinizante:** Bicarbonato de sódio 8,4% — 1 a 2 mEq/kg. Via IV. Dose inicial; repetir conforme gasometria. Até pH igual ou acima de 7,25. 30 a 60 minutos; nunca em bolus. (acidose metabólica grave com pH abaixo de 7,20 ou bicarbonato abaixo de 12 mEq/L, e hipercalemia associada à acidose (condicional) acidose metabólica com bicarbonato abaixo de 22 mEq/L e sem sobrecarga)
@@ -9772,15 +11540,37 @@ _Gerado em 2026-11-18T06:19:33.549Z; build: 235 condição(ões)._
 
 **Orientações e retorno**
 - **[1ª linha]** Orientação ao paciente — tomar o antibiótico nos horários certos e completar todos os dias prescritos, mesmo após a melhora · _(cuidados e plano de ação)_
+- Orientação ao paciente — beber 1,5 a 2 L de água por dia, se não houver restrição de volume · _(cuidados e plano de ação)_
+- Orientação ao paciente — urinar com frequência e não segurar a urina por longos períodos · _(cuidados e plano de ação)_
+- Orientação ao paciente — esvaziar a bexiga por completo e, no homem, avaliar jato fraco e resíduo · _(cuidados e plano de ação)_
+- Orientação ao paciente — manter a bolsa de drenagem abaixo do nível da bexiga e não tracionar o cateter · _(cuidados e plano de ação)_
+- Orientação ao paciente — controlar a glicemia todos os dias, no caso do diabético · _(cuidados e plano de ação)_
+- Orientação ao paciente — comparecer ao retorno e repetir a urocultura quando solicitado · _(cuidados e plano de ação)_
+- Orientação ao paciente — procurar o serviço se a febre não ceder em 48 a 72 h ou se surgir dor lombar intensa · _(cuidados e plano de ação)_
 - Não fazer — usar antibiótico guardado de outra ocasião ou de outra pessoa · _(evitar erro de manejo)_
+- Não fazer — tratar cultura positiva sem sintoma, principalmente com cateter · _(evitar erro de manejo)_
+- Não fazer — tomar anti-inflamatório para dor, sobretudo com desidratação ou uso de aminoglicosídeo · _(evitar erro de manejo)_
+- Não fazer — manter cateter vesical sem indicação ou sem data de retirada · _(evitar erro de manejo)_
+- Não fazer — tomar quinolona sem prescrição, na gestação ou com dor em tendão · _(evitar erro de manejo)_
+- Não fazer — interromper o antibiótico ao melhorar a febre · _(evitar erro de manejo)_
+- Não fazer — usar banho de assento com antisséptico ou irrigação vesical por conta própria · _(evitar erro de manejo)_
+
+**Penicilina inibidor betalactamase** _(sem preset)_
+- **[1ª linha]** Amoxicilina + clavulanato de potássio — 875/125 mg (via oral) ou 1 g/200 mg (via intravenosa). Via VO. 12/12 h por via oral; 8/8 h por via intravenosa. 7 a 10 dias, completando o total definido pela cultura e pelo foco. 30 minutos na via intravenosa; não se aplica na via oral. · _(descalonamento oral após fase parenteral, ITU complicada em homem ou gestante com cultura sensível, e ITU de trato baixo complicada sem sinal sistêmico (alternativa) descalonamento com cultura sensível; conferir função renal)_
+
+**Fluoroquinolona** _(sem preset)_
+- **[1ª linha]** Ciprofloxacino — 500 mg por via oral ou 400 mg por via intravenosa. Via VO. 12/12 h. 7 dias na ITU complicada; 10 a 14 dias na prostatite e no foco profundo. 60 minutos na via intravenosa; não se aplica na via oral. · _(ITU complicada com sensibilidade documentada e ausência de alternativa oral, sobretudo no descalonamento de enterobactéria resistente a beta-lactâmico oral (condicional) somente com sensibilidade documentada e sem alternativa oral; contraindicado na gestação)_
+
+**Analgésico antitérmico** _(sem preset)_
+- **[1ª linha]** Paracetamol — 500 a 1.000 mg. Via VO. 6/6 h se necessário. Até 72 h, ou enquanto houver febre e dor. 15 minutos na via intravenosa; não se aplica na via oral. · _(dor e febre associadas à ITU complicada, enquanto o antibiótico e o controle do foco fazem efeito (condicional) máximo 3 g/dia; não associar AINE)_
 
 ### Hospitalar (EV)
 - **Cefalosporina terceira geração:** Ceftriaxona (1ª linha) (ITU complicada comunitária sem sepse e sem risco de ESBL - gestante, homem, diabético estável e idoso sem gravidade (1a linha))
 - **Cristaloide isotônico:** Soro fisiológico 0,9% — 30 mL/kg na primeira hora na sepse; 250 a 500 mL por vez no idoso frágil e no cardiopata. Via IV. Em bolus, com reavaliação hemodinâmica após cada um. Primeiras 3 horas da sepse, com reavaliação contínua. 15 a 30 minutos por bolus; 5 a 10 minutos no choque descompensado. (reposição volêmica na ITU complicada com sepse, hipotensão ou desidratação (1a linha))
-- **Penicilina inibidor betalactamase:** Amoxicilina-clavulanato — 875/125 mg (via oral) ou 1 g/200 mg (via intravenosa). Via VO ou IV. 12/12 h por via oral; 8/8 h por via intravenosa. 7 a 10 dias, completando o total definido pela cultura e pelo foco. 30 minutos na via intravenosa; não se aplica na via oral. (descalonamento oral após fase parenteral, ITU complicada em homem ou gestante com cultura sensível, e ITU de trato baixo complicada sem sinal sistêmico (alternativa) descalonamento com cultura sensível; conferir função renal) · Piperacilina-tazobactam — 4,5 g. Via IV. 6/6 h (8/8 h se clearance entre 20 e 40 mL/min). 7 a 14 dias conforme foco e resposta. 30 minutos; 3 a 4 horas em infusão estendida na sepse. (ITU complicada com sepse, cateter infectado, instrumentação urológica recente, pós-operatório urológico ou suspeita de Pseudomonas (condicional))
+- **Penicilina inibidor betalactamase:** Amoxicilina-clavulanato — 875/125 mg (via oral) ou 1 g/200 mg (via intravenosa). Via IV. 12/12 h por via oral; 8/8 h por via intravenosa. 7 a 10 dias, completando o total definido pela cultura e pelo foco. 30 minutos na via intravenosa; não se aplica na via oral. (descalonamento oral após fase parenteral, ITU complicada em homem ou gestante com cultura sensível, e ITU de trato baixo complicada sem sinal sistêmico (alternativa) descalonamento com cultura sensível; conferir função renal) · Piperacilina-tazobactam — 4,5 g. Via IV. 6/6 h (8/8 h se clearance entre 20 e 40 mL/min). 7 a 14 dias conforme foco e resposta. 30 minutos; 3 a 4 horas em infusão estendida na sepse. (ITU complicada com sepse, cateter infectado, instrumentação urológica recente, pós-operatório urológico ou suspeita de Pseudomonas (condicional))
 - **Carbapenem:** Ertapenem — 1 g. Via IV. 1x/dia. 7 a 14 dias conforme foco, resposta e cultura. 30 minutos; até 4 horas em infusão estendida. (ITU complicada por enterobactéria produtora de ESBL confirmada ou suspeita, com paciente estável e sem suspeita de Pseudomonas (condicional)) · Meropenem — 1 g (2 g em meningite ou infecção do sistema nervoso central). Via IV. 8/8 h. 7 a 14 dias, com reavaliação diária para descalonar. 30 minutos; 3 horas em infusão estendida. (choque séptico de foco urinário, falha do ertapenem ou suspeita de Pseudomonas multirresistente (resgate))
 - **Aminoglicosídeo:** Amicacina — 15 mg/kg. Via IV. 1x/dia (dose única diária). 5 a 7 dias, o menor tempo possível. 30 minutos na dose única diária. (ITU complicada com alergia grave a beta-lactâmico ou indisponibilidade de cefalosporina, com cultura sensível (alternativa))
 - **Fluoroquinolona:** Ciprofloxacino (1ª linha) (ITU complicada com sensibilidade documentada e ausência de alternativa oral, sobretudo no descalonamento de enterobactéria resistente a beta-lactâmico oral (condicional) somente com sensibilidade documentada e sem alternativa oral; contraindicado na gestação)
-- **Analgésico antitérmico:** Paracetamol (1ª linha) (dor e febre associadas à ITU complicada, enquanto o antibiótico e o controle do foco fazem efeito (condicional) máximo 3 g/dia; não associar AINE)
+- **Analgésico antitérmico:** Paracetamol — 500 a 1.000 mg. Via IV. 6/6 h se necessário. Até 72 h, ou enquanto houver febre e dor. 15 minutos na via intravenosa; não se aplica na via oral. (dor e febre associadas à ITU complicada, enquanto o antibiótico e o controle do foco fazem efeito (condicional) máximo 3 g/dia; não associar AINE)
 
 ---
