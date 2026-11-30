@@ -8,6 +8,7 @@ import { readFileSync, writeFileSync, mkdirSync, readdirSync } from "node:fs";
 import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import vm from "node:vm";
+import { conflitoForma } from "../workspace/lib/engine.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
 const includeDrafts = process.argv.includes("--rascunho");
@@ -134,6 +135,26 @@ function checarVia(c, d, aps) {
   }
 }
 
+/* ---- V14: identidade fármaco × forma farmacêutica (auditoria 2026-11-30) ----
+   O que o item PRESCRIBE (pos + dose.texto) declara forma/rota (pomada, colírio,
+   nebulização, inalatória, intralesional, dispositivo intrauterino, via oral…).
+   A droga-base referenciada precisa declarar compatível: troca silenciosa de
+   forma/princípio é erro bloqueante. motivo/nota ficam FORA: são comentário, e
+   menções comparativas legítimas ("o DIU de cobre é mais eficaz", "quando a
+   pomada não está disponível") não são prescrição. */
+function textoItem(it) {
+  return semTransicao([it.pos, it.dose && it.dose.texto].filter(Boolean).join(" · "));
+}
+function v14(cond, it, droga, kind, ref) {
+  if (!droga) return;
+  const txt = textoItem(it);
+  const confl = conflitoForma(txt, droga);
+  if (confl) {
+    err(cond, `V14: ${kind} "${ref}" → droga_base "${droga.n}": ${confl} | posologia do item: "${txt.slice(0, 90)}"`);
+    REVISAO.push({ cond, regra: "V14", id: ref, droga: droga.n, detalhe: confl });
+  }
+}
+
 for (const c of conds) {
   const id = c.id;
   if (IDS_VISTOS.has(id)) err(id, `V10: id de protocolo duplicado (já declarado em ${IDS_VISTOS.get(id)}) — uma condição = um arquivo`);
@@ -176,6 +197,7 @@ for (const c of conds) {
         const b = D.drugs[it.base];
         if (!b) { err(id, `V3: base inexistente "${it.base}"`); continue; }
         if (BANNED_RE.some(re => re.test(b.n))) { err(id, `V2: droga banida "${b.n}"`); continue; }
+        v14(id, it, b, "base", it.base);
         if (seen.has(it.base)) { err(id, `V4: molécula duplicada na classe (${b.n})`); continue; }
         seen.add(it.base);
         BASE_USE[it.base] = (BASE_USE[it.base] || 0) + 1;
@@ -219,6 +241,7 @@ for (const c of conds) {
       else {
         const nat = H.drugs[it.hosp];
         if (BANNED_RE.some(re => re.test(nat.n))) { err(id, `V2: droga banida (hosp) "${nat.n}"`); continue; }
+        v14(id, it, nat, "hosp", it.hosp);
         if (it.pos || it.motivo || it.nota || it.dose) {
           /* variante da condição: posologia DA síndrome primeiro (pos explícita ou
              dose.texto do import estruturado), opções nativas do cadastro depois. */

@@ -68,20 +68,97 @@ const SINONIMOS = {
   "acido acetilsalicilico aas": "acido acetilsalicilico",
 };
 
+/* ---------- identidade de forma farmacêutica (auditoria 2026-11-30) ----------
+   O truncamento por prefixo do antigo achar() trocava princípio associado
+   (amoxicilina-clavulanato → amoxicilina) e forma farmacêutica (pomada → colírio,
+   nebulização → spray nasal) em silêncio. Dentro de uma dimensão, valores
+   diferentes = produto diferente. */
+const FORMAS = [
+  ["forma", "colirio",       /\bcol[íi]rio\b/i],
+  ["forma", "pomada",        /\bpomada\b/i],
+  ["forma", "creme",         /\bcreme\b/i],
+  ["forma", "gel",           /\bgel\b/i],
+  ["forma", "pasta_oral",    /pasta oral|orabase/i],
+  ["forma", "intralesional", /intralesional/i],
+  ["forma", "nebulizacao",   /nebuliz/i],
+  ["forma", "inalatoria",    /via inalat|inalat[óo]ri/i],
+  ["forma", "spray_nasal",   /spray nasal/i],
+  ["forma", "sublingual",    /sublingual/i],
+  ["disp",  "siu",           /intrauterin|\bsiu\b/i],
+  ["rota",  "otologica",     /otol[óo]g|conduto auditivo/i],
+  ["rota",  "oftalmica",     /\boft[áa]lm|\bocular\b/i],
+  ["admin", "oral",          /via vo\b|via oral\b/i],
+];
+/* Pares entre dimensões diferentes que também são incompatíveis. */
+const INCOMPAT_EXTRA = [
+  ["admin:oral", "forma:sublingual"],
+];
+/* Casamentos reprovados na auditoria (chave da base → id): nunca casar, mesmo com
+   a heurística passando. O agente cai no fluxo de "novo" e vai para a curadoria. */
+const REPROVADOS = new Set([
+  "triancinolona acetonida|triancinolona_oral",
+]);
+
+export const formasEm = (txt) => {
+  const s = String(txt || "");
+  const out = {};
+  for (const [dim, rot, re] of FORMAS) if (re.test(s) && !(dim in out)) out[dim] = rot;
+  return out;
+};
+
+export const formasDaDroga = (d) => {
+  if (!d) return {};
+  const aps = (Array.isArray(d.a) ? d.a : []).map((a) => (typeof a === "string" ? a : (a && a.ap) || ""));
+  return formasEm([d.n, ...aps].join(" · "));
+};
+
+/* Conflito de identidade entre o texto declarado (agente/item) e a droga-base.
+   Retorna o motivo como string, ou null quando compatível. */
+export function conflitoForma(agenteTxt, bruto) {
+  const fa = formasEm(agenteTxt), fb = formasDaDroga(bruto);
+  if (fa.disp && fa.disp !== fb.disp) return `dispositivo "${fa.disp}" não confere com a apresentação da base`;
+  if (fa.forma === "intralesional" && !fb.forma) return "uso intralesional sem apresentação intralesional na base";
+  for (const dim of Object.keys(fa)) if (fb[dim] && fb[dim] !== fa[dim]) return `item declara "${fa[dim]}", base é "${fb[dim]}"`;
+  for (const [x, y] of INCOMPAT_EXTRA) {
+    const [dx, vx] = x.split(":"), [dy, vy] = y.split(":");
+    if (fa[dx] === vx && fb[dy] === vy) return `item declara ${vx}, base é ${vy}`;
+    if (fa[dy] === vy && fb[dx] === vx) return `item declara ${vy}, base é ${vx}`;
+  }
+  return null;
+}
+
+/* Palavras de ligação e contexto de uso que não identificam o princípio ativo. */
+const RUIDO = new Set(["com", "para", "de", "da", "do", "das", "dos", "sem", "espacador"]);
+const tokensId = (c) => c.split(" ").filter((t) => t.length >= 4 && !RUIDO.has(t));
+
 function achar(idx, agente) {
   const c = core(agente);
   if (!c) return null;
   const viaSin = SINONIMOS[c];
   if (viaSin && idx.has(viaSin)) return idx.get(viaSin);
-  if (idx.has(c)) return idx.get(c);
-  const toks = c.split(" ");
-  for (let k = toks.length - 1; k > 0; k--) {
-    const kk = toks.slice(0, k).join(" ");
-    if (idx.has(kk)) return idx.get(kk);
+  /* 1) nome normalizado exato — pode descartar só palavras de RUÍDO à direita
+        ("salbutamol com espaçador" → "salbutamol"); nunca palavras de identidade,
+        que era o que o antigo truncamento fazia ("amoxicilina-clavulanato" →
+        "amoxicilina"). */
+  const toksC = c.split(" ");
+  while (toksC.length > 1 && RUIDO.has(toksC[toksC.length - 1])) toksC.pop();
+  for (const chave of new Set([c, toksC.join(" ")])) {
+    if (!chave || !idx.has(chave)) continue;
+    const v = idx.get(chave);
+    if (REPROVADOS.has(chave + "|" + v.id) || conflitoForma(agente, v.bruto)) return null;
+    return v;
   }
+  /* 2) contenção completa: TODAS as palavras significativas do agente presentes
+        na base — a primeira candidata na ordem do cadastro que passe nos bloqueios. */
+  const toks = tokensId(c);
+  if (!toks.length) return null;
   for (const [k2, v] of idx) {
-    if (k2.startsWith(c + " ") || k2.endsWith(" " + c) || c.startsWith(k2 + " ") || c.endsWith(" " + k2)) return v;
+    if (!toks.every((t) => k2.includes(t))) continue;
+    if (REPROVADOS.has(k2 + "|" + v.id)) continue;
+    if (conflitoForma(agente, v.bruto)) continue;
+    return v;
   }
+  /* Sem match seguro: null → o import cria item "novo" para revisão da curadoria. */
   return null;
 }
 
