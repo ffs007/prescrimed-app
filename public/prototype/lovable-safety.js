@@ -217,22 +217,63 @@
     });
   }
 
-  /* ---------- trava na emissão ---------- */
+  /* ---------- trava na emissão ----------
+     A coleta é do ESTADO da prescrição ativa (nunca do DOM): classe recolhida,
+     janela encaixada no cockpit ou qualquer estado de renderização não pode
+     subtrair fármaco da avaliação (furo T3 da auditoria). */
   var overrides = {};
   window.PSX_SAFE_RESET = function () { overrides = {}; lastCalc = null; try { localStorage.removeItem("psx.safepac"); } catch (_) {} };
-  function collect(body) {
-    var names = [];
-    body.querySelectorAll("input[type=checkbox]:checked").forEach(function (c) { var l = c.closest(".dhead") || c.closest("label"); var nm = l && (l.querySelector(".nm") || l); if (nm) names.push(nm.textContent); });
-    body.querySelectorAll("textarea, input.in").forEach(function (i) { if (i.value && i.value.length > 3) i.value.split(/\n/).forEach(function (l) { names.push(l); }); });
+  /* Tipo de documento pela janela aberta (título = rótulo do módulo no app). */
+  function docKind() {
+    var t = fold((document.getElementById("mTitle") || {}).textContent || "");
+    if (t.indexOf("hospitalar") >= 0) return "hosp";
+    if (t.indexOf("controle especial") >= 0) return "ctrl";
+    if (t.indexOf("prescri") >= 0) return "rx"; /* ambulatorial — o painel renomeia "Receita de alta" */
+    if (t.indexOf("imagem") >= 0 || t.indexOf("complementares") >= 0) return "imagem";
+    if (t.indexOf("laborator") >= 0) return "lab";
+    return "outro";
+  }
+  /* Nomes de fármacos/exames DO ESTADO, por tipo de documento. */
+  function stateNames(kind) {
+    var C = Cs() || {}, names = [], add = function (t, min) { var s = String(t == null ? "" : t).trim(); if (s.length >= (min || 1)) names.push(s); };
+    if (kind === "hosp") {
+      var HD = (window.HOSP_DB || {}).drugs || {}, H = C.hosp || {};
+      Object.keys(H.sel || {}).forEach(function (id) { if (H.sel[id] && H.sel[id].on && HD[id]) add(HD[id].n); });
+      (H.extra || []).forEach(function (t) { add(t, 4); });
+      String(H.obs || "").split(/\n/).forEach(function (t) { add(t, 4); });
+    } else if (kind === "rx" || kind === "ctrl") {
+      var DD = (window.PROTO_DB || {}).drugs || {}, R = C.rx || {}, K = C.ctrl || {};
+      (R.itens || []).forEach(function (x) { add(x.med); });
+      (K.itens || []).forEach(function (x) { add(x.med); });
+      Object.keys(C.rxSel || {}).forEach(function (id) { if (C.rxSel[id] && C.rxSel[id].on && DD[id]) add(DD[id].n); });
+      [R.cuidados, R.naoUsar, R.alarme].forEach(function (t) { String(t || "").split(/\n/).forEach(function (l) { add(l, 4); }); });
+    } else if (kind === "imagem") {
+      var m = {}; ((window.PROTO_DB || {}).compPS || []).forEach(function (x) { m[x.c] = x.n; });
+      Object.keys((C.comp || {}).sel || {}).forEach(function (c) { add(m[c] || c); });
+      String((C.comp || {}).obs || "").split(/\n/).forEach(function (t) { add(t, 4); });
+    }
     return names;
   }
-  function needsGest() { var C = Cs(), P = pr(); if (!C || C.pac.sexo !== "F") return false; var m = P && P.idadeM(); if (m == null) return false; var a = m / 12; return a >= 10 && a <= 55 && !S().gs && !C.pac.gest; }
+  /* Exames com radiação ionizante (portão de gestação cabível): raio-x/radiografia,
+     fluoroscopia/radioscopia, tomografia (TC, angio-TC), PET-TC, mamografia,
+     densitometria, cintilografia (qualquer), angiografia/arteriografia, urografia,
+     histerossalpingografia. Sem radiação (ficam de fora): ultrassonografia/doppler,
+     ecocardiograma, ECG, ressonância (RM). */
+  var RADIO_RE = /(raio.?x|radiograf|radioscop|fluoroscop|tomograf|\btc\b|angio.?tc|pet.?tc|mamograf|densitometri|cintilograf|angiograf|arteriograf|urograf|histerossalpingograf)/;
+  function needsGest(kind, names) {
+    var C = Cs(), P = pr(); if (!C || C.pac.sexo !== "F") return false;
+    var m = P && P.idadeM(); if (m == null) return false;
+    var a = m / 12; if (!(a >= 10 && a <= 55) || S().gs || C.pac.gest) return false;
+    if (kind === "rx" || kind === "ctrl" || kind === "hosp") return true;
+    if (kind === "imagem") return RADIO_RE.test(fold(names.join(" · ")));
+    return false;
+  }
   document.addEventListener("click", function (e) {
     var btn = e.target && e.target.closest && e.target.closest("#mFoot button");
     if (!btn || btn.textContent.trim() !== "Gerar PDF" || btn.getAttribute("data-psx-pass")) return;
-    var body = document.getElementById("mBody"); if (!body) return;
-    var names = collect(body); calc();
-    var gate = needsGest();
+    var kind = docKind();
+    var names = stateNames(kind); calc();
+    var gate = needsGest(kind, names);
     var seen = {}, issues = [];
     names.forEach(function (n) { issuesFor(n).forEach(function (i) { if (seen[i.key]) return; seen[i.key] = 1; i.med = n.trim().slice(0, 120); issues.push(i); }); });
     var blocks = issues.filter(function (i) { return i.block && !overrides[i.key]; });
