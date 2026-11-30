@@ -1,98 +1,98 @@
 {
-  "id": "leg_2004",
-  "nome": "Parada Cardiorrespiratória",
-  "cat": "Emergência",
-  "alias": "pcr rcp parada cardiaca reanimacao desfibrilacao",
-  "cid": [
-    [
-      "I469",
-      "Parada cardíaca"
-    ]
+ "id": "leg_2004",
+ "nome": "Parada Cardiorrespiratória",
+ "cat": "Emergência",
+ "alias": "pcr rcp parada cardiaca reanimacao desfibrilacao",
+ "cid": [
+  [
+   "I469",
+   "Parada cardíaca"
+  ]
+ ],
+ "status": "aprovado",
+ "meta": {
+  "redigido": "ZCode",
+  "revisao": "Dr. Felipe — APROVADO em 2026-11-06",
+  "data": "2026-11-04",
+  "fontes": [
+   "AHA/ILCOR 2020-2025 — BLS/ALS",
+   "AMIB — RCP"
   ],
-  "status": "aprovado",
-  "meta": {
-    "redigido": "ZCode",
-    "revisao": "Dr. Felipe — APROVADO em 2026-11-06",
-    "data": "2026-11-04",
-    "fontes": [
-      "AHA/ILCOR 2020-2025 — BLS/ALS",
-      "AMIB — RCP"
-    ],
-    "assinatura": {
-      "nome": "Dr. Felipe",
-      "crm": "CRM-DF 34266 · CRM-GO 28469",
-      "data": "2026-11-06",
-      "escopo": "aprovação registrada em chat"
-    }
-  },
-  "alerta": "Ciclos de 2 min SEM pausas: compressões 100–120/min, profundidade 5–6 cm, reavaliação de ritmo a cada 2 min com troca de compressor. FV/TV sem pulso: CHOQUE 200 J bifásico imediato (energia máxima) + 5 ciclos → 2º choque + adrenalina 1 mg EV → 3º choque + amiodarona 300 mg EV bolus (2ª dose 150 mg). Atividade sem pulso/assistolia: adrenalina 1 mg EV a cada 3–5 min desde o 1º ciclo. Via aérea: IOT ou supraglótica com capnografia (PetCO2 > 10 confirma RCP eficaz). 5H/5T: hipóxia, hipovolemia, H+/acidose, hipo/hipercalemia, hipotermia; tensão (pneumotórax), tamponamento, toxinas, trombose coronária, trombose pulmonar. Reversíveis rápidos: glicose, K+, TCE? Causa: overdosagem opioide → naloxona. Fim: ROSC → cuidados pós (ventilação SpO2 94–98, PAM ≥ 65, ECG 12 derivações, alvo de temperatura).",
-  "redFlags": [
-    "PetCO2 < 10 após 2 min de RCP — compressões ineficazes ou ROSC impossível: trocar compressor/rever técnica",
-    "Ritmo organizado com pulso não palpável — PEA: continuar e caçar 5H/5T (ultrafoco se disponível)",
-    "PCR em jovem/desportista — cardiopatia estrutural: ECMO/ICP de discussão imediata",
-    "PCR testemunhada com desfibrilador ao alcance — CHOQUE PRIMEIRO (a cada minuto sem choque cai 7–10% de sobrevida)",
-    "Hipercalemia/ intoxicação como causa — revertêvel: tratar durante a RCP",
-    "Grávida > 20 semanas — RCP com deslocamento uterino à esquerda e cesárea perimortal a partir de 4 min"
-  ],
-  "naoUsar": [
-    "Atropina na assistolia (não tem papel)",
-    "Bicarbonato de rotina (só hipercalemia/TCA/intoxicação com acidose grave documentada)",
-    "Corticoide/vasopressina em bolus alto na RCP de rotina",
-    "Pausas > 10 s para qualquer procedimento — adiagnosticar após ritmo"
-  ],
-  "hospitalar": {
-    "classes": [
-      {
-        "nome": "Drogas da RCP",
-        "itens": [
-          {
-            "linha": 1,
-            "hosp": "adrenalina_im",
-            "motivo": "Adrenalina 1 mg EV (diluir 1 mg em 9 mL SF) a cada 3–5 min — todas as causas"
-          },
-          {
-            "linha": 1,
-            "hosp": "glicose50",
-            "motivo": "Hipoglicemia como causa/contusão miocárdica pós-ROSC: 40–100 mL EV conforme glicemia"
-          },
-          {
-            "hosp": "naloxona",
-            "motivo": "0,4–2 mg EV repetido — intoxicação opioide como causa"
-          },
-          {
-            "hosp": "tiamina_ev",
-            "motivo": "200–300 mg EV antes de glicose no alcoolista (Wernicke)"
-          }
-        ]
-      }
-    ]
-  },
-  "ambulatorial": {
-    "classes": [
-      {
-        "nome": "Orientações (ROSC / família)",
-        "itens": [
-          {
-            "linha": 1,
-            "novo": {
-              "id": "orient1",
-              "n": "Pós-ROSC",
-              "ap": "",
-              "pos": "Internação obrigatória (UTI preferencial): alvo de temperatura, ECG seriado, coronariografia se IAM causa, retirada de antiarrítmico só com monitorização. NÃO há alta do PS após ROSC."
-            },
-            "motivo": "Fluxo correto"
-          },
-          {
-            "novo": {
-              "id": "orient2",
-              "n": "Família — comunicação",
-              "ap": "",
-              "pos": "Informar tempo de parada e prognóstico com honestidade; discussão de objetivos de terapia; se óbito: declaração, network de apoio e (se causa cardíaca < 40 anos) rastreio familiar em cardiogenética."
-            },
-            "motivo": "Humanização e rastreio familiar"
-          }
-        ]
-      }
-    ]
+  "assinatura": {
+   "nome": "Dr. Felipe",
+   "crm": "CRM-DF 34266 · CRM-GO 28469",
+   "data": "2026-11-06",
+   "escopo": "aprovação registrada em chat"
   }
+ },
+ "alerta": "Ciclos de 2 min SEM pausas: compressões 100–120/min, profundidade 5–6 cm, reavaliação de ritmo a cada 2 min com troca de compressor. FV/TV sem pulso: CHOQUE 200 J bifásico imediato (energia máxima) + 5 ciclos → 2º choque + adrenalina 1 mg EV → 3º choque + amiodarona 300 mg EV bolus (2ª dose 150 mg). Atividade sem pulso/assistolia: adrenalina 1 mg EV a cada 3–5 min desde o 1º ciclo. Via aérea: IOT ou supraglótica com capnografia (PetCO2 > 10 confirma RCP eficaz). 5H/5T: hipóxia, hipovolemia, H+/acidose, hipo/hipercalemia, hipotermia; tensão (pneumotórax), tamponamento, toxinas, trombose coronária, trombose pulmonar. Reversíveis rápidos: glicose, K+, TCE? Causa: overdosagem opioide → naloxona. Fim: ROSC → cuidados pós (ventilação SpO2 94–98, PAM ≥ 65, ECG 12 derivações, alvo de temperatura).",
+ "redFlags": [
+  "PetCO2 < 10 após 2 min de RCP — compressões ineficazes ou ROSC impossível: trocar compressor/rever técnica",
+  "Ritmo organizado com pulso não palpável — PEA: continuar e caçar 5H/5T (ultrafoco se disponível)",
+  "PCR em jovem/desportista — cardiopatia estrutural: ECMO/ICP de discussão imediata",
+  "PCR testemunhada com desfibrilador ao alcance — CHOQUE PRIMEIRO (a cada minuto sem choque cai 7–10% de sobrevida)",
+  "Hipercalemia/ intoxicação como causa — revertêvel: tratar durante a RCP",
+  "Grávida > 20 semanas — RCP com deslocamento uterino à esquerda e cesárea perimortal a partir de 4 min"
+ ],
+ "naoUsar": [
+  "Atropina na assistolia (não tem papel)",
+  "Bicarbonato de rotina (só hipercalemia/TCA/intoxicação com acidose grave documentada)",
+  "Corticoide/vasopressina em bolus alto na RCP de rotina",
+  "Pausas > 10 s para qualquer procedimento — adiagnosticar após ritmo"
+ ],
+ "hospitalar": {
+  "classes": [
+   {
+    "nome": "Drogas da RCP",
+    "itens": [
+     {
+      "linha": 1,
+      "hosp": "adrenalina_im",
+      "motivo": "Adrenalina 1 mg EV (diluir 1 mg em 9 mL SF) a cada 3–5 min — todas as causas"
+     },
+     {
+      "linha": 1,
+      "hosp": "glicose50",
+      "motivo": "Hipoglicemia como causa/contusão miocárdica pós-ROSC: 40–100 mL EV conforme glicemia"
+     },
+     {
+      "hosp": "naloxona",
+      "motivo": "0,4–2 mg EV repetido — intoxicação opioide como causa"
+     },
+     {
+      "hosp": "tiamina_ev",
+      "motivo": "200–300 mg EV antes de glicose no alcoolista (Wernicke)"
+     }
+    ]
+   }
+  ]
+ },
+ "ambulatorial": {
+  "classes": [
+   {
+    "nome": "Orientações (ROSC / família)",
+    "itens": [
+     {
+      "linha": 1,
+      "novo": {
+       "id": "orient1",
+       "n": "Pós-ROSC",
+       "ap": "",
+       "pos": "Internação obrigatória (UTI preferencial): alvo de temperatura, ECG seriado, coronariografia se IAM causa, retirada de antiarrítmico só com monitorização. NÃO há alta do PS após ROSC."
+      },
+      "motivo": "Fluxo correto"
+     },
+     {
+      "novo": {
+       "id": "orient2",
+       "n": "Família — comunicação",
+       "ap": "",
+       "pos": "Informar tempo de parada e prognóstico com honestidade; discussão de objetivos de terapia; se óbito: declaração, network de apoio e (se causa cardíaca < 40 anos) rastreio familiar em cardiogenética."
+      },
+      "motivo": "Humanização e rastreio familiar"
+     }
+    ]
+   }
+  ]
+ }
 }
