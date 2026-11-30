@@ -217,9 +217,6 @@
     "itens": [
      {
       "linha": 1,
-      "base": "dexametasona",
-      "pos": "6 mg. Via IM. 4 doses com 12 horas de intervalo. 2 dias.",
-      "posTodas": true,
       "motivo": "maturidade pulmonar quando a betametasona não está disponível (alternativa)",
       "nota": "Sem diluição; injeção intramuscular profunda - monitorar: glicemia capilar; monitorar: pressão arterial; monitorar: leucograma; monitorar: batimento cardíaco fetal",
       "dose": {
@@ -243,7 +240,14 @@
        "duracao_texto": "2 dias",
        "motivos": []
       },
-      "origemAgente": "dexametasona"
+      "origemAgente": "dexametasona",
+      "novo": {
+       "id": "dexametasona_injetavel",
+       "n": "Dexametasona (injetável)",
+       "ap": "",
+       "q": "",
+       "pos": "6 mg. Via IM. 4 doses com 12 horas de intervalo. 2 dias."
+      }
      },
      {
       "linha": 2,

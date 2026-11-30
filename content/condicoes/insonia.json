@@ -133,10 +133,15 @@
     "itens": [
      {
       "linha": 1,
-      "base": "zolpidem",
-      "pos": "5 mg (2,5 mg em idoso frágil ou hepatopatia; 10 mg apenas se 5 mg insuficiente e sem fator de risco) · VO ou sublingual · 1x/dia, imediatamente antes de deitar, com 7 a 8 h de sono disponíveis · máximo 4 semanas, com data de retirada registrada na prescrição · máx: 10 mg/dia",
       "motivo": "insônia inicial com prejuízo diurno, uso de curto prazo quando TCC-I não está disponível ou não respondeu, em adulto sem apneia",
-      "nota": "Só por tempo curto e com prazo escrito. Em idoso, o risco de queda e fratura é alto e a dose não deve passar de 5 mg. Sonambulismo e comportamento complexo obrigam a suspensão definitiva. Nunca associar a álcool, opioide ou outro hipnótico, e nunca prescrever em apneia não tratada."
+      "nota": "Só por tempo curto e com prazo escrito. Em idoso, o risco de queda e fratura é alto e a dose não deve passar de 5 mg. Sonambulismo e comportamento complexo obrigam a suspensão definitiva. Nunca associar a álcool, opioide ou outro hipnótico, e nunca prescrever em apneia não tratada.",
+      "novo": {
+       "id": "zolpidem_vo_sl",
+       "n": "Zolpidem (VO ou sublingual)",
+       "ap": "",
+       "q": "",
+       "pos": "5 mg (2,5 mg em idoso frágil ou hepatopatia; 10 mg apenas se 5 mg insuficiente e sem fator de risco) · VO ou sublingual · 1x/dia, imediatamente antes de deitar, com 7 a 8 h de sono disponíveis · máximo 4 semanas, com data de retirada registrada na prescrição · máx: 10 mg/dia"
+      }
      }
     ]
    },

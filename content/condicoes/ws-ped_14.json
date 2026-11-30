@@ -172,9 +172,6 @@
     "itens": [
      {
       "linha": 1,
-      "base": "paracetamol",
-      "pos": "10-15 mg/kg/dose. Via VO ou retal. 6/6 h se necessário. Até 48 a 72 h de febre.",
-      "posTodas": true,
       "motivo": "febre e desconforto associados à pneumonia (1a linha) somar outros produtos com paracetamol e não usar em esquema fixo",
       "nota": "Uso direto por via oral, medido com seringa graduada; conferir a concentração da apresentação antes de calcular o volume, porque gotas e suspensão têm concentrações diferentes - monitorar: temperatura e conforto; monitorar: dose total diária somada com outros produtos que contenham paracetamol; monitorar: função hepáti",
       "dose": {
@@ -198,7 +195,14 @@
        "duracao_texto": "até estabilização",
        "motivos": []
       },
-      "origemAgente": "paracetamol"
+      "origemAgente": "paracetamol",
+      "novo": {
+       "id": "paracetamol_supositorio",
+       "n": "Paracetamol (supositório)",
+       "ap": "",
+       "q": "",
+       "pos": "10-15 mg/kg/dose. Via VO ou retal. 6/6 h se necessário. Até 48 a 72 h de febre."
+      }
      },
      {
       "linha": 2,

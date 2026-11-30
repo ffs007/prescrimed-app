@@ -85,10 +85,15 @@
     "itens": [
      {
       "linha": 1,
-      "base": "ondansetrona",
-      "pos": "8 mg VO (ou sublingual) a cada 8 h por até 2 dias, 30 min antes de tentar SRO",
+      "motivo": "Permite reidratar; segurança melhor que metoclopramida em criança",
       "ped": "0,15 mg/kg/dose (máx 8 mg) 8/8 h",
-      "motivo": "Permite reidratar; segurança melhor que metoclopramida em criança"
+      "novo": {
+       "id": "ondansetrona_vo_sl",
+       "n": "Ondansetrona (VO ou sublingual)",
+       "ap": "",
+       "q": "",
+       "pos": "8 mg VO (ou sublingual) a cada 8 h por até 2 dias, 30 min antes de tentar SRO"
+      }
      },
      {
       "base": "dimenidrinato",

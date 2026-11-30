@@ -407,9 +407,6 @@
     "itens": [
      {
       "linha": 1,
-      "base": "clindamicina",
-      "pos": "20 mg/kg/dia divididos de 8/8 h por via oral; 25 a 40 mg/kg/dia divididos de 8/8 h por via venosa, máximo de 600 mg por dose venosa. Via VO. 8/8 h. 10 dias por via oral; 10 a 14 dias por via venosa na doença invasiva. 20 a 30 minutos por via venosa; não se aplica por via oral.",
-      "posTodas": true,
       "motivo": "escarlatina com alergia imediata a beta-lactâmico, falha de erradicação ou suspeita de síndrome de choque tóxico e fasciíte (condicional)",
       "nota": "Via oral: administrar com copo cheio de água. Via venosa: diluir a dose em 50 a 100 mL de soro fisiológico ou glicosado; nunca infundir sem diluição - monitorar: diarreia, dor abdominal e febre (colite por C. difficile); monitorar: hemograma se uso prolongado; monitorar: sítio de infusão; monitorar: enzimas hepáticas; ",
       "dose": {
@@ -435,7 +432,14 @@
       },
       "origemAgente": "clindamicina",
       "viaDupla": true,
-      "viaOriginal": "VO ou IV"
+      "viaOriginal": "VO ou IV",
+      "novo": {
+       "id": "clindamicina_oral",
+       "n": "Clindamicina (oral)",
+       "ap": "",
+       "q": "",
+       "pos": "20 mg/kg/dia divididos de 8/8 h por via oral. 10 dias por via oral. max. 1,8 g/dia por via oral."
+      }
      }
     ],
     "semPreset": true
@@ -552,7 +556,8 @@
       },
       "origemAgente": "clindamicina",
       "viaDupla": true,
-      "viaOriginal": "VO ou IV"
+      "viaOriginal": "VO ou IV",
+      "pos": "25 a 40 mg/kg/dia divididos de 8/8 h por via venosa, máximo de 600 mg por dose venosa. 10 a 14 dias por via venosa na doença invasiva. 2,7 g/dia por via venosa."
      }
     ],
     "semPreset": true

@@ -171,9 +171,6 @@
     "itens": [
      {
       "linha": 1,
-      "base": "soro_nasal",
-      "pos": "6 a 10 g/dia de cloreto de sódio (cerca de 2,4 a 4 g de sódio). Via VO. Distribuído nas refeições ou em cápsulas ao longo do dia. Contínuo, com reavaliação em 4 semanas.",
-      "posTodas": true,
       "motivo": "síncope ortostática e vasovagal recorrente, como parte do tratamento não farmacológico (1a linha) síncope ortostática sem hipertensão ou edema",
       "nota": "Diluir em água ou suco para reduzir o desconforto gástrico - monitorar: pressão arterial sentado e em ortostatismo; monitorar: peso e edema; monitorar: sódio sérico em 4 semanas; monitorar: adesão à ingestão hídrica",
       "dose": {
@@ -199,7 +196,14 @@
         "sem frequencia nem duracao reconhecida"
        ]
       },
-      "origemAgente": "cloreto de sódio (suplemento oral)"
+      "origemAgente": "cloreto de sódio (suplemento oral)",
+      "novo": {
+       "id": "cloreto_de_sodio_oral",
+       "n": "Cloreto de sódio (suplemento oral)",
+       "ap": "",
+       "q": "",
+       "pos": "6 a 10 g/dia de cloreto de sódio (cerca de 2,4 a 4 g de sódio). Via VO. Distribuído nas refeições ou em cápsulas ao longo do dia. Contínuo, com reavaliação em 4 semanas."
+      }
      }
     ]
    },

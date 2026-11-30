@@ -343,7 +343,7 @@
     "itens": [
      {
       "linha": 1,
-      "base": "oleo_mineral",
+      "base": "oleo_mineral_oral",
       "pos": "1-3 mL/kg/dia. Via VO. 1 a 2 tomadas ao dia. Até 3 meses, com reavaliação da necessidade.",
       "posTodas": true,
       "motivo": "desimpactação e manutenção em criança acima de 1 ano, com fezes ressecadas e dor à evacuação, sem risco de aspiração (condicional) somente acima de 1 ano e sem risco de aspiração",
@@ -421,9 +421,6 @@
     "itens": [
      {
       "linha": 1,
-      "base": "bisacodil",
-      "pos": "0,1-0,2 mg/kg/dose; supositório de 5 mg abaixo de 3 anos e de 10 mg acima de 3 anos. Via VO ou retal. Dose única ao deitar ou no dia do resgate. Uso pontual, no máximo 1 a 2 semanas.",
-      "posTodas": true,
       "motivo": "resgate na constipação refratária e na desimpactação difícil, uso pontual (resgate)",
       "nota": "Uso direto; umedecer o supositório com água antes da aplicação retal - monitorar: número de evacuações; monitorar: dor abdominal; monitorar: hidratação e eletrólitos em uso repetido",
       "dose": {
@@ -448,7 +445,14 @@
        "motivos": []
       },
       "ped": "manter o laxante durante todo o treino, sentar após as refeições com apoio para os pés e reforço positivo",
-      "origemAgente": "bisacodil"
+      "origemAgente": "bisacodil",
+      "novo": {
+       "id": "bisacodil_supositorio",
+       "n": "Bisacodil (supositório)",
+       "ap": "",
+       "q": "",
+       "pos": "0,1-0,2 mg/kg/dose; supositório de 5 mg abaixo de 3 anos e de 10 mg acima de 3 anos. Via VO ou retal. Dose única ao deitar ou no dia do resgate. Uso pontual, no máximo 1 a 2 semanas."
+      }
      }
     ],
     "semPreset": true

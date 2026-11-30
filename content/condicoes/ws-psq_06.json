@@ -366,9 +366,6 @@
     "itens": [
      {
       "linha": 1,
-      "base": "prometazina",
-      "pos": "25 a 50 mg. Via IM. Dose única; repetir após 30 minutos se a distonia persistir. 1 a 2 doses. IM profunda em aplicação única; não se aplica infusão.",
-      "posTodas": true,
       "motivo": "distonia aguda e potencialização da sedação na agitação grave, em associação com haloperidol (condicional)",
       "nota": "IM profunda em glúteo, sem diluir; nunca por via intravenosa ou intra-arterial pelo risco de necrose e lesão vascular - monitorar: sedação e permeabilidade de via aérea; monitorar: pressão arterial e frequência cardíaca; monitorar: local da injeção; monitorar: resolução da distonia em 30 minutos",
       "dose": {
@@ -392,7 +389,14 @@
        "duracao_texto": "dose única",
        "motivos": []
       },
-      "origemAgente": "prometazina"
+      "origemAgente": "prometazina",
+      "novo": {
+       "id": "prometazina_injetavel",
+       "n": "Cloridrato de prometazina (injetável)",
+       "ap": "",
+       "q": "",
+       "pos": "25 a 50 mg. Via IM. Dose única; repetir após 30 minutos se a distonia persistir. 1 a 2 doses. IM profunda em aplicação única; não se aplica infusão."
+      }
      }
     ],
     "semPreset": true

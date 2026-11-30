@@ -267,9 +267,6 @@
     "itens": [
      {
       "linha": 1,
-      "base": "paracetamol",
-      "pos": "15 mg/kg. Via VO ou retal. 6/6 horas, no máximo 5 doses em 24 horas. Até 72 horas ou até cessar a febre.",
-      "posTodas": true,
       "motivo": "febre e desconforto na convulsão febril, como conforto, sem finalidade de prevenir nova crise (1a linha) febre, sem finalidade de prevenir convulsão",
       "nota": "Uso direto; agitar a suspensão antes de medir com seringa graduada, nunca com colher de sopa - monitorar: temperatura 30 a 60 minutos após a dose; monitorar: conforto e aceitação; monitorar: número de doses em 24 horas para não exceder o máximo; monitorar: sinais de hepatotoxicidade em uso prolongado ou superdose",
       "dose": {
@@ -296,7 +293,14 @@
        ]
       },
       "ped": "não tratar como convulsão febril: punção lombar, hemocultura, antibiótico empírico e internação, com investigação de causa metabólica e estrutural",
-      "origemAgente": "paracetamol"
+      "origemAgente": "paracetamol",
+      "novo": {
+       "id": "paracetamol_supositorio",
+       "n": "Paracetamol (supositório)",
+       "ap": "",
+       "q": "",
+       "pos": "15 mg/kg. Via VO ou retal. 6/6 horas, no máximo 5 doses em 24 horas. Até 72 horas ou até cessar a febre."
+      }
      }
     ]
    },

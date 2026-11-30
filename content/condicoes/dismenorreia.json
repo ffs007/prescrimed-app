@@ -116,10 +116,15 @@
     "itens": [
      {
       "linha": 1,
-      "base": "levonorgestrel",
-      "pos": "52 mg (dispositivo) · intrauterino · inserção única; troca a cada 5 a 8 anos · 5 anos · máx: 1 dispositivo",
       "motivo": "dismenorreia com adenomiose, mioma ou endometriose, sobretudo com menorragia associada",
-      "nota": "É o método com maior redução de dor e fluxo em adenomiose, mas não trata crise aguda: a melhora começa em 3 meses e o efeito máximo em 6 meses"
+      "nota": "É o método com maior redução de dor e fluxo em adenomiose, mas não trata crise aguda: a melhora começa em 3 meses e o efeito máximo em 6 meses",
+      "novo": {
+       "id": "siu_levonorgestrel",
+       "n": "SIU de levonorgestrel 52 mg",
+       "ap": "",
+       "q": "",
+       "pos": "52 mg (dispositivo) · intrauterino · inserção única; troca a cada 5 a 8 anos · 5 anos · máx: 1 dispositivo"
+      }
      }
     ]
    },

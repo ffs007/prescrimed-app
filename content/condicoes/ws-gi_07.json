@@ -404,7 +404,7 @@
     "itens": [
      {
       "linha": 1,
-      "base": "oleo_mineral",
+      "base": "oleo_mineral_oral",
       "pos": "15-30 mL. Via VO. 1x/dia ao deitar. Máximo 1-2 semanas.",
       "posTodas": true,
       "motivo": "constipação com fezes ressecadas em paciente sem risco de aspiração, por curto prazo (alternativa)",

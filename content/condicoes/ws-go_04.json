@@ -212,9 +212,6 @@
      },
      {
       "linha": 2,
-      "base": "dexametasona",
-      "pos": "6 mg. Via IM. 4 doses com 12 horas de intervalo. 2 dias.",
-      "posTodas": true,
       "motivo": "maturidade pulmonar quando a betametasona não está disponível (alternativa)",
       "nota": "Sem diluição; injeção intramuscular profunda - monitorar: glicemia capilar; monitorar: pressão arterial; monitorar: leucograma; monitorar: batimento cardíaco fetal",
       "dose": {
@@ -238,7 +235,14 @@
        "duracao_texto": "2 dias",
        "motivos": []
       },
-      "origemAgente": "dexametasona"
+      "origemAgente": "dexametasona",
+      "novo": {
+       "id": "dexametasona_injetavel",
+       "n": "Dexametasona (injetável)",
+       "ap": "",
+       "q": "",
+       "pos": "6 mg. Via IM. 4 doses com 12 horas de intervalo. 2 dias."
+      }
      }
     ]
    },
@@ -282,9 +286,6 @@
     "itens": [
      {
       "linha": 1,
-      "base": "indometacina",
-      "pos": "50-100 mg no ataque, depois 25 mg. Via retal ou VO. Ataque; manutenção de 25 mg a cada 6 horas. Máximo de 48 horas.",
-      "posTodas": true,
       "motivo": "tocólise entre 24 e 32 semanas, por no máximo 48 horas (condicional)",
       "nota": "Uso direto; supositório por via retal e cápsula com alimento - monitorar: índice de líquido amniótico a cada 48 horas; monitorar: ecocardiograma fetal se o uso se prolongar; monitorar: diurese e creatinina maternas; monitorar: plaquetas; monitorar: sangramento",
       "dose": {
@@ -308,7 +309,14 @@
        "duracao_texto": null,
        "motivos": []
       },
-      "origemAgente": "indometacina"
+      "origemAgente": "indometacina",
+      "novo": {
+       "id": "indometacina_supositorio",
+       "n": "Indometacina (supositório)",
+       "ap": "",
+       "q": "",
+       "pos": "50-100 mg no ataque, depois 25 mg. Via retal ou VO. Ataque; manutenção de 25 mg a cada 6 horas. Máximo de 48 horas."
+      }
      }
     ],
     "semPreset": true

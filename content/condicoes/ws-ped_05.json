@@ -379,9 +379,6 @@
     "itens": [
      {
       "linha": 1,
-      "base": "paracetamol",
-      "pos": "10-15 mg/kg/dose. Via VO (ou retal). De 4 em 4 ou de 6 em 6 horas, se necessário. 2 a 3 dias.",
-      "posTodas": true,
       "motivo": "febre e desconforto associados ao crupe; febre baixa é a regra e não precisa de tratamento se a criança está confortável (condicional) febre e desconforto; não trata o estridor",
       "nota": "Uso direto; nas gotas, diluir em água ou suco e medir com seringa graduada, conferindo a concentração da apresentação antes de calcular o volume - monitorar: temperatura e conforto; monitorar: dose total diária, somando outros produtos com paracetamol; monitorar: dor abdominal e vômito; monitorar: função hepática em us",
       "dose": {
@@ -406,7 +403,14 @@
        "motivos": []
       },
       "ped": "oxigênio com alvo mais baixo em displasia broncopulmonar, corticoide mantido e observação prolongada",
-      "origemAgente": "paracetamol"
+      "origemAgente": "paracetamol",
+      "novo": {
+       "id": "paracetamol_supositorio",
+       "n": "Paracetamol (supositório)",
+       "ap": "",
+       "q": "",
+       "pos": "10-15 mg/kg/dose. Via VO (ou retal). De 4 em 4 ou de 6 em 6 horas, se necessário. 2 a 3 dias."
+      }
      }
     ],
     "semPreset": true
