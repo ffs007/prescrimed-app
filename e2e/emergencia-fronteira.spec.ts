@@ -9,6 +9,22 @@ import { test, expect, type Page } from "@playwright/test";
 
 type Caso = { memoria: number; persistido: number };
 
+/* O index.html do protótipo redireciona janelas "top" para /app (guarda de shell).
+   Nos testes o protótipo é a própria janela: o HTML é servido do DISCO sem a
+   linha do guarda — imune a service worker/redirect — e o resto (scripts, dados,
+   servidor) segue real. */
+async function abrirPrototipo(page: Page) {
+  const fs = await import("node:fs");
+  const path = await import("node:path");
+  const html = fs
+    .readFileSync(path.resolve(process.cwd(), "public/prototype/index.html"), "utf8")
+    .replace(/<script>if\(window\.top===window\)location\.replace\("\/app"\)<\/script>/, "");
+  await page.route("**/prototype/index.html", (route) =>
+    route.fulfill({ contentType: "text/html; charset=utf-8", body: html }),
+  );
+  await page.goto("/prototype/index.html");
+}
+
 const lerCaso = (page: Page): Promise<Caso> =>
   page.evaluate(() => {
     const c = (window as any).PSAPP.test.C();
@@ -45,7 +61,7 @@ test("A→B: Alt+N (próximo paciente) não herda a receita do paciente anterior
     }));
   });
 
-  await page.goto("/prototype/index.html");
+  await abrirPrototipo(page);
   await page.waitForFunction(() => (window as any).PSX_EMERG && (window as any).PSAPP?.test);
 
   // abre o Modo Emergência pelo atalho real
@@ -92,7 +108,7 @@ test("A→B: Alt+N (próximo paciente) não herda a receita do paciente anterior
 });
 
 test("guarda: abrir o Modo Emergência NÃO apaga a receita em andamento", async ({ page }) => {
-  await page.goto("/prototype/index.html");
+  await abrirPrototipo(page);
   await page.waitForFunction(() => (window as any).PSX_EMERG && (window as any).PSAPP?.test);
   await sujar(page); // receita legítima digitada antes de abrir o modo
 
@@ -105,7 +121,7 @@ test("guarda: abrir o Modo Emergência NÃO apaga a receita em andamento", async
 });
 
 test("guarda: trocar de condição no app re-persiste o caso já limpo (reload não ressuscita)", async ({ page }) => {
-  await page.goto("/prototype/index.html");
+  await abrirPrototipo(page);
   await page.waitForFunction(() => (window as any).PSAPP?.test);
   await sujar(page);
 

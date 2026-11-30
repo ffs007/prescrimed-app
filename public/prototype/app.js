@@ -447,9 +447,13 @@
   }
   function hospItems() {
     var H = C.hosp, it = [], n = 0, push = function (t) { it.push({ n: ++n, text: t }); };
+    var erros = [];
     if (H.dieta || H.dietaTxt) push([H.dieta, H.dietaTxt].filter(Boolean).join(". "));
     H.hid.forEach(push);
-    Object.keys(H.sel).forEach(function (id) { var s = H.sel[id]; if (!s.on || !HD.drugs[id]) return; var r = hcalc(id, s); if (r.ok) push(r.text); });
+    /* fármaco marcado que falha no cálculo NÃO sai em silêncio: fica registrado
+       em hospItems.erros e a geração do PDF é bloqueada com o motivo (RENDER.hosp) */
+    Object.keys(H.sel).forEach(function (id) { var s = H.sel[id]; if (!s.on || !HD.drugs[id]) return; var r = hcalc(id, s); if (!r.ok) { erros.push({ id: id, n: HD.drugs[id].n, motivo: r.err || "não foi possível calcular a dose" }); return; } push(r.text); });
+    hospItems.erros = erros;
     HD.cuidados.forEach(function (c) { if (H.cuid[c[0]]) push(c[1]); });
     H.extra.forEach(push);
     return it;
@@ -459,7 +463,7 @@
     if (!pesoN()) b.appendChild(h("div", { class: "alertbox" }, "Sem peso: doses por kg e hidratação não podem ser calculadas. ", h("button", { class: "btn sm", type: "button", text: "Informar", onclick: openPatient })));
     var prev = h("div", { class: "rxlist" });
     var drawPrevT = null;
-    function drawPrev() { clearTimeout(drawPrevT); drawPrevT = setTimeout(function () { prev.textContent = ""; var it = hospItems(); if (!it.length) prev.appendChild(h("div", { class: "note", text: "Nada prescrito ainda." })); it.forEach(function (x) { prev.appendChild(h("div", { class: "rxitem" }, h("span", { class: "n", text: x.n + "." }), h("span", { class: "t", text: x.text }), h("span"))); }); save(); }, 0); }
+    function drawPrev() { clearTimeout(drawPrevT); drawPrevT = setTimeout(function () { prev.textContent = ""; var it = hospItems(); if (!it.length) prev.appendChild(h("div", { class: "note", text: "Nada prescrito ainda." })); it.forEach(function (x) { prev.appendChild(h("div", { class: "rxitem" }, h("span", { class: "n", text: x.n + "." }), h("span", { class: "t", text: x.text }), h("span"))); }); var erros = hospItems.erros || []; if (erros.length) prev.appendChild(h("div", { class: "alertbox bad", text: "⛔ Fora da prescrição por erro de cálculo: " + erros.map(function (e2) { return e2.n + " (" + e2.motivo + ")"; }).join("; ") + ". Corrija os dados ou desmarque — o item NÃO sai no PDF." })); save(); }, 0); }
     /* dieta */
     var dSel = h("select", { class: "sel", onchange: function (e) { H.dieta = e.target.value; drawPrev(); } }, h("option", { value: "", text: "— sem dieta na prescrição —" }), HD.dietas.map(function (d) { return h("option", { value: d, text: d }); })); dSel.value = H.dieta;
     b.appendChild(h("div", { class: "box" }, h("h3", { text: "Dieta" }), h("div", { class: "grid" }, dSel, h("input", { class: "in", placeholder: "complemento (ex.: liberar após 6 h)", value: H.dietaTxt, oninput: function (e) { H.dietaTxt = e.target.value; drawPrev(); } }))));
@@ -522,6 +526,8 @@
     var st = h("div", { class: "status" });
     var pv = pdfBar(f, function () {
       var items = hospItems(); if (!items.length) { st.textContent = "Prescreva ao menos um item."; st.className = "status err"; return null; }
+      var erros = hospItems.erros || [];
+      if (erros.length) { st.textContent = "⛔ NÃO gerado: medicamento(s) marcado(s) ficaram FORA da prescrição por erro de cálculo — " + erros.map(function (e2) { return e2.n + " (" + e2.motivo + ")"; }).join("; ") + ". Corrija os dados ou desmarque em Medicamentos."; st.className = "status err"; return null; }
       return DocPDF.build({ title: "PRESCRIÇÃO MÉDICA", data: today() + " " + nowHM(), cfg: cfg, pac: pdfPac(), items: items, extraHeader: "Diagnóstico: " + p.n + " (" + ((p.cid || [])[0] || [""])[0] + ")", sections: [{ h: "Observações", text: H.obs }] });
     }, function () { return fileBase("PRESCRICAO"); }, st);
     f.append(h("button", { class: "btn", type: "button", text: "Copiar texto", onclick: function () { copy(hospItems().map(function (x) { return x.n + ". " + x.text; }).join("\n")); } }),

@@ -13,7 +13,7 @@ export default defineConfig({
   // Porta dedicada: 8080 costuma estar ocupada por OUTRO projeto na máquina
   // (Aura ID) — reuseExistingServer:true reusaria o server errado. --strictPort
   // garante que o teste nunca roda contra um app que não seja este.
-  use: { baseURL: "http://localhost:8093", trace: "retain-on-failure" },
+  use: { baseURL: "http://localhost:8093", trace: "retain-on-failure", serviceWorkers: "block" }, // PWA sw.js serviria o HTML cacheado (com o guarda de shell) por cima do teste
   webServer: {
     command: "npm run dev -- --port 8093 --strictPort",
     url: "http://localhost:8093",
