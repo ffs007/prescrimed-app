@@ -147,7 +147,7 @@
           }))));
       });
       var panel = h("section", { class: "nt-panel" });
-      if (!q) panel.appendChild(h("div", { class: "nt-empty" }, h("p", { class: "nt-empty-t", text: "Escolha uma condição na lista ao lado." }), h("p", { class: "nt-empty-s", text: "Anamnese, exame físico, escores, prescrição hospitalar, exames (APAC), receita de alta, encaminhamentos e transferência abrem já ajustados para a condição e para o paciente." })));
+      if (!q) panel.appendChild(h("div", { class: "nt-empty" }, h("p", { class: "nt-empty-t", text: "Escolha uma condição na lista ao lado." }), h("p", { class: "nt-empty-s", text: "Anamnese, exame físico, escores, prescrição hospitalar, exames, receita de alta, encaminhamentos e transferência abrem já ajustados para a condição e para o paciente." })));
       else if (!found) panel.appendChild(h("div", { class: "nt-empty" }, h("p", { class: "nt-empty-t", text: "Nenhuma condição encontrada." }), h("p", { class: "nt-empty-s", text: "Tente outro termo ou pergunte ao Assistente PrescriMed." })));
       else panel.appendChild(h("div", { class: "nt-empty" }, h("p", { class: "nt-empty-t", text: found + (found === 1 ? " condição encontrada." : " condições encontradas.") }), h("p", { class: "nt-empty-s", text: "Selecione uma condição na lista lateral." })));
       shell.append(tree, panel);
@@ -195,8 +195,8 @@
     ["ef", "Exame físico dirigido", function () { var n = Object.keys(C.ef.sv).filter(function (k) { return C.ef.sv[k]; }).length; return C.ef.final ? "preenchido" + (n ? " · " + n + " sinais vitais" : "") : "não iniciado"; }],
     ["scores", "Escores e calculadoras", function () { var n = Object.keys(C.scores).length; var s = SC.SUG[C.proto] || []; return n ? n + " registrado(s)" : s.length ? "sugerido: " + s.map(function (k) { return SC.T[k].n.split(" (")[0]; }).join(", ") : "12 disponíveis"; }],
     ["hosp", "Prescrição hospitalar", function () { var n = hospItems().filter(function (i) { return !i.sec; }).length; return n > 1 ? n + " itens" : "não iniciada"; }],
-    ["lab", "Exames laboratoriais", function () { var n = Object.keys(C.lab.sel).length; return n ? n + " exame(s) no pedido" : "APAC laboratorial"; }],
-    ["comp", "Imagem e outros exames", function () { var n = Object.keys(C.comp.sel).length; return n ? n + " exame(s) no pedido" : "APAC de imagem/consulta"; }],
+    ["lab", "Exames laboratoriais", function () { var n = Object.keys(C.lab.sel).length; return n ? n + " exame(s) no pedido" : "pedido na unidade (PS)"; }],
+    ["comp", "Imagem e outros exames", function () { var n = Object.keys(C.comp.sel).length; return n ? n + " exame(s) no pedido" : "pedido na unidade (PS)"; }],
     ["rx", "Prescrição ambulatorial", function () { return C.rx.itens.length ? C.rx.itens.length + " medicamento(s)" : "VO e orientações"; }],
     ["ctrl", "Controle especial", function () { return C.ctrl.itens.length ? C.ctrl.itens.length + " item(ns)" : "Portaria 344 · 2 vias"; }],
     ["enc", "Encaminhamento ambulatorial", function () { return C.enc.final ? "redigido" : (CL.ESP[C.proto] ? CL.ESP[C.proto][0] : "referência"); }],
@@ -609,7 +609,7 @@
     f.appendChild(st); b.appendChild(pv);
   };
 
-  /* ---------- Exames (APAC) ---------- */
+  /* ---------- Exames (pedido interno de PS é o padrão; APAC é opt-in via PSX_EXAMREQ) ---------- */
   function examRender(kind) {
     return function (b, f, p) {
       var X = C[kind], isLab = kind === "lab", st = h("div", { class: "status" }), picked = h("div", { class: "rxlist" });
@@ -630,19 +630,22 @@
       b.appendChild(h("div", { class: "box" }, h("h3", { text: "Diagnóstico e justificativa clínica" }), h("div", { class: "grid" },
         h("label", { class: "f" }, h("span", { text: "CID principal" }), h("input", { class: "in mono", value: X.cid, list: "cids_" + kind, oninput: function (e) { X.cid = e.target.value.toUpperCase().replace(/[^A-Z0-9]/g, ""); var m = (p.cid || []).find(function (c) { return c[0] === X.cid; }); if (m) { X.desc = m[1]; var d2 = document.getElementById("apDesc"); if (d2) d2.value = X.desc; } save(); } }), h("datalist", { id: "cids_" + kind }, (p.cid || []).map(function (c) { return h("option", { value: c[0], text: c[1] }); }))),
         h("label", { class: "f" }, h("span", { text: "Diagnóstico (descrição)" }), h("input", { class: "in", id: "apDesc", value: X.desc, oninput: function (e) { X.desc = e.target.value; save(); } }))),
-        h("label", { class: "f" }, h("span", { text: "Observações para o regulador" }), obs),
-        isLab ? null : h("label", { class: "check" }, h("input", { type: "checkbox", checked: X.separar !== false, onchange: function (e) { X.separar = e.target.checked; save(); } }), "Uma folha APAC por exame (executantes diferentes)")));
+        h("label", { class: "f" }, h("span", { text: "Observações" }), obs),
+        isLab ? null : h("label", { class: "check apac-only" }, h("input", { type: "checkbox", checked: X.separar !== false, onchange: function (e) { X.separar = e.target.checked; save(); } }), "Uma folha APAC por exame (executantes diferentes)")));
       var miss = ["nome", "cns", "nasc", "sexo", "mae", "end", "mun"].filter(function (k) { return !C.pac[k]; });
-      if (miss.length) b.insertBefore(h("div", { class: "alertbox" }, "Faltam dados do paciente para a APAC: " + miss.map(function (k) { return { nome: "nome", cns: "CNS", nasc: "nascimento", sexo: "sexo", mae: "nome da mãe", end: "endereço", mun: "município" }[k]; }).join(", ") + ". ", h("button", { class: "btn sm", type: "button", text: "Completar", onclick: openPatient })), b.firstChild);
+      if (miss.length) b.insertBefore(h("div", { class: "alertbox apac-only" }, "Faltam dados do paciente para a APAC: " + miss.map(function (k) { return { nome: "nome", cns: "CNS", nasc: "nascimento", sexo: "sexo", mae: "nome da mãe", end: "endereço", mun: "município" }[k]; }).join(", ") + ". ", h("button", { class: "btn sm", type: "button", text: "Completar", onclick: openPatient })), b.firstChild);
       var pv = pdfBar(f, function () {
-        var codes = Object.keys(X.sel); if (!codes.length) { st.textContent = "Marque ao menos um exame."; st.className = "status err"; return null; } if (!X.cid) { st.textContent = "Informe o CID principal."; st.className = "status err"; return null; }
+        var codes = Object.keys(X.sel); if (!codes.length) { st.textContent = "Marque ao menos um exame."; st.className = "status err"; return null; }
+        needNome(); // o pedido de exames exige o nome do paciente em QUALQUER modo (mesma UX das receitas)
+        if (window.PSX_EXAMREQ && PSX_EXAMREQ.modo() === "ps") return PSX_EXAMREQ.build({ sel: X.sel, cid: X.cid, desc: X.desc, obs: X.obs, cfg: cfg });
+        if (!X.cid) { st.textContent = "Informe o CID principal."; st.className = "status err"; return null; }
         var P = C.pac, r = { kind: isLab ? "lab" : "img", pac: { nome: (P.nome || "").toUpperCase(), prontuario: "", cns: String(P.cns || "").replace(/\D/g, ""), cpf: String(P.cpf || "").replace(/\D/g, ""), nasc: P.nasc, sexo: P.sexo, raca: P.raca || "", mae: (P.mae || "").toUpperCase(), tel: P.tel, resp: "", telResp: "", end: (P.end || "").toUpperCase(), mun: (P.mun || "").toUpperCase(), ibge: P.ibge, uf: P.uf, cep: P.cep },
           procs: codes.map(function (c) { return { codigo: c, nome: name(c), qtd: 1, just: X.sel[c].just || "", ok: !!BYCODE.get(c) }; }), diag: { desc: X.desc, cidP: X.cid, cidS: "", cidC: "" }, obs: X.obs,
           sol: { nome: cfg.sol.nome, data: today(), docTipo: cfg.sol.docTipo, docNum: cfg.sol.docNum, conselho: cfg.sol.conselho, carimbo: cfg.sol.carimbo }, exec: Object.assign({}, isLab ? cfg.execLab : cfg.execImg), separar: !isLab && X.separar !== false, perProcObs: !isLab, estab: Object.assign({}, cfg.estab) };
         if (!r.pac.cns && r.pac.cpf) r.obs = "CPF do paciente: " + r.pac.cpf + ". " + (r.obs || "");
         if (r.perProcObs && !r.separar) { var js = r.procs.filter(function (x) { return x.just; }).map(function (x) { return x.nome + ": " + x.just; }).join(" "); if (js) r.obs = (r.obs ? r.obs + " " : "") + js; r.perProcObs = false; }
         return ApacPDF.build(r);
-      }, function () { return fileBase(isLab ? "APAC_LAB" : "APAC"); }, st);
+      }, function () { var ps = window.PSX_EXAMREQ && PSX_EXAMREQ.modo() === "ps"; return fileBase(ps ? (isLab ? "PEDIDO_PS_LAB" : "PEDIDO_PS") : (isLab ? "APAC_LAB" : "APAC")); }, st);
       f.append(h("button", { class: "btn ghost", type: "button", text: "Justificativa com Assistente", onclick: async function (e) {
         var btn = e.currentTarget; btn.disabled = true; st.textContent = "Assistente escrevendo…"; st.className = "status";
         try { var t = await ask("Escreva as OBSERVAÇÕES de um laudo APAC (SUS) para o médico regulador justificar os exames abaixo: 3 a 6 frases objetivas — sexo e idade, queixa e tempo, achados registrados (sinais vitais, exame físico, exames prévios), conduta já feita e por que o exame é necessário. Não invente achados. Texto simples, sem markdown.\nEXAMES: " + Object.keys(X.sel).map(name).join("; ") + "\n\n" + caseContext(), function (tx) { obs.value = tx; }, "default"); X.obs = t; obs.value = t; st.textContent = "Pronto. Revise."; st.className = "status ok"; save(); }
@@ -748,7 +751,7 @@
     b.appendChild(h("div", { class: "box" }, h("h3", { text: "Para as doses" }), h("div", { class: "grid" }, fld("idade", "Idade", { num: 1, mono: 1 }), h("label", { class: "f" }, h("span", { text: "Unidade" }), un), fld("peso", "Peso (kg)", { num: 1, mono: 1 }), h("label", { class: "f" }, h("span", { text: "Sexo" }), sx), fld("alergias", "Alergias", { ph: "ex.: dipirona, penicilina" })),
       h("label", { class: "check" }, h("input", { type: "checkbox", checked: P.gest, onchange: function (e) { P.gest = e.target.checked; renderPt(); save(); } }), "Gestante — bloqueia contraindicados, alerta cautelas e troca exames para códigos de gestante"),
       h("p", { class: "note", text: "Sem idade, a data de nascimento é usada. Abaixo de 12 anos as doses são pediátricas." })));
-    b.appendChild(h("div", { class: "box" }, h("h3", { text: "Identificação (APAC, receitas e documentos)" }), h("div", { class: "grid" }, fld("nome", "Nome completo"), fld("cns", "CNS", { mono: 1 }), fld("cpf", "CPF", { mono: 1 }), fld("nasc", "Nascimento (DD/MM/AAAA)", { mono: 1 }), fld("mae", "Nome da mãe"), fld("tel", "Telefone"), fld("end", "Endereço (rua, nº, bairro)"), fld("mun", "Município"), fld("ibge", "IBGE", { mono: 1 }), fld("uf", "UF"), fld("cep", "CEP", { mono: 1 }), fld("leito", "Leito/setor"))));
+    b.appendChild(h("div", { class: "box" }, h("h3", { text: "Identificação (receitas, exames e documentos)" }), h("div", { class: "grid" }, fld("nome", "Nome completo"), fld("cns", "CNS", { mono: 1 }), fld("cpf", "CPF", { mono: 1 }), fld("nasc", "Nascimento (DD/MM/AAAA)", { mono: 1 }), fld("mae", "Nome da mãe"), fld("tel", "Telefone"), fld("end", "Endereço (rua, nº, bairro)"), fld("mun", "Município"), fld("ibge", "IBGE", { mono: 1 }), fld("uf", "UF"), fld("cep", "CEP", { mono: 1 }), fld("leito", "Leito/setor"))));
     var fi = h("input", { type: "file", id: "docIn", multiple: true, accept: ".pdf,image/*,.txt", style: "position:absolute;width:1px;height:1px;opacity:0" }), lst = h("div", { class: "note" });
     function drawDocs() { lst.textContent = C.docs.length ? C.docs.map(function (d) { return d.name + " (" + d.meta + ")"; }).join(" · ") : "Nenhum documento anexado."; }
     fi.addEventListener("change", async function () { for (var i = 0; i < fi.files.length; i++) { var fl = fi.files[i], it = { name: fl.name, text: "", images: [], meta: "lendo…" }; C.docs.push(it); drawDocs(); try { if (/pdf$/i.test(fl.type) || /\.pdf$/i.test(fl.name)) { var c = await pdfToContent(fl); it.text = c.text; it.images = c.images; it.meta = c.images.length ? "escaneado → imagem" : (c.text.length / 1000).toFixed(1) + "k caracteres"; } else if (/^image\//.test(fl.type)) { it.images = [fl]; it.meta = "imagem"; } else { it.text = await fl.text(); it.meta = "texto"; } } catch (e) { it.meta = "não consegui ler"; } drawDocs(); } fi.value = ""; });
