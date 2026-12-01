@@ -340,6 +340,9 @@ if (reviewMode) {
   process.exit(0);
 }
 if (errors.length) { console.error(JSON.stringify(r, null, 1)); process.exit(1); }
+/* --avisos: extrai TODOS os avisos atuais em JSON no stdout (nada é gravado).
+   Consumidor: scripts/content/gera-revisao-priorizada.mjs (CSV priorizado p/ assinatura clínica). */
+if (process.argv.includes("--avisos")) { console.log(JSON.stringify({ conds: r.conds, errors: errors.length, avisos: warns }, null, 1)); process.exit(errors.length ? 1 : 0); }
 if (checkOnly) { console.log(JSON.stringify({ conds: r.conds, errors: 0, warns: warns.length }, null, 1)); process.exit(0); }
 
  /* ---- exite curated-data.js ---- */
