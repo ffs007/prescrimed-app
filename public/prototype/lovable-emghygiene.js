@@ -58,6 +58,7 @@
     c.transf = { destino: "", recurso: "", regulacao: "", regulador: "", hora: "", transporte: "USA (suporte avançado)", acomp: "", disp: "Acesso venoso periférico", cond: "Estável", final: "", edited: false };
     c.evol = { final: "", resumo: "" };
     c.rxSel = {}; c.rxOpen = {}; c.scores = {}; c.docs = [];
+    try { window.PSX_MEDROOM && PSX_MEDROOM.reset(); } catch (_) {} // Fatia 8: fronteira de paciente devolve o hospitalar ao padrão Sala de Medicação (PS)
   }
   function fronteira(c) { zerar(c); try { window.PSX_BOUNDARY && window.PSX_BOUNDARY.reset(); } catch (_) {} }
 

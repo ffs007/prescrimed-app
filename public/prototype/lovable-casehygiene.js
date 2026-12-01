@@ -30,6 +30,7 @@
     var b = blank();
     ["hosp", "rx", "ctrl", "lab", "comp", "anam", "ef", "enc", "transf", "evol"].forEach(function (k) { C[k] = JSON.parse(JSON.stringify(b[k])); });
     C.rxSel = {}; C.rxOpen = {}; C.scores = {}; C.docs = [];
+    try { window.PSX_MEDROOM && PSX_MEDROOM.reset(); } catch (_) {} // Fatia 8: troca de condição/paciente devolve o hospitalar ao padrão Sala de Medicação (PS)
     try { window.PSAPP && window.PSAPP.pr && window.PSAPP.pr.setScore && window.PSAPP.pr.setScore("__psx_sync", null); } catch (_) {}
   }
 
