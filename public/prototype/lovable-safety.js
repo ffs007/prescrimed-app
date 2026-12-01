@@ -248,7 +248,11 @@
       Object.keys(C.rxSel || {}).forEach(function (id) { if (C.rxSel[id] && C.rxSel[id].on && DD[id]) add(DD[id].n); });
       [R.cuidados, R.naoUsar, R.alarme].forEach(function (t) { String(t || "").split(/\n/).forEach(function (l) { add(l, 4); }); });
     } else if (kind === "imagem") {
-      var m = {}; ((window.PROTO_DB || {}).compPS || []).forEach(function (x) { m[x.c] = x.n; });
+      /* PROTO_DB.compPS é um array de CÓDIGOS (strings) — o nome vem da tabela
+         SIGTAP (mesma fonte do app, app.js parseCat). Sem isto o portão só via
+         dígitos e o RADIO_RE nunca casava (Radiação na Imagem não travava). */
+      var m = {};
+      String(window.SIGTAP_IMG || "").split("\n").forEach(function (l) { var i = l.indexOf("|"); if (i > 0) m[l.slice(0, i)] = l.slice(i + 1); });
       Object.keys((C.comp || {}).sel || {}).forEach(function (c) { add(m[c] || c); });
       String((C.comp || {}).obs || "").split(/\n/).forEach(function (t) { add(t, 4); });
     }
