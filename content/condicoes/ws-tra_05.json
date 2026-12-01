@@ -3,7 +3,12 @@
  "nome": "Fratura de membro",
  "cat": "Pequenos traumas",
  "alias": "fratura de membro fratura fratura de membro osso quebrado fratura fechada",
- "cid": [],
+ "cid": [
+  [
+   "T12.9",
+   "Fratura de membro inferior NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (TRA-05_fratura.json, v0.2.0)",

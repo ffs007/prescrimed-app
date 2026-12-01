@@ -3,7 +3,12 @@
  "nome": "Picada de animal peçonhento",
  "cat": "Emergência",
  "alias": "picada de animal peconhento picada de animal peconhento acidente por animal peconhento picada de escorpiao escorpionismo picada de aranha aranha armadeira aranha marrom acidente botropico picada de cobra ofidismo acidente crotalico acidente elapidico picada de abelha multiplas picadas de marimbondo",
- "cid": [],
+ "cid": [
+  [
+   "T63.3",
+   "Toxicidade por artrópode venenoso"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (TRA-09_picada_peconhenta.json, v0.2.0)",

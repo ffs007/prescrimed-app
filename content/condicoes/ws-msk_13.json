@@ -3,7 +3,12 @@
  "nome": "Artrite séptica",
  "cat": "Emergência",
  "alias": "artrite septica artrite septica artrite septica artrite infecciosa artrite bacteriana artrite purulenta artrite supurada joelho septico infeccao articular empiema articular artrite gonococica artrite periprotetica",
- "cid": [],
+ "cid": [
+  [
+   "M00.9",
+   "Artrite séptica NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (MSK-13_artrite_septica.json, v0.2.0)",

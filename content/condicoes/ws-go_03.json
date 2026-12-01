@@ -3,7 +3,12 @@
  "nome": "Pré-eclâmpsia / eclâmpsia",
  "cat": "Emergência",
  "alias": "pre eclampsia eclampsia pre eclampsia eclampsia hipertensao na gestacao hellp sindrome hellp pre eclampsia grave iminencia de eclampsia",
- "cid": [],
+ "cid": [
+  [
+   "O14.9",
+   "Pré-eclâmpsia NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (GO-03_preeclampsia.json, v0.2.0)",

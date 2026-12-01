@@ -3,7 +3,12 @@
  "nome": "Estado de mal epiléptico",
  "cat": "Emergência",
  "alias": "estado de mal epileptico estado de mal epileptico status epilepticus crise prolongada estado de mal refratario estado de mal nao convulsivo",
- "cid": [],
+ "cid": [
+  [
+   "G41.9",
+   "Estado de mal epiléptico NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (NEU-14_estado_mal.json, v0.2.0)",

@@ -3,7 +3,12 @@
  "nome": "Tontura / vertigem (central vs periférica)",
  "cat": "Neurológico",
  "alias": "tontura vertigem tontura vertigem labirintite sindrome vestibular vppb vertigem posicional paroxistica benigna neurite vestibular doenca de meniere vestibulopatia migranea vestibular",
- "cid": [],
+ "cid": [
+  [
+   "R42",
+   "Tontura e vertigem"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (NEU-03_vertigem.json, v0.2.0)",

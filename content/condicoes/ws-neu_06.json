@@ -3,7 +3,12 @@
  "nome": "Primeiro episódio convulsivo",
  "cat": "Emergência",
  "alias": "primeiro episodio convulsivo primeira convulsao primeiro episodio convulsao inaugural",
- "cid": [],
+ "cid": [
+  [
+   "R56.8",
+   "Convulsão NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (NEU-06_primeira_convulsao.json, v0.2.0)",

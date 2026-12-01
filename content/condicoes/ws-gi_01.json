@@ -3,7 +3,12 @@
  "nome": "Diarreia aguda / gastroenterite",
  "cat": "Gastrointestinal",
  "alias": "diarreia aguda gastroenterite diarreia gastroenterite geca diarreia e vomito diarreia aguda",
- "cid": [],
+ "cid": [
+  [
+   "A09",
+   "Gastroenterite infecciosa presumida"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (GI-01_diarreia_aguda.json, v0.2.0)",

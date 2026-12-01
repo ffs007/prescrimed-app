@@ -3,7 +3,12 @@
  "nome": "Dor pélvica aguda / DIP",
  "cat": "Urinário",
  "alias": "dor pelvica aguda dip dor pelvica dip doenca inflamatoria pelvica anexite",
- "cid": [],
+ "cid": [
+  [
+   "N73.9",
+   "Doença inflamatória pélvica feminina NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (URO-08_dip.json, v0.2.0)",

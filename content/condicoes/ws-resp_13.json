@@ -3,7 +3,12 @@
  "nome": "DPOC exacerbado",
  "cat": "Emergência",
  "alias": "dpoc exacerbado dpoc exacerbacao de dpoc bronquite cronica exacerbada enfisema",
- "cid": [],
+ "cid": [
+  [
+   "J44.1",
+   "DPOC com exacerbação aguda"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (RESP-13_dpoc.json, v0.2.0)",

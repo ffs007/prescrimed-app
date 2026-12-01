@@ -3,7 +3,12 @@
  "nome": "Dissecção de aorta",
  "cat": "Emergência",
  "alias": "disseccao de aorta disseccao de aorta disseccao aortica aneurisma dissecante",
- "cid": [],
+ "cid": [
+  [
+   "I71.0",
+   "Dissecção da aorta"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (CAR-10_dissecacao.json, v0.2.0)",

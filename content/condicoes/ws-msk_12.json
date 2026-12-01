@@ -3,7 +3,12 @@
  "nome": "Lesão meniscal / ligamentar",
  "cat": "Musculoesquelético",
  "alias": "lesao meniscal ligamentar lesao meniscal ligamentar lesao meniscal ligamentar lesao meniscal lesao ligamentar do joelho rotura de menisco entorse de joelho lesao de ligamento cruzado anterior lca trauma de joelho",
- "cid": [],
+ "cid": [
+  [
+   "S83.9",
+   "Lesão do joelho NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (MSK-12_lesao_meniscal.json, v0.2.0)",

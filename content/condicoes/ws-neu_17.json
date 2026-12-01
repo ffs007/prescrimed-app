@@ -3,7 +3,12 @@
  "nome": "Neuropatia periférica aguda",
  "cat": "Emergência",
  "alias": "neuropatia periferica aguda neuropatia periferica aguda sindrome de guillain barre polirradiculoneuropatia inflamatoria aguda polineuropatia aguda neuropatia do paciente critico polineuropatia da doenca critica porfiria aguda intermitente neuropatia difterica neuropatia toxica",
- "cid": [],
+ "cid": [
+  [
+   "G62.9",
+   "Polineuropatia NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (NEU-17_neuropatia_periferica_aguda.json, v0.2.0)",

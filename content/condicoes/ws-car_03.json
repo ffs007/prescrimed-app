@@ -3,7 +3,12 @@
  "nome": "Hipertensão assintomática",
  "cat": "Cardiovascular",
  "alias": "hipertensao assintomatica hipertensao pressao alta assintomatica hipertensao arterial has hipertensao estagio hipertensao estagio hipertensao resistente",
- "cid": [],
+ "cid": [
+  [
+   "I10",
+   "Hipertensão essencial"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (CAR-03_hipertensao_assintomatica.json, v0.2.0)",

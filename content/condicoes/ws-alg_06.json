@@ -3,7 +3,12 @@
  "nome": "Reação a contraste",
  "cat": "Alergias",
  "alias": "reacao a contraste reacao a contraste alergia a contraste reacao ao contraste iodado",
- "cid": [],
+ "cid": [
+  [
+   "T88.7",
+   "Reação adversa a droga ou medicamento NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (ALG-06_contraste.json, v0.2.0)",

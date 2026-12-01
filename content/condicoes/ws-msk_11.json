@@ -3,7 +3,12 @@
  "nome": "Dor miofascial",
  "cat": "Musculoesquelético",
  "alias": "dor miofascial dor miofascial dor miofascial sindrome dolorosa miofascial dor miofascial com pontos gatilho ponto gatilho trigger point sindrome do ponto gatilho",
- "cid": [],
+ "cid": [
+  [
+   "M79.1",
+   "Mialgia"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (MSK-11_dor_miofascial.json, v0.2.0)",

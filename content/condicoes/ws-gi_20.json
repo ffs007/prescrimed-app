@@ -3,7 +3,12 @@
  "nome": "Colecistite aguda",
  "cat": "Emergência",
  "alias": "colecistite aguda colecistite aguda colecistite colecistite calculosa colecistite alitiasica vesicula inflamada murphy positivo",
- "cid": [],
+ "cid": [
+  [
+   "K81.0",
+   "Colecistite aguda"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (GI-20_colecistite.json, v0.2.0)",

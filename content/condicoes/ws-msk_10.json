@@ -3,7 +3,12 @@
  "nome": "Osteoartrite em crise",
  "cat": "Musculoesquelético",
  "alias": "osteoartrite em crise osteoartrite artrose crise de artrose dor no joelho",
- "cid": [],
+ "cid": [
+  [
+   "M19.9",
+   "Artrose NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (MSK-10_osteoartrite.json, v0.2.0)",

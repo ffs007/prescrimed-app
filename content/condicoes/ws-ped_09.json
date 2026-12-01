@@ -3,7 +3,12 @@
  "nome": "Convulsão febril",
  "cat": "Pediatria",
  "alias": "convulsao febril convulsao febril crise febril convulsao na crianca crise convulsiva febril convulsao febril simples convulsao febril complexa",
- "cid": [],
+ "cid": [
+  [
+   "R56.0",
+   "Convulsão febril"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (PED-09_convulsao_febril.json, v0.2.0)",

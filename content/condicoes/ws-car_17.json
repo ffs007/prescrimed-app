@@ -3,7 +3,12 @@
  "nome": "Endocardite infecciosa",
  "cat": "Emergência",
  "alias": "endocardite infecciosa endocardite infecciosa endocardite bacteriana endocardite ie vegetacao valvar endocardite de protese valvar",
- "cid": [],
+ "cid": [
+  [
+   "I33.9",
+   "Endocardite aguda NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (CAR-17_endocardite.json, v0.2.0)",

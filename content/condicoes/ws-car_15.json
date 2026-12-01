@@ -3,7 +3,12 @@
  "nome": "Bradicardia sintomática",
  "cat": "Emergência",
  "alias": "bradicardia sintomatica bradicardia sintomatica bradiarritmia bradicardia com instabilidade bloqueio atrioventricular bloqueio av total bav total doenca do no sinusal bradicardia grave",
- "cid": [],
+ "cid": [
+  [
+   "R00.1",
+   "Bradicardia NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (CAR-15_bradicardia_sintomatica.json, v0.2.0)",

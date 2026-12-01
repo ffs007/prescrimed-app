@@ -3,7 +3,12 @@
  "nome": "Febre sem foco",
  "cat": "Pediatria",
  "alias": "febre sem foco febre sem foco febre na crianca sindrome febril aguda febre de origem indeterminada aguda",
- "cid": [],
+ "cid": [
+  [
+   "R50.9",
+   "Febre NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (PED-01_febre.json, v0.2.0)",

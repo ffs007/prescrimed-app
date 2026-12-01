@@ -3,7 +3,12 @@
  "nome": "Doença ulcerosa / H. pylori",
  "cat": "Gastrointestinal",
  "alias": "doenca ulcerosa h pylori doenca ulcerosa peptica ulcera peptica ulcera gastrica ulcera duodenal helicobacter pylori doenca ulcerosa h pylori erradicacao de h pylori",
- "cid": [],
+ "cid": [
+  [
+   "K26.9",
+   "Úlcera duodenal NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (GI-19_ulcera_hpylori.json, v0.2.0)",

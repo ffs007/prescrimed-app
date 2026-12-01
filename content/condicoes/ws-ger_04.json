@@ -3,7 +3,12 @@
  "nome": "Incontinência urinária",
  "cat": "Geriatria",
  "alias": "incontinencia urinaria incontinencia urinaria perda de urina bexiga hiperativa incontinencia no idoso",
- "cid": [],
+ "cid": [
+  [
+   "R32",
+   "Incontinência urinária NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (GER-04_incontinencia.json, v0.2.0)",

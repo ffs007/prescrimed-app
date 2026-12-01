@@ -3,7 +3,12 @@
  "nome": "Confusão mental / rebaixamento",
  "cat": "Emergência",
  "alias": "confusao mental rebaixamento confusao mental rebaixamento de consciencia delirium coma",
- "cid": [],
+ "cid": [
+  [
+   "F05.9",
+   "Delirium NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (NEU-09_confusao.json, v0.2.0)",

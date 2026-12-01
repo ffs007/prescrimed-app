@@ -3,7 +3,12 @@
  "nome": "Síncope e perda transitória de consciência",
  "cat": "Emergência",
  "alias": "sincope e perda transitoria de consciencia sincope desmaio perda de consciencia lipotimia sincope vasovagal sincope reflexa sincope ortostatica sincope cardiaca perda transitoria de consciencia",
- "cid": [],
+ "cid": [
+  [
+   "R55",
+   "Síncope e colapso"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (NEU-04_sincope.json, v0.2.0)",

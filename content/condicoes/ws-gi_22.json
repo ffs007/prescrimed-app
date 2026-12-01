@@ -3,7 +3,12 @@
  "nome": "Abscesso perianal",
  "cat": "Emergência",
  "alias": "abscesso perianal abscesso perianal abscesso anorretal abscesso perirretal abscesso isquiorretal abscesso interesfincteriano abscesso supraelevador",
- "cid": [],
+ "cid": [
+  [
+   "K61.0",
+   "Abscesso anal"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (GI-22_abscesso_perianal.json, v0.2.0)",

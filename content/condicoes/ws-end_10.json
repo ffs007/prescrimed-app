@@ -3,7 +3,12 @@
  "nome": "Hiponatremia",
  "cat": "Emergência",
  "alias": "hiponatremia hiponatremia hiponatremia hiponatremia hipotonica hiponatremia dilucional siadh sindrome da secrecao inapropriada de hormonio antidiuretico",
- "cid": [],
+ "cid": [
+  [
+   "E87.1",
+   "Hiponatremia"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (END-10_hiponatremia.json, v0.2.0)",

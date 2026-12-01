@@ -3,7 +3,12 @@
  "nome": "Síndrome respiratória viral grave",
  "cat": "Emergência",
  "alias": "sindrome respiratoria viral grave srag sindrome respiratoria aguda grave influenza grave covid grave",
- "cid": [],
+ "cid": [
+  [
+   "J22",
+   "Infecção respiratória aguda de vias inferiores NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (INF-07_srag.json, v0.2.0)",

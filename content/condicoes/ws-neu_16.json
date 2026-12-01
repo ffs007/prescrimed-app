@@ -3,7 +3,12 @@
  "nome": "Encefalite",
  "cat": "Emergência",
  "alias": "encefalite encefalite encefalite viral encefalite herpetica",
- "cid": [],
+ "cid": [
+  [
+   "G04.9",
+   "Encefalite NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (NEU-16_encefalite.json, v0.2.0)",

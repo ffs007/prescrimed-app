@@ -3,7 +3,12 @@
  "nome": "Fibrilação atrial com resposta rápida",
  "cat": "Emergência",
  "alias": "fibrilacao atrial com resposta rapida fibrilacao atrial com resposta rapida fa com resposta ventricular rapida fibrilacao atrial rapida fa de alta resposta fibrilacao atrial com instabilidade",
- "cid": [],
+ "cid": [
+  [
+   "I48.9",
+   "Fibrilação atrial NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (CAR-13_fa_resposta_rapida.json, v0.2.0)",

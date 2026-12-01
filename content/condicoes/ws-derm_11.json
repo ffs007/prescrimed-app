@@ -3,7 +3,12 @@
  "nome": "Herpes simples",
  "cat": "Dermatológico",
  "alias": "herpes simples herpes simples herpes labial herpes labialis gengivoestomatite herpetica herpes cutaneo eczema herpetico erupcao variceliforme de kaposi herpes recidivante",
- "cid": [],
+ "cid": [
+  [
+   "B00.9",
+   "Herpes simples NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (DERM-11_herpes_simples.json, v0.2.0)",

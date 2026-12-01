@@ -3,7 +3,12 @@
  "nome": "ITU pediátrica",
  "cat": "Pediatria",
  "alias": "itu pediatrica itu pediatrica infeccao do trato urinario na crianca infeccao urinaria na infancia pielonefrite pediatrica cistite na crianca febre sem foco no lactente bacteriuria febril",
- "cid": [],
+ "cid": [
+  [
+   "N39.0",
+   "Infecção do trato urinário de localização NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (PED-13_itu_pediatrica.json, v0.2.0)",

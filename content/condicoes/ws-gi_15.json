@@ -3,7 +3,12 @@
  "nome": "Diverticulite suspeita",
  "cat": "Gastrointestinal",
  "alias": "diverticulite suspeita diverticulite dor em fossa iliaca esquerda doenca diverticular diverticulite nao complicada diverticulite complicada abscesso pericolico",
- "cid": [],
+ "cid": [
+  [
+   "K57.3",
+   "Diverticulite do intestino grosso"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (GI-15_diverticulite.json, v0.2.0)",

@@ -3,7 +3,12 @@
  "nome": "Suspeita de AVC",
  "cat": "Emergência",
  "alias": "suspeita de avc avc derrame acidente vascular cerebral isquemia cerebral avc isquemico agudo deficit neurologico focal",
- "cid": [],
+ "cid": [
+  [
+   "I63.9",
+   "Infarto cerebral NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (NEU-08_avc.json, v0.2.0)",

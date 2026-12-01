@@ -3,7 +3,12 @@
  "nome": "Pneumonia suspeita (PAC)",
  "cat": "Emergência",
  "alias": "pneumonia suspeita pneumonia pac pneumonia adquirida na comunidade infeccao pulmonar",
- "cid": [],
+ "cid": [
+  [
+   "J18.9",
+   "Pneumonia NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (RESP-14_pneumonia.json, v0.2.0)",

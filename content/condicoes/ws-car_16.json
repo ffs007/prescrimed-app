@@ -3,7 +3,12 @@
  "nome": "Miocardite",
  "cat": "Emergência",
  "alias": "miocardite miocardite miocardite aguda miocardite viral miocardite fulminante miocardite autoimune inflamacao do miocardio",
- "cid": [],
+ "cid": [
+  [
+   "I40.9",
+   "Miocardite aguda NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (CAR-16_miocardite.json, v0.2.0)",

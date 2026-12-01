@@ -3,7 +3,12 @@
  "nome": "Abscesso periamigdaliano",
  "cat": "Emergência",
  "alias": "abscesso periamigdaliano abscesso periamigdaliano abscesso amigdaliano amigdalite complicada",
- "cid": [],
+ "cid": [
+  [
+   "J36",
+   "Abscesso periamigdaliano"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (OFT-03_abscesso_periamigdaliano.json, v0.2.0)",

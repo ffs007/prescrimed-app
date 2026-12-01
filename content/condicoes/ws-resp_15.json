@@ -3,7 +3,12 @@
  "nome": "Dispneia a esclarecer",
  "cat": "Emergência",
  "alias": "dispneia a esclarecer dispneia falta de ar dificuldade para respirar cansado para respirar",
- "cid": [],
+ "cid": [
+  [
+   "R06.0",
+   "Dispneia"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (RESP-15_dispneia.json, v0.2.0)",

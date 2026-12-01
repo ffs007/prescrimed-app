@@ -3,7 +3,12 @@
  "nome": "Trauma dentário",
  "cat": "Pequenos traumas",
  "alias": "trauma dentario trauma dentario trauma dental traumatismo dentario avulsao dentaria dente avulsionado dente extruido luxacao dentaria fratura coronaria dente quebrado dente deslocado queda de dente",
- "cid": [],
+ "cid": [
+  [
+   "S02.5",
+   "Fratura de dente"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (TRA-10_trauma_dentario.json, v0.2.0)",

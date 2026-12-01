@@ -3,7 +3,12 @@
  "nome": "Lombociatalgia com sinais neurológicos",
  "cat": "Neurológico",
  "alias": "lombociatalgia com sinais neurologicos lombociatalgia ciatica dor lombar com irradiacao hernia de disco lombar radiculopatia lombar",
- "cid": [],
+ "cid": [
+  [
+   "M54.3",
+   "Ciática"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (NEU-11_lombociatalgia.json, v0.2.0)",

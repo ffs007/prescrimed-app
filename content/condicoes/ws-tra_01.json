@@ -3,7 +3,12 @@
  "nome": "Ferimento cortante / sutura",
  "cat": "Pequenos traumas",
  "alias": "ferimento cortante sutura ferimento cortante sutura corte laceracao",
- "cid": [],
+ "cid": [
+  [
+   "T14.1",
+   "Ferida aberta NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (TRA-01_ferimento.json, v0.2.0)",

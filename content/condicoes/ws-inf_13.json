@@ -3,7 +3,12 @@
  "nome": "Infecção de ferida",
  "cat": "Infectologia",
  "alias": "infeccao de ferida infeccao de ferida ferida infectada infeccao de sitio cirurgico ferida cirurgica infectada abscesso de ferida mordedura infectada ferida traumatica infectada deiscencia com secrecao purulenta",
- "cid": [],
+ "cid": [
+  [
+   "L08.9",
+   "Infecção local da pele NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (INF-13_infeccao_de_ferida.json, v0.2.0)",

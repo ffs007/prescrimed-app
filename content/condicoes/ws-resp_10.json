@@ -3,7 +3,12 @@
  "nome": "Dor de garganta inespecífica",
  "cat": "Respiratório/ORL",
  "alias": "dor de garganta inespecifica dor de garganta odinofagia garganta inflamada faringite viral dor de garganta sem exsudato odinofagia inespecifica",
- "cid": [],
+ "cid": [
+  [
+   "J02.9",
+   "Faringite aguda NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (RESP-10_dor_garganta.json, v0.2.0)",

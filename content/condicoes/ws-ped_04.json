@@ -3,7 +3,12 @@
  "nome": "Asma na infância",
  "cat": "Pediatria",
  "alias": "asma na infancia asma infantil crise asmatica exacerbacao de asma sibilancia recorrente broncoespasmo chiado no peito",
- "cid": [],
+ "cid": [
+  [
+   "J45.9",
+   "Asma NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (PED-04_asma.json, v0.2.0)",

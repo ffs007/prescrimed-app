@@ -3,7 +3,12 @@
  "nome": "Intoxicação alimentar",
  "cat": "Gastrointestinal",
  "alias": "intoxicacao alimentar intoxicacao alimentar surto alimentar gastroenterite por alimento toxinfeccao",
- "cid": [],
+ "cid": [
+  [
+   "A05.9",
+   "Intoxicação alimentar NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (GI-17_intoxicacao_alimentar.json, v0.2.0)",

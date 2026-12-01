@@ -3,7 +3,12 @@
  "nome": "Desnutrição no idoso",
  "cat": "Geriatria",
  "alias": "desnutricao no idoso desnutricao desnutricao proteico calorica desnutricao no idoso perda de peso involuntaria sarcopenia risco nutricional",
- "cid": [],
+ "cid": [
+  [
+   "E43",
+   "Desnutrição protéico-energética NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (GER-08_desnutricao.json, v0.2.0)",

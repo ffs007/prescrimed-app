@@ -3,7 +3,12 @@
  "nome": "Queimadura química",
  "cat": "Pequenos traumas",
  "alias": "queimadura quimica queimadura quimica queimadura por acido queimadura por base queimadura por alcali queimadura ocular quimica acido fluoridrico lesao por cimento",
- "cid": [],
+ "cid": [
+  [
+   "T65.9",
+   "Toxicidade por contato com substância química NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (TRA-03_queimadura_quimica.json, v0.2.0)",

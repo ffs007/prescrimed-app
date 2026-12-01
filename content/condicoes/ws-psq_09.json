@@ -3,7 +3,12 @@
  "nome": "Transtorno bipolar em crise",
  "cat": "Emergência",
  "alias": "transtorno bipolar em crise transtorno bipolar em crise crise maniaca mania episodio maniaco episodio misto depressao bipolar agitacao maniaca",
- "cid": [],
+ "cid": [
+  [
+   "F31.9",
+   "Transtorno bipolar NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (PSQ-09_bipolar_crise.json, v0.2.0)",

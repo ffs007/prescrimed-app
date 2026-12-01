@@ -3,7 +3,12 @@
  "nome": "Tendinite / bursite",
  "cat": "Musculoesquelético",
  "alias": "tendinite bursite tendinite bursite tendinopatia ombro doloroso tendinopatia do manguito rotador bursite subacromial bursite olecraniana bursite pre patelar bursite trocanterica epicondilite lateral epicondilite medial cotovelo do tenista ombro congelado capsulite adesiva tendinopatia patelar tendinopatia do tendao de aquiles",
- "cid": [],
+ "cid": [
+  [
+   "M77.9",
+   "Entesopatia NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (MSK-07_tendinite.json, v0.2.0)",

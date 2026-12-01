@@ -3,7 +3,12 @@
  "nome": "Trabalho de parto / ameaça de parto prematuro",
  "cat": "Emergência",
  "alias": "trabalho de parto ameaca de parto prematuro trabalho de parto parto prematuro ameaca de parto prematuro trabalho de parto prematuro falso trabalho de parto rotura prematura de membranas contracoes uterinas",
- "cid": [],
+ "cid": [
+  [
+   "O60.0",
+   "Trabalho de parto prematuro sem parto"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (GO-04_parto.json, v0.2.0)",

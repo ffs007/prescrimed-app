@@ -3,7 +3,12 @@
  "nome": "Violência sexual / profilaxia IST",
  "cat": "Emergência",
  "alias": "violencia sexual profilaxia ist violencia sexual estupro profilaxia ist profilaxia hiv abuso sexual violencia sexual e domestica profilaxia pos exposicao sexual contracepcao de emergencia",
- "cid": [],
+ "cid": [
+  [
+   "T74.2",
+   "Abuso sexual"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (GO-07_violencia_sexual.json, v0.2.0)",

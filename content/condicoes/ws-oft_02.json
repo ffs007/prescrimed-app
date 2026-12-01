@@ -3,7 +3,12 @@
  "nome": "Trauma ocular",
  "cat": "Emergência",
  "alias": "trauma ocular trauma ocular corpo estranho ocular queimadura ocular ferimento ocular",
- "cid": [],
+ "cid": [
+  [
+   "S05.9",
+   "Lesão do olho e órbita NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (OFT-02_trauma_ocular.json, v0.2.0)",

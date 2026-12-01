@@ -3,7 +3,12 @@
  "nome": "Hordéolo / calázio",
  "cat": "Oftalmo/Otorrino",
  "alias": "hordeolo calazio hordeolo calazio hordeolo tercol calazio chalazio hordeolo interno hordeolo externo",
- "cid": [],
+ "cid": [
+  [
+   "H00.0",
+   "Hordéolo"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (OFT-10_hordeolo_calazio.json, v0.2.0)",

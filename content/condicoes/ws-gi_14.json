@@ -3,7 +3,12 @@
  "nome": "Apendicite suspeita",
  "cat": "Emergência",
  "alias": "apendicite suspeita apendicite dor na fossa iliaca direita apendicite aguda apendicite nao complicada plastrao apendicular escore de alvarado",
- "cid": [],
+ "cid": [
+  [
+   "K37",
+   "Apendicite aguda"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (GI-14_apendicite.json, v0.2.0)",

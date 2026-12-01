@@ -3,7 +3,12 @@
  "nome": "Conjuntivite",
  "cat": "Respiratório/ORL",
  "alias": "conjuntivite conjuntivite olho vermelho remela conjuntivite bacteriana conjuntivite viral conjuntivite alergica conjuntivite neonatal secrecao ocular",
- "cid": [],
+ "cid": [
+  [
+   "H10.9",
+   "Conjuntivite NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (RESP-09_conjuntivite.json, v0.2.0)",

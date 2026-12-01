@@ -3,7 +3,12 @@
  "nome": "Picada de inseto / reação local",
  "cat": "Dermatológico",
  "alias": "picada de inseto reacao local picada de inseto picada de mosquito reacao local prurigo papular urticaria picada de aranha picada de marimbondo escorpionismo",
- "cid": [],
+ "cid": [
+  [
+   "T63.4",
+   "Toxicidade por contato com artrópodes"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (DERM-09_picada.json, v0.2.0)",

@@ -3,7 +3,12 @@
  "nome": "Cefaleia primária / enxaqueca",
  "cat": "Neurológico",
  "alias": "cefaleia primaria enxaqueca cefaleia enxaqueca dor de cabeca migranea",
- "cid": [],
+ "cid": [
+  [
+   "G43.9",
+   "Enxaqueca NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (NEU-01_cefaleia_primaria.json, v0.2.0)",

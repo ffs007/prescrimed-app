@@ -3,7 +3,12 @@
  "nome": "Corpo estranho cutâneo",
  "cat": "Pequenos traumas",
  "alias": "corpo estranho cutaneo corpo estranho cutaneo corpo estranho em pele espinho farpao vidro no pe agulha no pe lasca de madeira corpo estranho na planta do pe corpo estranho na palma da mao",
- "cid": [],
+ "cid": [
+  [
+   "T14.1",
+   "Ferida aberta NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (TRA-08_corpo_estranho_cutaneo.json, v0.2.0)",

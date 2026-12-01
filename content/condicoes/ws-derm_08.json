@@ -3,7 +3,12 @@
  "nome": "Queimadura superficial",
  "cat": "Dermatológico",
  "alias": "queimadura superficial queimadura queimadura de grau queimadura superficial escaldadura",
- "cid": [],
+ "cid": [
+  [
+   "T30.0",
+   "Queimadura NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (DERM-08_queimadura.json, v0.2.0)",

@@ -3,7 +3,12 @@
  "nome": "Quedas no idoso",
  "cat": "Geriatria",
  "alias": "quedas no idoso queda quedas idoso que caiu fratura por queda",
- "cid": [],
+ "cid": [
+  [
+   "R29.6",
+   "Tendência a quedas NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (GER-01_quedas.json, v0.2.0)",

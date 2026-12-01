@@ -3,7 +3,12 @@
  "nome": "Zika",
  "cat": "Infectologia",
  "alias": "zika zika zika virus zikv febre pelo zika exantema por zika sindrome congenita do zika",
- "cid": [],
+ "cid": [
+  [
+   "A92.8",
+   "Outras arboviroses víricas"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (INF-09_zika.json, v0.2.0)",

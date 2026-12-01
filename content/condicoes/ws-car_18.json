@@ -3,7 +3,12 @@
  "nome": "Pericardite aguda",
  "cat": "Cardiovascular",
  "alias": "pericardite aguda pericardite aguda pericardite pericardite viral pericardite idiopatica pericardite uremica pericardite pos infarto sindrome de dressler miopericardite",
- "cid": [],
+ "cid": [
+  [
+   "I30.9",
+   "Pericardite aguda NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (CAR-18_pericardite_aguda.json, v0.2.0)",

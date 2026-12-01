@@ -3,7 +3,12 @@
  "nome": "Estado hiperosmolar",
  "cat": "Emergência",
  "alias": "estado hiperosmolar estado hiperosmolar estado hiperosmolar estado hiperglicemico hiperosmolar ehh coma hiperosmolar nao cetotico sindrome hiperosmolar hiperglicemica",
- "cid": [],
+ "cid": [
+  [
+   "E11.0",
+   "DM2 com coma hiperosmolar"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (END-09_estado_hiperosmolar.json, v0.2.0)",

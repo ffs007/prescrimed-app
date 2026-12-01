@@ -3,7 +3,12 @@
  "nome": "Meningite bacteriana",
  "cat": "Emergência",
  "alias": "meningite bacteriana meningite meningite bacteriana meningococo",
- "cid": [],
+ "cid": [
+  [
+   "G00.9",
+   "Meningite bacteriana NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (NEU-15_meningite.json, v0.2.0)",

@@ -3,7 +3,12 @@
  "nome": "Dor articular aguda (ombro/joelho)",
  "cat": "Musculoesquelético",
  "alias": "dor articular aguda dor articular artralgia monoartrite aguda joelho quente derrame articular dor no joelho dor no ombro ombro doloroso artrite aguda bursite tendinite aguda",
- "cid": [],
+ "cid": [
+  [
+   "M25.5",
+   "Dor em articulação"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (MSK-03_dor_articular.json, v0.2.0)",

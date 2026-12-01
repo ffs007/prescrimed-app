@@ -3,7 +3,12 @@
  "nome": "Síndrome mão-pé-boca",
  "cat": "Pediatria",
  "alias": "sindrome mao pe boca sindrome mao pe boca mao pe boca doenca de mao pe boca hfmd exantema vesicular por enterovirus estomatite vesicular com exantema herpangina com exantema",
- "cid": [],
+ "cid": [
+  [
+   "B08.4",
+   "Síndrome mão-pé-boca enteroviral"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (PED-11_mao_pe_boca.json, v0.2.0)",

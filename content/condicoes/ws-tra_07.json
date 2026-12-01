@@ -3,7 +3,12 @@
  "nome": "Luxação",
  "cat": "Pequenos traumas",
  "alias": "luxacao luxacao luxacao articular articulacao deslocada luxacao glenoumeral luxacao de patela luxacao de dedo luxacao de mandibula luxacao de quadril protese articular luxada",
- "cid": [],
+ "cid": [
+  [
+   "T14.3",
+   "Luxação, entorse e distensão NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (TRA-07_luxacao.json, v0.2.0)",
