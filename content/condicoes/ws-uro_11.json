@@ -3,7 +3,12 @@
  "nome": "Injúria renal aguda",
  "cat": "Emergência",
  "alias": "injuria renal aguda injuria renal aguda ira insuficiencia renal aguda",
- "cid": [],
+ "cid": [
+  [
+   "N17.9",
+   "Injúria renal aguda NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (URO-11_ira.json, v0.2.0)",

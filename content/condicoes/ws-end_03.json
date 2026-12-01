@@ -3,7 +3,12 @@
  "nome": "Hiperglicemia assintomática",
  "cat": "Endócrino",
  "alias": "hiperglicemia assintomatica hiperglicemia glicose alta diabetes descompensado glicemia elevada",
- "cid": [],
+ "cid": [
+  [
+   "R73.9",
+   "Hiperglicemia NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (END-03_hiperglicemia.json, v0.2.0)",

@@ -3,7 +3,12 @@
  "nome": "Úlcera por pressão",
  "cat": "Geriatria",
  "alias": "ulcera por pressao ulcera por pressao escaras lesao por pressao ulcera de decubito ferida por pressao",
- "cid": [],
+ "cid": [
+  [
+   "L89.9",
+   "Úlcera de pressão NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (GER-06_ulcera_pressao.json, v0.2.0)",

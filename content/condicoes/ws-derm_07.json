@@ -3,7 +3,12 @@
  "nome": "Ferida cutânea crônica",
  "cat": "Dermatológico",
  "alias": "ferida cutanea cronica ferida cronica ulcera de perna ferida que nao cicatriza ulcera venosa",
- "cid": [],
+ "cid": [
+  [
+   "L98.4",
+   "Úlcera cutânea NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (DERM-07_ferida_cronica.json, v0.2.0)",

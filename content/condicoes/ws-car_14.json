@@ -3,7 +3,12 @@
  "nome": "Taquicardia supraventricular",
  "cat": "Emergência",
  "alias": "taquicardia supraventricular taquicardia supraventricular tsv taquicardia paroxistica supraventricular tpsv taquicardia de qrs estreito regular taquicardia por reentrada nodal avnrt taquicardia por reentrada atrioventricular avrt",
- "cid": [],
+ "cid": [
+  [
+   "I47.1",
+   "Taquicardia supraventricular paroxística"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (CAR-14_tsv.json, v0.2.0)",

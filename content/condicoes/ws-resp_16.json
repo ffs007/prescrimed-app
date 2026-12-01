@@ -3,7 +3,12 @@
  "nome": "Dor torácica pleurítica",
  "cat": "Emergência",
  "alias": "dor toracica pleuritica dor pleuritica dor ao respirar dor toracica respiratoria pleurisia",
- "cid": [],
+ "cid": [
+  [
+   "R07.1",
+   "Dor torácica ao respirar"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (RESP-16_dor_pleuritica.json, v0.2.0)",

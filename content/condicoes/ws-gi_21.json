@@ -3,7 +3,12 @@
  "nome": "Doença inflamatória intestinal em surto",
  "cat": "Gastrointestinal",
  "alias": "doenca inflamatoria intestinal em surto doenca inflamatoria intestinal em surto dii em atividade surto de crohn surto de retocolite ulcerativa colite ulcerativa ativa doenca de crohn ativa",
- "cid": [],
+ "cid": [
+  [
+   "K50.9",
+   "Doença de Crohn NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (GI-21_dii_surto.json, v0.2.0)",

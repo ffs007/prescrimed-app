@@ -3,7 +3,12 @@
  "nome": "ITU complicada",
  "cat": "Urinário",
  "alias": "itu complicada itu complicada infeccao urinaria complicada pielonefrite complicada itu em gestante itu em homem itu associada a cateter itu obstrutiva sepse de foco urinario",
- "cid": [],
+ "cid": [
+  [
+   "N39.0",
+   "Infecção do trato urinário de localização NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (URO-12_itu_complicada.json, v0.2.0)",

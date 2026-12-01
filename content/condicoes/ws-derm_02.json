@@ -3,7 +3,12 @@
  "nome": "Abscesso cutâneo",
  "cat": "Dermatológico",
  "alias": "abscesso cutaneo abscesso furunculo colecao purulenta carbunculo abscesso de pele abscesso recorrente",
- "cid": [],
+ "cid": [
+  [
+   "L02.9",
+   "Abscesso cutâneo NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (DERM-02_abscesso.json, v0.2.0)",

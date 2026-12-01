@@ -3,7 +3,12 @@
  "nome": "Corpo estranho ouvido/nariz",
  "cat": "Respiratório/ORL",
  "alias": "corpo estranho ouvido nariz corpo estranho nasal corpo estranho no ouvido objeto no nariz objeto no ouvido corpo estranho de conduto auditivo rinorreia fetida unilateral",
- "cid": [],
+ "cid": [
+  [
+   "T16",
+   "Corpo estranho em orifício natural"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (RESP-08_corpo_estranho.json, v0.2.0)",

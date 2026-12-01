@@ -3,7 +3,12 @@
  "nome": "Reação alérgica a medicamento",
  "cat": "Alergias",
  "alias": "reacao alergica a medicamento alergia a medicamento reacao adversa a farmaco rash medicamentoso alergia a antibiotico exantema medicamentoso dress stevens johnson",
- "cid": [],
+ "cid": [
+  [
+   "L27.0",
+   "Erupção cutânea por drogas e medicamentos"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (ALG-02_alergia_medicamento.json, v0.2.0)",

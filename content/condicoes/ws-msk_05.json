@@ -3,7 +3,12 @@
  "nome": "Contusão / trauma leve",
  "cat": "Musculoesquelético",
  "alias": "contusao trauma leve contusao trauma leve hematoma batida",
- "cid": [],
+ "cid": [
+  [
+   "T14.0",
+   "Contusão superficial NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (MSK-05_contusao.json, v0.2.0)",

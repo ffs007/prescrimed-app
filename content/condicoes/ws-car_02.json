@@ -3,7 +3,12 @@
  "nome": "Crise hipertensiva (urgência vs emergência)",
  "cat": "Emergência",
  "alias": "crise hipertensiva crise hipertensiva emergencia hipertensiva urgencia hipertensiva hipertensao grave pressao alta",
- "cid": [],
+ "cid": [
+  [
+   "I16.9",
+   "Crise hipertensiva NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (CAR-02_crise_hipertensiva.json, v0.2.0)",

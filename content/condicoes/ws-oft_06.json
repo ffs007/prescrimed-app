@@ -3,7 +3,12 @@
  "nome": "Surdez súbita",
  "cat": "Oftalmo/Otorrino",
  "alias": "surdez subita surdez subita perda auditiva subita hipoacusia subita perda auditiva sensorioneural subita neurossensorial subita",
- "cid": [],
+ "cid": [
+  [
+   "H91.2",
+   "Perda súbita idiopática da audição"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (OFT-06_surdez_subita.json, v0.2.0)",

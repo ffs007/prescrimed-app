@@ -3,7 +3,12 @@
  "nome": "Palpitações / taquicardia / bradicardia",
  "cat": "Emergência",
  "alias": "palpitacoes taquicardia bradicardia palpitacoes taquicardia bradicardia arritmia coracao acelerado fibrilacao atrial taquicardia supraventricular extrassistoles",
- "cid": [],
+ "cid": [
+  [
+   "R00.8",
+   "Arritmia cardíaca NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (CAR-04_palpitacoes.json, v0.2.0)",

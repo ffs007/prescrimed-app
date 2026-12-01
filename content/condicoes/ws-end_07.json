@@ -3,7 +3,12 @@
  "nome": "Síndrome metabólica / obesidade",
  "cat": "Endócrino",
  "alias": "sindrome metabolica obesidade sindrome metabolica obesidade resistencia insulinica sobrepeso obesidade abdominal dislipidemia aterogenica",
- "cid": [],
+ "cid": [
+  [
+   "E66.9",
+   "Obesidade NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (END-07_metabolica.json, v0.2.0)",

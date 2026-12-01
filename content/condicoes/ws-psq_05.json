@@ -3,7 +3,12 @@
  "nome": "Episódio depressivo",
  "cat": "Psiquiatria",
  "alias": "episodio depressivo depressao episodio depressivo transtorno depressivo maior tristeza persistente depressao maior",
- "cid": [],
+ "cid": [
+  [
+   "F32.9",
+   "Episódio depressivo NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (PSQ-05_depressao.json, v0.2.0)",

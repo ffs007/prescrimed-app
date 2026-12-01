@@ -3,7 +3,12 @@
  "nome": "Cólica biliar suspeita",
  "cat": "Gastrointestinal",
  "alias": "colica biliar suspeita colica biliar pedra na vesicula colelitiase sintomatica dor biliar crise de vesicula",
- "cid": [],
+ "cid": [
+  [
+   "K80.2",
+   "Colecistolitíase sem colecistite"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (GI-12_colica_biliar.json, v0.2.0)",

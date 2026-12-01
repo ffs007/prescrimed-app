@@ -3,7 +3,12 @@
  "nome": "Sangramento digestivo alto suspeito",
  "cat": "Emergência",
  "alias": "sangramento digestivo alto suspeito hematemese melena hemorragia digestiva alta hda varizes esofagicas",
- "cid": [],
+ "cid": [
+  [
+   "K92.2",
+   "Hemorragia gastrointestinal NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (GI-09_hda.json, v0.2.0)",

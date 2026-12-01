@@ -3,7 +3,12 @@
  "nome": "Erupção cutânea aguda (exantema)",
  "cat": "Dermatológico",
  "alias": "erupcao cutanea aguda exantema erupcao cutanea rash manchas na pele",
- "cid": [],
+ "cid": [
+  [
+   "R21",
+   "Exantema e erupção cutânea NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (DERM-03_exantema.json, v0.2.0)",

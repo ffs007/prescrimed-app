@@ -3,7 +3,12 @@
  "nome": "Pancreatite aguda",
  "cat": "Emergência",
  "alias": "pancreatite aguda pancreatite dor pancreatica pancreatite aguda pancreatite biliar",
- "cid": [],
+ "cid": [
+  [
+   "K85.9",
+   "Pancreatite aguda NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (GI-13_pancreatite.json, v0.2.0)",

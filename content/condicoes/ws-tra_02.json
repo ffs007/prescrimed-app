@@ -3,7 +3,12 @@
  "nome": "Mordedura animal",
  "cat": "Pequenos traumas",
  "alias": "mordedura animal mordedura mordida de cachorro mordedura animal mordida de gato mordedura humana arranhadura de animal",
- "cid": [],
+ "cid": [
+  [
+   "T14.1",
+   "Ferida aberta NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (TRA-02_mordedura.json, v0.2.0)",

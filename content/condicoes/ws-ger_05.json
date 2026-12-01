@@ -3,7 +3,12 @@
  "nome": "Constipação no idoso",
  "cat": "Geriatria",
  "alias": "constipacao no idoso constipacao intestino preso obstipacao constipacao no idoso fecaloma impactacao fecal",
- "cid": [],
+ "cid": [
+  [
+   "K59.0",
+   "Constipação"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (GER-05_constipacao.json, v0.2.0)",

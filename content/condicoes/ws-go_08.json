@@ -3,7 +3,12 @@
  "nome": "Gravidez ectópica",
  "cat": "Emergência",
  "alias": "gravidez ectopica gravidez ectopica gravidez ectopica ectopica gestacao ectopica gestacao tubaria gravidez tubaria ectopica rota gestacao de localizacao indeterminada",
- "cid": [],
+ "cid": [
+  [
+   "O00.9",
+   "Gravidez ectópica NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (GO-08_gravidez_ectopica.json, v0.2.0)",

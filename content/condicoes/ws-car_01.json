@@ -3,7 +3,12 @@
  "nome": "Dor torácica cardiovascular",
  "cat": "Emergência",
  "alias": "dor toracica cardiovascular dor toracica dor no peito dor precordial dor anginosa sindrome coronariana aguda sca",
- "cid": [],
+ "cid": [
+  [
+   "R07.4",
+   "Dor torácica NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (CAR-01_dor_toracica.json, v0.2.0)",

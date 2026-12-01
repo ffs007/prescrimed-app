@@ -3,7 +3,12 @@
  "nome": "Pneumonia pediátrica",
  "cat": "Pediatria",
  "alias": "pneumonia pediatrica pneumonia pediatrica pneumonia adquirida na comunidade na infancia pneumonia bacteriana na crianca broncopneumonia pneumonia lobar pneumonia atipica pneumonia viral",
- "cid": [],
+ "cid": [
+  [
+   "J18.9",
+   "Pneumonia NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (PED-14_pneumonia_pediatrica.json, v0.2.0)",

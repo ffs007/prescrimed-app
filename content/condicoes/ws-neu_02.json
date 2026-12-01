@@ -3,7 +3,12 @@
  "nome": "Cefaleia com sinais de alarme",
  "cat": "Emergência",
  "alias": "cefaleia com sinais de alarme cefaleia de alarme cefaleia secundaria cefaleia subita cefaleia grave",
- "cid": [],
+ "cid": [
+  [
+   "R51",
+   "Cefaleia"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (NEU-02_cefaleia_alarme.json, v0.2.0)",

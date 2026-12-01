@@ -3,7 +3,12 @@
  "nome": "Sangramento uterino agudo",
  "cat": "Ginecologia/Obstetrícia",
  "alias": "sangramento uterino agudo sangramento uterino hemorragia uterina menorragia sangramento vaginal hemorragia uterina anormal sangramento pos parto",
- "cid": [],
+ "cid": [
+  [
+   "N93.9",
+   "Sangramento uterino/vaginal NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (GO-01_sangramento_uterino.json, v0.2.0)",

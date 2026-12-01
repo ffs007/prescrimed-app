@@ -3,7 +3,12 @@
  "nome": "Trauma de mão e dedo",
  "cat": "Pequenos traumas",
  "alias": "trauma de mao e dedo trauma de mao e dedo trauma de mao trauma de dedo ferida de mao lesao de tendao flexor lesao de tendao extensor fratura de falange amputacao de ponta de dedo mordedura em mao",
- "cid": [],
+ "cid": [
+  [
+   "S61.9",
+   "Ferida aberta do punho e mão NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (TRA-11_trauma_mao_dedo.json, v0.2.0)",

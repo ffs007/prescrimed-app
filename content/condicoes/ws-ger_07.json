@@ -3,7 +3,12 @@
  "nome": "Síncope no idoso",
  "cat": "Geriatria",
  "alias": "sincope no idoso sincope sincope no idoso perda transitoria de consciencia desmaio lipotimia sincope de origem indeterminada",
- "cid": [],
+ "cid": [
+  [
+   "R55",
+   "Síncope e colapso"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (GER-07_sincope_idoso.json, v0.2.0)",

@@ -3,7 +3,12 @@
  "nome": "Edema de membros inferiores",
  "cat": "Cardiovascular",
  "alias": "edema de membros inferiores edema inchaco nas pernas edema de membros inferiores perna inchada",
- "cid": [],
+ "cid": [
+  [
+   "R60.0",
+   "Edema localizado"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (CAR-05_edema.json, v0.2.0)",

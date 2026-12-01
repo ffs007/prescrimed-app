@@ -3,7 +3,12 @@
  "nome": "Epistaxe posterior",
  "cat": "Emergência",
  "alias": "epistaxe posterior epistaxe posterior sangramento nasal posterior hemorragia nasal grave",
- "cid": [],
+ "cid": [
+  [
+   "R04.0",
+   "Epistaxe"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (OFT-04_epistaxe_posterior.json, v0.2.0)",

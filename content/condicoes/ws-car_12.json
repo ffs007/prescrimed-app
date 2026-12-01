@@ -3,7 +3,12 @@
  "nome": "Angina estável",
  "cat": "Cardiovascular",
  "alias": "angina estavel angina estavel angina de esforco angina pectoris estavel doenca arterial coronariana cronica isquemia miocardica estavel angina estavel cronica",
- "cid": [],
+ "cid": [
+  [
+   "I20.8",
+   "Angina pectoris (outras formas)"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (CAR-12_angina_estavel.json, v0.2.0)",

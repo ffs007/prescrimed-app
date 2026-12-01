@@ -3,7 +3,12 @@
  "nome": "Hematúria aguda",
  "cat": "Urinário",
  "alias": "hematuria aguda hematuria sangue na urina hematuria macroscopica hematuria com coagulos hematuria microscopica",
- "cid": [],
+ "cid": [
+  [
+   "R31",
+   "Hematúria"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (URO-04_hematuria.json, v0.2.0)",

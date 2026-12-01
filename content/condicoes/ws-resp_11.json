@@ -3,7 +3,12 @@
  "nome": "Tosse aguda / bronquite",
  "cat": "Respiratório/ORL",
  "alias": "tosse aguda bronquite tosse bronquite tosse aguda catarro tosse subaguda tosse cronica tosse pos infecciosa",
- "cid": [],
+ "cid": [
+  [
+   "J20.9",
+   "Bronquite aguda NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (RESP-11_tosse.json, v0.2.0)",

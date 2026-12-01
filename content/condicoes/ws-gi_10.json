@@ -3,7 +3,12 @@
  "nome": "Sangramento digestivo baixo suspeito",
  "cat": "Emergência",
  "alias": "sangramento digestivo baixo suspeito enterorragia hematoquezia sangramento digestivo baixo hdb",
- "cid": [],
+ "cid": [
+  [
+   "K92.2",
+   "Hemorragia gastrointestinal NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (GI-10_hdb.json, v0.2.0)",

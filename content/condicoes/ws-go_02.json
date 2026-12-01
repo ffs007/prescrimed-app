@@ -3,7 +3,12 @@
  "nome": "Dor pélvica / ameaça de abortamento",
  "cat": "Emergência",
  "alias": "dor pelvica ameaca de abortamento dor pelvica ameaca de abortamento abortamento abortamento incompleto abortamento retido gravidez ectopica doenca inflamatoria pelvica cisto ovariano roto torcao ovariana",
- "cid": [],
+ "cid": [
+  [
+   "O20.0",
+   "Ameaça de abortamento"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (GO-02_abortamento.json, v0.2.0)",

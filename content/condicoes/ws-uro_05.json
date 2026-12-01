@@ -3,7 +3,12 @@
  "nome": "Retenção urinária aguda",
  "cat": "Urinário",
  "alias": "retencao urinaria aguda retencao urinaria bexigoma dificuldade para urinar globo vesical",
- "cid": [],
+ "cid": [
+  [
+   "R33",
+   "Retenção urinária NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (URO-05_retencao_urinaria.json, v0.2.0)",

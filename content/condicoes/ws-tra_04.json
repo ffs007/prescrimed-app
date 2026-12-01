@@ -3,7 +3,12 @@
  "nome": "Trauma craniano leve",
  "cat": "Pequenos traumas",
  "alias": "trauma craniano leve trauma craniano leve tce leve trauma cranioencefalico leve concussao batida na cabeca sindrome pos concussiva",
- "cid": [],
+ "cid": [
+  [
+   "S06.0",
+   "Concussão cerebral"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (TRA-04_tce_leve.json, v0.2.0)",

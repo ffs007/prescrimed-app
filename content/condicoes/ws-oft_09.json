@@ -3,7 +3,12 @@
  "nome": "Uveíte",
  "cat": "Oftalmo/Otorrino",
  "alias": "uveite uveite uveite anterior iridociclite iritis uveite hla b27",
- "cid": [],
+ "cid": [
+  [
+   "H20.9",
+   "Iridociclite NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (OFT-09_uveite.json, v0.2.0)",

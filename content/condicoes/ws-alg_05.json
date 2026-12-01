@@ -3,7 +3,12 @@
  "nome": "Alergia alimentar",
  "cat": "Alergias",
  "alias": "alergia alimentar alergia alimentar reacao alimentar alergia a alimento anafilaxia alimentar",
- "cid": [],
+ "cid": [
+  [
+   "T78.4",
+   "Alergia não especificada"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (ALG-05_alergia_alimentar.json, v0.2.0)",

@@ -3,7 +3,12 @@
  "nome": "Psicose aguda",
  "cat": "Emergência",
  "alias": "psicose aguda psicose surto psicotico delirio alucinacao transtorno psicotico breve primeiro episodio psicotico",
- "cid": [],
+ "cid": [
+  [
+   "F29",
+   "Psicose NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (PSQ-06_psicose.json, v0.2.0)",

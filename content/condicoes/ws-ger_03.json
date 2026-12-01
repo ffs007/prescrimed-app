@@ -3,7 +3,12 @@
  "nome": "Polifarmácia / revisão de medicações",
  "cat": "Geriatria",
  "alias": "polifarmacia revisao de medicacoes polifarmacia revisao de medicacoes muitos remedios deprescricao",
- "cid": [],
+ "cid": [
+  [
+   "Z76.8",
+   "Usuário de serviços de saúde (outras especificações)"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (GER-03_polifarmacia.json, v0.2.0)",

@@ -3,7 +3,12 @@
  "nome": "Constipação aguda ou cronificada",
  "cat": "Gastrointestinal",
  "alias": "constipacao aguda ou cronificada constipacao intestino preso prisao de ventre fecaloma",
- "cid": [],
+ "cid": [
+  [
+   "K59.0",
+   "Constipação"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (GI-07_constipacao.json, v0.2.0)",

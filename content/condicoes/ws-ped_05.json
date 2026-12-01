@@ -3,7 +3,12 @@
  "nome": "Crupe / laringite",
  "cat": "Pediatria",
  "alias": "crupe laringite crupe laringite laringotraqueite tosse de cachorro crupe viral crupe espasmodico espasmo laringeo laringite subglotica epiglotite supraglotite estridor na crianca",
- "cid": [],
+ "cid": [
+  [
+   "J05.0",
+   "Crupe (laringotraqueobronquite obstrutiva aguda)"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (PED-05_crupe.json, v0.2.0)",

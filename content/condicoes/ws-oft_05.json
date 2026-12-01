@@ -3,7 +3,12 @@
  "nome": "Corpo estranho de via aérea",
  "cat": "Emergência",
  "alias": "corpo estranho de via aerea corpo estranho de via aerea engasgo obstrucao de via aerea aspiracao obstrucao de vias aereas por corpo estranho asfixia por corpo estranho",
- "cid": [],
+ "cid": [
+  [
+   "T17.9",
+   "Corpo estranho em via respiratória NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (OFT-05_corpo_estranho_via_aerea.json, v0.2.0)",

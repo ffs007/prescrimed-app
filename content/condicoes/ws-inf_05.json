@@ -3,7 +3,12 @@
  "nome": "Tuberculose",
  "cat": "Infectologia",
  "alias": "tuberculose tuberculose tb tuberculose pulmonar bacilifero tb latente infeccao latente por tuberculose iltb tuberculose resistente",
- "cid": [],
+ "cid": [
+  [
+   "A15.0",
+   "Tuberculose pulmonar"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (INF-05_tuberculose.json, v0.2.0)",

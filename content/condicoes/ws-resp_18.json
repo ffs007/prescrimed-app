@@ -3,7 +3,12 @@
  "nome": "Derrame pleural",
  "cat": "Respiratório/ORL",
  "alias": "derrame pleural derrame pleural efusao pleural derrame parapneumonico empiema pleural pleurite tuberculosa derrame pleural maligno hemotorax",
- "cid": [],
+ "cid": [
+  [
+   "J90",
+   "Derrame pleural NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (RESP-18_derrame_pleural.json, v0.2.0)",

@@ -3,7 +3,12 @@
  "nome": "Escarlatina",
  "cat": "Pediatria",
  "alias": "escarlatina escarlatina febre escarlate escarlatina estreptococica escarlatina por estreptococo do grupo a faringite estreptococica com exantema exantema escarlatiniforme lingua em framboesa",
- "cid": [],
+ "cid": [
+  [
+   "A38",
+   "Escarlatina"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (PED-12_escarlatina.json, v0.2.0)",

@@ -3,7 +3,12 @@
  "nome": "Fratura de fragilidade",
  "cat": "Emergência",
  "alias": "fratura de fragilidade fratura de fragilidade fratura por fragilidade fratura osteoporotica fratura de femur proximal fratura de quadril fratura vertebral osteoporotica fratura de colles fratura de pelve por fragilidade",
- "cid": [],
+ "cid": [
+  [
+   "M80.8",
+   "Fratura por fragilidade óssea (outras)"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (GER-09_fratura_fragilidade.json, v0.2.0)",

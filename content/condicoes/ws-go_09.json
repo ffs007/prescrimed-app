@@ -3,7 +3,12 @@
  "nome": "Hiperêmese gravídica",
  "cat": "Emergência",
  "alias": "hiperemese gravidica hiperemese gravidica hiperemese gravidica hiperemese hyperemesis gravidarum vomito incoercivel da gestacao nausea e vomito da gestacao emese gravidica",
- "cid": [],
+ "cid": [
+  [
+   "O21.9",
+   "Hiperêmese gravídica NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (GO-09_hiperemese_gravidica.json, v0.2.0)",

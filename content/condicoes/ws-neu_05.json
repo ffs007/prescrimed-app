@@ -3,7 +3,12 @@
  "nome": "Crise epiléptica",
  "cat": "Emergência",
  "alias": "crise epileptica convulsao crise convulsiva epilepsia crise epileptica",
- "cid": [],
+ "cid": [
+  [
+   "G40.9",
+   "Epilepsia NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (NEU-05_crise_epileptica.json, v0.2.0)",

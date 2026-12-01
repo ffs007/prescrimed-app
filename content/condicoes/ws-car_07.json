@@ -3,7 +3,12 @@
  "nome": "Dor em panturrilha / suspeita de TVP",
  "cat": "Cardiovascular",
  "alias": "dor em panturrilha suspeita de tvp tvp trombose venosa profunda dor na panturrilha perna inchada",
- "cid": [],
+ "cid": [
+  [
+   "I80.2",
+   "Tromboflebite profunda de membros inferiores"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (CAR-07_tvp.json, v0.2.0)",

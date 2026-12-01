@@ -3,7 +3,12 @@
  "nome": "Diarreia e vômitos agudos",
  "cat": "Pediatria",
  "alias": "diarreia e vomitos agudos diarreia aguda vomitos agudos gastroenterite aguda doenca diarreica aguda desidratacao plano a plano b plano c solucao de reidratacao oral",
- "cid": [],
+ "cid": [
+  [
+   "A09",
+   "Gastroenterite infecciosa presumida"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (PED-03_diarreia.json, v0.2.0)",

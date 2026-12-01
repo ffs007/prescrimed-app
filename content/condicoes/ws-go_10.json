@@ -3,7 +3,12 @@
  "nome": "ITU na gestação",
  "cat": "Ginecologia/Obstetrícia",
  "alias": "itu na gestacao itu na gestacao infeccao do trato urinario na gestacao itu na gravidez bacteriuria assintomatica na gestacao cistite na gestacao pielonefrite na gestacao",
- "cid": [],
+ "cid": [
+  [
+   "O23.4",
+   "Infecção urinária na gravidez NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (GO-10_itu_gestacao.json, v0.2.0)",

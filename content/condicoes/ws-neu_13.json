@@ -3,7 +3,12 @@
  "nome": "Ataque isquêmico transitório",
  "cat": "Neurológico",
  "alias": "ataque isquemico transitorio ait ataque isquemico transitorio isquemia cerebral transitoria deficit neurologico transitorio amaurose fugaz",
- "cid": [],
+ "cid": [
+  [
+   "G45.9",
+   "Ataque isquêmico transitório NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (NEU-13_ait.json, v0.2.0)",

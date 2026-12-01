@@ -3,7 +3,12 @@
  "nome": "Crise asmática",
  "cat": "Emergência",
  "alias": "crise asmatica asma crise de asma broncoespasmo exacerbacao asmatica",
- "cid": [],
+ "cid": [
+  [
+   "J46",
+   "Estado de mal asmático"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (RESP-12_asma.json, v0.2.0)",

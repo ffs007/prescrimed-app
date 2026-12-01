@@ -3,7 +3,12 @@
  "nome": "Amputação traumática",
  "cat": "Emergência",
  "alias": "amputacao traumatica amputacao amputacao traumatica perda de segmento dedo amputado",
- "cid": [],
+ "cid": [
+  [
+   "T14.7",
+   "Amputação traumática NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (TRA-06_amputacao.json, v0.2.0)",

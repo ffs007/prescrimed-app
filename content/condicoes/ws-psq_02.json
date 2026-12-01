@@ -3,7 +3,12 @@
  "nome": "Ideação suicida",
  "cat": "Emergência",
  "alias": "ideacao suicida ideacao suicida risco de suicidio pensamentos de morte autolesao",
- "cid": [],
+ "cid": [
+  [
+   "R45.8",
+   "Sintoma e queixa emocional NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (PSQ-02_ideacao_suicida.json, v0.2.0)",

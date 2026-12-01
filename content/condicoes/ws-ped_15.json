@@ -3,7 +3,12 @@
  "nome": "Constipação pediátrica",
  "cat": "Pediatria",
  "alias": "constipacao pediatrica constipacao pediatrica constipacao funcional na infancia constipacao intestinal cronica fecaloma impactacao fecal escape fecal encoprese obstipacao intestinal",
- "cid": [],
+ "cid": [
+  [
+   "K59.0",
+   "Constipação"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (PED-15_constipacao_pediatrica.json, v0.2.0)",

@@ -3,7 +3,12 @@
  "nome": "Intoxicação por drogas",
  "cat": "Emergência",
  "alias": "intoxicacao por drogas intoxicacao overdose intoxicacao exogena envenenamento intoxicacao medicamentosa intoxicacao por opioide intoxicacao por benzodiazepinico intoxicacao por paracetamol intoxicacao por triciclico intoxicacao por metanol tentativa de autoexterminio por ingestao",
- "cid": [],
+ "cid": [
+  [
+   "F19.0",
+   "Intoxicação aguda por múltiplas drogas"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (PSQ-08_intoxicacao.json, v0.2.0)",

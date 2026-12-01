@@ -3,7 +3,12 @@
  "nome": "Amenorreia",
  "cat": "Ginecologia/Obstetrícia",
  "alias": "amenorreia amenorreia amenorreia primaria amenorreia secundaria ausencia de menstruacao oligomenorreia com amenorreia hipogonadismo feminino",
- "cid": [],
+ "cid": [
+  [
+   "N91.2",
+   "Amenorreia NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (GO-13_amenorreia.json, v0.2.0)",

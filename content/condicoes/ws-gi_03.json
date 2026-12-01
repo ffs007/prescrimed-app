@@ -3,7 +3,12 @@
  "nome": "Náuseas e vômitos inespecíficos",
  "cat": "Gastrointestinal",
  "alias": "nauseas e vomitos inespecificos nausea vomito enjoo emese",
- "cid": [],
+ "cid": [
+  [
+   "R11",
+   "Náusea e vômito"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (GI-03_nauseas_vomitos.json, v0.2.0)",

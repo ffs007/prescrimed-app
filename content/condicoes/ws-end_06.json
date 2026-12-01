@@ -3,7 +3,12 @@
  "nome": "Insuficiência adrenal",
  "cat": "Emergência",
  "alias": "insuficiencia adrenal insuficiencia adrenal crise adrenal insuficiencia suprarrenal addison",
- "cid": [],
+ "cid": [
+  [
+   "E27.2",
+   "Insuficiência adrenocortical aguda"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (END-06_adrenal.json, v0.2.0)",

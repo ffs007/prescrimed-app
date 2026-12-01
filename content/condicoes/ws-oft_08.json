@@ -3,7 +3,12 @@
  "nome": "Glaucoma agudo",
  "cat": "Emergência",
  "alias": "glaucoma agudo glaucoma agudo glaucoma agudo de angulo fechado crise aguda de angulo fechado glaucoma de angulo estreito bloqueio pupilar ataque agudo de glaucoma fechamento angular agudo",
- "cid": [],
+ "cid": [
+  [
+   "H40.2",
+   "Glaucoma agudo de ângulo fechado"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (OFT-08_glaucoma_agudo.json, v0.2.0)",

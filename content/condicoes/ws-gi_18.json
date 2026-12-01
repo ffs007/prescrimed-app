@@ -3,7 +3,12 @@
  "nome": "Disenteria / diarreia invasiva",
  "cat": "Gastrointestinal",
  "alias": "disenteria diarreia invasiva disenteria diarreia invasiva disenteria bacilar disenteria diarreia invasiva diarreia com sangue e muco shigelose colite amebiana",
- "cid": [],
+ "cid": [
+  [
+   "A09",
+   "Gastroenterite infecciosa presumida"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (GI-18_disenteria.json, v0.2.0)",

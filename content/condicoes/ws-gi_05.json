@@ -3,7 +3,12 @@
  "nome": "Dispepsia / gastrite / epigastralgia",
  "cat": "Gastrointestinal",
  "alias": "dispepsia gastrite epigastralgia dispepsia gastrite epigastralgia dor no estomago queimacao",
- "cid": [],
+ "cid": [
+  [
+   "K30",
+   "Dispepsia"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (GI-05_dispepsia.json, v0.2.0)",

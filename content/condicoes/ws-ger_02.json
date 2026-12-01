@@ -3,7 +3,12 @@
  "nome": "Delirium no idoso",
  "cat": "Emergência",
  "alias": "delirium no idoso delirium confusao aguda estado confusional delirium no idoso",
- "cid": [],
+ "cid": [
+  [
+   "F05.9",
+   "Delirium NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (GER-02_delirium.json, v0.2.0)",

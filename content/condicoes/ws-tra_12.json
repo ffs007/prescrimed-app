@@ -3,7 +3,12 @@
  "nome": "Hematoma subungueal",
  "cat": "Pequenos traumas",
  "alias": "hematoma subungueal hematoma subungueal hematoma subungueal hematoma sob a unha unha roxa dedo roxo sangue sob a unha hematoma ungueal onicocriptose traumatica",
- "cid": [],
+ "cid": [
+  [
+   "S60.1",
+   "Contusão de outro dedo"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (TRA-12_hematoma_subungueal.json, v0.2.0)",

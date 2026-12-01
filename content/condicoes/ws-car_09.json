@@ -3,7 +3,12 @@
  "nome": "Síndrome coronariana aguda",
  "cat": "Emergência",
  "alias": "sindrome coronariana aguda sca infarto iam sindrome coronariana aguda",
- "cid": [],
+ "cid": [
+  [
+   "I20.0",
+   "Angina instável"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (CAR-09_sca.json, v0.2.0)",

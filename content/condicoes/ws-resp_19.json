@@ -3,7 +3,12 @@
  "nome": "Hemoptise",
  "cat": "Emergência",
  "alias": "hemoptise hemoptise hemoptise hemoptise macica hemoptise leve pseudo hemoptise escarro hemoptoico sangramento pulmonar",
- "cid": [],
+ "cid": [
+  [
+   "R04.2",
+   "Hemoptise"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (RESP-19_hemoptise.json, v0.2.0)",

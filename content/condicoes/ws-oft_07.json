@@ -3,7 +3,12 @@
  "nome": "Ceratite",
  "cat": "Oftalmo/Otorrino",
  "alias": "ceratite ceratite ceratite bacteriana ceratite por lente de contato ceratite herpetica ceratite fungica ulcera corneal abrasao corneal infectada infiltrado corneal",
- "cid": [],
+ "cid": [
+  [
+   "H16.9",
+   "Ceratite NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (OFT-07_ceratite.json, v0.2.0)",

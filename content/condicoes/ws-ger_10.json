@@ -3,7 +3,12 @@
  "nome": "Demência com agitação",
  "cat": "Geriatria",
  "alias": "demencia com agitacao demencia com agitacao agitacao em demencia agitacao psicomotora no idoso com demencia sintomas comportamentais e psicologicos da demencia scpd agressividade em demencia",
- "cid": [],
+ "cid": [
+  [
+   "F03.9",
+   "Demência NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (GER-10_demencia_agitacao.json, v0.2.0)",

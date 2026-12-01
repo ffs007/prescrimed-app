@@ -3,7 +3,12 @@
  "nome": "AVC hemorrágico / hemorragia subaracnóidea",
  "cat": "Emergência",
  "alias": "avc hemorragico hemorragia subaracnoidea avc hemorragico hemorragia intracraniana hemorragia intraparenquimatosa hemorragia subaracnoidea hsa hip",
- "cid": [],
+ "cid": [
+  [
+   "I61.9",
+   "Hemorragia intracerebral NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (NEU-12_avc_hemorragico.json, v0.2.0)",

@@ -3,7 +3,12 @@
  "nome": "HIV agudo / profilaxia pós-exposição",
  "cat": "Infectologia",
  "alias": "hiv agudo profilaxia pos exposicao hiv agudo pep profilaxia pos exposicao soroconversao sindrome retroviral aguda prep profilaxia pre exposicao violencia sexual",
- "cid": [],
+ "cid": [
+  [
+   "B24",
+   "Doença pelo HIV NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (INF-06_hiv_pep.json, v0.2.0)",

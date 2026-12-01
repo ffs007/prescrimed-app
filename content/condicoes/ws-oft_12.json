@@ -3,7 +3,12 @@
  "nome": "Perda visual súbita",
  "cat": "Emergência",
  "alias": "perda visual subita perda visual subita amaurose subita cegueira subita perda de visao monocular subita oclusao de arteria central da retina oacr neurite optica amaurose fugaz",
- "cid": [],
+ "cid": [
+  [
+   "H53.8",
+   "Distúrbio da visão NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (OFT-12_perda_visual_subita.json, v0.2.0)",

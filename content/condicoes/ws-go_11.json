@@ -3,7 +3,12 @@
  "nome": "Abscesso mamário",
  "cat": "Ginecologia/Obstetrícia",
  "alias": "abscesso mamario abscesso mamario abscesso de mama abscesso mamario puerperal mastite com abscesso mastite lactacional complicada abscesso de mama em lactante",
- "cid": [],
+ "cid": [
+  [
+   "N61",
+   "Transtorno inflamatório da mama NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (GO-11_abscesso_mamario.json, v0.2.0)",

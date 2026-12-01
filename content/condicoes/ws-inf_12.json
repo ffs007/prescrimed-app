@@ -3,7 +3,12 @@
  "nome": "Tétano",
  "cat": "Emergência",
  "alias": "tetano tetano tetano acidental tetano generalizado clostridium tetani trismo opistotono riso sardonico tetanospasmina",
- "cid": [],
+ "cid": [
+  [
+   "A35",
+   "Tétano"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (INF-12_tetano.json, v0.2.0)",

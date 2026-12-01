@@ -3,7 +3,12 @@
  "nome": "Abstinência alcoólica",
  "cat": "Emergência",
  "alias": "abstinencia alcoolica abstinencia alcoolica delirium tremens sindrome de abstinencia alcoolica tremor alcoolico convulsao de abstinencia encefalopatia de wernicke",
- "cid": [],
+ "cid": [
+  [
+   "F10.3",
+   "Abstinência alcoólica"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (PSQ-03_abstinencia_alcoolica.json, v0.2.0)",

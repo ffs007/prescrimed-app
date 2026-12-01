@@ -3,7 +3,12 @@
  "nome": "Pneumotórax",
  "cat": "Emergência",
  "alias": "pneumotorax pneumotorax pneumotorax hipertensivo pulmao colapsado",
- "cid": [],
+ "cid": [
+  [
+   "J93.9",
+   "Pneumotórax NE"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (RESP-17_pneumotorax.json, v0.2.0)",

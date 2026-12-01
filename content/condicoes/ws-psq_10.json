@@ -3,7 +3,12 @@
  "nome": "Intoxicação alcoólica aguda",
  "cat": "Emergência",
  "alias": "intoxicacao alcoolica aguda intoxicacao alcoolica aguda intoxicacao alcoolica intoxicacao etilica embriaguez alcoolica coma alcoolico intoxicacao mista por alcool sindrome de wernicke",
- "cid": [],
+ "cid": [
+  [
+   "F10.0",
+   "Intoxicação alcoólica aguda"
+  ]
+ ],
  "status": "aprovado",
  "meta": {
   "redigido": "import default-workspace (PSQ-10_intoxicacao_alcoolica.json, v0.2.0)",
