@@ -188,8 +188,8 @@ for (const c of conds) {
   /* V6 orientações */
   const hasOrient = (c.ambulatorial?.classes || []).some(k => /orient/i.test(k.nome));
   if (!hasOrient) warn(id, "V6: sem classe de Orientações");
-  /* V8 pediatria */
-  const anyPed = JSON.stringify(c).match(/"ped"/);
+  /* V8 pediatria — adulto_only: a condição declara explicitamente protocolo exclusivo de adulto */
+  const anyPed = c.adulto_only || JSON.stringify(c).match(/"ped"/);
   if (!anyPed) warn(id, "V8: nenhum item com pediatria");
 
   const clsKeys = [], hospKeys = [];
@@ -212,6 +212,9 @@ for (const c of conds) {
         drug = { id: `cur_${id}__${it.novo.id}`, n: it.novo.n, a: [{ ap: it.novo.ap || "", q: it.novo.q || "", pos: [{ t: it.novo.pos }] }], nota: [it.motivo, it.novo.nota, it.ped ? `Pediatria: ${it.ped}` : ""].filter(Boolean).join(" · "), origem: "curado" };
         if (it.dose || it.novo.dose) drug.dose = it.dose || it.novo.dose;
         if (it.linha) drug.linha = it.linha; // Fatia 9: hierarquia curada vira selo na UI
+        /* V13: marcação regulatória explícita (lote assinado) — o gate segue avisando controlado SEM marca */
+        if (it.novo.notif != null) drug.notif = it.novo.notif;
+        if (it.novo.ctrl != null) drug.ctrl = it.novo.ctrl;
         if (!it.novo.pos) warn(id, `V9: item novo "${it.novo.n}" sem posologia`);
         aplicarControle(drug, id);
         checarVia(id, drug, drug.a);
@@ -259,6 +262,8 @@ for (const c of conds) {
         const d = { id: `curh_${id}__${it.novo.id}`, n: it.novo.n, a: [it.novo.pos || "Conforme protocolo"].filter(Boolean), ap: it.novo.ap || "", via: it.novo.via || "EV", nota: [it.motivo, it.ped ? `Pediatria: ${it.ped}` : ""].filter(Boolean).join(" · "), origem: "curado" };
         if (it.dose || it.novo.dose) d.dose = it.dose || it.novo.dose;
         if (it.linha) d.linha = it.linha; // Fatia 9: hierarquia curada
+        if (it.novo.notif != null) d.notif = it.novo.notif; // V13: marcação explícita (lote assinado)
+        if (it.novo.ctrl != null) d.ctrl = it.novo.ctrl;
         if (BANNED_RE.some(re => re.test(d.n))) { err(id, `V2: droga banida (hosp novo) "${d.n}"`); continue; }
         checarVia(id, d, d.a);
         idUnico(id, d, `h${i + 1}`);
