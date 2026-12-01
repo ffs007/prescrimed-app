@@ -1,6 +1,6 @@
 # DIGEST DE CURADORIA — para assinatura do Dr. Felipe
 
-_Gerado em 2026-11-30T14:29:51.680Z; build: 235 condição(ões)._
+_Gerado em 2026-12-01T05:34:50.613Z; build: 235 condição(ões)._
 
 ## Abdome Agudo (`leg_2009`) — status: **aprovado**
 **Fontes:** WSES guidelines — apendicite e abdome agudo · ATLS 10ª ed. — avaliação abdominal · Toronto/ACS — dor abdominal aguda não traumática · UpToDate: Evaluation of acute abdomen in adults

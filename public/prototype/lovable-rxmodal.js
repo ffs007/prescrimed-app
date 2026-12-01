@@ -64,6 +64,8 @@
     ".rxm-cat .nm{flex:1;min-width:0;text-transform:none!important;font-size:14.5px!important;letter-spacing:0!important}",
     ".rxm-cat .ct{font:600 12px var(--f-mono);color:var(--muted);background:var(--soft);border-radius:10px;padding:1px 8px}",
     ".rxm-cat.on .ct{background:var(--accent);color:#fff}",
+    ".rxm-papel{font:600 10.5px var(--f-mono,monospace);color:var(--accent);background:var(--accent-soft,var(--soft));border-radius:9px;padding:1px 7px;margin-left:6px;white-space:nowrap}",
+    ".rxm-papel:not(.l1){color:var(--muted);background:var(--soft)}",
     ".rxm-main{overflow-y:auto;min-height:0;padding:14px 18px 90px;display:flex;flex-direction:column;gap:10px}",
     ".rxm-main>h3 small{margin-left:6px}",
     ".rxm-main>h3 small::before{content:'· '}",
@@ -421,6 +423,18 @@
           head.appendChild(el("span", { class: "rxm-ap", text: apOf(id) }));
           if (mg.origin[id]) head.appendChild(el("span", { class: "rxm-orig", text: "origem: base anterior" }));
         }
+        /* Fatia 9: selo de hierarquia curada (linha 1 = "1ª linha" em destaque;
+           2+ = "Alternativa" discreto). A origem gravada é `linha` numérico do
+           import (papel fino alternativa/condicional/resgate se perde no
+           sindromes→condicoes; o bundle nunca inventa papel que não existe). */
+        var head2 = n.querySelector(".dhead");
+        if (head2) {
+          var dr9 = db.drugs[id] || {};
+          var papel = dr9.linha === 1 ? "1ª linha" : dr9.linha >= 2 ? "Alternativa" : "";
+          var pw = head2.querySelector(".rxm-papel");
+          if (papel && !pw) head2.appendChild(el("span", { class: "rxm-papel" + (dr9.linha === 1 ? " l1" : ""), text: papel }));
+          else if (!papel && pw) pw.remove();
+        }
       });
       // move os medicamentos só-legado para o grupo novo equivalente
       kids.forEach(function (n) {
@@ -556,6 +570,9 @@
       var db = D(), mg = merge(), meds = [], orient = [];
       entry.keys.forEach(function (k) {
         var cs = db.classes[k]; if (!cs) return;
+        /* Fatia 9: classe semPreset (condicional/manutenção) não entra no kit —
+           o 1º item dela é escolha individual do médico, não preset da queixa. */
+        if (cs.semPreset) return;
         var ids = cs.d.filter(function (id) { return db.drugs[id] && !mg.hide[id]; });
         if (!ids.length) return;
         if (ORIENT.test(fold(cs.n))) { orient = orient.concat(ids); return; }

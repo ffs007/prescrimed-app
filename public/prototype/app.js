@@ -439,11 +439,19 @@
     else if (k === "dengD") { L.push("Expansão rápida: SF 0,9% " + nf(Math.round(20 * w), 0) + " mL EV em 20 min (20 mL/kg); repetir até 3 vezes"); L.push("Hematócrito após cada fase; se refratário, regulação para UTI"); note = "Grupo D = choque ou sangramento grave."; }
     return { lines: L, note: note };
   }
+  /* Fatia 9 — famílias de antimicrobianos cujas classes abrem por padrão nas
+     prescrições (hierarquia visível; auditoria: 57% das classes de antimicrobianos
+     ficavam atrás de chips recolhidos). Regex auditável por família:
+     antibiótico · antimicrobiano · macrolídeo · (fluoro)quinolona · cefalosporina ·
+     penicilina · beta-lactâmico · carbapenêmico · aminoglicosídeo · glicopeptídeo ·
+     antifúngico · antiviral · tetraciclina · lincosamida · sulfonamida ·
+     metronidazol/nitroimidazol · polimixina · antiparasitário. */
+  var ABX_RE = /antibi[óo]tic|antimicrobian|macrol[íi]de|fluoroquinolon|quinolon|cefalosporin|penicilin|beta.?lact|carbapen|aminoglic|glicopept|antif[úu]ngic|antiviral|tetraciclin|lincosamid|sulfonamid|nitroimidazol|metronidazol|polimixin|antiparasit/i;
   function hospInit(p) {
     var H = C.hosp; if (H.init[p.id]) return; H.init[p.id] = true;
     var di = HD.dietaMap[p.id]; H.dieta = HD.dietas[di != null ? di : 2];
     (HD.cuidMap[p.id] || ["ssvv", "avp", "avisar"]).forEach(function (k) { H.cuid[k] = true; });
-    (HD.map[p.id] || []).forEach(function (k, i) { if (H.open[k] == null) H.open[k] = i < 2; });
+    (HD.map[p.id] || []).forEach(function (k, i) { if (H.open[k] == null) H.open[k] = i < 2 || ABX_RE.test(((HD.classes[k] || {}).n) || ""); });
   }
   function hospItems() {
     var H = C.hosp, it = [], n = 0, push = function (t) { it.push({ n: ++n, text: t }); };
@@ -546,7 +554,7 @@
     var addBtn = h("button", { class: "btn sm primary", type: "button", text: "Adicionar selecionados" });
     b.appendChild(h("div", { class: "box" }, h("h3", null, "Condutas medicamentosas", h("small", { text: perfil() === "ped" ? "pediátrico — dose por peso/idade" : "adulto" })), clsWrap, allBox, rows, h("div", { class: "btns" }, addBtn)));
     function clsList() { var base = p.cls || []; return C.rxAll ? base.concat(Object.keys(D.classes).filter(function (k) { return base.indexOf(k) < 0; })) : base; }
-    function drawCls() { clsWrap.textContent = ""; clsList().forEach(function (k, i) { if (C.rxOpen[k] == null) C.rxOpen[k] = i < 2; clsWrap.appendChild(h("button", { class: "chip" + (C.rxOpen[k] ? " on" : ""), type: "button", text: D.classes[k].n, onclick: function () { C.rxOpen[k] = !C.rxOpen[k]; drawCls(); } })); }); if (!clsList().length) clsWrap.appendChild(h("span", { class: "note", text: "Sem classes cadastradas; marque todas as classes." })); drawRows(); }
+    function drawCls() { clsWrap.textContent = ""; clsList().forEach(function (k, i) { if (C.rxOpen[k] == null) { var cx = D.classes[k] || {}; C.rxOpen[k] = i < 2 || ABX_RE.test(cx.n || "") || (cx.d || []).length >= 2; } clsWrap.appendChild(h("button", { class: "chip" + (C.rxOpen[k] ? " on" : ""), type: "button", text: D.classes[k].n, onclick: function () { C.rxOpen[k] = !C.rxOpen[k]; drawCls(); } })); }); if (!clsList().length) clsWrap.appendChild(h("span", { class: "note", text: "Sem classes cadastradas; marque todas as classes." })); drawRows(); }
     function drawRows() { rows.textContent = ""; var seen = {}; clsList().filter(function (k) { return C.rxOpen[k]; }).forEach(function (k) { rows.appendChild(h("h3", { text: D.classes[k].n, style: "font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-top:8px" })); D.classes[k].d.forEach(function (id) { if (seen[id] || !D.drugs[id]) return; seen[id] = 1; rows.appendChild(rxRow(id)); }); }); }
     function sel(id) { return C.rxSel[id] = C.rxSel[id] || {}; }
     function mk(opts, val, on, lab) { var s = h("select", { class: "sel", "aria-label": lab }, opts.map(function (o) { return h("option", { value: o[0], text: o[1] }); })); s.value = String(val); s.addEventListener("change", function () { on(s.value); }); return s; }

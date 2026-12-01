@@ -107,10 +107,13 @@ const conds = files.map(f => JSON.parse(readFileSync(resolve(condDir, f), "utf8"
 const out = { protos: [], classes: [], drugs: [], hospClasses: [], hospDrugs: [], hospMap: {} };
 const digest = [];
 const IDS_VISTOS = new Map(); // V10: um id de protocolo = um único arquivo-fonte
-/* soma/dedup no emitter: drogas idênticas entre condições compartilham 1 id */
+/* soma/dedup no emitter: drogas idênticas entre condições compartilham 1 id.
+   Fatia 9: `linha` (hierarquia curada) entra na key — a mesma molécula pode ser
+   1ª linha numa condição e alternativa em outra (~72 casos reais); o objeto
+   compartilhado não pode carregar a linha de quem apareceu primeiro. */
 const SHARED = new Map();
 const sharedId = (kind, d) => {
-  const key = kind + "|" + JSON.stringify([d.n, d.a, d.ap || "", d.nota || "", d.via || "", d.dose || ""]);
+  const key = kind + "|" + JSON.stringify([d.n, d.a, d.ap || "", d.nota || "", d.via || "", d.dose || "", d.linha ?? ""]);
   if (SHARED.has(key)) return SHARED.get(key);
   SHARED.set(key, d.id);
   return null;
@@ -208,6 +211,7 @@ for (const c of conds) {
       if (it.novo) {                       // item novo declarado inline
         drug = { id: `cur_${id}__${it.novo.id}`, n: it.novo.n, a: [{ ap: it.novo.ap || "", q: it.novo.q || "", pos: [{ t: it.novo.pos }] }], nota: [it.motivo, it.novo.nota, it.ped ? `Pediatria: ${it.ped}` : ""].filter(Boolean).join(" · "), origem: "curado" };
         if (it.dose || it.novo.dose) drug.dose = it.dose || it.novo.dose;
+        if (it.linha) drug.linha = it.linha; // Fatia 9: hierarquia curada vira selo na UI
         if (!it.novo.pos) warn(id, `V9: item novo "${it.novo.n}" sem posologia`);
         aplicarControle(drug, id);
         checarVia(id, drug, drug.a);
@@ -226,6 +230,7 @@ for (const c of conds) {
         drug = JSON.parse(JSON.stringify(b));
         drug.id = `cur_${id}__${it.base}`;
         drug.origem = "curado";
+        if (it.linha) drug.linha = it.linha; // Fatia 9: hierarquia curada vira selo na UI
         if (it.pos && drug.a?.length) drug.a = drug.a.map((a, ai) => (it.posTodas || ai === 0) ? { ...a, pos: [{ t: it.pos }] } : a);
         if (it.dose) drug.dose = it.dose;
         const notas = [it.motivo, it.ped ? `Pediatria: ${it.ped}` : "", it.nota].filter(Boolean);
@@ -240,7 +245,7 @@ for (const c of conds) {
       }
       if (drug) drugs.push(drug.id || drug.__ref);
     }
-    out.classes.push({ key, nome: (isOrient ? k.nome : k.nome), d: drugs });
+    out.classes.push({ key, nome: (isOrient ? k.nome : k.nome), d: drugs, semPreset: k.semPreset || undefined }); // Fatia 9: semPreset segue para o runtime (kit não escolhe por ela)
     clsKeys.push(key);
   }
 
@@ -253,6 +258,7 @@ for (const c of conds) {
       if (it.novo) {                       // droga hospitalar NOVA (não cadastrada no HOSP_DB)
         const d = { id: `curh_${id}__${it.novo.id}`, n: it.novo.n, a: [it.novo.pos || "Conforme protocolo"].filter(Boolean), ap: it.novo.ap || "", via: it.novo.via || "EV", nota: [it.motivo, it.ped ? `Pediatria: ${it.ped}` : ""].filter(Boolean).join(" · "), origem: "curado" };
         if (it.dose || it.novo.dose) d.dose = it.dose || it.novo.dose;
+        if (it.linha) d.linha = it.linha; // Fatia 9: hierarquia curada
         if (BANNED_RE.some(re => re.test(d.n))) { err(id, `V2: droga banida (hosp novo) "${d.n}"`); continue; }
         checarVia(id, d, d.a);
         idUnico(id, d, `h${i + 1}`);
@@ -271,6 +277,7 @@ for (const c of conds) {
           const v = JSON.parse(JSON.stringify(nat));
           v.id = `curh_${id}__${it.hosp}`;
           v.origem = "curado";
+          if (it.linha) v.linha = it.linha; // Fatia 9: hierarquia curada
           const pos = [posTxt].filter(Boolean);
           v.a = [...pos, ...((nat.a || []).filter(x => !pos.includes(x)))].filter(Boolean);
           if (!v.a.length) v.a = ["Conforme protocolo"];
@@ -285,7 +292,7 @@ for (const c of conds) {
         } else ids.push(it.hosp);
       }
     }
-    if (ids.length) { out.hospClasses.push({ key, nome: k.nome, d: ids }); hospKeys.push(key); }
+    if (ids.length) { out.hospClasses.push({ key, nome: k.nome, d: ids, semPreset: k.semPreset || undefined }); hospKeys.push(key); }
   }
   if (hospKeys.length) out.hospMap[id] = hospKeys;
 
@@ -353,10 +360,10 @@ const js = `/* GERADO por scripts/content/build.mjs — NÃO EDITAR. Fonte: cont
  var DB = window.PROTO_DB, HD = window.HOSP_DB;
  var drugs = ${JSON.stringify(out.drugs)};
  drugs.forEach(function(d){ DB.drugs[d.id] = d; });
- ${JSON.stringify(out.classes)}.forEach(function(c){ DB.classes[c.key] = { n: c.nome, d: c.d }; });
+ ${JSON.stringify(out.classes)}.forEach(function(c){ DB.classes[c.key] = { n: c.nome, d: c.d, semPreset: c.semPreset }; });
  var hospDrugs = ${JSON.stringify(out.hospDrugs)};
  hospDrugs.forEach(function(d){ HD.drugs[d.id] = d; });
- ${JSON.stringify(out.hospClasses)}.forEach(function(c){ HD.classes[c.key] = { n: c.nome, d: c.d }; });
+ ${JSON.stringify(out.hospClasses)}.forEach(function(c){ HD.classes[c.key] = { n: c.nome, d: c.d, semPreset: c.semPreset }; });
  var protos = ${JSON.stringify(out.protos)};
  protos.forEach(function(p){
    var i = DB.protocols.findIndex(function(x){ return x.id === p.id; });
