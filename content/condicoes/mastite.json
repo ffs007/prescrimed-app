@@ -1,5 +1,7 @@
 {
  "id": "mastite",
+
+ "adulto_only": true,
  "nome": "Infecção puerperal / mastite",
  "cat": "Ginecologia/Obstetrícia",
  "alias": "infecção puerperal endometrite mastite mastite lactacional febre no puerpério abscesso mamário infecção de ferida operatória sepse puerperal infecção de sítio cirúrgico pós-cesárea infecção puerperal / mastite ginecologia/obstetrícia mastite mama inflamada amamentacao ingurgitamento mamario puerperio",

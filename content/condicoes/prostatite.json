@@ -1,5 +1,7 @@
 {
  "id": "prostatite",
+
+ "adulto_only": true,
  "nome": "Prostatite aguda",
  "cat": "Urinário",
  "alias": "prostatite aguda prostatite bacteriana aguda prostatite aguda bacteriana infecção prostática aguda prostatite aguda com retenção urinária prostatite aguda urinário prostatite dor perineal disuria febre homem prostata dolorosa",
