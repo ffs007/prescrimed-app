@@ -47,7 +47,18 @@
         "sindromes_relacionadas": { "type": "array", "minItems": 2, "items": { "type": "string" } },
         "fonte": { "type": "string", "minLength": 3 },
         "versao": { "type": "string" },
-        "revisor_clinico": { "type": ["string", "null"] }
+        "revisor_clinico": { "type": ["string", "null"] },
+        "ilustracao": {
+          "type": "object",
+          "description": "Ilustração .webp do procedimento (opcional). O front tenta carregar public/assets/procedimentos/<arquivo> mesmo sem este campo (default: box-NN.webp a partir do id).",
+          "required": ["arquivo"],
+          "properties": {
+            "arquivo": { "type": "string", "pattern": "^box-[0-9]{2}\\.webp$", "description": "Nome do arquivo em public/assets/procedimentos/ (ex.: box-04.webp)." },
+            "versao": { "type": "string", "description": "Versão da ilustração (vai como ?v= para cache-busting)." },
+            "revisor_clinico": { "type": ["string", "null"], "description": "Quem validou clinicamente a ilustração." },
+            "data": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" }
+          }
+        }
       },
       "additionalProperties": true
     }
