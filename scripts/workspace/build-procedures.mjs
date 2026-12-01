@@ -48,7 +48,7 @@ const procs = readdirSync(dir).filter((f) => /^BOX-\d+_.*\.json$/.test(f)).map((
     ["Complicações", LISTA(p.complicacoes)],
     ["Registro mínimo no prontuário", LISTA(p.registro_minimo)],
   ].filter(([, l]) => l.length);
-  return {
+  var saida = {
     id: p.id, n: p.nome,
     cat: CAT[p.categoria] || p.categoria || "Outros",
     urg: p.urgencia || "", tempo: p.tempo_estimado_min || null, dif: p.dificuldade || null,
@@ -56,6 +56,10 @@ const procs = readdirSync(dir).filter((f) => /^BOX-\d+_.*\.json$/.test(f)).map((
     sus: SUS[p.id] || null,
     secoes,
   };
+  /* Ilustração .webp: só entra quando o JSON declara o objeto (sem ilustracao,
+     procedures-data.js permanece byte-idêntico — o front tenta o default box-NN.webp). */
+  if (p.ilustracao && p.ilustracao.arquivo) saida.ilus = p.ilustracao;
+  return saida;
 }).sort((a, b) => a.cat.localeCompare(b.cat, "pt-BR") || a.n.localeCompare(b.n, "pt-BR"));
 
 const js = `/* GERADO por scripts/workspace/build-procedures.mjs — NÃO EDITAR.
