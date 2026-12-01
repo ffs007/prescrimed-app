@@ -456,14 +456,21 @@
   function hospItems() {
     var H = C.hosp, it = [], n = 0, push = function (t) { it.push({ n: ++n, text: t }); };
     var erros = [];
-    if (H.dieta || H.dietaTxt) push([H.dieta, H.dietaTxt].filter(Boolean).join(". "));
-    H.hid.forEach(push);
+    /* Fatia 8 — Sala de Medicação (PS): modo padrão da prescrição hospitalar
+       sai APENAS com fármacos (+ itens livres do médico + frase de reavaliação
+       se marcada); dieta, hidratação e cuidados de enfermagem só entram no modo
+       "Observação / Enfermaria" (PSX_MEDROOM, lovable-medroom.js). Módulo ausente
+       → comportamento de enfermaria completo (retrocompatível/fail-safe). */
+    var ps = !!(window.PSX_MEDROOM && PSX_MEDROOM.modo() === "ps");
+    if (!ps && (H.dieta || H.dietaTxt)) push([H.dieta, H.dietaTxt].filter(Boolean).join(". "));
+    if (!ps) H.hid.forEach(push);
     /* fármaco marcado que falha no cálculo NÃO sai em silêncio: fica registrado
        em hospItems.erros e a geração do PDF é bloqueada com o motivo (RENDER.hosp) */
     Object.keys(H.sel).forEach(function (id) { var s = H.sel[id]; if (!s.on || !HD.drugs[id]) return; var r = hcalc(id, s); if (!r.ok) { erros.push({ id: id, n: HD.drugs[id].n, motivo: r.err || "não foi possível calcular a dose" }); return; } push(r.text); });
     hospItems.erros = erros;
-    HD.cuidados.forEach(function (c) { if (H.cuid[c[0]]) push(c[1]); });
+    if (!ps) HD.cuidados.forEach(function (c) { if (H.cuid[c[0]]) push(c[1]); });
     H.extra.forEach(push);
+    if (ps && window.PSX_MEDROOM && PSX_MEDROOM.reavaliar()) push("Reavaliar paciente após término da medicação");
     return it;
   }
   RENDER.hosp = function (b, f, p) {
@@ -536,8 +543,9 @@
       var items = hospItems(); if (!items.length) { st.textContent = "Prescreva ao menos um item."; st.className = "status err"; return null; }
       var erros = hospItems.erros || [];
       if (erros.length) { st.textContent = "⛔ NÃO gerado: medicamento(s) marcado(s) ficaram FORA da prescrição por erro de cálculo — " + erros.map(function (e2) { return e2.n + " (" + e2.motivo + ")"; }).join("; ") + ". Corrija os dados ou desmarque em Medicamentos."; st.className = "status err"; return null; }
-      return DocPDF.build({ title: "PRESCRIÇÃO MÉDICA", data: today() + " " + nowHM(), cfg: cfg, pac: pdfPac(), items: items, extraHeader: "Diagnóstico: " + p.n + " (" + ((p.cid || [])[0] || [""])[0] + ")", sections: [{ h: "Observações", text: H.obs }] });
-    }, function () { return fileBase("PRESCRICAO"); }, st);
+      var mrPS = !!(window.PSX_MEDROOM && PSX_MEDROOM.modo() === "ps"); // Fatia 8 — título próprio na Sala de Medicação
+      return DocPDF.build({ title: mrPS ? "PRESCRIÇÃO — SALA DE MEDICAÇÃO (PS)" : "PRESCRIÇÃO MÉDICA", data: today() + " " + nowHM(), cfg: cfg, pac: pdfPac(), items: items, extraHeader: "Diagnóstico: " + p.n + " (" + ((p.cid || [])[0] || [""])[0] + ")", sections: [{ h: "Observações", text: H.obs }] });
+    }, function () { var mrPS = !!(window.PSX_MEDROOM && PSX_MEDROOM.modo() === "ps"); return fileBase(mrPS ? "SALA_MED_PS" : "PRESCRICAO"); }, st);
     f.append(h("button", { class: "btn", type: "button", text: "Copiar texto", onclick: function () { copy(hospItems().map(function (x) { return x.n + ". " + x.text; }).join("\n")); } }),
       h("button", { class: "btn ghost", type: "button", text: "Revisar com Assistente", onclick: function () { openChat("Revise esta prescrição hospitalar para o paciente (doses, diluições, interações, contraindicações, itens faltando para " + p.n + "):\n" + hospItems().map(function (x) { return x.n + ". " + x.text; }).join("\n")); } }), st);
     b.appendChild(pv);
