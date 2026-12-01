@@ -85,6 +85,7 @@
       "novo": {
        "id": "imipramina",
        "n": "Imipramina",
+       "ctrl": true,
        "ap": "comprimido 10 mg e 25 mg",
        "pos": "25 mg à noite, com aumento de 25 mg a cada 3 a 7 dias até 100 a 150 mg/dia · VO · 1x/dia à noite ou dividida em 2 tomadas · 6 a 12 meses após a remissão, com retirada gradual · máx: 300 mg/dia em ambulatório; 150 mg/dia em idoso"
       },
@@ -125,6 +126,7 @@
       "novo": {
        "id": "venlafaxina",
        "n": "Venlafaxina",
+       "ctrl": true,
        "ap": "cápsula de liberação prolongada 37,5 mg, 75 mg e 150 mg",
        "pos": "37,5 mg/dia por 4 a 7 dias, depois 75 mg/dia · VO · 1x/dia, com alimento · 12 meses após a remissão, com retirada gradual · máx: 225 mg/dia"
       },

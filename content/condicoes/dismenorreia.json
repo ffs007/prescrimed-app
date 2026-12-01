@@ -1,5 +1,7 @@
 {
  "id": "dismenorreia",
+
+ "adulto_only": true,
  "nome": "Dismenorreia",
  "cat": "Ginecologia/Obstetrícia",
  "alias": "dismenorreia dismenorreia primária dismenorreia secundária cólica menstrual dor menstrual menstrual cramps dismenorreia ginecologia/obstetrícia colica menstrual dismenorreia dor menstrual",

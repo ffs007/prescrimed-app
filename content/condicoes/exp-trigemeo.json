@@ -1,5 +1,7 @@
 {
  "id": "exp-trigemeo",
+
+ "adulto_only": true,
  "nome": "Parestesias e neuralgias",
  "cat": "Neurológico",
  "alias": "parestesia neuralgia dor neuropática formigamento neuropatia periférica neuralgia do trigêmeo neuralgia pós-herpética parestesias e neuralgias neurológico dor face choque trigemeo neuralgia",
@@ -88,6 +90,7 @@
       "novo": {
        "id": "duloxetina",
        "n": "Duloxetina",
+       "ctrl": true,
        "ap": "cápsula 30 mg",
        "pos": "30 mg 1x/dia por 1 semana, depois 60 mg 1x/dia · VO · 1x/dia · uso contínuo com reavaliação em 4 semanas · máx: 120 mg/dia"
       },

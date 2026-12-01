@@ -222,6 +222,7 @@
       "novo": {
        "id": "lorazepam",
        "n": "Lorazepam",
+       "notif": "B1",
        "ap": "",
        "q": "",
        "pos": "2 mg (1 mg em idoso ou debilitado); no delirium tremens, 2 mg IV a cada 10 a 15 min. Via VO. 6/6 h a 8/8 h com CIWA-Ar antes de cada dose. 3 a 5 dias com retirada gradual. IV lento em 2 minutos; IM em 2 a 3 minutos."
@@ -373,6 +374,7 @@
       "novo": {
        "id": "lorazepam",
        "n": "Lorazepam",
+       "notif": "B1",
        "ap": "",
        "via": "IV",
        "pos": "2 mg (1 mg em idoso ou debilitado); no delirium tremens, 2 mg IV a cada 10 a 15 min. 6/6 h a 8/8 h com CIWA-Ar antes de cada dose. 3 a 5 dias com retirada gradual. IV lento em 2 minutos; IM em 2 a 3 minutos."

@@ -58,6 +58,7 @@
       "novo": {
        "id": "duloxetina",
        "n": "Duloxetina",
+       "ctrl": true,
        "ap": "cápsula 30 mg",
        "pos": "30 mg · VO · 1x/dia, com aumento para 60 mg após 1 a 2 semanas · ensaio de 8 a 12 semanas; se resposta, uso contínuo · máx: 120 mg/dia, mas o platô de resposta em fibromialgia ocorre com 60 mg/dia"
       },
@@ -68,6 +69,7 @@
       "novo": {
        "id": "venlafaxina",
        "n": "Venlafaxina",
+       "ctrl": true,
        "ap": "cápsula de liberação prolongada 37,5 mg",
        "pos": "75 mg · VO · 1x/dia com a refeição · ensaio de 8 a 12 semanas; se resposta, uso contínuo · máx: 225 mg/dia"
       },

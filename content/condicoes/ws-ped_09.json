@@ -200,6 +200,7 @@
       "novo": {
        "id": "diazepam_retal",
        "n": "Diazepam retal",
+       "notif": "B1",
        "ap": "solução retal 5 mg/mL (2,5 mL e 10 mg em seringa graduada)",
        "q": "",
        "pos": "0,5 mg/kg. Via retal. Dose única; repetir uma vez após 5 minutos se a crise persistir. Dose única no episódio."
@@ -235,6 +236,7 @@
       "novo": {
        "id": "midazolam",
        "n": "Midazolam",
+       "notif": "B1",
        "ap": "ampola 5 mg/mL (1 mL, 3 mL e 10 mL)",
        "q": "",
        "pos": "0,2 mg/kg. Via IM ou bucal. Dose única; repetir uma vez após 5 a 10 minutos se a crise persistir. Dose única no episódio."

@@ -279,6 +279,7 @@
       "novo": {
        "id": "misoprostol",
        "n": "Misoprostol",
+       "ctrl": true,
        "ap": "comprimido 25 mcg",
        "q": "",
        "pos": "800 mcg. Via vaginal ou sublingual. Dose única; repetir em 24 h se não houver expulsão. Até 48 horas, com reavaliação ecográfica em 7 a 14 dias."

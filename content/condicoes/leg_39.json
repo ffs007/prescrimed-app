@@ -1,5 +1,7 @@
 {
  "id": "leg_39",
+
+ "adulto_only": true,
  "nome": "Insuficiência cardíaca descompensada",
  "cat": "Cardiovascular",
  "alias": "ic descompensada insuficiência cardíaca edema agudo de pulmão icc insuficiência cardíaca descompensada cardiovascular ",

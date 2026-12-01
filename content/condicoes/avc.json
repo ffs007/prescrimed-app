@@ -1,5 +1,7 @@
 {
  "id": "avc-agudo",
+
+ "adulto_only": true,
  "nome": "AVC agudo (código AVC)",
  "cat": "Emergência",
  "alias": "avc derrame isquemico hemorragico deficit neurologico facial braquial afasia codigo avc trombolise",

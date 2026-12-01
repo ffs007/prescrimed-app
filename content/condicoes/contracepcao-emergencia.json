@@ -1,5 +1,7 @@
 {
  "id": "contracepcao-emergencia",
+
+ "adulto_only": true,
  "nome": "Contracepção de emergência",
  "cat": "Ginecologia/Obstetrícia",
  "alias": "contracepção de emergência anticoncepção de emergência pílula do dia seguinte levonorgestrel acetato de ulipristal método de yuzpe diu pós-coital profilaxia pós-exposição sexual contracepção de emergência ginecologia/obstetrícia pilula do dia seguinte contracepcao de emergencia anticoncepcao de emergencia ro",

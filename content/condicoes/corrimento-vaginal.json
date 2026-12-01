@@ -1,5 +1,7 @@
 {
  "id": "corrimento-vaginal",
+
+ "adulto_only": true,
  "nome": "Corrimento vaginal / vulvovaginite",
  "cat": "Urinário",
  "alias": "corrimento vaginal vulvovaginite candidíase vaginose corrimento vaginal / vulvovaginite urinário corrimento vaginal leucorreia secrecao vaginal coceira vaginal odor fetido",

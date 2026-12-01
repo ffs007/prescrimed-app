@@ -370,6 +370,7 @@
       "novo": {
        "id": "misoprostol",
        "n": "Misoprostol",
+       "ctrl": true,
        "ap": "comprimido 25 mcg",
        "q": "",
        "pos": "25 mcg. Via vaginal ou VO. Via vaginal a cada 6 horas; via oral a cada 2 horas. Até 4 doses ou até o início do trabalho de parto."
