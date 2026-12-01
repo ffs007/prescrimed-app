@@ -347,6 +347,7 @@
       "novo": {
        "id": "misoprostol",
        "n": "Misoprostol",
+       "ctrl": true,
        "ap": "comprimido 25 mcg",
        "q": "",
        "pos": "800 mcg. Via sublingual ou retal. Dose única; repetir após 20 minutos se necessário. Até controle do sangramento."

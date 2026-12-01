@@ -498,6 +498,7 @@
       "novo": {
        "id": "midazolam",
        "n": "Midazolam",
+       "notif": "B1",
        "ap": "solução oral 2 mg/mL",
        "q": "",
        "pos": "0,3 a 0,5 mg/kg por via oral na criança, máximo de 20 mg; adulto 0,05 a 0,1 mg/kg por via intravenosa. Via VO. Dose única. Procedimento. Via oral não se aplica; via intravenosa em 2 a 3 minutos."
@@ -587,6 +588,7 @@
       "novo": {
        "id": "midazolam",
        "n": "Midazolam",
+       "notif": "B1",
        "ap": "solução oral 2 mg/mL",
        "via": "IV",
        "pos": "0,3 a 0,5 mg/kg por via oral na criança, máximo de 20 mg; adulto 0,05 a 0,1 mg/kg por via intravenosa. Via IV. Dose única. Procedimento. Via oral não se aplica; via intravenosa em 2 a 3 minutos."

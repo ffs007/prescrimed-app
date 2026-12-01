@@ -62,6 +62,7 @@
       "novo": {
        "id": "risperidona_1_mg",
        "n": "Risperidona 1 mg",
+       "ctrl": true,
        "ap": "",
        "pos": "1 mg · VO · à noite · até a avaliação psiquiátrica em 7 dias"
       },

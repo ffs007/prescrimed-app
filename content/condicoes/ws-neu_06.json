@@ -222,6 +222,7 @@
       "novo": {
        "id": "acido_valproico",
        "n": "Ácido valproico",
+       "ctrl": true,
        "ap": "comprimido 250 mg e 500 mg de liberação prolongada",
        "q": "",
        "pos": "15 a 20 mg/kg/dia. Via VO. 500 mg a cada 12 horas ou liberação prolongada 1x/dia. Uso contínuo, com reavaliação em 4 semanas."
@@ -291,6 +292,7 @@
       "novo": {
        "id": "midazolam",
        "n": "Midazolam",
+       "notif": "B1",
        "ap": "ampola 5 mg/mL (1 mL, 3 mL e 10 mL)",
        "q": "",
        "pos": "10 mg. Via IM. Dose única; repetir 5 mg após 10 minutos se a crise persistir. Dose única."

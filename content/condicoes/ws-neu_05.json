@@ -190,6 +190,7 @@
       "novo": {
        "id": "midazolam",
        "n": "Midazolam",
+       "notif": "B1",
        "ap": "ampola 5 mg/mL (1 mL, 3 mL e 10 mL)",
        "q": "",
        "pos": "10 mg. Via IM. Dose única; repetir 5 mg após 10 minutos se a crise persistir. Dose única na crise; infusão contínua por 24 a 48 horas no estado de mal refratário."

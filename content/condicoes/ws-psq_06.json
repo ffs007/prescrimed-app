@@ -332,6 +332,7 @@
       "novo": {
        "id": "lorazepam",
        "n": "Lorazepam",
+       "notif": "B1",
        "ap": "",
        "q": "",
        "pos": "1 a 2 mg. Via VO. A cada 4 a 6 h se necessário. No máximo 7 dias, com retirada gradual. IV lento em 2 a 5 minutos; IM em aplicação única; VO não se aplica."
@@ -458,6 +459,7 @@
       "novo": {
        "id": "lorazepam",
        "n": "Lorazepam",
+       "notif": "B1",
        "ap": "",
        "via": "IV",
        "pos": "1 a 2 mg. Via IV. A cada 4 a 6 h se necessário. No máximo 7 dias, com retirada gradual. IV lento em 2 a 5 minutos; IM em aplicação única; VO não se aplica."

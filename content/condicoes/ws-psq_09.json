@@ -169,6 +169,7 @@
       "novo": {
        "id": "acido_valproico",
        "n": "Ácido valproico (divalproato de sódio)",
+       "ctrl": true,
        "ap": "",
        "q": "",
        "pos": "20-30 mg/kg/dia; ataque de 20-30 mg/kg no primeiro dia se crise grave. Via VO. 2 a 3 vezes ao dia por via oral; IV em infusão dividida. Fase aguda 2-3 semanas, depois manutenção. IV em 20-30 min; ataque em 1 h sob monitorização."
@@ -365,6 +366,7 @@
       "novo": {
        "id": "carbonato_de_litio",
        "n": "Carbonato de lítio",
+       "ctrl": true,
        "ap": "comprimido 300 mg",
        "q": "",
        "pos": "300 mg 3x/dia (900 mg/dia) para início; titular até 1.200-1.800 mg/dia conforme litemia. Via VO. 2 a 3 vezes ao dia, com alimento. Manutenção por tempo indeterminado; efeito antimaníaco em 5-10 dias."
@@ -441,6 +443,7 @@
       "novo": {
        "id": "lorazepam",
        "n": "Lorazepam",
+       "notif": "B1",
        "ap": "",
        "q": "",
        "pos": "1-2 mg (1 mg em idoso). Via VO. A cada 4-6 h se necessário; na agitação, repetir após 30 min. Curto prazo, no máximo 2-4 semanas. VO não se aplica; IV em 2 min; IM bolus."
@@ -523,6 +526,7 @@
       "novo": {
        "id": "acido_valproico",
        "n": "Ácido valproico (divalproato de sódio)",
+       "ctrl": true,
        "ap": "",
        "via": "IV",
        "pos": "20-30 mg/kg/dia; ataque de 20-30 mg/kg no primeiro dia se crise grave. Via IV. 2 a 3 vezes ao dia por via oral; IV em infusão dividida. Fase aguda 2-3 semanas, depois manutenção. IV em 20-30 min; ataque em 1 h sob monitorização."
@@ -605,6 +609,7 @@
       "novo": {
        "id": "lorazepam",
        "n": "Lorazepam",
+       "notif": "B1",
        "ap": "",
        "via": "IV",
        "pos": "1-2 mg (1 mg em idoso). Via IV. A cada 4-6 h se necessário; na agitação, repetir após 30 min. Curto prazo, no máximo 2-4 semanas. VO não se aplica; IV em 2 min; IM bolus."
